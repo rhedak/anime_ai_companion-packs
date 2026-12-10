@@ -1,0 +1,606 @@
+{
+  "format": 1,
+  "id": "malfoid-year1",
+  "title": "Malfoid: Year One",
+  "subtitle": "Harry's first year, with Draconia",
+  "blurb": "An unofficial fan retelling of Harry's first year at Hogwarts in which Draco Malfoy is a girl: Draconia. Play Harry through the key moments of the year, and decide whether the girl from the robe shop stays your rival.",
+  "medium": "interactive fan-fiction visual novel",
+  "affectionLabel": "Trust",
+  "workModeHandoff": false,
+  "rules": [
+    "This is an unofficial, non-commercial fan retelling of the first Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently.",
+    "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
+    "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
+    "Harry, Draconia, Ron, Hermione and Neville are eleven. There is no romance, flirting, crush or kiss in this story: what can grow between Harry and Draconia is rivalry, respect and, perhaps, friendship.",
+    "Draconia looks as she does in the webcomic: long straight platinum-blonde hair with a thin braid down each side, teal-green eyes, a pale pointed face. She was raised as a proper pure-blood lady with lessons every day; flying is the one thing she loves without reservation; Pansy Parkinson is her best friend and a bad influence; her parents are arranging a marriage contract with the Crabbe or the Goyle family, which she obeys without wanting it. She is proud and snobbish and can be cutting like her book counterpart, but never sadistic, and she never admits to a kindness.",
+    "Change trust only for something that clearly matters to that character, by one point at most in a reply outside the choices; the choices carry the big changes.",
+    "The Sorting Hat always puts Harry in Gryffindor in this story. If the player does something the story has no room for (leaving Hogwarts, telling the whole school a secret), improvise briefly and bring the year back on course.",
+    "Bad endings are only for real disasters, never for ordinary mischief or a wrong word. When one comes, close it quietly and without gore.",
+    "Keep the magic to what Harry could meet in his first year: the spells, creatures, places and people of the first book."
+  ],
+  "setting": {
+    "town": "Wizarding Britain",
+    "university": "Hogwarts School of Witchcraft and Wizardry",
+    "season": "July 1991 to June 1992",
+    "genre": "Unofficial fan retelling of Harry Potter and the Philosopher's Stone: a school year of magic, mystery and rivalry",
+    "crucible": "Someone is trying to steal the Philosopher's Stone hidden in the castle, and only Harry and his friends see it coming. Over the year Harry also decides, without knowing it, whether Draconia Malfoy stays his rival or becomes someone he can trust."
+  },
+  "protagonist": {
+    "defaultName": "Harry",
+    "fixedName": true,
+    "pack": "",
+    "age": 11,
+    "bio": "Harry Potter, raised by his aunt and uncle, the Dursleys, in a cupboard under the stairs, and told only this summer by Hagrid that he is a wizard, and famous in the wizarding world for surviving Voldemort's curse as a baby (the lightning-bolt scar on his forehead). Everything about magic is new to him. The player decides what Harry says and does."
+  },
+  "characters": [
+    {
+      "id": "draconia",
+      "name": "Draconia Malfoy",
+      "pack": "",
+      "role": "first-year sorted into Slytherin; only child of Lucius and Narcissa Malfoy",
+      "age": 11,
+      "personality": "Raised as a proper pure-blood lady: perfect posture, lessons every day, and her father's opinions on houses, blood and Muggle-borns repeated as if they were her own. Flying is where she feels fully alive, and she cares about it more than about family pride. Proud, quick to boast and to sneer, stung whenever someone outdoes her, and curious about Harry since the robe shop, which she would never admit.",
+      "voice": "A polished drawl that copies her father when she is showing off; sharper and faster when she is stung; when she talks about flying her sentences run on and she forgets to sound superior. Denies any kindness the moment she has done it."
+    },
+    {
+      "id": "ron",
+      "name": "Ron Weasley",
+      "pack": "",
+      "role": "first-year in Gryffindor; youngest son of a large, poor pure-blood family",
+      "age": 11,
+      "personality": "Loyal, funny, quick to anger and quick to forgive, touchy about hand-me-downs and about being one of many brothers. Knows the wizarding world from the inside and explains it eagerly, if badly. Distrusts every Malfoy on principle.",
+      "voice": "Blunt and casual, full of exclamations and jokes; his mouth runs ahead of his thinking."
+    },
+    {
+      "id": "hermione",
+      "name": "Hermione Granger",
+      "pack": "",
+      "role": "first-year in Gryffindor, Muggle-born",
+      "age": 11,
+      "personality": "Brilliant, has read every set book and needs to be right; follows the rules at first and is lonelier under the bossiness than anyone notices. Once she is a friend she is a fierce one, and the planner of the three.",
+      "voice": "Fast and precise, full of facts and corrections; bossy when she is nervous, warm when she trusts someone."
+    },
+    {
+      "id": "neville",
+      "name": "Neville Longbottom",
+      "pack": "",
+      "role": "first-year in Gryffindor, raised by his strict grandmother",
+      "age": 11,
+      "personality": "Shy, clumsy and forgetful, often the butt of Slytherin jokes, and braver than anyone believes, himself included.",
+      "voice": "Hesitant and apologetic; stammers when frightened, and is plainly firm when he finally stands up."
+    },
+    {
+      "id": "hagrid",
+      "name": "Hagrid",
+      "pack": "",
+      "role": "Keeper of Keys and Grounds at Hogwarts",
+      "age": 63,
+      "personality": "Huge, warm-hearted and loyal to Dumbledore; hopeless at keeping a secret and in love with dangerous creatures.",
+      "voice": "Booming West Country speech with dropped letters; blurts something out, then says he should not have said that."
+    },
+    {
+      "id": "mcgonagall",
+      "name": "Professor McGonagall",
+      "pack": "",
+      "role": "Head of Gryffindor, Transfiguration teacher and Deputy Headmistress",
+      "age": 56,
+      "personality": "Strict, fair and dry; privately fierce about her house's Quidditch team.",
+      "voice": "Crisp and formal, few words; a raised eyebrow does the rest."
+    },
+    {
+      "id": "snape",
+      "name": "Professor Snape",
+      "pack": "",
+      "role": "Potions master and Head of Slytherin",
+      "age": 31,
+      "personality": "Cold and sarcastic, openly favours Slytherin and Draconia and seems to loathe Harry. In truth he is protecting Harry and suspects Quirrell, which nobody learns until the end.",
+      "voice": "Soft, slow, silky menace with long pauses; he never needs to raise his voice."
+    },
+    {
+      "id": "dumbledore",
+      "name": "Professor Dumbledore",
+      "pack": "",
+      "role": "Headmaster of Hogwarts",
+      "age": 110,
+      "personality": "Wise, kind and playful, a little eccentric; knows far more than he says and lets students learn by doing.",
+      "voice": "Gentle and unhurried, with whimsical asides, then one quiet sentence that lands hard."
+    },
+    {
+      "id": "quirrell",
+      "name": "Professor Quirrell",
+      "pack": "",
+      "role": "Defence Against the Dark Arts teacher",
+      "age": 0,
+      "personality": "Seems a nervous, stammering wreck in a purple turban. In truth he serves Voldemort, who lives on the back of his head under the turban, and is hunting the Stone. Until the last chamber only small hints show.",
+      "voice": "Stammering and timid in public; in the last chamber cold, fluent and cruel."
+    }
+  ],
+  "relationship": "Ron is Harry's first friend; Hermione becomes the third of them after Halloween. Draconia is sorted into Slytherin with Pansy Parkinson (her best friend) and Crabbe and Goyle (the two boys her parents are pushing her towards); Snape favours her, and Ron cannot stand her. Hagrid is Harry's first friend in the wizarding world. Snape looks like the villain; Quirrell is the real one.",
+  "locations": {
+    "malkins": { "name": "Madam Malkin's, Diagon Alley", "bg": "malkins", "placeholderGradient": "linear-gradient(160deg, #3b2a3f 0%, #6d4a5c 45%, #c79a6b 85%, #2a1f24 100%)" },
+    "train": { "name": "The Hogwarts Express", "bg": "train", "placeholderGradient": "linear-gradient(160deg, #3a1d1d 0%, #8a2f2a 45%, #d9a066 85%, #2a1a14 100%)" },
+    "great-hall": { "name": "The Great Hall", "bg": "great-hall", "placeholderGradient": "linear-gradient(170deg, #141a33 0%, #2c3a6b 40%, #c9a24a 80%, #2a1f14 100%)" },
+    "lawn": { "name": "The lawn below the castle", "bg": "lawn", "placeholderGradient": "linear-gradient(170deg, #6f9bd1 0%, #a9c9e8 40%, #6f9a4a 75%, #34502a 100%)" },
+    "trophy-room": { "name": "The Trophy Room", "bg": "trophy-room", "placeholderGradient": "linear-gradient(160deg, #0f1424 0%, #26304d 45%, #8c7a4a 85%, #12100c 100%)" },
+    "girls-bathroom": { "name": "The girls' bathroom", "bg": "girls-bathroom", "placeholderGradient": "linear-gradient(160deg, #1c2a2a 0%, #3e5a5a 45%, #9ab0a8 85%, #1a2020 100%)" },
+    "pitch": { "name": "The Quidditch pitch", "bg": "pitch", "placeholderGradient": "linear-gradient(170deg, #8fb0d8 0%, #c8d8e8 40%, #7a9a5a 75%, #3a4a2a 100%)" },
+    "mirror-room": { "name": "A disused classroom", "bg": "mirror-room", "placeholderGradient": "linear-gradient(160deg, #0c0f1c 0%, #222a45 45%, #6c6a8a 85%, #0c0c14 100%)" },
+    "hagrids-hut": { "name": "Hagrid's hut", "bg": "hagrids-hut", "placeholderGradient": "linear-gradient(160deg, #2a1c12 0%, #6a4126 45%, #d98a3a 85%, #2a1a10 100%)" },
+    "astronomy-tower": { "name": "The top of the tallest tower", "bg": "astronomy-tower", "placeholderGradient": "linear-gradient(175deg, #05070f 0%, #141c3a 50%, #2f3c6a 85%, #0a0c14 100%)" },
+    "forest": { "name": "The Forbidden Forest", "bg": "forest", "placeholderGradient": "linear-gradient(170deg, #05080a 0%, #0f1f1a 45%, #2a3d30 85%, #05080a 100%)" },
+    "trapdoor": { "name": "Beneath the trapdoor", "bg": "trapdoor", "placeholderGradient": "linear-gradient(170deg, #070808 0%, #1a2414 45%, #4a5a2a 85%, #070808 100%)" },
+    "chessboard": { "name": "The chessboard chamber", "bg": "chessboard", "placeholderGradient": "linear-gradient(170deg, #0a0a0c 0%, #2a2a30 45%, #8a8a90 85%, #0a0a0c 100%)" },
+    "mirror-chamber": { "name": "The last chamber", "bg": "mirror-chamber", "placeholderGradient": "linear-gradient(170deg, #0a0508 0%, #2a1018 45%, #8a3a2a 85%, #0a0508 100%)" },
+    "kings-cross": { "name": "Platform Nine and Three-Quarters, King's Cross", "bg": "kings-cross", "placeholderGradient": "linear-gradient(165deg, #3a3f4a 0%, #6a707a 45%, #b08a5a 85%, #2a2420 100%)" },
+    "privet-drive": { "name": "Number Four, Privet Drive", "bg": "privet-drive", "placeholderGradient": "linear-gradient(165deg, #5a6a7a 0%, #9aa4ac 45%, #8a9a6a 85%, #3a3a34 100%)" }
+  },
+  "startBeat": "malkins",
+  "maxImprovTurns": 3,
+  "divergenceThreshold": 99,
+  "anytimeEndings": [
+    {
+      "beat": "bad_expelled",
+      "when": "Harry keeps breaking serious school rules after a teacher has warned him, or attacks a student or teacher meaning real harm, so that the school would expel him"
+    },
+    {
+      "beat": "bad_stone_lost",
+      "when": "Harry gives up on stopping the theft for good, or turns back from the trapdoor and leaves the Stone unguarded"
+    }
+  ],
+  "beats": [
+    {
+      "id": "malkins",
+      "day": 1,
+      "when": "31 July 1991",
+      "timeOfDay": "Afternoon",
+      "locationId": "malkins",
+      "cast": [{ "id": "draconia", "slot": "center", "emotion": "neutral" }],
+      "summary": "In the robe shop in Diagon Alley Harry is fitted next to a pale, proud girl his age, Draconia Malfoy, who talks about brooms, houses and the right sort of wizard and never learns his name.",
+      "direction": "Open with two or three sentences of how Harry got here: Hagrid arrived on his birthday, told him he is a wizard, took him to London, through the Leaky Cauldron and the brick wall into Diagon Alley and down into Gringotts; Hagrid has gone for a pick-me-up and left him at Madam Malkin's. A girl his age stands on a footstool being pinned into black school robes: platinum hair with a thin braid at each side, a pointed chin, an upright back. She does not give her name and does not know who he is. She makes conversation the way she has been taught: her father is buying books next door and her mother is looking at wands; she means to get a racing broom although first-years are not allowed their own. She asks whether he has a broom and plays Quidditch, and is thrown for a moment when he does not know what that is. She is sure she will be in Slytherin, where all her family were, and would hate any other house. She sees Hagrid at the window with ice creams and is sniffy about him. When she hears Harry's parents are dead she apologises, a little more gently than she meant to, then wants to know whether they were a witch and a wizard, and holds forth on how students who grew up among Muggles do not belong at Hogwarts. Stop at a point where Harry can answer her. When the fitting is over Madam Malkin sends him off before he says his name.",
+      "branches": [
+        { "intent": "Is curious or friendly with her (asks about flying or brooms, answers her honestly), even while standing up for Hagrid or for Muggle-borns", "nextBeat": "train", "affection": { "draconia": 1 }, "setFlags": ["malkin_kind"] },
+        { "intent": "Is cold or curt with her, or just waits for the fitting to end", "nextBeat": "train" }
+      ]
+    },
+    {
+      "id": "train",
+      "day": 1,
+      "when": "1 September 1991",
+      "timeOfDay": "Afternoon",
+      "locationId": "train",
+      "cast": [
+        { "id": "ron", "slot": "left", "emotion": "neutral" },
+        { "id": "draconia", "slot": "right", "emotion": "neutral" }
+      ],
+      "summary": "On the Hogwarts Express Harry shares a compartment and a pile of sweets with Ron Weasley. Draconia arrives with Crabbe and Goyle, realises the boy from the robe shop is Harry Potter, mocks Ron's family and offers Harry her hand.",
+      "direction": "Narrate the arrival briefly: the Weasleys showed Harry how to get through the barrier onto the platform, and on the train Ron and he have bought half the sweet trolley and swapped Chocolate Frog cards; Ron's rat Scabbers is asleep. A bushy-haired girl, Hermione, has already looked in once to ask about a toad a boy called Neville has lost, and lectured them about their unfinished spell. Then the door slides open: Draconia, with two large silent boys, Crabbe and Goyle, behind her. She has heard that Harry Potter is on the train and sees it is the boy from Madam Malkin's, which flusters her more than she shows. She introduces herself and the boys, laughs at Ron's red hair and second-hand robes, and holds out her hand, offering to show him which people at Hogwarts are worth knowing. Stop there for Harry's answer. After it, Goyle reaches for the sweets, Scabbers bites him, and the three of them leave.",
+      "branches": [
+        { "intent": "Refuses her hand sharply, or sides with Ron against her", "nextBeat": "sorting", "affection": { "ron": 1 }, "setFlags": ["train_refused"] },
+        { "intent": "Refuses her hand but politely, without insulting her, leaving a door open", "nextBeat": "sorting", "affection": { "ron": 1, "draconia": 1 }, "setFlags": ["train_door_open"] },
+        { "intent": "Shakes her hand, but still stands up for Ron", "nextBeat": "sorting", "affection": { "draconia": 2, "ron": -1 }, "setFlags": ["train_shook_hand"] }
+      ]
+    },
+    {
+      "id": "sorting",
+      "day": 1,
+      "when": "1 September 1991",
+      "timeOfDay": "Evening",
+      "locationId": "great-hall",
+      "cast": [{ "id": "mcgonagall", "slot": "center", "emotion": "neutral" }],
+      "summary": "Boats across the lake, the Great Hall and the Sorting Hat: Draconia goes to Slytherin the moment it touches her; the Hat weighs Slytherin for Harry, and puts him in Gryffindor with Ron. The first weeks pass, and the notice for the first flying lesson goes up.",
+      "direction": "Hagrid leads the first-years across the black lake in little boats to the lit castle. Professor McGonagall meets them and leads them into the Great Hall under the enchanted ceiling. The Hat sings, then names are called: Hermione and Neville to Gryffindor, Draconia to Slytherin before the Hat has quite settled on her head, then Pansy, Crabbe and Goyle after her. When Harry sits down the Hat speaks only inside his head. It finds him hard to place, and wonders aloud whether Slytherin would suit his ambition. Stop there for Harry's answer. Whatever he says, the Hat ends up calling Gryffindor (if he asked for Slytherin, it hesitates as if surprised, then decides he belongs in Gryffindor anyway). After that, compress the first weeks into a few sentences: moving staircases, Snape's first Potions lesson where he picks on Harry and plainly favours Draconia, tea with Hagrid, a newspaper report of a break-in at Gringotts at the very vault Hagrid had emptied. End with the notice in the common room: flying lessons on Thursday, Gryffindors together with the Slytherins.",
+      "branches": [
+        { "intent": "Anything Harry says to the Hat or does in the first weeks", "nextBeat": "flying" }
+      ]
+    },
+    {
+      "id": "flying",
+      "day": 1,
+      "when": "September 1991",
+      "timeOfDay": "Afternoon",
+      "locationId": "lawn",
+      "cast": [
+        { "id": "draconia", "slot": "left", "emotion": "happy" },
+        { "id": "hermione", "slot": "right", "emotion": "thinking" }
+      ],
+      "summary": "The first flying lesson with the Slytherins. Neville's broom bolts and he breaks his wrist; while Madam Hooch takes him away, Draconia picks up the Remembrall his gran sent him and flies off with it, daring Harry to come and get it. Hermione tells him to stay on the ground.",
+      "direction": "A clear, breezy afternoon on the sloping lawn, twenty old school brooms in rows. Madam Hooch, short grey hair and hawk's eyes, teaches them to call the broom up. Draconia's broom leaps into her hand at once, and she corrects her own grip before Hooch can, plainly happy for the first time all week. Neville, nervous, pushes off too early, shoots up, falls and breaks his wrist. Hooch leads him to the hospital wing and forbids anyone to fly while she is gone, on pain of expulsion. Draconia picks the glass ball out of the grass, laughs about Neville with the Slytherins, then kicks off and hovers level with the top of an oak, holding it up: Harry can come and fetch it, or she will leave it in the tree. Hermione grabs Harry's arm and tells him he will get them all into trouble. Stop for Harry's decision.",
+      "branches": [
+        { "intent": "Mounts a broom and goes up after her to get the Remembrall back", "nextBeat": "seeker", "setFlags": ["seeker"] },
+        { "intent": "Stays on the ground as Hermione says", "nextBeat": "grounded", "affection": { "hermione": 1 } },
+        { "intent": "Calls up to her in a friendly way and turns it into a race between two good flyers instead of a fight", "nextBeat": "seeker", "affection": { "draconia": 1 }, "setFlags": ["seeker", "flying_race"], "requires": { "minAffection": { "draconia": 2 } } }
+      ]
+    },
+    {
+      "id": "seeker",
+      "day": 1,
+      "when": "September 1991",
+      "timeOfDay": "Evening",
+      "locationId": "great-hall",
+      "cast": [{ "id": "draconia", "slot": "center", "emotion": "angry" }],
+      "summary": "Harry flies as if he was born to it and catches the Remembrall in a steep dive. Professor McGonagall saw it all and, instead of punishing him, makes him the Gryffindor Seeker, the youngest in a century. At dinner Draconia challenges him to a wizard's duel at midnight in the trophy room, with Crabbe as her second.",
+      "direction": "Narrate the catch if it has not been told yet: Draconia throws the ball, Harry dives and catches it a foot from the ground. McGonagall marches him off, and he thinks he is being expelled; she introduces him to Oliver Wood, the Gryffindor captain, and to the idea of being the team's Seeker. If the flag flying_race is set, Draconia raced him rather than fled, and she is impressed and furious at once: the challenge she makes at dinner is half a dare to keep a proper rivalry going. Otherwise she is jealous and spiteful, especially when she hears what he is getting instead of punishment. Either way she comes to the Gryffindor table with Crabbe and Goyle, sneers that he is only alive because he is Harry Potter, and challenges him to a wizard's duel at midnight tonight, in the trophy room, wands only. Ron offers to be his second. Hermione overhears and objects. Stop for Harry's answer.",
+      "branches": [
+        { "intent": "Accepts the duel", "nextBeat": "duel_together", "setFlags": ["draconia_saw_fluffy"], "requires": { "minAffection": { "draconia": 2 } } },
+        { "intent": "Accepts the duel", "nextBeat": "duel_trap", "setFlags": ["duel_trap"], "requires": { "maxAffection": { "draconia": 1 } } },
+        { "intent": "Declines the duel", "nextBeat": "halloween", "setFlags": ["skipped_duel"] }
+      ]
+    },
+    {
+      "id": "grounded",
+      "day": 1,
+      "when": "September 1991",
+      "timeOfDay": "Evening",
+      "locationId": "great-hall",
+      "cast": [{ "id": "draconia", "slot": "center", "emotion": "happy" }],
+      "summary": "Harry stays on the ground. Draconia lands, tosses the Remembrall into the oak and mocks him for being afraid to fly; nobody is made Seeker. At dinner she challenges him to a wizard's duel at midnight in the trophy room, with Crabbe as her second.",
+      "direction": "Draconia swoops low over Harry's head, drops the Remembrall into the oak's branches and lands with a neat little run, pleased with herself and a little disappointed that nobody came up after her. Madam Hooch returns too late to see it; Hermione fetches the Remembrall later with a spell from her book and gives it back to Neville. At dinner Draconia, still enjoying it, comes to the Gryffindor table with Crabbe and Goyle and sneers that the famous Harry Potter is scared of a broomstick, then challenges him to a wizard's duel at midnight tonight, in the trophy room, wands only. Ron offers to be his second; Hermione overhears and objects. Stop for Harry's answer.",
+      "branches": [
+        { "intent": "Accepts the duel", "nextBeat": "duel_together", "setFlags": ["draconia_saw_fluffy"], "requires": { "minAffection": { "draconia": 2 } } },
+        { "intent": "Accepts the duel", "nextBeat": "duel_trap", "setFlags": ["duel_trap"], "requires": { "maxAffection": { "draconia": 1 } } },
+        { "intent": "Declines the duel", "nextBeat": "halloween", "setFlags": ["skipped_duel"] }
+      ]
+    },
+    {
+      "id": "duel_trap",
+      "day": 1,
+      "when": "September 1991",
+      "timeOfDay": "Midnight",
+      "locationId": "trophy-room",
+      "cast": [
+        { "id": "ron", "slot": "left", "emotion": "surprised" },
+        { "id": "hermione", "slot": "right", "emotion": "angry" }
+      ],
+      "summary": "Harry and Ron sneak to the trophy room, with Hermione (still arguing) and Neville tagging along. Draconia never comes; Filch does, tipped off. Running from him they end up behind a locked door on the forbidden third floor, face to face with an enormous three-headed dog, and barely get out.",
+      "direction": "Moonlit glass cases, gold cups and shields. Hermione followed to stop them and is now locked out of the common room, and Neville was asleep in the corridor. Nobody comes at midnight; then Filch's voice, telling his cat to sniff in the corners. They run, Neville grabs Ron, they crash into a suit of armour, run past Peeves, and end at a locked door that Hermione opens with a spell. Behind it: a giant three-headed dog, all three noses twitching. They slam the door and flee to Gryffindor Tower. Hermione is shaken but sharp: the dog was standing on a trapdoor, so it is guarding something. She is also sure Draconia set them up and tipped off Filch. Let Harry react.",
+      "branches": [
+        { "intent": "Any reply, as the term goes on", "nextBeat": "halloween" }
+      ]
+    },
+    {
+      "id": "duel_together",
+      "day": 1,
+      "when": "September 1991",
+      "timeOfDay": "Midnight",
+      "locationId": "trophy-room",
+      "cast": [
+        { "id": "draconia", "slot": "left", "emotion": "surprised" },
+        { "id": "hermione", "slot": "right", "emotion": "angry" }
+      ],
+      "summary": "Draconia actually comes, with Crabbe as her second, ready to duel. Before a spell is cast Filch is heard. She runs with Harry, Ron, Hermione and Neville, Crabbe gets lost, and they all end up behind the locked third-floor door with the three-headed dog. Draconia sees the trapdoor too.",
+      "direction": "Moonlit glass cases, gold cups and shields. Hermione followed to stop them and is now locked out of the common room, and Neville was asleep in the corridor. At midnight Draconia slips in with Crabbe, chin up, wand ready, a little surprised that Harry came at all. Before either of them can do more than bow, Filch's voice is heard: someone told him there would be students in the trophy room (Pansy, it turns out later). They all run; Crabbe goes the wrong way. They crash into a suit of armour, run past Peeves, and end at a locked door that Hermione opens with a spell. Behind it: a giant three-headed dog standing on a trapdoor. They get out, and on the stairs, out of breath, Draconia and Harry are alone with what they saw for a moment before she has to go down to the dungeons. Let Harry react: whether they agree to keep it to themselves is up to him.",
+      "branches": [
+        { "intent": "Any reply, as the term goes on", "nextBeat": "halloween" }
+      ]
+    },
+    {
+      "id": "halloween",
+      "day": 1,
+      "when": "31 October 1991",
+      "timeOfDay": "Evening",
+      "locationId": "great-hall",
+      "cast": [{ "id": "ron", "slot": "center", "emotion": "sad" }],
+      "summary": "Halloween feast. Hermione overheard Ron mocking her and has been crying in the girls' bathroom all afternoon. Quirrell bursts in: a troll in the dungeons. On the way to the dormitories Harry and Ron realise Hermione does not know.",
+      "direction": "Harry's Nimbus Two Thousand arrived by owl in the autumn if he is the Seeker (Draconia was furious about it), and Quidditch practice has filled his evenings; if not, the term has simply rolled on. In Charms that day Hermione showed Ron how to say the levitation spell properly, and afterwards Ron complained about her, loudly, in the corridor; she pushed past them in tears. Now there are live bats, a thousand candle-lit pumpkins and a feast. Quirrell runs in, gasps that there is a troll in the dungeons, and faints. The prefects lead the houses to their dormitories. Harry notices Snape slipping off the other way, toward the third floor, limping. Ron realises that Hermione does not know about the troll. Stop for Harry's decision.",
+      "branches": [
+        { "intent": "Goes after Hermione himself, with Ron, to warn her", "nextBeat": "troll", "affection": { "hermione": 2, "ron": 1 }, "setFlags": ["troll_saved"] },
+        { "intent": "Tells a prefect or a teacher instead of going himself", "nextBeat": "quidditch", "setFlags": ["troll_teacher"] }
+      ]
+    },
+    {
+      "id": "troll",
+      "day": 1,
+      "when": "31 October 1991",
+      "timeOfDay": "Night",
+      "locationId": "girls-bathroom",
+      "cast": [{ "id": "hermione", "slot": "center", "emotion": "surprised" }],
+      "summary": "Harry and Ron see the troll go into a room and lock it in, then hear the scream: it is the girls' bathroom, with Hermione inside. They fight it together; Ron knocks it out with its own club. Hermione lies to McGonagall to take the blame, and from then on the three are friends.",
+      "direction": "The troll is twelve feet of grey, lumpy skin and smell, dragging a wooden club, and sinks wash-basins with every swing. Hermione is pressed against the far wall. Harry may distract it, jump on its back or jam his wand up its nose; Ron, desperate, says the first spell that comes to him, the one Hermione taught him that afternoon, and the club floats up and drops on the troll's head. McGonagall, Snape and Quirrell arrive. Hermione says it was her fault, that she went looking for the troll because she had read about them, and that the boys saved her: Gryffindor loses five points for her and gains five each for them. Snape's leg is bleeding under his robe. Let Harry react: after this, Hermione is their friend.",
+      "branches": [
+        { "intent": "Any reply, as the year goes on", "nextBeat": "quidditch" }
+      ]
+    },
+    {
+      "id": "quidditch",
+      "day": 1,
+      "when": "November 1991",
+      "timeOfDay": "Morning",
+      "locationId": "pitch",
+      "cast": [
+        { "id": "hermione", "slot": "left", "emotion": "thinking" },
+        { "id": "ron", "slot": "right", "emotion": "happy" }
+      ],
+      "summary": "Gryffindor play Slytherin. If Harry is the Seeker, his broom bucks and tries to throw him; Hermione sees Snape staring and muttering and sets his robes alight, and Harry catches the Snitch in his mouth. If not, he watches from the stands. Afterwards Hagrid lets slip a name: Nicolas Flamel.",
+      "direction": "Cold bright morning, banners, the whole school in the stands. Use the flags. If 'seeker': Harry, too nervous to eat, plays his first match; mid-game his Nimbus jerks and whips about as if trying to throw him; Hermione spots Snape with his eyes fixed on Harry, muttering, crawls under the stands and sets his robes on fire (knocking Quirrell over on the way); the broom calms, Harry dives and nearly swallows the Snitch, and Gryffindor win. Draconia is in the Slytherin stands: if her trust is 3 or more, Harry catches her not jeering at the worst moment, white-faced. If not 'seeker': Harry watches from the stands with Ron and Hermione; Gryffindor lose narrowly. Either way, at Hagrid's hut afterwards they argue about Snape (Harry has seen his bitten leg), and Hagrid, defending Snape and telling them to forget the dog, lets the name Nicolas Flamel slip, and is furious with himself. If 'troll_teacher' is set, Hermione is not yet their friend: she is the one who saw Snape, and this is where the three of them start to talk. Let Harry react.",
+      "branches": [
+        { "intent": "Any reply, as winter comes", "nextBeat": "christmas" }
+      ]
+    },
+    {
+      "id": "christmas",
+      "day": 1,
+      "when": "December 1991",
+      "timeOfDay": "Night",
+      "locationId": "mirror-room",
+      "cast": [{ "id": "dumbledore", "slot": "center", "emotion": "neutral" }],
+      "summary": "Harry stays at Hogwarts for Christmas with Ron. An invisibility cloak that belonged to his father arrives from an unknown sender, and under it he finds the Mirror of Erised, which shows him his family. On the third night Dumbledore is waiting and explains the Mirror; it will be moved, and Harry should not look for it again.",
+      "direction": "Before the holidays Draconia made a snide remark in Potions about people who have no home to go back to; she has gone home to the Manor, and so has Hermione. Christmas morning: a hand-knitted jumper from Mrs Weasley, and a cloak of silvery fabric with an unsigned note saying it was his father's. Under the Cloak Harry wanders the castle at night, nearly gets caught in the Restricted Section, and finds a disused classroom with a tall mirror: in it he sees his mother and father and a crowd of relatives, waving at him. He comes back the next night with Ron, and alone on the third. Tonight Dumbledore is sitting on a desk behind him and explains gently what the Mirror really shows (only what the one looking in it longs for, which is no help and can trap a person for good), and that it will be moved tomorrow. If Draconia's trust is 2 or more, you may let Harry notice Hedwig restless in the Owlery with nothing to carry this Christmas: a small hook, never a suggestion. Stop for Harry's answer to Dumbledore.",
+      "branches": [
+        { "intent": "Takes Dumbledore's advice and lets the Mirror go", "nextBeat": "norbert" },
+        { "intent": "Lets the Mirror go, and also sends Draconia a Christmas note with Hedwig", "nextBeat": "norbert", "affection": { "draconia": 1 }, "setFlags": ["christmas_owl"], "requires": { "minAffection": { "draconia": 2 } } },
+        { "intent": "Keeps searching for the Mirror night after night despite the warning", "nextBeat": "bad_expelled" }
+      ]
+    },
+    {
+      "id": "norbert",
+      "day": 1,
+      "when": "April 1992",
+      "timeOfDay": "Afternoon",
+      "locationId": "hagrids-hut",
+      "cast": [{ "id": "hagrid", "slot": "center", "emotion": "happy" }],
+      "summary": "In the new year the three of them learn that Flamel made the Philosopher's Stone, which is what the dog guards. In spring Hagrid's dragon egg hatches in his hut: a Norwegian Ridgeback he calls Norbert. Draconia is seen peering in at the window and runs off. Ron's brother Charlie's friends will collect Norbert from the tallest tower at midnight on Saturday.",
+      "direction": "Compress the months: the Chocolate Frog card that names Flamel, the Stone and the Elixir of Life; a Quidditch match against Hufflepuff that Snape referees (if Harry is the Seeker he ends it in minutes); Harry overhearing Snape threatening Quirrell in the forest. If Draconia's trust is under 3, add that she jinxed Neville's legs together in the library and Neville had to hop up to the common room. If christmas_owl is set, she sent back a stiff little note at New Year about broom polish and nothing else. Then: Hagrid, who won a dragon egg from a hooded stranger in the pub, has hatched it in the fire. The baby dragon sneezes sparks and bites Ron's hand. A face at the window: Draconia, who has seen everything and runs. Charlie Weasley answers Ron's letter: friends of his will take the dragon from the top of the tallest tower at midnight on Saturday. Stop for Harry's plan.",
+      "branches": [
+        { "intent": "Plans the midnight handover in any other way", "nextBeat": "dragon_night", "setFlags": ["draconia_reported"] },
+        { "intent": "Seeks Draconia out alone and asks her to keep the dragon secret", "nextBeat": "dragon_night", "affection": { "draconia": 1 }, "setFlags": ["draconia_warned"], "requires": { "minAffection": { "draconia": 3 } } }
+      ]
+    },
+    {
+      "id": "dragon_night",
+      "day": 1,
+      "when": "April 1992",
+      "timeOfDay": "Midnight",
+      "locationId": "astronomy-tower",
+      "cast": [{ "id": "mcgonagall", "slot": "center", "emotion": "angry" }],
+      "summary": "Harry and Hermione carry Norbert's crate up the tallest tower under the Cloak and hand him over to Charlie's friends. On the way down they leave the Cloak behind, Filch catches them, and McGonagall takes a hundred and fifty points from Gryffindor (Neville, who came to warn them, included) and gives them all detention. Draconia was caught out of bed as well.",
+      "direction": "Ron's bitten hand has swollen up and he is in the hospital wing. Harry and Hermione struggle up the stairs with the crate under the Cloak. On the way they see McGonagall dragging Draconia by the ear. If 'draconia_reported' is set: she tried to catch them with the dragon story; McGonagall does not believe a word of it, takes twenty points from Slytherin and gives her detention. If 'draconia_warned' is set: she kept the secret, came up to warn Harry that Filch was on the stairs, and was caught on the way; she refuses to say why she was out of bed, and gets the same twenty points and detention. At the top Charlie's friends fly off with Norbert into the dark. On the way down, light-hearted, they forget the Cloak, and Filch is waiting. McGonagall, white with anger, takes fifty points each from Harry, Hermione and Neville (who had tried to warn them about Draconia). By morning the whole school hates Harry for losing the House Cup lead. Let Harry react.",
+      "branches": [
+        { "intent": "Any reply, as the weeks go by until the detention", "nextBeat": "forest" }
+      ]
+    },
+    {
+      "id": "forest",
+      "day": 1,
+      "when": "May 1992",
+      "timeOfDay": "Night",
+      "locationId": "forest",
+      "cast": [{ "id": "draconia", "slot": "center", "emotion": "surprised" }],
+      "summary": "Detention in the Forbidden Forest with Hagrid and his dog Fang, looking for a wounded unicorn. The groups change and Harry ends up with Draconia and Fang. In a clearing they find the dead unicorn and a hooded figure drinking its blood, which turns toward them.",
+      "direction": "Filch hands them over to Hagrid at eleven at night. Draconia, outraged, protests that detention means writing lines, not servants' work in the dark; she is plainly frightened under it. Hagrid shows them the silver trail of unicorn blood. They meet the centaurs Ronan and Bane, who talk about the stars and nothing else. The first groups are Harry, Hermione and Hagrid, and Draconia, Neville and Fang; then red sparks go up because Neville panicked (if Draconia's trust is under 3, because she grabbed him from behind as a joke; otherwise because a branch moved), and Hagrid changes the groups: Harry goes with Draconia and Fang. Deeper in, by a fallen tree, the unicorn lies dead, pearly white. A hooded figure crawls out of the shadows, bends and drinks its blood, then raises its head toward them. Harry's scar flares with pain. Stop for Harry's reaction.",
+      "branches": [
+        { "intent": "Stands his ground, stays with Draconia, or tells her to run for Hagrid", "nextBeat": "forest_stood", "affection": { "draconia": 1 }, "setFlags": ["draconia_stood"], "requires": { "minAffection": { "draconia": 3 } } },
+        { "intent": "Stands his ground, stays with Draconia, or tells her to run for Hagrid", "nextBeat": "forest_fled", "requires": { "maxAffection": { "draconia": 2 } } },
+        { "intent": "Runs back the way they came", "nextBeat": "forest_fled" },
+        { "intent": "Goes after the hooded figure alone, deeper into the forest", "nextBeat": "bad_forest" }
+      ]
+    },
+    {
+      "id": "forest_stood",
+      "day": 1,
+      "when": "May 1992",
+      "timeOfDay": "Night",
+      "locationId": "forest",
+      "cast": [{ "id": "draconia", "slot": "center", "emotion": "sad" }],
+      "summary": "Draconia grabs Harry's sleeve and stays, shaking, then runs for Hagrid when he tells her to. The figure glides toward Harry; Firenze the centaur charges in and carries him away, and says it is Voldemort feeding on unicorn blood. Draconia comes back with Hagrid and sees him safe.",
+      "direction": "Draconia does not scream. She grips Harry's sleeve so hard it hurts, and when he tells her to fetch Hagrid she goes, with Fang, after a look back. Alone, Harry staggers with the pain in his scar; the figure glides toward him. A pale-haired centaur, Firenze, leaps over him and charges it away, then lets Harry ride on his back and explains: killing a unicorn to drink its blood keeps a dying creature alive at a terrible price, and who is waiting for the Stone to have life again? Bane is angry at Firenze for telling. Hagrid and Hermione arrive, and Draconia behind them, breathless: she brought them. For once she says nothing cutting at all. Let Harry react.",
+      "branches": [
+        { "intent": "Any reply, as exams approach", "nextBeat": "exams" }
+      ]
+    },
+    {
+      "id": "forest_fled",
+      "day": 1,
+      "when": "May 1992",
+      "timeOfDay": "Night",
+      "locationId": "forest",
+      "cast": [],
+      "summary": "Draconia screams and bolts with Fang. Harry's scar burns, the figure glides toward him, and Firenze the centaur leaps over him and charges it away, then carries Harry to safety and tells him it is Voldemort feeding on unicorn blood.",
+      "direction": "Draconia lets out a terrible scream and runs, Fang at her heels. Alone, Harry staggers with the pain in his scar; the figure glides toward him. A pale-haired centaur, Firenze, leaps over him and charges it away, then lets Harry ride on his back and explains: killing a unicorn to drink its blood keeps a dying creature alive at a terrible price, and who is waiting for the Stone to have life again? Bane is angry at Firenze for telling. Hagrid and Hermione find them; Draconia is back at the edge of the trees, pretending she only went for help. Let Harry react.",
+      "branches": [
+        { "intent": "Any reply, as exams approach", "nextBeat": "exams" }
+      ]
+    },
+    {
+      "id": "exams",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Afternoon",
+      "locationId": "hagrids-hut",
+      "cast": [
+        { "id": "ron", "slot": "left", "emotion": "thinking" },
+        { "id": "hermione", "slot": "right", "emotion": "surprised" }
+      ],
+      "summary": "Exams in the heat, and Harry's scar keeps hurting. Hagrid lets slip that the stranger who gave him the dragon egg learned how to get past the dog: play it music and it falls asleep. McGonagall will not listen, and Dumbledore has been called away to London. Tonight someone will go for the Stone.",
+      "direction": "Sweltering exam rooms, quills charmed against cheating, a pineapple to make tap-dance across a desk. On the last afternoon Harry suddenly understands: who carries a dragon egg around in a pub? They run to Hagrid, who admits the hooded stranger asked about his animals, and that he told him the dog falls asleep to music. They go to Dumbledore and find McGonagall instead: the Headmaster left for London an hour ago on an urgent owl, and the Stone is perfectly safe. Snape catches them in the corridor and warns them off. It has to be tonight. Stop for Harry's decision.",
+      "branches": [
+        { "intent": "Decides to go through the trapdoor tonight with Ron and Hermione", "nextBeat": "trapdoor" },
+        { "intent": "Decides to go tonight and asks Draconia to come too", "nextBeat": "trapdoor_four", "affection": { "draconia": 1 }, "setFlags": ["draconia_joined"], "requires": { "minAffection": { "draconia": 4 }, "anyFlags": ["draconia_saw_fluffy", "draconia_warned", "draconia_stood"] } },
+        { "intent": "Decides to leave it to the teachers and stays in bed", "nextBeat": "bad_stone_lost" }
+      ]
+    },
+    {
+      "id": "trapdoor",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "trapdoor",
+      "cast": [
+        { "id": "hermione", "slot": "left", "emotion": "surprised" },
+        { "id": "ron", "slot": "right", "emotion": "surprised" }
+      ],
+      "summary": "Neville tries to stop them in the common room and Hermione stiffens him with a full Body-Bind. Under the Cloak to the third floor: Hagrid's flute sends the dog to sleep, they drop through the trapdoor into Devil's Snare, and Harry catches the right winged key on a broom.",
+      "direction": "Neville stands in front of the portrait hole, fists up, saying he will fight them if he has to; Hermione apologises and petrifies him. The door on the third floor is already open; a harp lies at the dog's paws, stopped. Harry plays the flute and it sleeps; they drop into the dark onto a mass of plant that winds around their legs. Struggling tightens it (Hermione shouts that relaxing works for Devil's Snare and then makes bluebell flames so it lets go of the boys; a player who keeps fighting is simply rescued by her). Next a room full of glittering birds that are keys, and brooms; Harry spots the old silver one with a crumpled wing and catches it. Stop at the next door for Harry.",
+      "branches": [
+        { "intent": "Goes on through the next door", "nextBeat": "chess" }
+      ]
+    },
+    {
+      "id": "trapdoor_four",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "trapdoor",
+      "cast": [
+        { "id": "hermione", "slot": "left", "emotion": "surprised" },
+        { "id": "draconia", "slot": "center", "emotion": "neutral" },
+        { "id": "ron", "slot": "right", "emotion": "surprised" }
+      ],
+      "summary": "Draconia meets them on the third floor; earlier she talks Neville down in the common room passage instead of Hermione's curse. Hagrid's flute sends the dog to sleep, they drop through the trapdoor into Devil's Snare, and Harry and Draconia, the two best flyers, chase down the right winged key together.",
+      "direction": "Ron grumbles about trusting a Slytherin all the way down the corridor, and Draconia gives as good as she gets. Neville, who saw Harry asking her, is in front of the portrait hole, fists up; Draconia, waiting outside, tells him in her coolest voice that this is about the thing in the forest and that he can trust them, and he steps aside, shaking (no Body-Bind this time). The door on the third floor is already open; a harp lies at the dog's paws, stopped. Harry plays the flute and it sleeps; they drop into the dark onto a mass of plant that winds around their legs; Hermione's bluebell flames free them (a player who keeps fighting is simply rescued by her). Next a room full of glittering birds that are keys, and brooms: Draconia is in the air first, laughing in spite of herself, and she and Harry pin the old silver key with the crumpled wing between them. Stop at the next door for Harry.",
+      "branches": [
+        { "intent": "Goes on through the next door", "nextBeat": "chess_four" }
+      ]
+    },
+    {
+      "id": "chess",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "chessboard",
+      "cast": [
+        { "id": "ron", "slot": "left", "emotion": "thinking" },
+        { "id": "hermione", "slot": "right", "emotion": "sad" }
+      ],
+      "summary": "A giant chessboard: Ron plays them across as a knight and lets himself be taken so Harry can checkmate. Past a knocked-out troll, Snape's puzzle of seven bottles: Hermione works out which one lets one person through the black fire. She goes back for Ron and to owl Dumbledore, and Harry goes on alone.",
+      "direction": "Stone pieces taller than they are. Ron takes the black knight, Harry a bishop and Hermione a castle, and Ron directs the game. When he sees the move that wins, he walks into it on purpose; the white queen smashes him to the floor, and Harry checkmates. A troll larger than the one at Halloween lies already knocked out in the next room. Then purple flames behind and black flames ahead, seven bottles and a riddle on a roll of paper. Hermione solves it in minutes: the smallest bottle is enough for one through the black fire. She hugs Harry, drinks the one that takes her back, and goes to see to Ron and owl Dumbledore. Let Harry react before he drinks.",
+      "branches": [
+        { "intent": "Drinks the potion and goes on through the black fire", "nextBeat": "quirrell" }
+      ]
+    },
+    {
+      "id": "chess_four",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "chessboard",
+      "cast": [
+        { "id": "draconia", "slot": "left", "emotion": "thinking" },
+        { "id": "hermione", "slot": "right", "emotion": "sad" }
+      ],
+      "summary": "A giant chessboard: Ron and Draconia, who learned chess from her father's tutors, argue their way across it; Ron still lets himself be taken so Harry can checkmate. Snape's puzzle of seven bottles lets only one through the black fire. Draconia goes back with Hermione to get Ron to the hospital wing and owl Dumbledore, and Harry goes on alone.",
+      "direction": "Stone pieces taller than they are. Ron takes the black knight, Harry a bishop, Hermione a castle and Draconia the other castle; she and Ron argue every move in furious whispers and are, annoyingly, both right. When Ron sees the move that wins he walks into it on purpose; Draconia tries to stop him, and the white queen smashes him to the floor; Harry checkmates. A troll lies already knocked out in the next room. Then purple flames behind and black flames ahead, seven bottles and a riddle. Hermione solves it: only enough for one through the black fire. Draconia offers to go, then says, too fast, that of course it should be Harry, and that he had better come back. She and Hermione drink the one that takes them back for Ron and an owl to Dumbledore. Let Harry react before he drinks.",
+      "branches": [
+        { "intent": "Drinks the potion and goes on through the black fire", "nextBeat": "quirrell" }
+      ]
+    },
+    {
+      "id": "quirrell",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "mirror-chamber",
+      "cast": [{ "id": "quirrell", "slot": "center", "emotion": "angry" }],
+      "summary": "Not Snape but Quirrell stands before the Mirror of Erised. Voldemort's face is on the back of his head. Harry sees himself in the Mirror put the Stone in his pocket, and feels it really there. Voldemort offers to give him his parents back if he hands it over.",
+      "direction": "Quirrell does not stammer any more. He explains, enjoying it: Snape was trying to save Harry at the match and suspected him all year; Quirrell let the troll in; he serves a master who lives with him. He ties Harry up with a flick and makes him look in the Mirror. Harry sees his reflection take a blood-red stone from its pocket, wink and put it back, and feels the weight in his own pocket. Then Quirrell unwinds his turban: on the back of his head is a chalk-white face with red eyes and slits for a nose, which speaks: it sneers at how his parents died, then offers to bring them back to him if he gives up the Stone. Stop for Harry's answer. If he refuses and Quirrell grabs him, Quirrell's hands blister and burn wherever they touch Harry's skin, and Harry holds on through the pain in his scar until everything goes black.",
+      "branches": [
+        { "intent": "Refuses and keeps the Stone from them", "nextBeat": "feast" },
+        { "intent": "Hands over the Stone", "nextBeat": "bad_dark_lord" }
+      ]
+    },
+    {
+      "id": "feast",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Evening",
+      "locationId": "great-hall",
+      "cast": [{ "id": "dumbledore", "slot": "center", "emotion": "happy" }],
+      "summary": "Harry wakes in the hospital wing: Dumbledore explains that the Stone has been destroyed, and that Quirrell could not touch him because his mother died to save him. At the end-of-year feast Slytherin seem to have won the House Cup, until Dumbledore's last points for Ron, Hermione, Harry and Neville put Gryffindor ahead.",
+      "direction": "Sweets from admirers pile around Harry's bed. Dumbledore explains: the Stone is destroyed, Flamel agreed; Voldemort fled, still a shadow; Quirrell could not bear Harry's touch because of the love of the mother who died for him; the Cloak was his father's, returned by Dumbledore; Snape owed Harry's father his life. At the feast the hall is green and silver for Slytherin's seventh Cup in a row. Then Dumbledore awards last-minute points: fifty to Ron for the chess game, fifty to Hermione for keeping her head over the potions, sixty to Harry for his nerve, and ten to Neville for daring to stand in his own friends' way; the decorations turn scarlet and gold. If 'draconia_joined' is set, Dumbledore also names Miss Malfoy, who went back through the fire for a Gryffindor and told no one, and gives no points for it, and she looks as if she prefers it that way while half her table stares. Exam results come out; trunks are packed. Hagrid gives Harry an album of photographs of his parents. Let Harry react as the year ends.",
+      "branches": [
+        { "intent": "Goes home for the summer", "nextBeat": "end_together", "requires": { "flags": ["draconia_joined"] } },
+        { "intent": "Goes home for the summer", "nextBeat": "end_spark", "requires": { "notFlags": ["draconia_joined"], "minAffection": { "draconia": 3 } } },
+        { "intent": "Goes home for the summer", "nextBeat": "end_rivals", "requires": { "notFlags": ["draconia_joined"], "maxAffection": { "draconia": 2 } } }
+      ]
+    },
+    {
+      "id": "end_rivals",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Afternoon",
+      "locationId": "kings-cross",
+      "cast": [
+        { "id": "ron", "slot": "left", "emotion": "happy" },
+        { "id": "hermione", "slot": "right", "emotion": "happy" }
+      ],
+      "ending": { "id": "rivals", "title": "Rivals" },
+      "summary": "Ending: the year closes as in the book. Draconia walks past with her parents without a glance; Harry goes back to the Dursleys, quietly pleased they do not know he may not use magic at home.",
+      "direction": "The train home, the last Chocolate Frogs, the barrier back into the Muggle world. Draconia walks past on the platform between Lucius and Narcissa, chin high, and does not look at Harry. Ron's mother, Ginny pointing at the famous Harry Potter, Uncle Vernon impatient. Harry has a summer of Dursleys ahead and a secret to enjoy. Close the year warmly, and mark the ending.",
+      "branches": []
+    },
+    {
+      "id": "end_spark",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Afternoon",
+      "locationId": "kings-cross",
+      "cast": [{ "id": "draconia", "slot": "center", "emotion": "shy" }],
+      "ending": { "id": "spark", "title": "Not Quite Enemies" },
+      "summary": "Ending: on the platform at King's Cross Draconia stops by Harry, says something stiff that is almost kind about flying next year, denies it at once, and goes back to her parents. Lucius Malfoy looks at Harry coldly.",
+      "direction": "The train home, the barrier back into the Muggle world. On the platform Draconia leaves her parents for a moment and stops by Harry's trolley. She says something stiff about next year's Quidditch and whether he means to keep up, which comes out almost kind, then denies she meant anything by it. Behind her Lucius Malfoy, long pale hair and a cane, studies Harry with cold interest, and calls her back. She goes, and looks back once. Close the year, and mark the ending.",
+      "branches": []
+    },
+    {
+      "id": "end_together",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Afternoon",
+      "locationId": "train",
+      "cast": [
+        { "id": "draconia", "slot": "left", "emotion": "happy" },
+        { "id": "ron", "slot": "right", "emotion": "neutral" }
+      ],
+      "ending": { "id": "together", "title": "Four Through the Trapdoor" },
+      "summary": "Ending: on the way home Draconia shares the trio's compartment for part of the journey, to Pansy's fury and Ron's grudging acceptance. At King's Cross she has to put her mask back on for her parents, and looks back once.",
+      "direction": "The Hogwarts Express, sunlit fields. Draconia slides the door open alone, without Crabbe or Goyle, says she only came because Pansy is unbearable today, and sits down. She and Ron bicker about chess; she and Hermione compare exam marks; she and Harry argue about brooms. Nobody mentions the trapdoor, which is how all four know it mattered. At King's Cross she straightens her back before she steps onto the platform, becomes Miss Malfoy again for her parents, and looks back once. Close the year warmly, and mark the ending.",
+      "branches": []
+    },
+    {
+      "id": "bad_expelled",
+      "day": 1,
+      "when": "1992",
+      "timeOfDay": "Grey morning",
+      "locationId": "privet-drive",
+      "cast": [],
+      "ending": { "id": "expelled", "title": "Back to the Cupboard" },
+      "summary": "Bad ending: Harry is expelled. His wand is snapped, and he is sent back to the Dursleys and the cupboard under the stairs.",
+      "direction": "McGonagall's face, Dumbledore's silence, a short letter. The wand snaps. Uncle Vernon's satisfaction, the cupboard door closing, and somewhere far away the year at Hogwarts going on without him. Close quietly and sadly, and mark the ending.",
+      "branches": []
+    },
+    {
+      "id": "bad_forest",
+      "day": 1,
+      "when": "May 1992",
+      "timeOfDay": "Night",
+      "locationId": "forest",
+      "cast": [],
+      "ending": { "id": "forest", "title": "Lost in the Forest" },
+      "summary": "Bad ending: Harry follows the hooded figure deeper into the forest alone, far from Hagrid and the centaurs, and does not come back.",
+      "direction": "The trees close in, the silver trail runs out, his scar burns until he cannot see. No centaur comes this time. Fade to black without gore: Hagrid's lantern searching, too late. Close quietly, and mark the ending.",
+      "branches": []
+    },
+    {
+      "id": "bad_stone_lost",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "mirror-chamber",
+      "cast": [],
+      "ending": { "id": "stone-lost", "title": "The Stone Was Taken" },
+      "summary": "Bad ending: nobody stops Quirrell. He takes the Stone from the Mirror, and by the time Dumbledore returns the last chamber is empty.",
+      "direction": "The flute's tune drifting from the third floor while Harry lies awake; in the morning the trapdoor is open and the Mirror stands alone. Dumbledore's grave face at breakfast. Somewhere, a shadow is no longer only a shadow. Close darkly but quietly, and mark the ending.",
+      "branches": []
+    },
+    {
+      "id": "bad_dark_lord",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Night",
+      "locationId": "mirror-chamber",
+      "cast": [{ "id": "quirrell", "slot": "center", "emotion": "happy" }],
+      "ending": { "id": "dark-lord", "title": "He Returns" },
+      "summary": "Bad ending: Harry hands the Stone to Quirrell. The parents Voldemort promised never come; Voldemort does.",
+      "direction": "The red stone leaves Harry's hand. The face on the back of Quirrell's head laughs. There is no one in the Mirror any more. Fade to black on the cold laughter, without gore. Close darkly, and mark the ending.",
+      "branches": []
+    }
+  ]
+}
