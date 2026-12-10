@@ -1,0 +1,246 @@
+{
+ "story": "../../stories-src/malfoid-year1",
+ "sheets": "../../../malfoid-webcomic/bible/refs/",
+ "masks": "masks",
+ "faceEdits": "face-edits",
+ "canvas": [
+  560,
+  960
+ ],
+ "characters": [
+  {
+   "id": "draconia",
+   "sheet": "draconia-eleven-slytherin",
+   "height": 750,
+   "head": 0.34,
+   "face": [
+    23,
+    45,
+    78,
+    84
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "angry",
+    "sad",
+    "thinking"
+   ],
+   "skip": [
+    "thinking"
+   ],
+   "tolerance": 12,
+   "slivers": false,
+   "handPockets": false,
+   "restoreHands": true
+  },
+  {
+   "id": "draconia-robes",
+   "sheet": "draconia-eleven-robes",
+   "height": 750,
+   "head": 0.34,
+   "face": [
+    23,
+    45,
+    78,
+    84
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "angry",
+    "sad",
+    "thinking"
+   ],
+   "skip": [
+    "thinking"
+   ],
+   "tolerance": 12,
+   "slivers": false,
+   "handPockets": false,
+   "restoreHands": true
+  },
+  {
+   "id": "ron",
+   "sheet": "ron-weasley-gryffindor",
+   "height": 785,
+   "head": 0.34,
+   "face": [
+    29,
+    38,
+    73,
+    80
+   ],
+   "who": "boy",
+   "expressions": [
+    "happy",
+    "surprised",
+    "sad",
+    "thinking"
+   ],
+   "skip": [
+    "thinking"
+   ],
+   "keep": "Keep all the brown freckles across his nose and both cheeks, clearly visible.",
+   "curls": 0.16
+  },
+  {
+   "id": "ron-robes",
+   "sheet": "ron-weasley-robes",
+   "height": 785,
+   "head": 0.34,
+   "face": [
+    29,
+    38,
+    73,
+    80
+   ],
+   "who": "boy",
+   "expressions": [
+    "happy",
+    "surprised",
+    "sad",
+    "thinking"
+   ],
+   "skip": [
+    "thinking"
+   ],
+   "keep": "Keep all the brown freckles across his nose and both cheeks, clearly visible.",
+   "curls": 0.16
+  },
+  {
+   "id": "hermione",
+   "sheet": "hermione-granger-gryffindor",
+   "height": 745,
+   "head": 0.38,
+   "face": [
+    27,
+    37,
+    73,
+    81
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "angry",
+    "sad",
+    "thinking"
+   ],
+   "curls": 0.075
+  },
+  {
+   "id": "neville",
+   "sheet": "neville-longbottom-gryffindor",
+   "height": 740,
+   "curls": 0.16
+  },
+  {
+   "id": "hagrid",
+   "sheet": "hagrid",
+   "height": 955,
+   "head": 0.36,
+   "face": [
+    34,
+    27,
+    66,
+    48
+   ],
+   "who": "man",
+   "expressions": [
+    "happy"
+   ],
+   "curls": 0.16
+  },
+  {
+   "id": "mcgonagall",
+   "sheet": "mcgonagall",
+   "height": 925,
+   "head": 0.34,
+   "face": [
+    30,
+    59,
+    70,
+    94
+   ],
+   "who": "woman",
+   "glasses": true,
+   "expressions": [
+    "angry"
+   ]
+  },
+  {
+   "id": "snape",
+   "sheet": "snape",
+   "height": 900
+  },
+  {
+   "id": "dumbledore",
+   "sheet": "dumbledore-1991",
+   "height": 910,
+   "head": 0.34,
+   "face": [
+    30,
+    29,
+    70,
+    64
+   ],
+   "who": "old man",
+   "glasses": true,
+   "expressions": [
+    "happy"
+   ],
+   "tolerance": 12,
+   "handPockets": false
+  },
+  {
+   "id": "quirrell",
+   "sheet": "quirrell-turban",
+   "height": 870,
+   "head": 0.34,
+   "face": [
+    30,
+    54,
+    70,
+    92
+   ],
+   "who": "man",
+   "expressions": [
+    "happy",
+    "angry"
+   ]
+  }
+ ],
+ "protagonist": {
+  "id": "harry",
+  "sheet": "harry-eleven-gryffindor",
+  "curls": 0.16
+ },
+ "backgrounds": {
+  "malkins": "../../../malfoid-webcomic/bible/refs/places/malkins_master.png",
+  "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",
+  "great-hall": "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png",
+  "lawn": "../../../malfoid-webcomic/bible/refs/places/ch18_lawn_master.png",
+  "pitch": "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master.png",
+  "hagrids-hut": "../../../malfoid-webcomic/bible/refs/places/ch17_hut_inside_master.png",
+  "astronomy-tower": "../../../malfoid-webcomic/bible/refs/places/ch17_astronomy_master.png",
+  "forest": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
+  "kings-cross": "../../../malfoid-webcomic/bible/refs/places/platform_train_side_master.png",
+  "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png",
+  "mirror-room": "originals/mirror-room.jpeg",
+  "trophy-room": "originals/trophy-room.jpeg",
+  "mirror-chamber": "originals/mirror-chamber.jpeg",
+  "girls-bathroom": "originals/girls-bathroom.jpeg",
+  "trapdoor": "originals/trapdoor.jpeg",
+  "chessboard": "originals/chessboard.jpeg"
+ },
+ "endings": {
+  "forest": "originals/end-forest.jpeg",
+  "stone-lost": "originals/end-stone-lost.jpeg",
+  "dark-lord": "originals/end-dark-lord.jpeg"
+ }
+}
