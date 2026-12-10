@@ -1,0 +1,188 @@
+name: Publish story
+
+# Builds a Story mode download (a tar of stories-src/<id>/, checked by the app's own story-archive tool), attaches it to a GitHub Release, writes
+# the story into site/stories.json, and publishes site/ with GitHub Pages, with each listed story's loose files for the browser demo.
+# COMPANION_REF is a commit of anime_ai_companion that has src/story-archive-cli.ts.
+
+on:
+  workflow_dispatch:
+    inputs:
+      story_id:
+        description: Story id (folder name under stories-src/, and the id in its story.json)
+        required: true
+        type: string
+      version:
+        description: Story version, such as 1 or 1.2.3
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  COMPANION_REPO: rhedak/anime_ai_companion
+  COMPANION_REF: REPLACE_WITH_A_COMMIT_THAT_HAS_STORY_ARCHIVE_CLI
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check the story id and version
+        id: story
+        env:
+          INPUT_ID: ${{ inputs.story_id }}
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          ID="$INPUT_ID"
+          VER="$INPUT_VERSION"
+          if [[ ! "$ID" =~ ^[a-z0-9][a-z0-9_-]{0,47}$ ]]; then
+            echo "Story id '$ID' must be lowercase letters, digits, _ and -." >&2
+            exit 1
+          fi
+          if [[ ! "$VER" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
+            echo "Version '$VER' must look like 1 or 1.2.3." >&2
+            exit 1
+          fi
+          if [ ! -f "stories-src/$ID/story.json" ]; then
+            echo "There is no stories-src/$ID/story.json on this commit." >&2
+            exit 1
+          fi
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          echo "tag=story-${ID}-v${VER}" >> "$GITHUB_OUTPUT"
+          echo "asset=story-${ID}-v${VER}.tar" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout anime_ai_companion
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.COMPANION_REPO }}
+          ref: ${{ env.COMPANION_REF }}
+          path: .companion
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: .companion/package-lock.json
+
+      - name: Install the story-archive tool
+        working-directory: .companion
+        run: npm ci
+
+      - name: Build the archive and its entry
+        env:
+          ID: ${{ steps.story.outputs.id }}
+          VER: ${{ steps.story.outputs.version }}
+          TAG: ${{ steps.story.outputs.tag }}
+          ASSET: ${{ steps.story.outputs.asset }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          node .companion/src/story-archive-cli.ts build "stories-src/${ID}" --id "$ID" -o "dist/${ASSET}"
+          URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${ASSET}"
+          ARGS=(index "dist/${ASSET}" --id "$ID" --version "$VER" --url "$URL")
+          META="stories-src/${ID}.publish.json"
+          if [ -f "$META" ]; then
+            NOTICE=$(node -p "JSON.parse(require('fs').readFileSync('$META','utf8')).notice ?? ''")
+            CREDIT=$(node -p "JSON.parse(require('fs').readFileSync('$META','utf8')).credit ?? ''")
+            AI=$(node -p "JSON.parse(require('fs').readFileSync('$META','utf8')).aiMade === true")
+            [ -n "$NOTICE" ] && ARGS+=(--notice "$NOTICE")
+            [ -n "$CREDIT" ] && ARGS+=(--credit "$CREDIT")
+            [ "$AI" = "true" ] && ARGS+=(--ai-made)
+          fi
+          node .companion/src/story-archive-cli.ts "${ARGS[@]}" > /tmp/entry.json
+          SHA=$(sha256sum "dist/${ASSET}" | cut -d' ' -f1)
+          BYTES=$(stat -c %s "dist/${ASSET}")
+          node -e 'const e=JSON.parse(require("fs").readFileSync("/tmp/entry.json","utf8")).stories[0]; if (e.hashes.sha256!==process.argv[1]||e.sizes.archiveBytes!==Number(process.argv[2])) { console.error("The entry does not match the archive."); process.exit(1); }' "$SHA" "$BYTES"
+          { echo "### ${TAG}"; echo; echo "- sha256: \`${SHA}\`"; echo "- archive bytes: ${BYTES}"; echo "- url: ${URL}"; } >> "$GITHUB_STEP_SUMMARY"
+          echo "sha256=$SHA" >> "$GITHUB_ENV"
+          echo "archive_bytes=$BYTES" >> "$GITHUB_ENV"
+
+      - name: Create the GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ steps.story.outputs.id }}
+          VER: ${{ steps.story.outputs.version }}
+          TAG: ${{ steps.story.outputs.tag }}
+          ASSET: ${{ steps.story.outputs.asset }}
+        run: |
+          set -euo pipefail
+          if git rev-parse -q --verify "refs/tags/${TAG}" >/dev/null; then
+            if [ "$(git rev-parse "${TAG}^{commit}")" != "$(git rev-parse HEAD)" ]; then
+              echo "Tag ${TAG} already points at another commit." >&2
+              exit 1
+            fi
+          else
+            git tag "${TAG}"
+            git push origin "refs/tags/${TAG}"
+          fi
+          printf 'Story mode download %s, version %s.\n\n- sha256: `%s`\n- archive bytes: %s\n- built from `stories-src/%s` at `%s`\n' "$ID" "$VER" "$sha256" "$archive_bytes" "$ID" "$GITHUB_SHA" > /tmp/notes.md
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "dist/${ASSET}" --clobber
+            gh release edit "${TAG}" --notes-file /tmp/notes.md
+          else
+            gh release create "${TAG}" "dist/${ASSET}" --title "${TAG}" --notes-file /tmp/notes.md --verify-tag
+          fi
+
+      - name: Update site/stories.json on main
+        env:
+          ID: ${{ steps.story.outputs.id }}
+          VER: ${{ steps.story.outputs.version }}
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          if git cat-file -e origin/main:site/stories.json 2>/dev/null; then
+            git show origin/main:site/stories.json > /tmp/stories.json
+          else
+            printf '%s\n' '{ "format": 1, "stories": [] }' > /tmp/stories.json
+          fi
+          node scripts/merge-stories.mjs /tmp/stories.json /tmp/entry.json
+          node .companion/src/story-archive-cli.ts check-index /tmp/stories.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          cp /tmp/stories.json site/stories.json
+          git add site/stories.json
+          if git diff --cached --quiet; then
+            echo "site/stories.json already lists this archive."
+          else
+            git commit -m "Publish story ${ID} version ${VER}."
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      # The site is replaced whole by each deploy: the packs' loose frames go in as well as the stories' files.
+      - name: Add the demo's loose files to the site
+        run: |
+          scripts/stage-demo-frames.sh
+          scripts/stage-demo-stories.sh
+
+      - name: Upload the Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

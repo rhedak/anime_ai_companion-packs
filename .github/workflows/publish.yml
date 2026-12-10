@@ -211,7 +211,9 @@ jobs:
       # frames, NOTICE.md and credit.txt, and a pack.json that says which picture is which. They are copied into the Pages artifact, never committed, and
       # for every pack the index lists, because a deploy replaces the whole site.
       - name: Add the loose frames and pack.json to the site
-        run: scripts/stage-demo-frames.sh
+        run: |
+          scripts/stage-demo-frames.sh
+          scripts/stage-demo-stories.sh
 
       - name: Upload the Pages artifact
         uses: actions/upload-pages-artifact@v3

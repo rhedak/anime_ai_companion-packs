@@ -40,6 +40,8 @@ jobs:
       - run: npm ci
         working-directory: .companion
       - run: scripts/stage-demo-frames.sh
+      # A deploy replaces the whole site: the stories' loose files go in too.
+      - run: scripts/stage-demo-stories.sh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

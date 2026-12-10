@@ -6,7 +6,7 @@ This repository keeps the plain frames a pack is built from. Publishing turns on
 
 ## Licence
 
-[MIT](LICENSE), the same licence as anime_ai_companion. It covers this repository and the original-character packs (Franzi and Risa). **Excluded from that licence:** **`packs-src/miku/`** (Hatsune Miku is Crypton Future Media's character, shown as unofficial fan art for non-commercial use under the Piapro Character License; see that folder's `NOTICE.md`; the app downloads it on request and it is not part of the app's own files) and **`packs-src/draconia-uniform/`, `packs-src/draconia-vest/`, and `packs-src/draconia-gown/`** (Draconia Malfoid is an unofficial, non-commercial fan character loosely inspired by Draco Malfoy, not affiliated with Warner Bros. or Wizarding World; these packs may not be used commercially, and any of them will be taken down on request, contact rhedak00@yahoo.de; see the `NOTICE.md` in each folder).
+[MIT](LICENSE), the same licence as anime_ai_companion. It covers this repository and the original-character packs (Franzi and Risa). **Excluded from that licence:** **`packs-src/miku/`** (Hatsune Miku is Crypton Future Media's character, shown as unofficial fan art for non-commercial use under the Piapro Character License; see that folder's `NOTICE.md`; the app downloads it on request and it is not part of the app's own files) and **`packs-src/draconia-uniform/`, `packs-src/draconia-vest/`, and `packs-src/draconia-gown/`** (Draconia Malfoid is an unofficial, non-commercial fan character loosely inspired by Draco Malfoy, not affiliated with Warner Bros. or Wizarding World; these packs may not be used commercially, and any of them will be taken down on request, contact rhedak00@yahoo.de; see the `NOTICE.md` in each folder). **`stories-src/malfoid-year1/`** is excluded too: an unofficial, non-commercial fan story based on Harry Potter, not affiliated with J.K. Rowling, Warner Bros. or Wizarding World, taken down on request (see its `NOTICE.md`).
 
 Each pack carries its own `NOTICE.md` and `credit.txt`, and those files are stored in the archive. The notice is the terms that travel with the pictures. `packs-src/miku/`, `packs-src/draconia-uniform/`, `packs-src/draconia-vest/`, and `packs-src/draconia-gown/` follow only the notice in their own folder. For the Franzi and Risa packs the notice includes this caveat about AI-made pictures, quoted from `packs-src/franzi-pajamas/NOTICE.md`:
 
@@ -52,6 +52,32 @@ The download URL recorded for the archive is:
 `COMPANION_REF` is pinned to `fea973c7e647794fdde2e215c4adb9257b464e5e`, the head of pull request #10, because `src/pack-archive-cli.ts` is not on `main` or `dev` yet. After that pull request is merged, change `COMPANION_REF` to the merged commit (or the branch that contains the tool) before publishing.
 
 Running the workflow again for the same tag replaces the Release asset and rewrites that pack's index entry. A tag that already points at a different commit is left alone and the run fails.
+
+## Stories
+
+Story mode scenarios that cannot ship with the app (fan stories) are published from here too, beside the packs but in a list of their own,
+`site/stories.json`, because the app's pack list refuses fields it does not know.
+
+| Path | What it is |
+| --- | --- |
+| `stories-src/<id>/` | The story's folder: `story.json` (its `id` is the folder name), `NOTICE.md` (its terms, required), and optional pictures: `protagonist.webp`, `backgrounds/<bg>.webp`, `endings/<ending>.webp`, `sprites/<character>/<emotion>[-blink\|-talkN].webp` (PNG and JPEG work too). Nothing else may be in it; dotfiles are skipped. |
+| `stories-src/<id>.publish.json` | Optional text for the list: `notice` (what a player should know before downloading, at most 400 characters), `credit`, `aiMade`. The title, subtitle and blurb come from `story.json`. |
+| `site/stories.json` | The list the app and its browser demo fetch, `{ "format": 1, "stories": [...] }`, checked by `src/story-index.ts` in the app. |
+
+**Publishing a story:** run **Actions → Publish story → Run workflow** with the story id and its version. The workflow builds a tar with the
+app's `src/story-archive-cli.ts` (which refuses any file a story cannot have and a `story.json` the app cannot read), attaches it to the Release
+`story-<id>-v<version>`, writes its entry into `site/stories.json` on `main`, and deploys the site with each listed story's loose files in
+`site/stories/<id>/` and a `files.json` naming them (`scripts/stage-demo-stories.sh`), which is what the browser demo reads. The pack workflows
+stage the stories too, because every deploy replaces the whole site. To check a story locally:
+
+```bash
+node ../anime_ai_companion/src/story-archive-cli.ts build stories-src/<id> --id <id> -o /tmp/<id>.tar
+```
+
+Raise the version to change a published story: an installed copy is offered the update and replaced only after the player says yes.
+
+`malfoid-year1` (*Malfoid: Year One*) is an unofficial, non-commercial fan story based on *Harry Potter and the Philosopher's Stone*, and is
+excluded from the MIT licence: see its `NOTICE.md`.
 
 ## How the app consumes the index
 
