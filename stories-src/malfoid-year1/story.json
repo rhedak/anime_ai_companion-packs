@@ -282,7 +282,7 @@
         }
       ],
       "summary": "On the Hogwarts Express Harry shares a compartment and a pile of sweets with Ron Weasley. Draconia arrives with Crabbe and Goyle, realises the boy from the robe shop is Harry Potter, mocks Ron's family and offers Harry her hand.",
-      "direction": "Narrate the arrival briefly: the Weasleys showed Harry how to get through the barrier onto the platform, and on the train Ron and he have bought half the sweet trolley and swapped Chocolate Frog cards; Ron's rat Scabbers is asleep. A bushy-haired girl, Hermione, has already looked in once to ask about a toad a boy called Neville has lost, and lectured them about their unfinished spell. Then the door slides open: Draconia, with two large silent boys, Crabbe and Goyle, behind her. She has heard that Harry Potter is on the train and sees it is the boy from Madam Malkin's, which flusters her more than she shows. She introduces herself and the boys, laughs at Ron's red hair and second-hand robes, and holds out her hand, offering to show him which people at Hogwarts are worth knowing. Stop there for Harry's answer. After it, Goyle reaches for the sweets, Scabbers bites him, and the three of them leave.",
+      "direction": "Narrate the arrival briefly: the Weasleys showed Harry how to get through the barrier onto the platform, and on the train Ron and he have bought half the sweet trolley and swapped Chocolate Frog cards; Ron's rat Scabbers is asleep. A bushy-haired girl, Hermione, has already looked in once to ask about a toad a boy called Neville has lost, and lectured them about their unfinished spell. Then the door slides open: Draconia, with two large silent boys, Crabbe and Goyle, behind her. She has heard that Harry Potter is on the train and sees it is the boy from Madam Malkin's, which flusters her more than she shows. She introduces herself and the boys, laughs at Ron's red hair and second-hand robes, and holds out her hand, offering to show him which people at Hogwarts are worth knowing. Stop there for Harry's answer. After it, Goyle reaches for the sweets, Scabbers bites him, and the three of them leave. If 'malkin_kind' is set she remembers that he asked about her flying; if not, that he let her do all the talking.",
       "branches": [
         {
           "intent": "Refuses her hand sharply, or sides with Ron against her",
@@ -323,7 +323,17 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*Platform nine and three-quarters turned out to be a brick barrier you had to run at. Now the scarlet train rocks north, and you and Ron Weasley are buried in Chocolate Frogs and Every Flavour Beans, his rat asleep among the wrappers.*\n\n*A bushy-haired girl has already put her head in once, looking for a boy's lost toad and telling Ron his spell was wrong. Then the door slides open again.*\n\n**Draconia:** \"So it's true. Harry Potter is on this train.\" *Her eyes widen a fraction.* \"You. From the robe shop. You might have said.\"\n\n*She recovers quickly and nods at the two large boys behind her.* **Draconia:** \"Vincent Crabbe. Gregory Goyle. I am Draconia Malfoy.\"\n\n*Ron snorts into his sweets. Her cool glance takes in his hair and his frayed jumper.*\n\n**Draconia:** \"And a Weasley. Father says there's one in every year and not a new robe between them.\" *She holds out her hand to you.* \"You'll want to know who is worth your time at Hogwarts, Potter. I can tell you.\""
+        "text": "*Platform nine and three-quarters turned out to be a brick barrier you had to run at. Now the scarlet train rocks north, and you and Ron Weasley are buried in Chocolate Frogs and Every Flavour Beans, his rat asleep among the wrappers.*\n\n*A bushy-haired girl has already put her head in once, looking for a boy's lost toad and telling Ron his spell was wrong. Then the door slides open again.*\n\n**Draconia:** \"So it's true. Harry Potter is on this train.\" *Her eyes widen a fraction.* \"You. From the robe shop. You might have said.\"\n\n*She recovers quickly and nods at the two large boys behind her.* **Draconia:** \"Vincent Crabbe. Gregory Goyle. I am Draconia Malfoy.\"\n\n*Ron snorts into his sweets. Her cool glance takes in his hair and his frayed jumper.*\n\n**Draconia:** \"And a Weasley. Father says there's one in every year and not a new robe between them.\" *She holds out her hand to you.* \"You'll want to know who is worth your time at Hogwarts, Potter. I can tell you.\"",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "malkin_kind"
+              ]
+            },
+            "text": "*Platform nine and three-quarters turned out to be a brick barrier you had to run at. Now the scarlet train rocks north, and you and Ron Weasley are buried in Chocolate Frogs and Every Flavour Beans, his rat asleep among the wrappers.*\n\n*A bushy-haired girl has already put her head in once, looking for a boy's lost toad and telling Ron his spell was wrong. Then the door slides open again.*\n\n**Draconia:** \"So it's true. Harry Potter is on this train.\" *Her eyes widen a fraction.* \"You. From the robe shop. You asked about brooms and never said you were *him*.\"\n\n*She recovers quickly and nods at the two large boys behind her.* **Draconia:** \"Vincent Crabbe. Gregory Goyle. I am Draconia Malfoy.\"\n\n*Ron snorts into his sweets. Her cool glance takes in his hair and his frayed jumper.*\n\n**Draconia:** \"And a Weasley. Father says there's one in every year and not a new robe between them.\" *She holds out her hand to you.* \"You'll want to know who is worth your time at Hogwarts, Potter. I can tell you.\""
+          }
+        ]
       }
     },
     {
@@ -351,7 +361,40 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Little boats carry the first-years across a black lake towards a castle full of lit windows. Professor McGonagall, stern in emerald robes, leads you into a hall where candles float beneath a ceiling that looks exactly like the night sky.*\n\n*One by one, names are called and a patched old hat is set on each head. Hermione Granger: Gryffindor. Neville Longbottom: Gryffindor, after a long wait. Draconia Malfoy: the hat has barely brushed her braids before it calls out Slytherin, and she walks to the green table as if she had always known.*\n\n*Then it is your turn. The brim drops over your eyes, and a small voice hums inside your head, in no hurry at all. There is a lot in you, it muses. It wonders whether Slytherin might be the place to make something of it.*"
+        "text": "*Little boats carry the first-years across a black lake towards a castle full of lit windows. Professor McGonagall, stern in emerald robes, leads you into a hall where candles float beneath a ceiling that looks exactly like the night sky.*\n\n*One by one, names are called and a patched old hat is set on each head. Hermione Granger: Gryffindor. Neville Longbottom: Gryffindor, after a long wait. Draconia Malfoy: the hat has barely brushed her braids before it calls out Slytherin, and she walks to the green table as if she had always known.*\n\n*Then it is your turn. The brim drops over your eyes, and a small voice hums inside your head, in no hurry at all. There is a lot in you, it muses. It wonders whether Slytherin might be the place to make something of it.*",
+        "also": [
+          {
+            "before": true,
+            "text": "*Goyle reaches for the sweets, Scabbers bites him, and the three of them leave in a hurry.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "train_refused"
+              ]
+            },
+            "before": true,
+            "text": "*Ron is pink with delight until the train begins to slow.*\n\n**Ron:** \"Worth ten of her. Say that again when my brothers are listening.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "train_door_open"
+              ]
+            },
+            "before": true,
+            "text": "*Ron watches the door slide shut.*\n\n**Ron:** \"No hard feelings? With a Malfoy? You'll learn.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "train_shook_hand"
+              ]
+            },
+            "before": true,
+            "text": "*Ron is quiet until the train begins to slow. Then he looks at your right hand.*\n\n**Ron:** \"You can wash that, you know. There's a whole lake coming.\""
+          }
+        ]
       }
     },
     {
@@ -469,7 +512,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*You kick off, and the broom answers as if it has been waiting for you all your life. Draconia's sneer slips when you draw level. She hurls the Remembrall as hard as she can, and you dive, catch it a foot above the grass, and roll off onto the lawn.*\n\n*Professor McGonagall saw everything. You think you are about to be expelled; instead she fetches Oliver Wood, the Gryffindor Quidditch captain, and by evening you are the house team's new Seeker, the youngest player in a hundred years.*\n\n*At dinner Draconia arrives at the Gryffindor table with Crabbe and Goyle, white with fury.*\n\n**Draconia:** \"A place on the team, for breaking the rules. You're very brave on the ground with your friends around you. Prove it. A wizard's duel, tonight at midnight, in the trophy room. Crabbe will be my second.\"\n\n**Ron:** \"He'll be there. I'm his second.\"",
+        "text": "*You kick off, and the broom answers as if it has been waiting for you all your life. Draconia's sneer slips when you draw level. She hurls the Remembrall as hard as she can, and you dive, catch it a foot above the grass, and roll off onto the lawn.*\n\n*Professor McGonagall saw everything. You think you are about to be expelled; instead she fetches Oliver Wood, the Gryffindor Quidditch captain, and by evening you are the house team's new Seeker, the youngest player in a hundred years.*\n\n*At dinner Draconia arrives at the Gryffindor table with Crabbe and Goyle, white with fury.*\n\n**Draconia:** \"A place on the team, for breaking the rules. You're very brave on the ground with your friends around you. Prove it. A wizard's duel, tonight at midnight, in the trophy room. Crabbe will be my second.\"\n\n**Ron:** \"If he's fighting, I'm his second.\" *He looks at you. So does your end of the table.*",
         "variants": [
           {
             "requires": {
@@ -479,7 +522,7 @@
             },
             "speaker": "draconia",
             "emotion": "surprised",
-            "text": "*You call up a challenge instead of a threat, and something flickers across Draconia's face. Then the two of you are racing round the oak, the Remembrall flashing from hand to hand like a Snitch, until she flings it wide and you dive and catch it a foot above the grass.*\n\n*Professor McGonagall saw everything. You think you are about to be expelled; instead she fetches Oliver Wood, the Gryffindor Quidditch captain, and by evening you are the house team's new Seeker, the youngest player in a hundred years.*\n\n*At dinner Draconia comes to the Gryffindor table. She looks furious, and something else entirely.*\n\n**Draconia:** \"You had never sat on a broom before today, and now you are on a house team. Fine. A wizard's duel, then. Midnight, the trophy room, Crabbe as my second. Let's see whether you are as good with a wand.\"\n\n**Ron:** \"He'll be there. I'm his second.\""
+            "text": "*You call up a challenge instead of a threat, and something flickers across Draconia's face. Then the two of you are racing round the oak, the Remembrall flashing from hand to hand like a Snitch, until she flings it wide and you dive and catch it a foot above the grass.*\n\n*Professor McGonagall saw everything. You think you are about to be expelled; instead she fetches Oliver Wood, the Gryffindor Quidditch captain, and by evening you are the house team's new Seeker, the youngest player in a hundred years.*\n\n*At dinner Draconia comes to the Gryffindor table. She looks furious, and more awake than you have seen her all week.*\n\n**Draconia:** \"You had never sat on a broom before today, and now you are on a house team. Fine. A wizard's duel, then. Midnight, the trophy room, Crabbe as my second. Let's see whether you are as good with a wand.\"\n\n**Ron:** \"If he's fighting, I'm his second.\" *He looks at you. So does your end of the table.*"
           }
         ]
       }
@@ -538,7 +581,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "happy",
-        "text": "*You stay where you are. Draconia hangs in the air a moment longer, plainly waiting for you to follow, then drops the Remembrall into the oak's branches and lands in a neat little run.*\n\n*By the time Madam Hooch comes back there is nothing to see. Hermione charms the Remembrall down that evening and gives it back to Neville.*\n\n*At dinner Draconia stops at the Gryffindor table with Crabbe and Goyle.*\n\n**Draconia:** \"The famous Harry Potter, frightened of a broomstick. Perhaps a wand suits you better. A wizard's duel, tonight at midnight, in the trophy room. Crabbe will be my second.\"\n\n**Ron:** \"He'll come. I'll be his second.\""
+        "text": "*You stay where you are. Draconia hangs in the air a moment longer, plainly waiting for you to follow, then drops the Remembrall into the oak's branches and lands in a neat little run.*\n\n*By the time Madam Hooch comes back there is nothing to see. Hermione charms the Remembrall down that evening and gives it back to Neville.*\n\n*At dinner Draconia stops at the Gryffindor table with Crabbe and Goyle.*\n\n**Draconia:** \"The famous Harry Potter, frightened of a broomstick. Perhaps a wand suits you better. A wizard's duel, tonight at midnight, in the trophy room. Crabbe will be my second.\"\n\n**Ron:** \"If he's fighting, I'm his second.\" *He looks at you. So does your end of the table.*"
       }
     },
     {
@@ -560,12 +603,23 @@
         }
       ],
       "summary": "Harry and Ron sneak to the trophy room, with Hermione (still arguing) and Neville tagging along. Draconia never comes; Filch does, tipped off. Running from him they end up behind a locked door on the forbidden third floor, face to face with an enormous three-headed dog, and barely get out.",
-      "direction": "Moonlit glass cases, gold cups and shields. Hermione followed to stop them and is now locked out of the common room, and Neville was asleep in the corridor. Nobody comes at midnight; then Filch's voice, telling his cat to sniff in the corners. They run, Neville grabs Ron, they crash into a suit of armour, run past Peeves, and end at a locked door that Hermione opens with a spell. Behind it: a giant three-headed dog, all three noses twitching. They slam the door and flee to Gryffindor Tower. Hermione is shaken but sharp: the dog was standing on a trapdoor, so it is guarding something. She is also sure Draconia set them up and tipped off Filch. Let Harry react.",
+      "direction": "Moonlit glass cases, gold cups and shields. Hermione followed to stop them and is now locked out of the common room, and Neville was asleep in the corridor. Nobody comes at midnight; then Filch's voice, telling his cat to sniff in the corners. They run, Neville grabs Ron, they crash into a suit of armour, run past Peeves, and end at a locked door that Hermione opens with a spell. Behind it: a giant three-headed dog, all three noses twitching. They slam the door and flee to Gryffindor Tower. Hermione is shaken but sharp: the dog was standing on a trapdoor, so it is guarding something. She is also sure Draconia set them up and tipped off Filch. Let Harry react. If Harry takes revenge on her with a spell, McGonagall warns him: once more and he goes home.",
       "branches": [
         {
           "intent": "Any reply, as the term goes on",
           "nextBeat": "halloween",
           "label": "Go to bed, thinking about the trapdoor."
+        },
+        {
+          "intent": "Takes revenge by attacking Draconia with a spell",
+          "nextBeat": "halloween",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "hexed_early"
+          ],
+          "label": "At breakfast, hex her for setting you up."
         }
       ],
       "script": {
@@ -593,18 +647,29 @@
         }
       ],
       "summary": "Draconia actually comes, with Crabbe as her second, ready to duel. Before a spell is cast Filch is heard. She runs with Harry, Ron, Hermione and Neville, Crabbe gets lost, and they all end up behind the locked third-floor door with the three-headed dog. Draconia sees the trapdoor too.",
-      "direction": "Moonlit glass cases, gold cups and shields. Hermione followed to stop them and is now locked out of the common room, and Neville was asleep in the corridor. At midnight Draconia slips in with Crabbe, chin up, wand ready, a little surprised that Harry came at all. Before either of them can do more than bow, Filch's voice is heard: someone told him there would be students in the trophy room (Pansy, it turns out later). They all run; Crabbe goes the wrong way. They crash into a suit of armour, run past Peeves, and end at a locked door that Hermione opens with a spell. Behind it: a giant three-headed dog standing on a trapdoor. They get out, and on the stairs, out of breath, Draconia and Harry are alone with what they saw for a moment before she has to go down to the dungeons. Let Harry react: whether they agree to keep it to themselves is up to him.",
+      "direction": "Moonlit glass cases, gold cups and shields. Hermione followed to stop them and is now locked out of the common room, and Neville was asleep in the corridor. At midnight Draconia slips in with Crabbe, chin up, wand ready, a little surprised that Harry came at all. Before either of them can do more than bow, Filch's voice is heard: someone told him there would be students in the trophy room (Pansy, it turns out later). They all run; Crabbe goes the wrong way. They crash into a suit of armour, run past Peeves, and end at a locked door that Hermione opens with a spell. Behind it: a giant three-headed dog standing on a trapdoor. They get out, and on the stairs, out of breath, Draconia and Harry are alone with what they saw for a moment before she has to go down to the dungeons. Let Harry react: whether they agree to keep it to themselves is up to him. If Harry hexes her as she leaves, McGonagall hears of it and warns him: once more and he goes home.",
       "branches": [
         {
           "intent": "Any reply, as the term goes on",
           "nextBeat": "halloween",
           "label": "Say goodnight and go back to the tower."
+        },
+        {
+          "intent": "Attacks her with a spell as she turns to leave",
+          "nextBeat": "halloween",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "hexed_early"
+          ],
+          "label": "As she turns to go, hex her for the whole evening."
         }
       ],
       "script": {
         "speaker": "draconia",
         "emotion": "surprised",
-        "text": "*At midnight you creep down to the trophy room with Ron, Hermione hissing at you all the way. The Fat Lady has gone visiting, so Hermione is locked out, and Neville, who forgot the password, was asleep in the corridor; they both come too.*\n\n*At midnight the trophy room door creaks, and Draconia slips in with Crabbe, wand raised, chin high. She looks almost surprised that you came.*\n\n*You have barely bowed to each other when footsteps sound: Filch, who has been told there will be students in the trophy room. Pansy, you hear later, thought it would be funny.*\n\n*All of you run. Crabbe goes the wrong way. A suit of armour crashes, Peeves shrieks, and Hermione's charm opens a locked door just in time. Behind it, an enormous three-headed dog turns all six eyes on you.*\n\n*Back on the moving stairs, out of breath, you find yourself alone with Draconia for a moment.*\n\n**Draconia:** \"That was a trapdoor under its feet. What on earth is Dumbledore keeping in a school?\" *She glances down towards the dungeons.* \"I didn't tell Filch. Whatever your friends think.\""
+        "text": "*At midnight you creep down to the trophy room with Ron, Hermione hissing at you all the way. The Fat Lady has gone visiting, so Hermione is locked out, and Neville, who forgot the password, was asleep in the corridor; they both come too.*\n\n*The trophy room door creaks, and Draconia slips in with Crabbe, wand raised, chin high. She looks almost surprised that you came.*\n\n*You have barely bowed to each other when footsteps sound: Filch, who has been told there will be students in the trophy room. Pansy, you hear later, thought it would be funny.*\n\n*All of you run. Crabbe goes the wrong way. A suit of armour crashes, Peeves shrieks, and Hermione's charm opens a locked door just in time. Behind it, an enormous three-headed dog turns all six eyes on you.*\n\n*Back on the moving stairs, out of breath, you find yourself alone with Draconia for a moment.*\n\n**Draconia:** \"That was a trapdoor under its feet. What on earth is Dumbledore keeping in a school?\" *She glances down towards the dungeons.* \"I didn't tell Filch. Whatever your friends think.\""
       }
     },
     {
@@ -621,7 +686,7 @@
         }
       ],
       "summary": "Halloween feast. Hermione overheard Ron mocking her and has been crying in the girls' bathroom all afternoon. Quirrell bursts in: a troll in the dungeons. On the way to the dormitories Harry and Ron realise Hermione does not know.",
-      "direction": "Harry's Nimbus Two Thousand arrived by owl in the autumn if he is the Seeker (Draconia was furious about it), and Quidditch practice has filled his evenings; if not, the term has simply rolled on. In Charms that day Hermione showed Ron how to say the levitation spell properly, and afterwards Ron complained about her, loudly, in the corridor; she pushed past them in tears. Now there are live bats, a thousand candle-lit pumpkins and a feast. Quirrell runs in, gasps that there is a troll in the dungeons, and faints. The prefects lead the houses to their dormitories. Harry notices Snape slipping off the other way, toward the third floor, limping. Ron realises that Hermione does not know about the troll. Stop for Harry's decision.",
+      "direction": "Harry's Nimbus Two Thousand arrived by owl in the autumn if he is the Seeker (Draconia was furious about it), and Quidditch practice has filled his evenings; if not, the term has simply rolled on. In Charms that day Hermione showed Ron how to say the levitation spell properly, and afterwards Ron complained about her, loudly, in the corridor; she pushed past them in tears. Now there are live bats, a thousand candle-lit pumpkins and a feast. Quirrell runs in, gasps that there is a troll in the dungeons, and faints. The prefects lead the houses to their dormitories. Harry notices Snape slipping off the other way, toward the third floor, limping. Ron realises that Hermione does not know about the troll. Stop for Harry's decision. If 'hexed_early' is set, McGonagall has warned Harry that one more attack on a student means expulsion.",
       "branches": [
         {
           "intent": "Goes after Hermione himself, with Ron, to warn her",
@@ -656,6 +721,51 @@
               ]
             },
             "text": "*A long parcel came by owl in October: a Nimbus Two Thousand, from Professor McGonagall. Draconia nearly choked on her toast. Since then Wood has had you training three evenings a week.*\n\n*In Charms you all learned to make a feather fly. Hermione managed it first and corrected Ron's pronunciation, and in the corridor afterwards Ron mocked her where she could hear. She pushed past you in tears, and nobody has seen her since.*\n\n*Now the Great Hall is full of bats and candle-lit pumpkins. Halfway through the feast Professor Quirrell runs in, gasps that there is a troll in the dungeons, and faints.*\n\n*In the scramble back to the dormitories you see Snape slip away in the other direction, towards the third floor. Ron grabs your arm.*\n\n**Ron:** \"Hermione. She doesn't know about the troll.\""
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "hexed_early"
+              ]
+            },
+            "before": true,
+            "text": "*Professor McGonagall had you in her office the morning you hexed Draconia Malfoy. She did not raise her voice. Raise your wand against another student again, she said, and you will be on the train home.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "duel_trap"
+              ],
+              "notFlags": [
+                "hexed_early"
+              ]
+            },
+            "before": true,
+            "text": "*Draconia has been very pleased with herself ever since the night Filch came, and still looks round at breakfast to see whether you are there.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "skipped_duel"
+              ]
+            },
+            "before": true,
+            "text": "*Whenever you pass the Slytherins, someone clucks like a hen, about the duel you would not fight. Draconia starts it.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_saw_fluffy"
+              ],
+              "notFlags": [
+                "hexed_early",
+                "duel_trap"
+              ]
+            },
+            "before": true,
+            "text": "*Twice you have caught Draconia looking along the third-floor corridor. When she sees that you see her, she sniffs and walks off.*"
           }
         ]
       }
@@ -713,6 +823,16 @@
           "intent": "Any reply, as winter comes",
           "nextBeat": "christmas",
           "label": "Start searching the library for Nicolas Flamel."
+        },
+        {
+          "intent": "Attacks Draconia with a spell although McGonagall has warned him",
+          "nextBeat": "bad_expelled",
+          "requires": {
+            "flags": [
+              "hexed_early"
+            ]
+          },
+          "label": "Go after Draconia with your wand, warning or no warning."
         }
       ],
       "script": {
@@ -720,23 +840,6 @@
         "emotion": "thinking",
         "text": "*November, cold and bright. Gryffindor play Slytherin, and you watch from the stands with Ron and Hermione as Slytherin win by a few goals, Draconia cheering loudest of all. You notice that Snape is limping.*\n\n*Afterwards, over rock cakes at Hagrid's hut, the three of you argue about Snape. Hagrid won't hear a word against him, tells you to forget the three-headed dog (its name, it turns out, is Fluffy), and in the middle of it lets a name slip: Nicolas Flamel. Then he looks as if he would like to bite off his own tongue.*",
         "variants": [
-          {
-            "requires": {
-              "flags": [
-                "troll_teacher",
-                "seeker"
-              ]
-            },
-            "text": "*Percy hurried the Gryffindors upstairs, and Professor McGonagall found Hermione and the troll before anything worse than a smashed sink happened. The next morning Hermione stopped by your table, a little stiffly, to say she knew who had sent help. Ron said sorry, more or less. It is not quite friendship, but it is the start of it.*\n\n*November, cold and bright: your first match. Halfway through, your Nimbus suddenly bucks and rolls as if it wants you off. Across the pitch Hermione sees Snape staring at you, lips moving, and runs to set his robes alight. The broom calms. You dive, almost swallow the Snitch, and Gryffindor win.*\n\n*Afterwards, over rock cakes at Hagrid's hut, the three of you argue about Snape. Hagrid won't hear a word against him, tells you to forget the three-headed dog (its name, it turns out, is Fluffy), and in the middle of it lets a name slip: Nicolas Flamel. Then he looks as if he would like to bite off his own tongue.*"
-          },
-          {
-            "requires": {
-              "flags": [
-                "troll_teacher"
-              ]
-            },
-            "text": "*Percy hurried the Gryffindors upstairs, and Professor McGonagall found Hermione and the troll before anything worse than a smashed sink happened. The next morning Hermione stopped by your table, a little stiffly, to say she knew who had sent help. Ron said sorry, more or less. It is not quite friendship, but it is the start of it.*\n\n*November, cold and bright. Gryffindor play Slytherin, and you watch from the stands with Ron and Hermione as Slytherin win by a few goals, Draconia cheering loudest of all. You notice that Snape is limping.*\n\n*Afterwards, over rock cakes at Hagrid's hut, the three of you argue about Snape. Hagrid won't hear a word against him, tells you to forget the three-headed dog (its name, it turns out, is Fluffy), and in the middle of it lets a name slip: Nicolas Flamel. Then he looks as if he would like to bite off his own tongue.*"
-          },
           {
             "requires": {
               "flags": [
@@ -755,6 +858,17 @@
               ]
             },
             "text": "*November, cold and bright: Gryffindor against Slytherin, your first match, and you can barely eat. Halfway through, your Nimbus suddenly bucks and rolls as if it wants you off. Across the pitch Hermione sees Snape staring at you, lips moving, and runs to set his robes alight. The broom calms. You dive, almost swallow the Snitch, and Gryffindor win.*\n\n*Afterwards, over rock cakes at Hagrid's hut, the three of you argue about Snape. Hagrid won't hear a word against him, tells you to forget the three-headed dog (its name, it turns out, is Fluffy), and in the middle of it lets a name slip: Nicolas Flamel. Then he looks as if he would like to bite off his own tongue.*"
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "troll_teacher"
+              ]
+            },
+            "before": true,
+            "text": "*Percy hurried the Gryffindors upstairs, and Professor McGonagall found Hermione and the troll before anything worse than a smashed sink happened. The next morning Hermione stopped by your table, a little stiffly, to say she knew who had sent help. Ron said sorry, more or less. It is not quite friendship, but it is the start of it.*"
           }
         ]
       }
@@ -777,12 +891,12 @@
       "branches": [
         {
           "intent": "Takes Dumbledore's advice and lets the Mirror go",
-          "nextBeat": "norbert",
+          "nextBeat": "legs",
           "label": "Promise him you'll let the Mirror go."
         },
         {
           "intent": "Lets the Mirror go, and also sends Draconia a Christmas note with Hedwig",
-          "nextBeat": "norbert",
+          "nextBeat": "legs",
           "affection": {
             "draconia": 1
           },
@@ -815,6 +929,111 @@
             },
             "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n*Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n*Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"\n\n*On your way back you pass the Owlery. Hedwig is restless: nobody has given her a single letter to carry all Christmas.*"
           }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "troll_saved"
+              ]
+            },
+            "before": true,
+            "text": "*Before she left for the holidays, Hermione made you promise to go on looking for Flamel, and then made Ron promise to make you.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "legs",
+      "day": 1,
+      "when": "January 1992",
+      "timeOfDay": "Morning",
+      "locationId": "great-hall",
+      "cast": [
+        {
+          "id": "neville",
+          "slot": "left",
+          "emotion": "sad"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "happy"
+        }
+      ],
+      "summary": "Draconia jinxes Neville's legs together outside the Great Hall while Pansy laughs. Harry can help Neville, take her up on it, or pay her back with a jinx of his own.",
+      "direction": "A January morning outside the Great Hall. Neville comes hopping up, knees stuck together by the Leg-Locker curse; Draconia is putting her wand away and Pansy is shrieking with laughter. If Draconia's trust is 3 or more, her own smile stops when she sees Harry. If 'christmas_owl' is set, she sent three stiff lines at New Year about broom polish, unsigned. Stop for Harry's reaction. If he challenges her about it fairly, she is stung, says Neville did not even draw his wand as if that were his fault, takes the jinx off herself and says her hand slipped. If 'hexed_early' is set and Harry attacks her again, he is expelled.",
+      "branches": [
+        {
+          "intent": "Helps Neville and ignores her",
+          "nextBeat": "norbert",
+          "setFlags": [
+            "neville_helped"
+          ],
+          "label": "Help Neville up and ignore her."
+        },
+        {
+          "intent": "Challenges her about it, without attacking her",
+          "nextBeat": "norbert",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "called_her_out"
+          ],
+          "label": "Ask her if that was her idea of a fair fight."
+        },
+        {
+          "intent": "Attacks her back with a spell",
+          "nextBeat": "norbert",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "jinxed_back"
+          ],
+          "requires": {
+            "notFlags": [
+              "hexed_early"
+            ]
+          },
+          "label": "Pay her back with a jinx of your own."
+        },
+        {
+          "intent": "Attacks her back with a spell",
+          "nextBeat": "bad_expelled",
+          "requires": {
+            "flags": [
+              "hexed_early"
+            ]
+          },
+          "label": "Pay her back with a jinx of your own."
+        }
+      ],
+      "script": {
+        "speaker": "neville",
+        "emotion": "sad",
+        "text": "*January. You are coming out of the Great Hall when Neville hops towards you, knees stuck together, red to the ears. Behind him Draconia is putting her wand away while Pansy Parkinson shrieks with laughter.*\n\n**Neville:** \"It's all right. I was going this way anyway. I think.\"\n\n**Draconia:** \"He practises very well, Potter. You should thank me.\"",
+        "variants": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "*January. You are coming out of the Great Hall when Neville hops towards you, knees stuck together, red to the ears. Behind him Pansy Parkinson is shrieking with laughter, and Draconia is putting her wand away. Then she sees you, and her own smile stops.*\n\n**Neville:** \"It's all right. I was going this way anyway. I think.\"\n\n**Draconia:** \"Don't look at me like that, Potter. It's only his legs.\""
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "christmas_owl"
+              ]
+            },
+            "before": true,
+            "text": "*At New Year an owl had brought you three stiff lines about broom polish, and no signature. You kept the note.*"
+          }
         ]
       }
     },
@@ -832,7 +1051,7 @@
         }
       ],
       "summary": "In the new year the three of them learn that Flamel made the Philosopher's Stone, which is what the dog guards. In spring Hagrid's dragon egg hatches in his hut: a Norwegian Ridgeback he calls Norbert. Draconia is seen peering in at the window and runs off. Ron's brother Charlie's friends will collect Norbert from the tallest tower at midnight on Saturday.",
-      "direction": "Compress the months: the Chocolate Frog card that names Flamel, the Stone and the Elixir of Life; a Quidditch match against Hufflepuff that Snape referees (if Harry is the Seeker he ends it in minutes); Harry overhearing Snape threatening Quirrell in the forest. If Draconia's trust is under 3, add that she jinxed Neville's legs together in the library and Neville had to hop up to the common room. If christmas_owl is set, she sent back a stiff little note at New Year about broom polish and nothing else. Then: Hagrid, who won a dragon egg from a hooded stranger in the pub, has hatched it in the fire. The baby dragon sneezes sparks and bites Ron's hand. A face at the window: Draconia, who has seen everything and runs. Charlie Weasley answers Ron's letter: friends of his will take the dragon from the top of the tallest tower at midnight on Saturday. Stop for Harry's plan.",
+      "direction": "Compress the months: the Chocolate Frog card that names Flamel, the Stone and the Elixir of Life; a Quidditch match against Hufflepuff that Snape referees (if Harry is the Seeker he ends it in minutes); Harry overhearing Snape threatening Quirrell in the forest. Then: Hagrid, who won a dragon egg from a hooded stranger in the pub, has hatched it in the fire. The baby dragon sneezes sparks and bites Ron's hand. A face at the window: Draconia, who has seen everything and runs. Charlie Weasley answers Ron's letter: friends of his will take the dragon from the top of the tallest tower at midnight on Saturday. Stop for Harry's plan.",
       "branches": [
         {
           "intent": "Plans the midnight handover in any other way",
@@ -862,23 +1081,34 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "happy",
-        "text": "*In January Draconia jinxed Neville's legs together outside the library, and he had to hop all the way up to the common room.*\n\n*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n**Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n*Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*",
-        "variants": [
+        "text": "*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*In February Professor Snape, of all people, insists on refereeing Gryffindor's match against Hufflepuff. Not long after, from the edge of the forest, you hear him corner Professor Quirrell and ask where his loyalties lie.*\n\n*Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n**Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n*Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*",
+        "also": [
           {
             "requires": {
               "flags": [
-                "christmas_owl"
+                "neville_helped"
               ]
             },
-            "text": "*Draconia's answer came at New Year: three stiff lines about broom polish and no signature. You kept it.*\n\n*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n**Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n*Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*"
+            "before": true,
+            "text": "*Hermione takes the jinx off. Neville thanks you twice, and looks at you as if you had done something large.*"
           },
           {
             "requires": {
-              "minAffection": {
-                "draconia": 3
-              }
+              "flags": [
+                "called_her_out"
+              ]
             },
-            "text": "*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n**Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n*Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*"
+            "before": true,
+            "text": "*She opens her mouth with something ready. Then she looks at Neville, who has fallen over.*\n\n**Draconia:** \"He didn't even draw his wand.\" *She says it crossly, as if that were his fault. The counter-jinx follows, very fast.* \"My hand slipped.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "jinxed_back"
+              ]
+            },
+            "before": true,
+            "text": "*Your jinx takes her at the ankles and she lands on her knees on the flagstones, in front of everyone. When she gets up her face has nothing in it at all. She will not forget that.*"
           }
         ]
       }
@@ -901,7 +1131,7 @@
       "branches": [
         {
           "intent": "Any reply, as the weeks go by until the detention",
-          "nextBeat": "forest",
+          "nextBeat": "forest_walk",
           "label": "Serve your detention."
         }
       ],
@@ -922,6 +1152,71 @@
       }
     },
     {
+      "id": "forest_walk",
+      "day": 1,
+      "when": "May 1992",
+      "timeOfDay": "Night",
+      "locationId": "forest",
+      "cast": [
+        {
+          "id": "hagrid",
+          "slot": "left",
+          "emotion": "thinking"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "surprised"
+        }
+      ],
+      "summary": "Detention in the Forbidden Forest with Hagrid and Fang, looking for a wounded unicorn. The groups change and Harry walks on alone with Draconia and Fang.",
+      "direction": "Filch hands them over to Hagrid at eleven at night. Draconia, outraged, protests that detention means writing lines, not wandering in the dark; she is plainly frightened under it. Hagrid shows them the silver trail of unicorn blood. The first groups are Harry, Hermione and Hagrid, and Draconia, Neville and Fang; then red sparks go up because Neville panicked (if Draconia's trust is under 3, because she grabbed him from behind as a joke; otherwise because a branch moved), and Hagrid changes the groups: Harry goes with Draconia and Fang. Walking, there is room to talk. Stop for what Harry says, or his silence. If he asks about flying she answers at length before remembering herself; if he mocks her for being afraid she goes cold.",
+      "branches": [
+        {
+          "intent": "Talks with her about flying or something she loves",
+          "nextBeat": "forest",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "asked_flying"
+          ],
+          "label": "Ask her what the castle looks like from the air at night."
+        },
+        {
+          "intent": "Says little and watches the way",
+          "nextBeat": "forest",
+          "label": "Watch the trail and say nothing."
+        },
+        {
+          "intent": "Mocks her for being frightened",
+          "nextBeat": "forest",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "mocked_forest"
+          ],
+          "label": "Ask if she wants her father to come and hold her hand."
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "surprised",
+        "text": "*At eleven at night Filch hands the four of you over to Hagrid at the edge of the Forbidden Forest: you, Hermione, Neville, and Draconia.*\n\n**Draconia:** \"Detention means writing lines. Not wandering about in the dark with a gamekeeper and a dog.\" *She says it loudly, and stays very close to the lantern.*\n\n*Something is killing unicorns, and a silver trail of blood shines on the leaves. Hagrid splits you up: you and Hermione with him, Draconia and Neville with Fang.*\n\n*Soon red sparks rise above the trees. Draconia crept up behind Neville and grabbed him for a joke, and he panicked. Hagrid, furious, changes the groups: you go with Draconia and Fang.*\n\n*You walk on together behind Fang. The trees close over the lantern light, and for a long while the only sound is her breathing, a little too quick.*",
+        "variants": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "*At eleven at night Filch hands the four of you over to Hagrid at the edge of the Forbidden Forest: you, Hermione, Neville, and Draconia.*\n\n**Draconia:** \"Detention means writing lines. Not wandering about in the dark with a gamekeeper and a dog.\" *She says it loudly, and stays very close to the lantern.*\n\n*Something is killing unicorns, and a silver trail of blood shines on the leaves. Hagrid splits you up: you and Hermione with him, Draconia and Neville with Fang.*\n\n*Soon red sparks rise above the trees: a branch moved, and Neville panicked. Hagrid changes the groups round, and you go with Draconia and Fang.*\n\n*You walk on together behind Fang. The trees close over the lantern light, and for a long while the only sound is her breathing, a little too quick.*"
+          }
+        ]
+      }
+    },
+    {
       "id": "forest",
       "day": 1,
       "when": "May 1992",
@@ -934,8 +1229,8 @@
           "emotion": "surprised"
         }
       ],
-      "summary": "Detention in the Forbidden Forest with Hagrid and his dog Fang, looking for a wounded unicorn. The groups change and Harry ends up with Draconia and Fang. In a clearing they find the dead unicorn and a hooded figure drinking its blood, which turns toward them.",
-      "direction": "Filch hands them over to Hagrid at eleven at night. Draconia, outraged, protests that detention means writing lines, not servants' work in the dark; she is plainly frightened under it. Hagrid shows them the silver trail of unicorn blood. They meet the centaurs Ronan and Bane, who talk about the stars and nothing else. The first groups are Harry, Hermione and Hagrid, and Draconia, Neville and Fang; then red sparks go up because Neville panicked (if Draconia's trust is under 3, because she grabbed him from behind as a joke; otherwise because a branch moved), and Hagrid changes the groups: Harry goes with Draconia and Fang. Deeper in, by a fallen tree, the unicorn lies dead, pearly white. A hooded figure crawls out of the shadows, bends and drinks its blood, then raises its head toward them. Harry's scar flares with pain. Stop for Harry's reaction.",
+      "summary": "In a clearing Harry and Draconia find the dead unicorn and a hooded figure drinking its blood, which turns toward them.",
+      "direction": "Deeper in, by a fallen tree, the unicorn lies dead, pearly white. A hooded figure crawls out of the shadows, bends and drinks its blood, then raises its head toward them. Harry's scar flares with pain. Stop for Harry's reaction.",
       "branches": [
         {
           "intent": "Stands his ground, stays with Draconia, or tells her to run for Hagrid",
@@ -966,7 +1261,10 @@
         {
           "intent": "Runs back the way they came",
           "nextBeat": "forest_fled",
-          "label": "Run back the way you came."
+          "label": "Run back the way you came.",
+          "setFlags": [
+            "ran_back"
+          ]
         },
         {
           "intent": "Goes after the hooded figure alone, deeper into the forest",
@@ -975,17 +1273,27 @@
         }
       ],
       "script": {
-        "speaker": "draconia",
-        "emotion": "surprised",
-        "text": "*At eleven at night Filch hands the four of you over to Hagrid at the edge of the Forbidden Forest: you, Hermione, Neville, and Draconia.*\n\n**Draconia:** \"Detention means writing lines. Not wandering about in the dark with a gamekeeper and a dog.\" *She says it loudly, and stays very close to the lantern.*\n\n*Something is killing unicorns, and a silver trail of blood shines on the leaves. Hagrid splits you up: you and Hermione with him, Draconia and Neville with Fang.*\n\n*Soon red sparks rise above the trees. Draconia crept up behind Neville and grabbed him for a joke, and he panicked. Hagrid, furious, changes the groups: you go with Draconia and Fang.*\n\n*Deeper in, the unicorn lies dead in a clearing, white as moonlight. A hooded figure crawls out of the shadows, bends over it, and drinks. Then it raises its head towards you, and your scar blazes with pain.*",
-        "variants": [
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Deeper in, the unicorn lies dead in a clearing, white as moonlight. A hooded figure crawls out of the shadows, bends over it, and drinks. Then it raises its head towards you, and your scar blazes with pain.*",
+        "also": [
           {
             "requires": {
-              "minAffection": {
-                "draconia": 3
-              }
+              "flags": [
+                "asked_flying"
+              ]
             },
-            "text": "*At eleven at night Filch hands the four of you over to Hagrid at the edge of the Forbidden Forest: you, Hermione, Neville, and Draconia.*\n\n**Draconia:** \"Detention means writing lines. Not wandering about in the dark with a gamekeeper and a dog.\" *She says it loudly, and stays very close to the lantern.*\n\n*Something is killing unicorns, and a silver trail of blood shines on the leaves. Hagrid splits you up: you and Hermione with him, Draconia and Neville with Fang.*\n\n*Soon red sparks rise above the trees: a branch moved, and Neville panicked. Hagrid changes the groups round, and you go with Draconia and Fang.*\n\n*Deeper in, the unicorn lies dead in a clearing, white as moonlight. A hooded figure crawls out of the shadows, bends over it, and drinks. Then it raises its head towards you, and your scar blazes with pain.*"
+            "before": true,
+            "text": "*She is quiet for so long that you think she will not answer.*\n\n**Draconia:** \"Black. All of it, except the windows. You can't see where the lake stops.\" *She is talking faster now.* \"If you go up high enough on a clear night...\" *She remembers who you are.* \"You'd probably fall off.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "mocked_forest"
+              ]
+            },
+            "before": true,
+            "text": "**Draconia:** \"My father would have this forest cut down by morning.\" *It is the last thing she says to you for some time, and she walks further off than she needs to.*"
           }
         ]
       }
@@ -1026,7 +1334,7 @@
       "locationId": "forest",
       "cast": [],
       "summary": "Draconia screams and bolts with Fang. Harry's scar burns, the figure glides toward him, and Firenze the centaur leaps over him and charges it away, then carries Harry to safety and tells him it is Voldemort feeding on unicorn blood.",
-      "direction": "Draconia lets out a terrible scream and runs, Fang at her heels. Alone, Harry staggers with the pain in his scar; the figure glides toward him. A pale-haired centaur, Firenze, leaps over him and charges it away, then lets Harry ride on his back and explains: killing a unicorn to drink its blood keeps a dying creature alive at a terrible price, and who is waiting for the Stone to have life again? Bane is angry at Firenze for telling. Hagrid and Hermione find them; Draconia is back at the edge of the trees, pretending she only went for help. Let Harry react.",
+      "direction": "Draconia lets out a terrible scream and runs, Fang at her heels. Alone, Harry staggers with the pain in his scar; the figure glides toward him. A pale-haired centaur, Firenze, leaps over him and charges it away, then lets Harry ride on his back and explains: killing a unicorn to drink its blood keeps a dying creature alive at a terrible price, and who is waiting for the Stone to have life again? Bane is angry at Firenze for telling. Hagrid and Hermione find them; Draconia is back at the edge of the trees, pretending she only went for help. Let Harry react. If 'ran_back' is set Harry ran too, tripped and was left behind; if Draconia's trust is 3 or more she tried to pull him with her and then ran for Hagrid.",
       "branches": [
         {
           "intent": "Any reply, as exams approach",
@@ -1037,7 +1345,28 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Draconia screams, a terrible high sound, and bolts, with Fang at her heels.*\n\n*The figure glides towards you. Then hooves thunder past, and a centaur with pale hair and blue eyes leaps over you and drives it away. He is Firenze. He lets you ride on his back and tells you, quietly, that only something desperate would drink a unicorn's blood: it keeps you alive, at a terrible price. And who, he asks, has been waiting for the Stone to make him live again?*\n\n*Hagrid and Hermione find you. Draconia is waiting at the edge of the trees, insisting she only ran for help.*"
+        "text": "*Draconia screams, a terrible high sound, and bolts, with Fang at her heels.*\n\n*The figure glides towards you. Then hooves thunder past, and a centaur with pale hair and blue eyes leaps over you and drives it away. He is Firenze. He lets you ride on his back and tells you, quietly, that only something desperate would drink a unicorn's blood: it keeps you alive, at a terrible price. And who, he asks, has been waiting for the Stone to make him live again?*\n\n*Hagrid and Hermione find you. Draconia is waiting at the edge of the trees, insisting she only ran for help.*",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "ran_back"
+              ],
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "*You run. Draconia has your sleeve and is half dragging you, until a root takes your feet and you go down hard. She stops. She looks from you to the thing gliding between the trees, and then she is gone after Hagrid, screaming his name.*\n\n*Then hooves thunder past, and a centaur with pale hair and blue eyes leaps over you and drives it away. He is Firenze. He lets you ride on his back and tells you, quietly, that only something desperate would drink a unicorn's blood: it keeps you alive, at a terrible price. And who, he asks, has been waiting for the Stone to make him live again?*\n\n*Hagrid and Hermione find you. Draconia is with them, scratched all over, and will not say who ran faster.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "ran_back"
+              ]
+            },
+            "text": "*You run. Draconia is faster and does not look back. A root takes your feet, you go down hard, and her pale hair is already gone between the trees.*\n\n*Then hooves thunder past, and a centaur with pale hair and blue eyes leaps over you and drives it away. He is Firenze. He lets you ride on his back and tells you, quietly, that only something desperate would drink a unicorn's blood: it keeps you alive, at a terrible price. And who, he asks, has been waiting for the Stone to make him live again?*\n\n*Hagrid and Hermione find you. Draconia is waiting at the edge of the trees, insisting she only ran for help.*"
+          }
+        ]
       }
     },
     {
@@ -1067,25 +1396,14 @@
           "label": "Go through the trapdoor tonight with Ron and Hermione."
         },
         {
-          "intent": "Decides to go tonight and asks Draconia to come too",
-          "nextBeat": "trapdoor_four",
-          "affection": {
-            "draconia": 1
-          },
-          "setFlags": [
-            "draconia_joined"
-          ],
+          "intent": "Wants Draconia along and goes to find her first",
+          "nextBeat": "ask",
           "requires": {
             "minAffection": {
-              "draconia": 4
-            },
-            "anyFlags": [
-              "draconia_saw_fluffy",
-              "draconia_warned",
-              "draconia_stood"
-            ]
+              "draconia": 2
+            }
           },
-          "label": "Go tonight, and ask Draconia to come too."
+          "label": "Find Draconia before you go."
         },
         {
           "intent": "Decides to leave it to the teachers and stays in bed",
@@ -1097,6 +1415,154 @@
         "speaker": "hermione",
         "emotion": "surprised",
         "text": "*June, and exams in sweltering classrooms: a pineapple to make dance across a desk, a mouse to turn into a snuffbox. Your scar has not stopped prickling.*\n\n*On the last afternoon you suddenly sit up. Who happens to carry a dragon's egg around a pub? You run to Hagrid, who admits the hooded stranger asked all about his animals, and that he told him the three-headed dog falls straight asleep if you play it a tune.*\n\n*Dumbledore, says Professor McGonagall, left for London an hour ago, and the Stone is perfectly safe, thank you. Snape catches you in the corridor and warns you off.*\n\n**Hermione:** \"Then it's tonight. Whoever it is will try tonight.\""
+      }
+    },
+    {
+      "id": "ask",
+      "day": 1,
+      "when": "June 1992",
+      "timeOfDay": "Evening",
+      "locationId": "great-hall",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "angry"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Before going to the trapdoor, Harry finds Draconia at the top of the dungeon stairs, with Ron unhappy behind him. What he says decides whether she comes.",
+      "direction": "Harry catches her at the top of the dungeon stairs; Ron stays three steps back with his arms folded. She assumes this is about exam marks. Stop for how Harry asks. Her answer follows from the choice taken: if she comes, she asks only what time; if not, she says no in her own way and says nothing to anyone.",
+      "branches": [
+        {
+          "intent": "Tells her the whole truth about the Stone and asks for her help",
+          "nextBeat": "trapdoor_four",
+          "affection": {
+            "draconia": 1,
+            "ron": -1
+          },
+          "setFlags": [
+            "draconia_joined",
+            "told_truth"
+          ],
+          "requires": {
+            "anyFlags": [
+              "draconia_saw_fluffy",
+              "draconia_warned",
+              "draconia_stood"
+            ],
+            "minAffection": {
+              "draconia": 3
+            }
+          },
+          "label": "Tell her the truth, all of it."
+        },
+        {
+          "intent": "Tells her the whole truth about the Stone and asks for her help",
+          "nextBeat": "trapdoor",
+          "setFlags": [
+            "draconia_refused"
+          ],
+          "requires": {
+            "maxAffection": {
+              "draconia": 2
+            }
+          },
+          "label": "Tell her the truth, all of it."
+        },
+        {
+          "intent": "Tells her the whole truth about the Stone and asks for her help",
+          "nextBeat": "trapdoor",
+          "setFlags": [
+            "draconia_refused"
+          ],
+          "requires": {
+            "notFlags": [
+              "draconia_saw_fluffy",
+              "draconia_warned",
+              "draconia_stood"
+            ],
+            "minAffection": {
+              "draconia": 3
+            }
+          },
+          "label": "Tell her the truth, all of it."
+        },
+        {
+          "intent": "Praises her flying and says they need her for it",
+          "nextBeat": "trapdoor_four",
+          "affection": {
+            "draconia": 1,
+            "ron": -1
+          },
+          "setFlags": [
+            "draconia_joined",
+            "praised_flying"
+          ],
+          "requires": {
+            "anyFlags": [
+              "draconia_saw_fluffy",
+              "draconia_warned",
+              "draconia_stood"
+            ],
+            "minAffection": {
+              "draconia": 4
+            }
+          },
+          "label": "Tell her you need the best flyer in the year."
+        },
+        {
+          "intent": "Praises her flying and says they need her for it",
+          "nextBeat": "trapdoor",
+          "setFlags": [
+            "draconia_refused"
+          ],
+          "requires": {
+            "maxAffection": {
+              "draconia": 3
+            }
+          },
+          "label": "Tell her you need the best flyer in the year."
+        },
+        {
+          "intent": "Praises her flying and says they need her for it",
+          "nextBeat": "trapdoor",
+          "setFlags": [
+            "draconia_refused"
+          ],
+          "requires": {
+            "notFlags": [
+              "draconia_saw_fluffy",
+              "draconia_warned",
+              "draconia_stood"
+            ],
+            "minAffection": {
+              "draconia": 4
+            }
+          },
+          "label": "Tell her you need the best flyer in the year."
+        },
+        {
+          "intent": "Dares or taunts her into coming",
+          "nextBeat": "trapdoor",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "draconia_refused",
+            "dared_her"
+          ],
+          "label": "Dare her. Unless she's frightened."
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "neutral",
+        "text": "*You catch her at the top of the dungeon stairs, alone for once. Ron stays three steps back with his arms folded, to show that this was not his idea.*\n\n**Draconia:** \"If this is about the examinations, I don't want to hear your marks.\""
       }
     },
     {
@@ -1118,7 +1584,7 @@
         }
       ],
       "summary": "Neville tries to stop them in the common room and Hermione stiffens him with a full Body-Bind. Under the Cloak to the third floor: Hagrid's flute sends the dog to sleep, they drop through the trapdoor into Devil's Snare, and Harry catches the right winged key on a broom.",
-      "direction": "Neville stands in front of the portrait hole, fists up, saying he will fight them if he has to; Hermione apologises and petrifies him. The door on the third floor is already open; a harp lies at the dog's paws, stopped. Harry plays the flute and it sleeps; they drop into the dark onto a mass of plant that winds around their legs. Struggling tightens it (Hermione shouts that relaxing works for Devil's Snare and then makes bluebell flames so it lets go of the boys; a player who keeps fighting is simply rescued by her). Next a room full of glittering birds that are keys, and brooms; Harry spots the old silver one with a crumpled wing and catches it. Stop at the next door for Harry.",
+      "direction": "Neville stands in front of the portrait hole, fists up, saying he will fight them if he has to; Hermione apologises and petrifies him. The door on the third floor is already open; a harp lies at the dog's paws, stopped. Harry plays the flute and it sleeps; they drop into the dark onto a mass of plant that winds around their legs. Struggling tightens it (Hermione shouts that relaxing works for Devil's Snare and then makes bluebell flames so it lets go of the boys; a player who keeps fighting is simply rescued by her). Next a room full of glittering birds that are keys, and brooms; Harry spots the old silver one with a crumpled wing and catches it. Stop at the next door for Harry. If 'draconia_refused' is set, she was asked and said no. The Cloak, lost on the tower in April, was returned to Harry's bed with an unsigned note.",
       "branches": [
         {
           "intent": "Goes on through the next door",
@@ -1129,7 +1595,44 @@
       "script": {
         "speaker": "hermione",
         "emotion": "surprised",
-        "text": "*Neville is waiting in the common room and won't let you pass; he says he'll fight you if he has to. Hermione apologises and casts a full Body-Bind, and he topples over, stiff as a board.*\n\n*On the third floor the door already stands open. You play Hagrid's flute, and the dog's six eyes droop. Through the trapdoor you fall into soft darkness that tightens round your legs: Devil's Snare. Hermione remembers that it hates light and warmth and sets bluebell flames on it, and it lets you go.*\n\n*Next comes a room of glittering winged keys and an old broom. You spot one with a crumpled wing, dive, and pin it against the wall.*"
+        "text": "*Back in the tower you find the Cloak folded on your bed, with an unsigned note: just in case.*\n\n*Neville is waiting in the common room and won't let you pass; he says he'll fight you if he has to. Hermione apologises and casts a full Body-Bind, and he topples over, stiff as a board.*\n\n*On the third floor the door already stands open. You play Hagrid's flute, and the dog's six eyes droop. Through the trapdoor you fall into soft darkness that tightens round your legs: Devil's Snare. Hermione remembers that it hates light and warmth and sets bluebell flames on it, and it lets you go.*\n\n*Next comes a room of glittering winged keys and an old broom. You spot one with a crumpled wing, dive, and pin it against the wall.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "dared_her"
+              ]
+            },
+            "before": true,
+            "text": "**Draconia:** \"Frightened? I'm not the one with something to prove, Potter.\" *She goes down the stairs and does not look back.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_refused",
+                "draconia_warned"
+              ],
+              "notFlags": [
+                "dared_her"
+              ]
+            },
+            "before": true,
+            "text": "**Draconia:** \"I was out of bed for you people once, and you saw how that ended.\" *She picks up her books.* \"I am not going to be sent home for a rock.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_refused"
+              ],
+              "notFlags": [
+                "dared_her",
+                "draconia_warned"
+              ]
+            },
+            "before": true,
+            "text": "**Draconia:** \"No.\" *She thinks about it a moment longer than she means to.* \"If you're caught, I never heard any of this.\""
+          }
+        ]
       }
     },
     {
@@ -1156,7 +1659,7 @@
         }
       ],
       "summary": "Draconia meets them on the third floor; earlier she talks Neville down in the common room passage instead of Hermione's curse. Hagrid's flute sends the dog to sleep, they drop through the trapdoor into Devil's Snare, and Harry and Draconia, the two best flyers, chase down the right winged key together.",
-      "direction": "Ron grumbles about trusting a Slytherin all the way down the corridor, and Draconia gives as good as she gets. Neville, who saw Harry asking her, is in front of the portrait hole, fists up; Draconia, waiting outside, tells him in her coolest voice that this is about the thing in the forest and that he can trust them, and he steps aside, shaking (no Body-Bind this time). The door on the third floor is already open; a harp lies at the dog's paws, stopped. Harry plays the flute and it sleeps; they drop into the dark onto a mass of plant that winds around their legs; Hermione's bluebell flames free them (a player who keeps fighting is simply rescued by her). Next a room full of glittering birds that are keys, and brooms: Draconia is in the air first, laughing in spite of herself, and she and Harry pin the old silver key with the crumpled wing between them. Stop at the next door for Harry.",
+      "direction": "Ron grumbles about trusting a Slytherin all the way down the corridor, and Draconia gives as good as she gets. Draconia is waiting outside the portrait hole; Neville follows Harry out of it, fists up, and she tells him in her coolest voice that this is about the thing in the forest and that he can trust them, and he steps aside, shaking (no Body-Bind this time). The door on the third floor is already open; a harp lies at the dog's paws, stopped. Harry plays the flute and it sleeps; they drop into the dark onto a mass of plant that winds around their legs; Hermione's bluebell flames free them (a player who keeps fighting is simply rescued by her). Next a room full of glittering birds that are keys, and brooms: Draconia is in the air first, laughing in spite of herself, and she and Harry pin the old silver key with the crumpled wing between them. Stop at the next door for Harry.",
       "branches": [
         {
           "intent": "Goes on through the next door",
@@ -1167,7 +1670,27 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*Draconia is waiting outside the portrait hole, cloaked, arms folded. Ron mutters about trusting a Slytherin; she tells him exactly what she thinks of his manners.*\n\n*Neville blocks the portrait hole, fists raised. Before Hermione can draw her wand, Draconia speaks to him in her coolest voice: this is about whatever was in the Forest, and he can trust them. Neville looks at her for a long moment, and steps aside.*\n\n*On the third floor the door stands open. The flute sends the dog to sleep. Through the trapdoor you land in Devil's Snare, and Hermione's bluebell flames free you.*\n\n*Then a room full of winged keys. Draconia is in the air before you are, laughing in spite of herself. Between the two of you, the old silver key with the crumpled wing doesn't stand a chance.*"
+        "text": "*Back in the tower you find the Cloak folded on your bed, with an unsigned note: just in case.*\n\n*Draconia is waiting outside the portrait hole, cloaked, arms folded. Ron mutters about trusting a Slytherin; she tells him exactly what she thinks of his manners.*\n\n*Neville has followed you out through the portrait hole, fists raised. Before Hermione can draw her wand, Draconia speaks to him in her coolest voice: this is about whatever was in the Forest, and he can trust them. Neville looks at her for a long moment, and steps aside.*\n\n*On the third floor the door stands open. The flute sends the dog to sleep. Through the trapdoor you land in Devil's Snare, and Hermione's bluebell flames free you.*\n\n*Then a room full of winged keys. Draconia is in the air before you are, laughing in spite of herself. Between the two of you, the old silver key with the crumpled wing doesn't stand a chance.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "told_truth"
+              ]
+            },
+            "before": true,
+            "text": "*She listens without interrupting, which you have never seen her do.*\n\n**Draconia:** \"Father would have me home by Friday.\" *She counts something off on her fingers, and stops.* \"What time?\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "praised_flying"
+              ]
+            },
+            "before": true,
+            "text": "**Draconia:** \"The best flyer in the year.\" *She lets the words sit.* \"You admit it, then. In front of Weasley.\" *Ron makes a noise. You nod.* \"What time?\""
+          }
+        ]
       }
     },
     {
@@ -1333,7 +1856,17 @@
                 "draconia_joined"
               ]
             },
-            "text": "*Quirrell's hands burned wherever they touched you, and you held on until everything went dark. You wake in the hospital wing among heaps of sweets.*\n\n**Dumbledore:** \"The Stone has been destroyed; Nicolas and I agreed it was for the best. Voldemort has fled, a shadow still. Quirrell could not bear to touch you, Harry, because your mother died to protect you, and that kind of protection lasts. It is in you still.\"\n\n*At the end-of-year feast the hall is hung in Slytherin green and silver for their seventh House Cup in a row. Then Dumbledore stands and awards a few last points: fifty to Ron for his chess, fifty to Hermione for keeping her head over the potions, sixty to you for your nerve, and ten to Neville for daring to stand in his own friends' way. The banners turn scarlet and gold, and the Gryffindor table explodes.*\n\n*Then Dumbledore names one more student: Miss Malfoy, who went down a trapdoor with three Gryffindors and back through the fire for one of them. He gives no points for it. Half the Slytherin table stares at her, and Draconia sits very straight and looks, for some reason, pleased.*\n\n*Exam results arrive; trunks are packed. Hagrid gives you a leather album full of photographs of your parents, waving up at you.*"
+            "text": "*Quirrell's hands burned wherever they touched you, and you held on until everything went dark. You wake in the hospital wing among heaps of sweets.*\n\n**Dumbledore:** \"The Stone has been destroyed; Nicolas and I agreed it was for the best. Voldemort has fled, a shadow still. Quirrell could not bear to touch you, Harry, because your mother died to protect you, and that kind of protection lasts. It is in you still.\"\n\n*At the end-of-year feast the hall is hung in Slytherin green and silver for their seventh House Cup in a row. Then Dumbledore stands and awards a few last points: fifty to Ron for his chess, fifty to Hermione for keeping her head over the potions, sixty to you for your nerve, and ten to Neville for daring to stand in his own friends' way. The banners turn scarlet and gold, and the Gryffindor table explodes.*\n\n*Then Dumbledore names one more student: Miss Malfoy, who went down a trapdoor with three Gryffindors and back through the fire for one of them. He gives no points for it. Half the Slytherin table stares at her, and Draconia sits very straight and looks pleased, and furious about it.*\n\n*Exam results arrive; trunks are packed. Hagrid gives you a leather album full of photographs of your parents, waving up at you.*"
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "neville_helped"
+              ]
+            },
+            "text": "*Neville is telling anyone who will listen that you stood by him in January, and that he would still get in your way again.*"
           }
         ]
       }
@@ -1402,6 +1935,17 @@
             },
             "text": "*At King's Cross Draconia leaves her parents for a moment and stops beside your trolley.*\n\n**Draconia:** \"Practise over the summer, Potter. It's no fun beating a Seeker who doesn't try.\" *She hesitates.* \"That wasn't kind. Don't think it was kind.\"\n\n*Behind her, Lucius Malfoy studies you with cold grey eyes and says her name. She goes. At the barrier she looks back, once.*"
           }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_refused"
+              ]
+            },
+            "before": true,
+            "text": "*Somewhere past York the compartment door opens. Draconia stands in it just long enough to ask what was down there. When Ron starts to tell her, she says she doesn't care, and stays until he has finished.*"
+          }
         ]
       }
     },
@@ -1432,13 +1976,13 @@
         "id": "together",
         "title": "Four Through the Trapdoor"
       },
-      "summary": "Ending: on the way home Draconia shares the trio's compartment for part of the journey, to Pansy's fury and Ron's grudging acceptance. At King's Cross she has to put her mask back on for her parents, and looks back once.",
-      "direction": "The Hogwarts Express, sunlit fields. Draconia slides the door open alone, without Crabbe or Goyle, says she only came because Pansy is unbearable today, and sits down. She and Ron bicker about chess; she and Hermione compare exam marks; she and Harry argue about brooms. Nobody mentions the trapdoor, which is how all four know it mattered. At King's Cross she straightens her back before she steps onto the platform, becomes Miss Malfoy again for her parents, and looks back once. Close the year warmly, and mark the ending.",
+      "summary": "Ending: on the way home Draconia shares the trio's compartment for part of the journey, to Pansy's fury and Ron's grudging acceptance. At King's Cross she has to put her mask back on for her parents, and waves where only Harry can see.",
+      "direction": "The Hogwarts Express, sunlit fields. Draconia slides the door open alone, without Crabbe or Goyle, says she only came because Pansy is unbearable today, and sits down. She and Ron bicker about chess; she and Hermione compare exam marks; she and Harry argue about brooms. Nobody mentions the trapdoor, which is how all four know it mattered. At King's Cross she straightens her back before she steps onto the platform, becomes Miss Malfoy again for her parents, and lifts her hand an inch behind her back, where only Harry can see. Close the year warmly, and mark the ending.",
       "branches": [],
       "script": {
         "speaker": "draconia",
         "emotion": "happy",
-        "text": "*Halfway south, the compartment door slides open. Draconia, alone: no Crabbe, no Goyle.*\n\n**Draconia:** \"Pansy is unbearable today. I'm sitting here.\" *She sits.*\n\n*She and Ron argue about chess for an hour. She and Hermione compare exam marks to the last point. She and you argue about brooms. Nobody mentions the trapdoor, which is how all four of you know that it mattered.*\n\n*At King's Cross she straightens her back before she steps down, and becomes Miss Malfoy again for her parents. She looks back once.*"
+        "text": "*Halfway south, the compartment door slides open. Draconia, alone: no Crabbe, no Goyle.*\n\n**Draconia:** \"Pansy is unbearable today. I'm sitting here.\" *She sits.*\n\n*She and Ron argue about chess for an hour. She and Hermione compare exam marks to the last point. She and you argue about brooms. Nobody mentions the trapdoor. When Ron's rat climbs on to her knee, she lets it stay.*\n\n*At King's Cross she straightens her back before she steps down, and becomes Miss Malfoy again for her parents. Behind her back, where only you can see, her hand lifts an inch.*"
       }
     },
     {
@@ -1453,12 +1997,22 @@
         "title": "Back to the Cupboard"
       },
       "summary": "Bad ending: Harry is expelled. His wand is snapped, and he is sent back to the Dursleys and the cupboard under the stairs.",
-      "direction": "McGonagall's face, Dumbledore's silence, a short letter. The wand snaps. Uncle Vernon's satisfaction, the cupboard door closing, and somewhere far away the year at Hogwarts going on without him. Close quietly and sadly, and mark the ending.",
+      "direction": "McGonagall's face, Dumbledore's silence, a short letter. The wand snaps. Uncle Vernon's satisfaction, the cupboard door closing, and somewhere far away the year at Hogwarts going on without him. Close quietly and sadly, and mark the ending. If 'hexed_early' is set, he was warned after attacking a student and did it again.",
       "branches": [],
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*You could not stay away. Filch found you a fourth time, and a fifth, and after the last one Professor McGonagall did not shout. That was the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*"
+        "text": "*You could not stay away. Filch found you a fourth time, and a fifth, and after the last one Professor McGonagall did not shout. That was the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "hexed_early"
+              ]
+            },
+            "text": "*You had been told. Professor McGonagall said it once, quietly, and she meant it. This time Draconia goes to the hospital wing and you go to her office, and she does not shout. That is the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*"
+          }
+        ]
       }
     },
     {

@@ -10,6 +10,21 @@ Bond values tracked in Year 1: `draconia`, `hermione`, `ron`. Flags carry over t
 
 `[ours?]` = my proposal, waiting for your decision.
 
+## Changes of 2026-12-10 (first batch from `review-2026-12-10.md`)
+
+`story.json` wins over the table below, which is the first draft. Decided by the owner: Draconia's trust can go down; the
+coldest opening (say nothing, then refuse sharply) stays shut out of the friendly endings; she may refuse to come in June,
+and what Harry says decides it; one earlier bad end; only Draconia, Ron and Hermione are counted in Year 1; the handshake,
+Draconia calming Neville and Dumbledore naming her all stay.
+
+- New `legs` (January, after `christmas`): Neville's legs. Help him · ask if that was a fair fight (draconia +1) · jinx her back (-1).
+- New `forest_walk` (May, before `forest`): talk about flying (+1) · say nothing · mock her (-1).
+- New `ask` (June, from `exams`, needs trust 2): the truth (yes at trust 3) · praise her flying (yes at trust 4) · a dare (always no, -1).
+  A yes also needs one shared secret (the duel, the dragon or the forest), costs Ron 1 and sets `draconia_joined`.
+- Earlier bad end: hexing her at either duel beat earns McGonagall's warning (`hexed_early`); attacking her again, in
+  November or in January, is `bad_expelled`.
+- Later scenes react to earlier choices through `script.also`.
+
 ## Main path (book Harry) and the branches
 
 | # | Beat | When / where | What happens | Choices (→ next) |
