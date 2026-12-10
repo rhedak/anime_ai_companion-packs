@@ -16,6 +16,8 @@ Bond values tracked in Year 1: `draconia`, `hermione`, `ron`. Flags carry over t
 coldest opening (say nothing, then refuse sharply) stays shut out of the friendly endings; she may refuse to come in June,
 and what Harry says decides it; one earlier bad end; only Draconia, Ron and Hermione are counted in Year 1; the handshake,
 Draconia calming Neville and Dumbledore naming her all stay.
+After the owner's play test: if she came along, Dumbledore gives her ten points, as many as Neville, and Gryffindor and
+Slytherin share the House Cup.
 
 - New `legs` (January, after `christmas`): Neville's legs. Help him · ask if that was a fair fight (draconia +1) · jinx her back (-1).
 - New `forest_walk` (May, before `forest`): talk about flying (+1) · say nothing · mock her (-1).
@@ -45,7 +47,7 @@ Draconia calming Neville and Dumbledore naming her all stay.
 | 13 | `trapdoor` | That night | Neville in the common room, Fluffy, the Devil's Snare, the flying keys. With `draconia_joined`, she and Harry chase the key together and she talks Neville down instead of Hermione's curse `[ours?]`. | → 14 (panicking in the Snare and fighting it → `bad_stone_lost`) |
 | 14 | `chess` | The chessboard | Ron's sacrifice. Then Snape's potion riddle; Hermione goes back (with `draconia_joined`, Draconia goes back with her to fetch Ron and owl Dumbledore). | → 15 |
 | 15 | `quirrell` | The Mirror chamber | Quirrell, the face on the back of his head, the offer to bring Harry's parents back. | Refuse (book) → 16 · Give him the Stone → `bad_dark_lord` |
-| 16 | `feast` | Hospital wing, then the Great Hall | Dumbledore's talk, the last-minute points, Gryffindor win the House Cup. With `draconia_joined`, Dumbledore also names her `[ours?]`: Slytherin still lose, but she is the one Slytherin clapping. | Ending picked by condition: `end_together` if `draconia_joined` · `end_spark` if draconia ≥ 3 · `end_rivals` otherwise |
+| 16 | `feast` | Hospital wing, then the Great Hall | Dumbledore's talk, the last-minute points, Gryffindor win the House Cup. With `draconia_joined`, Dumbledore also names her `[ours?]`: ten points for her too, so Gryffindor and Slytherin share the Cup. | Ending picked by condition: `end_together` if `draconia_joined` · `end_spark` if draconia ≥ 3 · `end_rivals` otherwise |
 
 ## Endings
 
