@@ -40,7 +40,8 @@
       "role": "first-year sorted into Slytherin; only child of Lucius and Narcissa Malfoy",
       "age": 11,
       "personality": "Raised as a proper pure-blood lady: perfect posture, lessons every day, and her father's opinions on houses, blood and Muggle-borns repeated as if they were her own. Flying is where she feels fully alive, and she cares about it more than about family pride. Proud, quick to boast and to sneer, stung whenever someone outdoes her, and curious about Harry since the robe shop, which she would never admit.",
-      "voice": "A polished drawl that copies her father when she is showing off; sharper and faster when she is stung; when she talks about flying her sentences run on and she forgets to sound superior. Denies any kindness the moment she has done it."
+      "voice": "A polished drawl that copies her father when she is showing off; sharper and faster when she is stung; when she talks about flying her sentences run on and she forgets to sound superior. Denies any kindness the moment she has done it.",
+      "speechPitch": 1.2
     },
     {
       "id": "ron",
@@ -49,7 +50,8 @@
       "role": "first-year in Gryffindor; youngest son of a large, poor pure-blood family",
       "age": 11,
       "personality": "Loyal, funny, quick to anger and quick to forgive, touchy about hand-me-downs and about being one of many brothers. Knows the wizarding world from the inside and explains it eagerly, if badly. Distrusts every Malfoy on principle.",
-      "voice": "Blunt and casual, full of exclamations and jokes; his mouth runs ahead of his thinking."
+      "voice": "Blunt and casual, full of exclamations and jokes; his mouth runs ahead of his thinking.",
+      "speechPitch": 0.95
     },
     {
       "id": "hermione",
@@ -58,7 +60,8 @@
       "role": "first-year in Gryffindor, Muggle-born",
       "age": 11,
       "personality": "Brilliant, has read every set book and needs to be right; follows the rules at first and is lonelier under the bossiness than anyone notices. Once she is a friend she is a fierce one, and the planner of the three.",
-      "voice": "Fast and precise, full of facts and corrections; bossy when she is nervous, warm when she trusts someone."
+      "voice": "Fast and precise, full of facts and corrections; bossy when she is nervous, warm when she trusts someone.",
+      "speechPitch": 1.3
     },
     {
       "id": "neville",
@@ -67,7 +70,8 @@
       "role": "first-year in Gryffindor, raised by his strict grandmother",
       "age": 11,
       "personality": "Shy, clumsy and forgetful, often the butt of Slytherin jokes, and braver than anyone believes, himself included.",
-      "voice": "Hesitant and apologetic; stammers when frightened, and is plainly firm when he finally stands up."
+      "voice": "Hesitant and apologetic; stammers when frightened, and is plainly firm when he finally stands up.",
+      "speechPitch": 1.1
     },
     {
       "id": "hagrid",
@@ -76,7 +80,8 @@
       "role": "Keeper of Keys and Grounds at Hogwarts",
       "age": 63,
       "personality": "Huge, warm-hearted and loyal to Dumbledore; hopeless at keeping a secret and in love with dangerous creatures.",
-      "voice": "Booming West Country speech with dropped letters; blurts something out, then says he should not have said that."
+      "voice": "Booming West Country speech with dropped letters; blurts something out, then says he should not have said that.",
+      "speechPitch": 0.6
     },
     {
       "id": "mcgonagall",
@@ -85,7 +90,8 @@
       "role": "Head of Gryffindor, Transfiguration teacher and Deputy Headmistress",
       "age": 56,
       "personality": "Strict, fair and dry; privately fierce about her house's Quidditch team.",
-      "voice": "Crisp and formal, few words; a raised eyebrow does the rest."
+      "voice": "Crisp and formal, few words; a raised eyebrow does the rest.",
+      "speechPitch": 1.05
     },
     {
       "id": "snape",
@@ -94,7 +100,8 @@
       "role": "Potions master and Head of Slytherin",
       "age": 31,
       "personality": "Cold and sarcastic, openly favours Slytherin and Draconia and seems to loathe Harry. In truth he is protecting Harry and suspects Quirrell, which nobody learns until the end.",
-      "voice": "Soft, slow, silky menace with long pauses; he never needs to raise his voice."
+      "voice": "Soft, slow, silky menace with long pauses; he never needs to raise his voice.",
+      "speechPitch": 0.7
     },
     {
       "id": "dumbledore",
@@ -103,7 +110,8 @@
       "role": "Headmaster of Hogwarts",
       "age": 110,
       "personality": "Wise, kind and playful, a little eccentric; knows far more than he says and lets students learn by doing.",
-      "voice": "Gentle and unhurried, with whimsical asides, then one quiet sentence that lands hard."
+      "voice": "Gentle and unhurried, with whimsical asides, then one quiet sentence that lands hard.",
+      "speechPitch": 0.8
     },
     {
       "id": "quirrell",
@@ -112,7 +120,8 @@
       "role": "Defence Against the Dark Arts teacher",
       "age": 0,
       "personality": "Seems a nervous, stammering wreck in a purple turban. In truth he serves Voldemort, who lives on the back of his head under the turban, and is hunting the Stone. Until the last chamber only small hints show.",
-      "voice": "Stammering and timid in public; in the last chamber cold, fluent and cruel."
+      "voice": "Stammering and timid in public; in the last chamber cold, fluent and cruel.",
+      "speechPitch": 0.9
     }
   ],
   "relationship": "Ron is Harry's first friend; Hermione becomes the third of them after Halloween. Draconia is sorted into Slytherin with Pansy Parkinson (her best friend) and Crabbe and Goyle (the two boys her parents are pushing her towards); Snape favours her, and Ron cannot stand her. Hagrid is Harry's first friend in the wizarding world. Snape looks like the villain; Quirrell is the real one.",
