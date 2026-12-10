@@ -241,6 +241,10 @@
  "endings": {
   "forest": "originals/end-forest.jpeg",
   "stone-lost": "originals/end-stone-lost.jpeg",
-  "dark-lord": "originals/end-dark-lord.jpeg"
+  "dark-lord": "originals/end-dark-lord.jpeg",
+  "rivals": "originals/end-rivals.jpeg",
+  "spark": "originals/end-spark.jpeg",
+  "together": "originals/end-together.jpeg",
+  "expelled": "originals/end-expelled.jpeg"
  }
 }

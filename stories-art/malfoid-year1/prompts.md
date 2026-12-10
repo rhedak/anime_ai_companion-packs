@@ -1,4 +1,4 @@
-# Gemini prompts, Year One (2026-12-10)
+# Gemini prompts, Year One (2026-12-10 and 11)
 
 The exact words, in Gemini's image mode (3:4 for endings, 16:9 for backgrounds), through the signed-in website.
 Reference pictures are the webcomic's sheets and place paintings; `mirror-room.jpeg` and `mirror-chamber.jpeg` are earlier results.
@@ -71,7 +71,7 @@ No character names from the books are used in any prompt.
 
 > Tall 3:4 portrait picture, a fantasy villain illustration. Reference 1 is the character sheet of a thin man in a purple robe and purple turban: copy his face and clothes. Reference 2 is the chamber with the ornate gold mirror: copy the place and art style. The man stands before the mirror holding a glowing red gemstone high in his right hand, laughing coldly. Behind him a column of black smoke rises into a huge pale spectral face with slit red eyes looming over the chamber. Dramatic red and black light. Anime style with bold clean ink and cel shading, no panel borders, no text.
 
-### together (missing)
+### together (done)
 
 - Uploaded: harry-eleven-gryffindor-front.png, draconia-eleven-slytherin-front.png, ron-weasley-gryffindor-front.png, hermione-granger-gryffindor-front.png, compartment_window_master.png
 - Result: sent twice, no answer
@@ -83,7 +83,9 @@ No character names from the books are used in any prompt.
 
 > Tall 3:4 portrait picture, an illustration for a children's school adventure story. References 1 to 4 are character sheets of four young schoolchildren: copy their faces, hair, glasses and school robes. Reference 5 is the train compartment: copy its style and room. The ride home in golden afternoon light: the four friends sit around a small table by the window, countryside passing outside. The red-haired boy and the platinum-haired girl play chess, she pointing proudly at a piece; the black-haired boy with glasses and the bushy-haired girl watch and laugh. Sweet wrappers on the table. Anime style with bold clean ink and cel shading, no panel borders, no text.
 
-### spark (missing)
+- 2026-12-11: the second prompt above, with the same references, sent once more: worked first time. Result: `originals/end-together.jpeg`. Declining or silence the day before was not down to the words: nothing was changed.
+
+### spark (done)
 
 - Uploaded: draconia-eleven-travel-front.png, lucius-front.png, platform_train_side_master.png
 - Result: "I was not able to generate that image"
@@ -100,7 +102,10 @@ No character names from the books are used in any prompt.
 
 > Tall 3:4 portrait picture, an illustration for a children's school adventure story. References 1 and 2 are character sheets of two young schoolchildren: copy their faces, hair and clothes. Reference 3 is the station platform with the steam train: copy its style and place. The last day of the school year, warm afternoon light: the platinum-haired girl has paused a few steps from the black-haired boy's luggage trolley to say goodbye, arms folded, looking a little shy and pretending not to care, and the boy with glasses smiles. Other families and trunks in the background. Anime style with bold clean ink and cel shading, no panel borders, no text.
 
-### expelled (missing)
+- 2026-12-11: the third prompt above, with harry-eleven-gryffindor-front.png, draconia-eleven-travel-front.png and
+  platform_train_side_master.png, sent once more: worked first time. Result: `originals/end-spark.jpeg`.
+
+### expelled (done)
 
 - Uploaded: number_four_cupboard_master.jpg
 - Result: declined
@@ -117,10 +122,13 @@ No character names from the books are used in any prompt.
 
 > Tall 3:4 portrait picture, a quiet still life for a story illustration. Reference 1 is a small cupboard under a staircase: copy its style and room. The cupboard door stands half open on a thin mattress and an old blanket. On the blanket lie a wooden wand broken in two and a folded red and gold striped scarf. Dim grey morning light from the hallway. Nobody is in the picture. Anime style with bold clean ink and cel shading, no panel borders, no text.
 
-### rivals (missing)
+- 2026-12-11: the third prompt above, with the same references, sent once more: worked first time. Result: `originals/end-expelled.jpeg`.
+
+### rivals (done)
 
 - Uploaded: harry-eleven-gryffindor-front.png, draconia-eleven-travel-front.png, lucius-front.png, narcissa-front.png, platform_train_side_master.png
 - Result: "An error has occurred", also after Try again
 
 > Tall 3:4 portrait picture, an illustration for a children's school adventure story. References 1 to 4 are character sheets of a young schoolboy, a young schoolgirl, her father and her mother: copy their faces, hair and clothes. Reference 5 is the station platform with the steam train: copy its style and place. End of the school year, warm afternoon light and steam on the platform: the platinum-haired girl walks past between her tall parents, chin high, not looking round. In the foreground the black-haired boy with glasses stands beside his trunk on a trolley and watches them go with a small smile. Anime style with bold clean ink and cel shading, no panel borders, no text.
 
+- 2026-12-11: the prompt above, with the same references, sent once more: worked first time. Result: `originals/end-rivals.jpeg`.
