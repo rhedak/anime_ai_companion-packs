@@ -222,7 +222,8 @@
         {
           "id": "draconia",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "neutral",
+          "look": "draconia-robes"
         }
       ],
       "summary": "In the robe shop in Diagon Alley Harry is fitted next to a pale, proud girl his age, Draconia Malfoy, who talks about brooms, houses and the right sort of wizard and never learns his name.",
@@ -261,12 +262,14 @@
         {
           "id": "ron",
           "slot": "left",
-          "emotion": "neutral"
+          "emotion": "neutral",
+          "look": "ron-robes"
         },
         {
           "id": "draconia",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "neutral",
+          "look": "draconia-robes"
         }
       ],
       "summary": "On the Hogwarts Express Harry shares a compartment and a pile of sweets with Ron Weasley. Draconia arrives with Crabbe and Goyle, realises the boy from the robe shop is Harry Potter, mocks Ron's family and offers Harry her hand.",
