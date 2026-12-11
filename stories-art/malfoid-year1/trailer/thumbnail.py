@@ -54,6 +54,16 @@ def words(canvas, lines, xy, anchor):
         draw.text(place, text, font=face, fill=colour, anchor=anchor, stroke_width=max(face.size // 16, 2), stroke_fill=NIGHT)
 
 
+def badge(canvas, text, face, centre=None, left=None, middle=0):
+    """The hook: dark lettering on a gold plate, so it is read before the small print."""
+    draw = ImageDraw.Draw(canvas)
+    wide_ = draw.textlength(text, font=face)
+    pad, high = face.size * 0.55, face.size * 1.65
+    x = left if left is not None else centre - wide_ / 2 - pad
+    draw.rounded_rectangle((x, middle - high / 2, x + wide_ + 2 * pad, middle + high / 2), radius=high / 2, fill=GOLD, outline=NIGHT, width=4)
+    draw.text((x + pad, middle), text, font=face, fill=NIGHT, anchor="lm")
+
+
 def tall(art):
     w, h = 1080, 1920
     canvas = ImageEnhance.Brightness(cover(art, w, h).filter(ImageFilter.GaussianBlur(40))).enhance(0.4)
@@ -61,12 +71,14 @@ def tall(art):
     soft = Image.new("L", front.size, 255)
     soft.paste(ramp(w, 170, 0, 255), (0, 0))
     soft.paste(ramp(w, 220, 255, 0), (0, front.height - 220))
-    canvas.paste(front, (0, 300), soft)
-    shade(canvas, (0, 1260, w, h), 0, 240)
+    canvas.paste(front, (0, 230), soft)
+    shade(canvas, (0, 1190, w, h), 0, 242)
     # TikTok's grid shows only the middle 1080 x 1440, and its buttons lie over the bottom: the words stay inside.
     words(canvas, [("WHAT IF MALFOY", font(104), WHITE, 6), ("WERE A GIRL?", font(104), WHITE, 0)], (w // 2, 330), "ms")
-    words(canvas, [("Malfoid: Year One", font(88), GOLD, 22), ("Play it free in your browser", font(50, False), WHITE, 18),
-                   ("Unofficial fan story · made with AI", font(32, False), (215, 208, 240), 0)], (w // 2, 1555), "ms")
+    words(canvas, [("Malfoid: Year One", font(88), GOLD, 0)], (w // 2, 1490), "ms")
+    badge(canvas, "An Interactive Visual Novel", font(54), centre=w // 2, middle=1580)
+    words(canvas, [("Play it free in your browser", font(46, False), WHITE, 18),
+                   ("Unofficial fan story · made with AI", font(32, False), (215, 208, 240), 0)], (w // 2, 1690), "ms")
     return canvas
 
 
@@ -79,7 +91,9 @@ def wide(art):
     canvas.paste(front, (w - front.width, 0), soft)
     shade(canvas, (0, 0, 700, h), 215, 0, across=True)
     words(canvas, [("WHAT IF", font(78), WHITE, 4), ("MALFOY WERE", font(78), WHITE, 4), ("A GIRL?", font(78), WHITE, 0)], (48, 170), "ls")
-    words(canvas, [("Malfoid: Year One", font(54), GOLD, 20), ("Play it free in your browser", font(34, False), WHITE, 0)], (48, 540), "ls")
+    words(canvas, [("Malfoid: Year One", font(56), GOLD, 0)], (48, 470), "ls")
+    badge(canvas, "An Interactive Visual Novel", font(32), left=48, middle=533)
+    words(canvas, [("Play it free in your browser", font(30, False), WHITE, 0)], (48, 622), "ls")
     words(canvas, [("Unofficial fan story · made with AI", font(22, False), (215, 208, 240), 0)], (48, 682), "ls")
     return canvas
 
