@@ -152,3 +152,10 @@ Still to draw (beat: name; prompts ready in `scene-prompts.json`): forest_stood:
 exams: warned-off, ask: dungeon-stairs, trapdoor: flying-keys, trapdoor_four: flying-keys-two, chess: chess,
 chess_four: chess-four, quirrell: man-at-mirror, feast: feast-red, and feast-shared when the flag draconia_joined
 is set. For each: file the original, add it to `scenes` in `art.json`, run `places <name>`, and set the beat's `art`.
+
+## Fixes to accepted pictures
+
+- **Halloween feast** (2026-12-11, owner: the doorway standing in the middle of the aisle is wrong). Taken out with the local
+  FLUX.2 klein, not Gemini: `fixes/halloween-feast.json` holds the crop, the area and the prompt; seed 23 was accepted (7 and 11
+  were also usable: one put a lone figure at the head table). `fix_region.py fixes/halloween-feast.json apply` rebuilds
+  `originals/scene-halloween-feast-fixed.jpeg` from the untouched Gemini picture without a model.

@@ -1,0 +1,10 @@
+{
+  "source": "../originals/scene-halloween-feast.jpeg",
+  "out": "../originals/scene-halloween-feast-fixed.jpeg",
+  "crop": [1225, 450, 1993, 1218],
+  "area": [[1418, 600], [1500, 590], [1630, 578], [1760, 590], [1840, 600], [1842, 1150], [1760, 1165], [1650, 1140], [1520, 1150], [1418, 1140]],
+  "keep": {"box": [1415, 720, 1860, 1480], "mask": "halloween-feast-keep.png"},
+  "seeds": [7, 11, 23],
+  "edit": "halloween-feast-edit.png",
+  "prompt": "Remove the wooden double doors and the stone doorway that stand in the middle of the aisle. Where they were, show the great hall continuing behind the running man: the stone-flagged aisle going back to the raised steps and the long head table, the stone wall with tall arched windows, and the pupils at their tables. Keep the man in the purple robe and turban exactly as he is. Same line art, flat cel colouring and warm candle light. Nothing else changes."
+}
