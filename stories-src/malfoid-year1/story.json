@@ -1353,7 +1353,8 @@
         "speaker": "draconia",
         "emotion": "sad",
         "text": "*Draconia does not scream. She grips your sleeve hard enough to hurt, and when you tell her to fetch Hagrid she looks back once and runs, Fang at her heels.*\n\n[picture centaur] *The figure glides towards you. Then hooves thunder past, and a centaur with pale hair and blue eyes leaps over you and drives it away. He is Firenze. He lets you ride on his back and tells you, quietly, that only something desperate would drink a unicorn's blood: it keeps you alive, at a terrible price. And who, he asks, has been waiting for the Stone to make him live again?*\n\n[picture help-arrives] *When Hagrid comes crashing through the trees with Hermione, Draconia is with them, out of breath. For once she has nothing cutting to say at all.*"
-      }
+      },
+      "art": "help-arrives"
     },
     {
       "id": "forest_fled",
@@ -1396,7 +1397,8 @@
             "text": "*You run. Draconia is faster and does not look back. A root takes your feet, you go down hard, and her pale hair is already gone between the trees.*\n\n[picture centaur] *Then hooves thunder past, and a centaur with pale hair and blue eyes leaps over you and drives it away. He is Firenze. He lets you ride on his back and tells you, quietly, that only something desperate would drink a unicorn's blood: it keeps you alive, at a terrible price. And who, he asks, has been waiting for the Stone to make him live again?*\n\n*Hagrid and Hermione find you. Draconia is waiting at the edge of the trees, insisting she only ran for help.*"
           }
         ]
-      }
+      },
+      "art": "centaur"
     },
     {
       "id": "exams",
@@ -1444,7 +1446,8 @@
         "speaker": "hermione",
         "emotion": "surprised",
         "text": "*June, and exams in sweltering classrooms: a pineapple to make dance across a desk, a mouse to turn into a snuffbox. Your scar has not stopped prickling.*\n\n*On the last afternoon you suddenly sit up. Who happens to carry a dragon's egg around a pub? You run to Hagrid, who admits the hooded stranger asked all about his animals, and that he told him the three-headed dog falls straight asleep if you play it a tune.*\n\n[picture warned-off] *Dumbledore, says Professor McGonagall, left for London an hour ago, and the Stone is perfectly safe, thank you. Snape catches you in the corridor and warns you off.*\n\n**Hermione:** \"Then it's tonight. Whoever it is will try tonight.\""
-      }
+      },
+      "art": "warned-off"
     },
     {
       "id": "ask",
@@ -1592,7 +1595,8 @@
         "speaker": "draconia",
         "emotion": "neutral",
         "text": "[picture dungeon-stairs] *You catch her at the top of the dungeon stairs, alone for once. Ron stays three steps back with his arms folded, to show that this was not his idea.*\n\n[picture dungeon-stairs] **Draconia:** \"If this is about the examinations, I don't want to hear your marks.\""
-      }
+      },
+      "art": "dungeon-stairs"
     },
     {
       "id": "trapdoor",
@@ -1662,7 +1666,8 @@
             "text": "**Draconia:** \"No.\" *She thinks about it a moment longer than she means to.* \"If you're caught, I never heard any of this.\""
           }
         ]
-      }
+      },
+      "art": "flying-keys"
     },
     {
       "id": "trapdoor_four",
@@ -1720,7 +1725,8 @@
             "text": "**Draconia:** \"The best flyer in the year.\" *She lets the words sit.* \"You admit it, then. In front of Weasley.\" *Ron makes a noise. You nod.* \"What time?\""
           }
         ]
-      }
+      },
+      "art": "flying-keys-two"
     },
     {
       "id": "chess",
@@ -1753,7 +1759,8 @@
         "speaker": "ron",
         "emotion": "thinking",
         "text": "[picture chess] *A chessboard as big as a hall, its pieces taller than you. Ron takes a knight's place, you a bishop's, Hermione a castle's, and Ron plays the game.*\n\n*Near the end he goes pale. He has seen how to win, and it means letting the white queen take him. He steps forward before you can stop him. The queen strikes him to the floor, and you walk three squares and checkmate the king.*\n\n*Past a troll already lying senseless, you come to a table of seven bottles, with fire behind you and black flames ahead, and a riddle on a roll of parchment. Hermione solves it in minutes.*\n\n**Hermione:** \"That smallest one gets one person through the black fire. The round one takes the other back. You go on, Harry. I'll get Ron, and send an owl to Dumbledore.\""
-      }
+      },
+      "art": "chess"
     },
     {
       "id": "chess_four",
@@ -1786,7 +1793,8 @@
         "speaker": "draconia",
         "emotion": "thinking",
         "text": "[picture chess-four] *A chessboard as big as a hall. Ron takes a knight's place, you a bishop's, Hermione and Draconia the two castles. Draconia, who has had chess tutors since she was six, argues every move with Ron in furious whispers, and the annoying thing is that they are usually both right.*\n\n*Near the end Ron goes pale. He has seen how to win, and it means letting the white queen take him. Draconia grabs at his sleeve and misses. The queen strikes him down, and you checkmate the king.*\n\n*Then seven bottles, black flames and a riddle. Hermione solves it: there is only enough for one to go on.*\n\n**Draconia:** \"I'll go.\" *A pause.* \"No. Of course it has to be you. You had better come back, Potter, or I shall never hear the end of it from Weasley.\""
-      }
+      },
+      "art": "chess-four"
     },
     {
       "id": "quirrell",
@@ -1819,7 +1827,8 @@
         "speaker": "quirrell",
         "emotion": "angry",
         "text": "[picture man-at-mirror] *Beyond the black flames, in the last chamber, stands not Snape but Professor Quirrell, and he is not stammering at all.*\n\n[picture man-at-mirror] **Quirrell:** \"Snape? He spent the whole year trying to protect you. He refereed that match to keep me away from you. I let the troll in. And I am never alone, Potter.\"\n\n[picture man-at-mirror] *Ropes snap around you. Quirrell stands you before the Mirror. In the glass your reflection smiles, takes a blood-red stone from its pocket, winks, and puts it back, and you feel a sudden weight in your own pocket.*\n\n*Then Quirrell unwinds his turban. On the back of his head is a second face, chalk-white, with red eyes and slits for nostrils.*\n\n**Voldemort:** \"Your mother and father died for nothing, boy. I can give them back to you. All you have to do is hand me the Stone.\""
-      }
+      },
+      "art": "man-at-mirror"
     },
     {
       "id": "feast",
@@ -1896,6 +1905,19 @@
               ]
             },
             "text": "*Neville is telling anyone who will listen that you stood by him in January, and that he would still get in your way again.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "feast-red",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_joined"
+              ]
+            },
+            "id": "feast-shared"
           }
         ]
       }

@@ -148,10 +148,11 @@ silver-trail, unicorn.
 Redrawn: the first unicorn picture had the two children's hands clasped, which reads as more than the scene means.
 The prompt gained "a wide step apart and not touching, each holding a wand".
 
-Still to draw (beat: name; prompts ready in `scene-prompts.json`): forest_stood: help-arrives, forest_fled: centaur,
-exams: warned-off, ask: dungeon-stairs, trapdoor: flying-keys, trapdoor_four: flying-keys-two, chess: chess,
-chess_four: chess-four, quirrell: man-at-mirror, feast: feast-red, and feast-shared when the flag draconia_joined
-is set. For each: file the original, add it to `scenes` in `art.json`, run `places <name>`, and set the beat's `art`.
+The rest, made the same day after the allowance reset: help-arrives, centaur, warned-off, dungeon-stairs, flying-keys,
+flying-keys-two, chess, chess-four, man-at-mirror, feast-red, feast-shared (the flag draconia_joined). All accepted as
+drawn. In man-at-mirror the glass shows the room without either of them. Twice (the first feast-red and the first
+feast-shared) the page fell back to its start with the prompt back in the box and nothing made; both worked when sent
+once more. 32% of a usage window after nine pictures.
 
 ## Fixes to accepted pictures
 
