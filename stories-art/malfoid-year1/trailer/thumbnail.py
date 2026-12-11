@@ -1,0 +1,91 @@
+"""The trailer's cover pictures: one tall (TikTok, Shorts, Reels) and one wide (YouTube, X), from the offered-hand scene.
+
+Needs Pillow and the Avenir Next of macOS.
+    python3 stories-art/malfoid-year1/trailer/thumbnail.py [folder to write to, default ~/Downloads]
+"""
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+ART = Path(__file__).resolve().parent.parent / "originals/scene-offered-hand.png"
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Downloads"
+WHITE, GOLD, NIGHT = (255, 255, 255), (255, 215, 168), (18, 12, 38)
+
+
+def font(size, heavy=True):
+    return ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", size, index=8 if heavy else 2)
+
+
+def cover(im, w, h, x=0.5):
+    """The picture filling w x h, cut off evenly top and bottom and around the share x across."""
+    scale = max(w / im.width, h / im.height)
+    big = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    left = min(max(round(big.width * x - w / 2), 0), big.width - w)
+    top = (big.height - h) // 2
+    return big.crop((left, top, left + w, top + h))
+
+
+def ramp(w, h, start, end, across=False):
+    """A mask that goes from opacity start to end, downwards or across."""
+    n = w if across else h
+    line = Image.new("L", (n, 1))
+    line.putdata([round(start + (end - start) * i / max(n - 1, 1)) for i in range(n)])
+    return line.resize((w, h)) if across else line.rotate(-90, expand=True).resize((w, h))
+
+
+def shade(canvas, box, start, end, across=False):
+    w, h = box[2] - box[0], box[3] - box[1]
+    canvas.paste(Image.new("RGB", (w, h), NIGHT), box[:2], ramp(w, h, start, end, across))
+
+
+def words(canvas, lines, xy, anchor):
+    """Lines of (text, font, colour, gap below), each with a dark outline and a soft shadow."""
+    x, y = xy
+    shadow = Image.new("L", canvas.size, 0)
+    places = []
+    for text, face, colour, gap in lines:
+        places.append(((x, y), text, face, colour))
+        ImageDraw.Draw(shadow).text((x, y + 6), text, font=face, fill=210, anchor=anchor, stroke_width=face.size // 9, stroke_fill=210)
+        y += face.size + gap
+    canvas.paste(Image.new("RGB", canvas.size, NIGHT), (0, 0), shadow.filter(ImageFilter.GaussianBlur(12)))
+    draw = ImageDraw.Draw(canvas)
+    for place, text, face, colour in places:
+        draw.text(place, text, font=face, fill=colour, anchor=anchor, stroke_width=max(face.size // 16, 2), stroke_fill=NIGHT)
+
+
+def tall(art):
+    w, h = 1080, 1920
+    canvas = ImageEnhance.Brightness(cover(art, w, h).filter(ImageFilter.GaussianBlur(40))).enhance(0.4)
+    front = cover(art, w, 1360, x=0.43)
+    soft = Image.new("L", front.size, 255)
+    soft.paste(ramp(w, 170, 0, 255), (0, 0))
+    soft.paste(ramp(w, 220, 255, 0), (0, front.height - 220))
+    canvas.paste(front, (0, 300), soft)
+    shade(canvas, (0, 1260, w, h), 0, 240)
+    # TikTok's grid shows only the middle 1080 x 1440, and its buttons lie over the bottom: the words stay inside.
+    words(canvas, [("WHAT IF MALFOY", font(104), WHITE, 6), ("WERE A GIRL?", font(104), WHITE, 0)], (w // 2, 330), "ms")
+    words(canvas, [("Malfoid: Year One", font(88), GOLD, 22), ("Play it free in your browser", font(50, False), WHITE, 18),
+                   ("Unofficial fan story · made with AI", font(32, False), (215, 208, 240), 0)], (w // 2, 1555), "ms")
+    return canvas
+
+
+def wide(art):
+    w, h = 1280, 720
+    canvas = ImageEnhance.Brightness(cover(art, w, h).filter(ImageFilter.GaussianBlur(30))).enhance(0.45)
+    front = art.resize((960, 720), Image.LANCZOS)
+    soft = Image.new("L", front.size, 255)
+    soft.paste(ramp(300, h, 0, 255, across=True), (0, 0))
+    canvas.paste(front, (w - front.width, 0), soft)
+    shade(canvas, (0, 0, 700, h), 215, 0, across=True)
+    words(canvas, [("WHAT IF", font(78), WHITE, 4), ("MALFOY WERE", font(78), WHITE, 4), ("A GIRL?", font(78), WHITE, 0)], (48, 170), "ls")
+    words(canvas, [("Malfoid: Year One", font(54), GOLD, 20), ("Play it free in your browser", font(34, False), WHITE, 0)], (48, 540), "ls")
+    words(canvas, [("Unofficial fan story · made with AI", font(22, False), (215, 208, 240), 0)], (48, 682), "ls")
+    return canvas
+
+
+art = Image.open(ART).convert("RGB")
+for name, picture in (("tall", tall(art)), ("wide", wide(art))):
+    path = OUT / f"malfoid-year-one-thumbnail-{name}.jpg"
+    picture.save(path, quality=93, subsampling=0)
+    print("wrote", path)
