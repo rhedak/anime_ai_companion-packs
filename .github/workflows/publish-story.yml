@@ -27,7 +27,7 @@ concurrency:
 
 env:
   COMPANION_REPO: rhedak/anime_ai_companion
-  COMPANION_REF: REPLACE_WITH_A_COMMIT_THAT_HAS_STORY_ARCHIVE_CLI
+  COMPANION_REF: 0e43b6ca1b7fdd8a4d82229d59c4fae4b9f3bb7d
 
 jobs:
   publish:
