@@ -95,9 +95,11 @@ async function record() {
   const app = await startApp({
     port: 3801,
     lan: false,
-    settings: { provider: "claude", projectDir: work },
+    // Work mode shows the companion herself: the Draconia pack (the webcomic's grown-up one), which brings her voice with it.
+    settings: { provider: "claude", projectDir: work, framePack: "draconia-uniform", name: "Draconia", nameSet: true },
     env: { COMPANION_MODEL: "sonnet", COMPANION_WORK_MODEL: "sonnet", COMPANION_PACK_INDEX: "off", COMPANION_STORY_INDEX: "off", COMPANION_NO_NUDGE: "1" },
     before: async (dir) => {
+      cpSync(join(packs, "packs-src", "draconia-uniform"), join(dir, "data", "frames", "draconia-uniform"), { recursive: true });
       cpSync(storyDir, join(dir, "data", "stories", "malfoid-year1"), { recursive: true });
       cpSync(storyDir, work, { recursive: true });
       const story = JSON.parse(readFileSync(join(work, "story.json"), "utf8"));
@@ -335,6 +337,8 @@ async function record() {
       if (ended !== "done" || !cards) throw new Error(`work ended ${ended} after ${cards} cards`);
       const story = JSON.parse(readFileSync(join(work, "story.json"), "utf8")); // a broken file throws, and the take is made again
       if (story.startBeat === "malkins") throw new Error("the new scene is not the first one");
+      const first = story.beats.find((b) => b.id === story.startBeat);
+      if (!first?.cast?.some((c) => c.look === "draconia-robes")) throw new Error("the new scene does not have her in the robe shop's outfit");
       cpSync(join(work, "story.json"), kept);
       await run(`document.getElementById('log').scrollTop = 1e9`);
       await sleep(600);
@@ -363,6 +367,7 @@ async function record() {
       // start just before the paragraph with the line the user asked for
       const paragraphs = done.state.turns.at(-1).text.split(/\n\s*\n/);
       const line = paragraphs.findIndex((p) => /picked/i.test(p)); // "pick-me-up" must not count
+      if (line < 0) throw new Error("the scene does not have her line");
       await sleep(900);
       for (let i = 0; i < line - 1; i++) {
         await run(`document.getElementById('story-next').click()`);
