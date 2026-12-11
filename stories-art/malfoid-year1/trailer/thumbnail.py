@@ -65,20 +65,20 @@ def badge(canvas, text, face, centre=None, left=None, middle=0):
 
 
 def tall(art):
+    # TikTok's cover and grid show only the middle 3:4 (y 240 to 1680), so every word stays between 290 and 1640.
     w, h = 1080, 1920
     canvas = ImageEnhance.Brightness(cover(art, w, h).filter(ImageFilter.GaussianBlur(40))).enhance(0.4)
-    front = cover(art, w, 1360, x=0.43)
+    front = cover(art, w, 1120, x=0.43)
     soft = Image.new("L", front.size, 255)
-    soft.paste(ramp(w, 170, 0, 255), (0, 0))
-    soft.paste(ramp(w, 220, 255, 0), (0, front.height - 220))
-    canvas.paste(front, (0, 230), soft)
-    shade(canvas, (0, 1190, w, h), 0, 242)
-    # TikTok's grid shows only the middle 1080 x 1440, and its buttons lie over the bottom: the words stay inside.
-    words(canvas, [("WHAT IF MALFOY", font(104), WHITE, 6), ("WERE A GIRL?", font(104), WHITE, 0)], (w // 2, 330), "ms")
-    words(canvas, [("Malfoid: Year One", font(88), GOLD, 0)], (w // 2, 1490), "ms")
-    badge(canvas, "An Interactive Visual Novel", font(54), centre=w // 2, middle=1580)
-    words(canvas, [("Play it free in your browser", font(46, False), WHITE, 18),
-                   ("Unofficial fan story · made with AI", font(32, False), (215, 208, 240), 0)], (w // 2, 1690), "ms")
+    soft.paste(ramp(w, 140, 0, 255), (0, 0))
+    soft.paste(ramp(w, 130, 255, 0), (0, front.height - 130))
+    canvas.paste(front, (0, 300), soft)
+    shade(canvas, (0, 1160, w, h), 0, 242)
+    words(canvas, [("WHAT IF MALFOY", font(100), WHITE, 4), ("WERE A GIRL?", font(100), WHITE, 0)], (w // 2, 390), "ms")
+    words(canvas, [("Malfoid: Year One", font(88), GOLD, 0)], (w // 2, 1390), "ms")
+    badge(canvas, "An Interactive Visual Novel", font(54), centre=w // 2, middle=1478)
+    words(canvas, [("Play it free in your browser", font(46, False), WHITE, 14),
+                   ("Unofficial fan story · made with AI", font(30, False), (215, 208, 240), 0)], (w // 2, 1578), "ms")
     return canvas
 
 
