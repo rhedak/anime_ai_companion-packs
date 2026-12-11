@@ -246,5 +246,25 @@
   "spark": "originals/end-spark.jpeg",
   "together": "originals/end-together.jpeg",
   "expelled": "originals/end-expelled.jpeg"
+ },
+ "scenes": {
+  "fitting": "originals/scene-fitting.png",
+  "offered-hand": "originals/scene-offered-hand.png",
+  "under-the-hat": "originals/scene-under-the-hat.png",
+  "remembrall": "originals/scene-remembrall.png",
+  "the-catch": "originals/scene-the-catch.png",
+  "the-challenge": "originals/scene-the-challenge.png",
+  "three-headed-dog": "originals/scene-three-headed-dog.jpeg",
+  "bowing": "originals/scene-bowing.jpeg",
+  "halloween-feast": "originals/scene-halloween-feast.jpeg",
+  "troll": "originals/scene-troll.jpeg",
+  "broom-bucking": "originals/scene-broom-bucking.jpeg",
+  "match-stands": "originals/scene-match-stands.jpeg",
+  "mirror-family": "originals/scene-mirror-family.jpeg",
+  "legs-locked": "originals/scene-legs-locked.jpeg",
+  "dragon-hatched": "originals/scene-dragon-hatched.jpeg",
+  "tower-handover": "originals/scene-tower-handover.jpeg",
+  "silver-trail": "originals/scene-silver-trail.jpeg",
+  "unicorn": "originals/scene-unicorn.jpeg"
  }
 }

@@ -14,7 +14,8 @@ the books or the films; the brain that plays it is told not to quote them either
 World**, and the books are © J.K. Rowling. This scenario is **not affiliated with, endorsed or sponsored by**
 Warner Bros., Wizarding World Digital or J.K. Rowling. The pictures were made with image models. The characters (`sprites/`, `protagonist.webp`) were cut from the webcomic's
 character sheets and show them as that webcomic draws them. Some of `backgrounds/` are that webcomic's room paintings; the
-rest of `backgrounds/` and the ending pictures (`endings/`) were made with Gemini from them.
+rest of `backgrounds/`, the ending pictures (`endings/`) and the other pictures in `scenes/` were made with Gemini from
+them. A few pictures in `scenes/` are panels of that webcomic.
 
 ## Terms
 

@@ -132,3 +132,23 @@ No character names from the books are used in any prompt.
 > Tall 3:4 portrait picture, an illustration for a children's school adventure story. References 1 to 4 are character sheets of a young schoolboy, a young schoolgirl, her father and her mother: copy their faces, hair and clothes. Reference 5 is the station platform with the steam train: copy its style and place. End of the school year, warm afternoon light and steam on the platform: the platinum-haired girl walks past between her tall parents, chin high, not looking round. In the foreground the black-haired boy with glasses stands beside his trunk on a trolley and watches them go with a small smile. Anime style with bold clean ink and cel shading, no panel borders, no text.
 
 - 2026-12-11: the prompt above, with the same references, sent once more: worked first time. Result: `originals/end-rivals.jpeg`.
+
+## Scene pictures (2026-12-11)
+
+One 4:3 picture per scene, shown when the player arrives (`scenes/`, the `art` of a beat). The Gemini prompts and the
+references of each are in `scene-prompts.json`; the full-size pictures are `originals/scene-<name>.*`.
+
+Panels of the webcomic, copied as they are (`art/chNN/NN.png` there): fitting ch06/05, offered-hand ch11/14,
+under-the-hat ch13/55, remembrall ch18/42, the-catch ch18/51, the-challenge ch19/35.
+
+Gemini, all made at the first request: three-headed-dog, bowing, halloween-feast, troll, broom-bucking, match-stands,
+mirror-family (the parents came out in school uniform; accepted), legs-locked, dragon-hatched, tower-handover,
+silver-trail, unicorn.
+
+Redrawn: the first unicorn picture had the two children's hands clasped, which reads as more than the scene means.
+The prompt gained "a wide step apart and not touching, each holding a wand".
+
+Still to draw (beat: name; prompts ready in `scene-prompts.json`): forest_stood: help-arrives, forest_fled: centaur,
+exams: warned-off, ask: dungeon-stairs, trapdoor: flying-keys, trapdoor_four: flying-keys-two, chess: chess,
+chess_four: chess-four, quirrell: man-at-mirror, feast: feast-red, and feast-shared when the flag draconia_joined
+is set. For each: file the original, add it to `scenes` in `art.json`, run `places <name>`, and set the beat's `art`.

@@ -259,7 +259,8 @@
         "speaker": "draconia",
         "emotion": "neutral",
         "text": "*On your eleventh birthday a giant called Hagrid broke down the door of a hut on a rock and told you that you are a wizard. Today he brought you to London, through a pub and a brick wall into Diagon Alley and down into the goblin bank. Now he has gone to recover from the Gringotts carts, and left you at Madam Malkin's.*\n\n*On the next footstool a girl your age is being pinned into black robes: platinum hair with a thin braid at each side, a pointed chin, a back as straight as a wand.*\n\n**Draconia:** \"Hogwarts as well? Father is next door choosing my books, and Mother has gone up the street for wands. When this is over I intend to make them look at racing brooms. First-years aren't allowed their own, which is ridiculous. Do you fly? Have you got a broom?\"\n\n*You haven't. You aren't even sure what Quidditch is, and she looks at you as if you had said you couldn't read. Then she sees Hagrid at the window, an ice cream in each enormous hand, and her nose wrinkles.*\n\n**Draconia:** \"Is that man with you? He looks half wild. Where are your parents?\"\n\n*When you tell her they are dead, she goes still for a moment.*\n\n**Draconia:** \"Oh. I'm... sorry.\" *Then, quickly, as if she has remembered her lines:* \"They were magic, though? Father says the school was better when it only took families who had always been magic.\""
-      }
+      },
+      "art": "fitting"
     },
     {
       "id": "train",
@@ -334,7 +335,8 @@
             "text": "*Platform nine and three-quarters turned out to be a brick barrier you had to run at. Now the scarlet train rocks north, and you and Ron Weasley are buried in Chocolate Frogs and Every Flavour Beans, his rat asleep among the wrappers.*\n\n*A bushy-haired girl has already put her head in once, looking for a boy's lost toad and telling Ron his spell was wrong. Then the door slides open again.*\n\n**Draconia:** \"So it's true. Harry Potter is on this train.\" *Her eyes widen a fraction.* \"You. From the robe shop. You asked about brooms and never said you were *him*.\"\n\n*She recovers quickly and nods at the two large boys behind her.* **Draconia:** \"Vincent Crabbe. Gregory Goyle. I am Draconia Malfoy.\"\n\n*Ron snorts into his sweets. Her cool glance takes in his hair and his frayed jumper.*\n\n**Draconia:** \"And a Weasley. Father says there's one in every year and not a new robe between them.\" *She holds out her hand to you.* \"You'll want to know who is worth your time at Hogwarts, Potter. I can tell you.\""
           }
         ]
-      }
+      },
+      "art": "offered-hand"
     },
     {
       "id": "sorting",
@@ -395,7 +397,8 @@
             "text": "*Ron is quiet until the train begins to slow. Then he looks at your right hand.*\n\n**Ron:** \"You can wash that, you know. There's a whole lake coming.\""
           }
         ]
-      }
+      },
+      "art": "under-the-hat"
     },
     {
       "id": "flying",
@@ -456,7 +459,8 @@
         "speaker": "draconia",
         "emotion": "happy",
         "text": "*The Hat chose Gryffindor, and the weeks since have been a blur: staircases that change their minds, Snape sneering at you in your very first Potions lesson while Draconia smirked from the Slytherin bench, and a newspaper report of a break-in at Gringotts, at the very vault Hagrid emptied on your birthday.*\n\n*Now it is Thursday afternoon, and Gryffindors and Slytherins stand in rows on the lawn beside old school brooms. Draconia's broom jumps into her hand at the first word. For once she looks simply happy.*\n\n*Then Neville's broom bolts. He falls, and his wrist bends the wrong way. Madam Hooch hurries him off to the hospital wing, warning that anyone who flies while she is gone will be expelled.*\n\n*Draconia scoops a glass ball out of the grass: the Remembrall Neville's gran sent him. A moment later she is in the air, level with the top of an oak.*\n\n**Draconia:** \"Come and get it, Potter! Or shall I leave it up a tree for him?\"\n\n**Hermione:** \"Don't you dare. You'll get us all into trouble.\""
-      }
+      },
+      "art": "remembrall"
     },
     {
       "id": "seeker",
@@ -525,7 +529,8 @@
             "text": "*You call up a challenge instead of a threat, and something flickers across Draconia's face. Then the two of you are racing round the oak, the Remembrall flashing from hand to hand like a Snitch, until she flings it wide and you dive and catch it a foot above the grass.*\n\n*Professor McGonagall saw everything. You think you are about to be expelled; instead she fetches Oliver Wood, the Gryffindor Quidditch captain, and by evening you are the house team's new Seeker, the youngest player in a hundred years.*\n\n*At dinner Draconia comes to the Gryffindor table. She looks furious, and more awake than you have seen her all week.*\n\n**Draconia:** \"You had never sat on a broom before today, and now you are on a house team. Fine. A wizard's duel, then. Midnight, the trophy room, Crabbe as my second. Let's see whether you are as good with a wand.\"\n\n**Ron:** \"If he's fighting, I'm his second.\" *He looks at you. So does your end of the table.*"
           }
         ]
-      }
+      },
+      "art": "the-catch"
     },
     {
       "id": "grounded",
@@ -582,7 +587,8 @@
         "speaker": "draconia",
         "emotion": "happy",
         "text": "*You stay where you are. Draconia hangs in the air a moment longer, plainly waiting for you to follow, then drops the Remembrall into the oak's branches and lands in a neat little run.*\n\n*By the time Madam Hooch comes back there is nothing to see. Hermione charms the Remembrall down that evening and gives it back to Neville.*\n\n*At dinner Draconia stops at the Gryffindor table with Crabbe and Goyle.*\n\n**Draconia:** \"The famous Harry Potter, frightened of a broomstick. Perhaps a wand suits you better. A wizard's duel, tonight at midnight, in the trophy room. Crabbe will be my second.\"\n\n**Ron:** \"If he's fighting, I'm his second.\" *He looks at you. So does your end of the table.*"
-      }
+      },
+      "art": "the-challenge"
     },
     {
       "id": "duel_trap",
@@ -626,7 +632,8 @@
         "speaker": "hermione",
         "emotion": "angry",
         "text": "*At midnight you creep down to the trophy room with Ron, Hermione hissing at you all the way. The Fat Lady has gone visiting, so Hermione is locked out, and Neville, who forgot the password, was asleep in the corridor; they both come too.*\n\n*Moonlight glints on cups and shields. Nobody comes. Then a voice: Filch, telling his cat to search the corners.*\n\n*You run. A suit of armour crashes, Peeves shrieks, and you end up at a locked door that Hermione opens with a whispered charm. You tumble through it, and freeze.*\n\n*An enormous dog fills the room: three heads, three drooling mouths, all of them turning towards you. You slam the door and run all the way to Gryffindor Tower.*\n\n**Hermione:** \"Didn't you see what it was standing on? A trapdoor. It's guarding something. And Malfoy never meant to come at all. She sent Filch.\""
-      }
+      },
+      "art": "three-headed-dog"
     },
     {
       "id": "duel_together",
@@ -670,7 +677,8 @@
         "speaker": "draconia",
         "emotion": "surprised",
         "text": "*At midnight you creep down to the trophy room with Ron, Hermione hissing at you all the way. The Fat Lady has gone visiting, so Hermione is locked out, and Neville, who forgot the password, was asleep in the corridor; they both come too.*\n\n*The trophy room door creaks, and Draconia slips in with Crabbe, wand raised, chin high. She looks almost surprised that you came.*\n\n*You have barely bowed to each other when footsteps sound: Filch, who has been told there will be students in the trophy room. Pansy, you hear later, thought it would be funny.*\n\n*All of you run. Crabbe goes the wrong way. A suit of armour crashes, Peeves shrieks, and Hermione's charm opens a locked door just in time. Behind it, an enormous three-headed dog turns all six eyes on you.*\n\n*Back on the moving stairs, out of breath, you find yourself alone with Draconia for a moment.*\n\n**Draconia:** \"That was a trapdoor under its feet. What on earth is Dumbledore keeping in a school?\" *She glances down towards the dungeons.* \"I didn't tell Filch. Whatever your friends think.\""
-      }
+      },
+      "art": "bowing"
     },
     {
       "id": "halloween",
@@ -768,7 +776,8 @@
             "text": "*Twice you have caught Draconia looking along the third-floor corridor. When she sees that you see her, she sniffs and walks off.*"
           }
         ]
-      }
+      },
+      "art": "halloween-feast"
     },
     {
       "id": "troll",
@@ -796,7 +805,8 @@
         "speaker": "hermione",
         "emotion": "surprised",
         "text": "*You see the troll lumber into a room and turn the key on it, very pleased with yourselves, until a scream rises from behind the door. It is the girls' bathroom.*\n\n*Inside, twelve feet of grey troll is smashing sinks with a club, and Hermione is pressed against the far wall. You throw a tap at it, Ron yells, it swings round, and somehow you end up on its back with your wand up its nose. Then Ron points his wand, shouts the floating charm from that morning, and the club rises into the air and drops on the troll's own head.*\n\n*McGonagall, Snape and Quirrell burst in. Hermione steps forward before either of you can speak.*\n\n**Hermione:** \"Professor, they were only here because of me. I came after the troll on my own, and they came to get me out.\"\n\n*She loses Gryffindor five points; you and Ron win five each. Snape's leg is bleeding under his robes. And from that night on, Hermione is one of you.*"
-      }
+      },
+      "art": "troll"
     },
     {
       "id": "quidditch",
@@ -871,6 +881,19 @@
             "text": "*Percy hurried the Gryffindors upstairs, and Professor McGonagall found Hermione and the troll before anything worse than a smashed sink happened. The next morning Hermione stopped by your table, a little stiffly, to say she knew who had sent help. Ron said sorry, more or less. It is not quite friendship, but it is the start of it.*"
           }
         ]
+      },
+      "art": {
+        "id": "match-stands",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "seeker"
+              ]
+            },
+            "id": "broom-bucking"
+          }
+        ]
       }
     },
     {
@@ -941,7 +964,8 @@
             "text": "*Before she left for the holidays, Hermione made you promise to go on looking for Flamel, and then made Ron promise to make you.*"
           }
         ]
-      }
+      },
+      "art": "mirror-family"
     },
     {
       "id": "legs",
@@ -1035,7 +1059,8 @@
             "text": "*At New Year an owl had brought you three stiff lines about broom polish, and no signature. You kept the note.*"
           }
         ]
-      }
+      },
+      "art": "legs-locked"
     },
     {
       "id": "norbert",
@@ -1111,7 +1136,8 @@
             "text": "*Your jinx takes her at the ankles and she lands on her knees on the flagstones, in front of everyone. When she gets up her face has nothing in it at all. She will not forget that.*"
           }
         ]
-      }
+      },
+      "art": "dragon-hatched"
     },
     {
       "id": "dragon_night",
@@ -1149,7 +1175,8 @@
             "text": "*Ron's bitten hand has swollen green, so it is you and Hermione who carry Norbert's crate up the stairs under the Cloak. On the way you hear a scuffle: Professor McGonagall has caught Draconia out of bed. She had come to warn you that Filch was on the stairs, and even now, held firmly by the ear, she will not say why she is out. Twenty points from Slytherin, and a detention.*\n\n*At the top of the tower Charlie's friends sweep down on broomsticks and fly off with Norbert into the dark. You are so light-hearted on the way down that you leave the Cloak behind, and Filch is waiting at the bottom of the stairs.*\n\n*Neville is already in McGonagall's office. He came looking for you to warn you.*\n\n**McGonagall:** \"One hundred and fifty points from Gryffindor, and a detention for all three of you. I have never been so ashamed of my own house.\"\n\n*By morning the whole school knows why the Gryffindor hourglass emptied overnight.*"
           }
         ]
-      }
+      },
+      "art": "tower-handover"
     },
     {
       "id": "forest_walk",
@@ -1214,7 +1241,8 @@
             "text": "*At eleven at night Filch hands the four of you over to Hagrid at the edge of the Forbidden Forest: you, Hermione, Neville, and Draconia.*\n\n**Draconia:** \"Detention means writing lines. Not wandering about in the dark with a gamekeeper and a dog.\" *She says it loudly, and stays very close to the lantern.*\n\n*Something is killing unicorns, and a silver trail of blood shines on the leaves. Hagrid splits you up: you and Hermione with him, Draconia and Neville with Fang.*\n\n*Soon red sparks rise above the trees: a branch moved, and Neville panicked. Hagrid changes the groups round, and you go with Draconia and Fang.*\n\n*You walk on together behind Fang. The trees close over the lantern light, and for a long while the only sound is her breathing, a little too quick.*"
           }
         ]
-      }
+      },
+      "art": "silver-trail"
     },
     {
       "id": "forest",
@@ -1296,7 +1324,8 @@
             "text": "**Draconia:** \"My father would have this forest cut down by morning.\" *It is the last thing she says to you for some time, and she walks further off than she needs to.*"
           }
         ]
-      }
+      },
+      "art": "unicorn"
     },
     {
       "id": "forest_stood",

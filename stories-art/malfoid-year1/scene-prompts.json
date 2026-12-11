@@ -1,0 +1,230 @@
+[
+ {
+  "name": "three-headed-dog",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "neville-longbottom-gryffindor-front.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the red-haired boy, reference 3 is the bushy-haired girl, reference 4 is the round-faced boy. Copy their faces, hair and clothes. At night in an old castle, the four children stand frozen just inside a heavy wooden door, seen partly from behind, staring up at an enormous three-headed dog that fills the stone room, all three heads lifting and sniffing, a wooden trapdoor under its huge paws. Torchlight and moonlight. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "bowing",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "crabbe-eleven-slytherin-front.png",
+   "trophy-room.jpeg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the platinum-haired girl, reference 3 is the red-haired boy, reference 4 is the large boy with the bowl haircut. Copy their faces, hair and clothes. Reference 5 is the place: copy its style and room. Midnight in the moonlit trophy room. The black-haired boy and the platinum-haired girl face each other a few steps apart, wands held low, beginning a polite bow before a practice duel. The red-haired boy stands behind him and the large boy behind her. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "halloween-feast",
+  "refs": [
+   "quirrell-turban-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "great_hall_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the thin man in the purple turban, reference 2 is the black-haired boy with round glasses, reference 3 is the red-haired boy. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. A Halloween feast: hundreds of floating candles and carved pumpkins, live bats under a starry ceiling, long tables full of food. The thin man in the purple turban runs in through the big doors, wide-eyed and out of breath, while the two boys in the foreground look up from their plates. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "troll",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "girls-bathroom.jpeg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the red-haired boy, reference 3 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. A huge grey lumpy cartoon troll with a wooden club stands among broken wash basins and splashing water. The bushy-haired girl stands back against the far wall, and the two boys burst in through the door in the foreground. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "broom-bucking",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ch17_pitch_air.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses. Copy their faces, hair and clothes. Reference 2 is the place: copy its style and room. A school broom-sport match high above the stadium on a cold bright morning. The black-haired boy, in red and gold sports robes, clings to a flying broom that bucks and twists under him, the stands full of tiny spectators far below. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "match-stands",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "ch17_pitch_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the red-haired boy, reference 3 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. A cold bright morning at a school broom-sport match. The three children stand in the wooden stands among cheering pupils, wearing red and gold scarves, looking up anxiously at the players flying overhead. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "mirror-family",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "dumbledore-1991-front.png",
+   "mirror-room.jpeg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the old wizard with the long silver beard. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and room. At night in the disused classroom, the boy sits on the floor before the tall gold mirror. In the glass, beside his reflection, a smiling young man with untidy black hair and glasses and a young woman with long dark red hair stand with their hands on his shoulders, softly glowing. Behind him in the room the old wizard sits quietly on a desk. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "legs-locked",
+  "refs": [
+   "neville-longbottom-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "pansy-eleven-slytherin-front.png",
+   "harry-eleven-gryffindor-front.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the round-faced boy, reference 2 is the platinum-haired girl, reference 3 is the girl with the black bob, reference 4 is the black-haired boy with round glasses. Copy their faces, hair and clothes. A cold January morning in the stone entrance hall of an old castle school. The round-faced boy hops awkwardly with his knees stuck together by a harmless spell; the platinum-haired girl is putting her wand away; the girl with the black bob laughs behind her hand; the black-haired boy comes through the doorway and sees it. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "dragon-hatched",
+  "refs": [
+   "hagrid-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "ch17_hut_inside_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the giant bearded groundskeeper, reference 2 is the black-haired boy with round glasses, reference 3 is the red-haired boy, reference 4 is the bushy-haired girl, reference 5 is the platinum-haired girl. Copy their faces, hair and clothes. Reference 6 is the place: copy its style and room. Inside the groundskeeper's wooden hut, a tiny black baby dragon sits among broken eggshell on the table, sneezing sparks. The giant man beams like a proud father and the three children in front lean in to look. At the small window behind them the platinum-haired girl is peeking in. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "tower-handover",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "ch17_astronomy_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and room. Midnight on top of the tallest castle tower under the moon. The two children hand a wooden crate with air holes, tied in a rope harness, up to two friendly grown-up riders hovering on brooms. A little curl of smoke comes out of the crate. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "silver-trail",
+  "refs": [
+   "hagrid-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "neville-longbottom-gryffindor-front.png",
+   "forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the giant bearded groundskeeper, reference 2 is the black-haired boy with round glasses, reference 3 is the bushy-haired girl, reference 4 is the platinum-haired girl, reference 5 is the round-faced boy. Copy their faces, hair and clothes. Reference 6 is the place: copy its style and room. At night at the edge of a dark forest, the giant groundskeeper holds up a lantern over a trail of shimmering silver drops on the leaves. The four children huddle close behind him and a big black boarhound sniffs the ground. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "unicorn",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the platinum-haired girl. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and room. Deep in a moonlit forest the two children stand stock still beside a fallen tree, a wide step apart and not touching, each holding a wand. In the small clearing beyond, a white unicorn lies asleep-still on the leaves, softly glowing, and a tall figure in a dark hooded cloak glides toward them out of the shadows. Eerie and quiet. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "help-arrives",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "hagrid-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the platinum-haired girl, reference 3 is the giant bearded groundskeeper, reference 4 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 5 is the place: copy its style and room. Through the dark trees the platinum-haired girl runs back, out of breath, leading the giant groundskeeper with his lantern and the bushy-haired girl. In the foreground the black-haired boy turns toward their light. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "centaur",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses. Copy their faces, hair and clothes. Reference 2 is the place: copy its style and room. A noble centaur with pale blond hair and a palomino horse body leaps over a fallen log in the moonlit forest, between the black-haired boy kneeling on the ground and a dark hooded shape drawing back into the shadows. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "warned-off",
+  "refs": [
+   "snape-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "ch19_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the sallow man in black robes, reference 2 is the black-haired boy with round glasses, reference 3 is the red-haired boy, reference 4 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 5 is the place: copy its style and room. In a stone school corridor on a hot summer afternoon, the sallow man in black robes looms over the three children with his arms folded. The children look innocent and tense. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "dungeon-stairs",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "ch15_dungeon_steps_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the platinum-haired girl, reference 3 is the red-haired boy. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. At the top of the stairs down to the dungeons, the black-haired boy stands facing the platinum-haired girl, who has stopped on the first step with her arms folded and one eyebrow raised. The red-haired boy waits a few steps back with his arms crossed. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "flying-keys",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the red-haired boy, reference 3 is the bushy-haired girl. Copy their faces, hair and clothes. A tall vaulted stone chamber filled with hundreds of glittering keys flying on little wings like birds. The black-haired boy swoops on an old school broom after one large old silver key with a crumpled wing, while the other two children watch from below beside a locked wooden door. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "flying-keys-two",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the platinum-haired girl. Copy their faces, hair and clothes. A tall vaulted stone chamber filled with hundreds of glittering keys flying on little wings like birds. The black-haired boy and the platinum-haired girl, both on old school brooms and both laughing, close in from two sides on one large old silver key with a crumpled wing. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "chess",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "chessboard.jpeg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the red-haired boy, reference 3 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. On the giant chessboard, among stone pieces taller than they are, the red-haired boy sits astride a black stone knight and points out the next move, while the black-haired boy and the bushy-haired girl stand in the places of two pieces. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "chess-four",
+  "refs": [
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "chessboard.jpeg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the red-haired boy, reference 3 is the bushy-haired girl, reference 4 is the platinum-haired girl. Copy their faces, hair and clothes. Reference 5 is the place: copy its style and room. On the giant chessboard, among stone pieces taller than they are, the red-haired boy sits astride a black stone knight and argues with the platinum-haired girl, who stands in the place of a castle piece. The black-haired boy and the bushy-haired girl stand in the places of two other pieces. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "man-at-mirror",
+  "refs": [
+   "quirrell-turban-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "mirror-chamber.jpeg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the thin man in the purple turban, reference 2 is the black-haired boy with round glasses. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and room. In the round torchlit chamber, the thin man in the purple turban stands beside the tall gold mirror with a cold, confident smile and beckons. The black-haired boy stands facing him, seen from behind. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "feast-red",
+  "refs": [
+   "dumbledore-1991-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "ron-weasley-gryffindor-front.png",
+   "hermione-granger-gryffindor-front.png",
+   "great_hall_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the old wizard with the long silver beard, reference 2 is the black-haired boy with round glasses, reference 3 is the red-haired boy, reference 4 is the bushy-haired girl. Copy their faces, hair and clothes. Reference 5 is the place: copy its style and room. The end-of-year feast: red and gold banners with a lion hang over the long tables. The old wizard raises his hands at the high table, and the three children cheer among their classmates. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "feast-shared",
+  "refs": [
+   "dumbledore-1991-front.png",
+   "harry-eleven-gryffindor-front.png",
+   "draconia-eleven-slytherin-front.png",
+   "great_hall_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the old wizard with the long silver beard, reference 2 is the black-haired boy with round glasses, reference 3 is the platinum-haired girl. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. The end-of-year feast: half the banners are red and gold with a lion, the other half green and silver with a snake. The old wizard raises his hands at the high table. The black-haired boy at one long table grins across at the platinum-haired girl at the next, who looks pleased and furious at once. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ }
+]
