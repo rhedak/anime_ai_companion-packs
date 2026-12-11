@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "stories": [
+    {
+      "id": "malfoid-year1",
+      "title": "Malfoid: Year One",
+      "version": "1",
+      "sizes": {
+        "archiveBytes": 17514496,
+        "filesBytes": 17441825
+      },
+      "hashes": {
+        "sha256": "8519f77dbf4d7f2b29477d786e4a1292228366af51862078a453a01e399ee939"
+      },
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year1-v1/story-malfoid-year1-v1.tar",
+      "files": 92,
+      "subtitle": "Harry's first year, with Draconia",
+      "blurb": "An unofficial fan retelling of Harry's first year at Hogwarts in which Draco Malfoy is a girl: Draconia. Play Harry through the key moments of the year, and decide whether the girl from the robe shop stays your rival.",
+      "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Philosopher's Stone. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
+      "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Gemini; all made with image models.",
+      "aiMade": true
+    }
+  ]
+}
