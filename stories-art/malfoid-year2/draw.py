@@ -37,6 +37,10 @@ def main():
         for r in job['refs']:
             cmd += ['--ref', os.path.normpath(os.path.join(HERE, r))]
         cmd += ['--model', 'nano3', '--aspect', job.get('aspect', '4:3'), '--count', '1', '--out-file', out]
+        # GFLOW_PROJECT draws into an existing Flow project instead of creating one per picture
+        # (2026-12-14: Flow's projects page changed and gflow 0.118 could not find its "add" button, exit 23)
+        if os.environ.get('GFLOW_PROJECT'):
+            cmd += ['--project', os.environ['GFLOW_PROJECT']]
         print('draw', job['name'], flush=True)
         # another gflow run (another session) may hold the signed-in profile: wait for it, never take it
         env = dict(os.environ, GFLOW_CLI_LEASE_WAIT_SECONDS='900')
