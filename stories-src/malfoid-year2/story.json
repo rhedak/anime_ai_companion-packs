@@ -1,0 +1,330 @@
+{
+  "format": 1,
+  "id": "malfoid-year2",
+  "title": "Malfoid: Year Two (draft)",
+  "subtitle": "A placeholder to try the carry-over from Year One",
+  "blurb": "DRAFT, not the real story yet: two short scenes that show how your Year One game carries over. Start fresh on the book's path, or continue from a game of Year One that reached its end of the school year.",
+  "medium": "interactive fan-fiction visual novel",
+  "affectionLabel": "Trust",
+  "workModeHandoff": false,
+  "rules": [
+    "This is an unofficial, non-commercial fan retelling of the second Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. This file is only a draft of its opening.",
+    "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
+    "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
+    "Harry, Draconia, Ron and Hermione are twelve. There is no romance, flirting, crush or kiss in this story: what can grow between Harry and Draconia is rivalry, respect and, perhaps, friendship.",
+    "Remember what happened in Year One (the section Before this story says it) and let it colour how each of them greets Harry; never contradict it.",
+    "Change trust only for something that clearly matters to that character, by one point at most in a reply outside the choices; the choices carry the big changes."
+  ],
+  "setting": {
+    "town": "Wizarding Britain",
+    "university": "Hogwarts School of Witchcraft and Wizardry",
+    "season": "Summer 1992 (draft opening)",
+    "genre": "Unofficial fan retelling of Harry Potter and the Chamber of Secrets",
+    "crucible": "Draft: the second year has not been outlined yet."
+  },
+  "protagonist": {
+    "defaultName": "Harry",
+    "fixedName": true,
+    "pack": "",
+    "age": 12,
+    "bio": "Harry Potter, twelve, back from a long summer with the Dursleys after his first year at Hogwarts. The player decides what Harry says and does."
+  },
+  "characters": [
+    {
+      "id": "draconia",
+      "name": "Draconia Malfoy",
+      "pack": "",
+      "role": "second-year in Slytherin; only child of Lucius and Narcissa Malfoy",
+      "age": 12,
+      "personality": "Raised as a proper pure-blood lady: perfect posture, lessons every day, and her father's opinions on houses, blood and Muggle-borns repeated as if they were her own. Flying is where she feels fully alive, and she cares about it more than about family pride. Proud, quick to boast and to sneer, stung whenever someone outdoes her, and curious about Harry since the robe shop, which she would never admit.",
+      "voice": "A polished drawl that copies her father when she is showing off; sharper and faster when she is stung; when she talks about flying her sentences run on and she forgets to sound superior. Denies any kindness the moment she has done it.",
+      "speechPitch": 1.2
+    },
+    {
+      "id": "ron",
+      "name": "Ron Weasley",
+      "pack": "",
+      "role": "second-year in Gryffindor; Harry's best friend",
+      "age": 12,
+      "personality": "Loyal, funny, quick to anger and quick to forgive, touchy about hand-me-downs and about being one of many brothers. Knows the wizarding world from the inside and explains it eagerly, if badly. Distrusts every Malfoy on principle.",
+      "voice": "Blunt and casual, full of exclamations and jokes; his mouth runs ahead of his thinking.",
+      "speechPitch": 0.95
+    },
+    {
+      "id": "hermione",
+      "name": "Hermione Granger",
+      "pack": "",
+      "role": "second-year in Gryffindor; Muggle-born and top of the year",
+      "age": 12,
+      "personality": "Brilliant, has read every set book and needs to be right; follows the rules at first and is lonelier under the bossiness than anyone notices. Once she is a friend she is a fierce one, and the planner of the three.",
+      "voice": "Fast and precise, full of facts and corrections; bossy when she is nervous, warm when she trusts someone.",
+      "speechPitch": 1.3
+    }
+  ],
+  "relationship": "Ron and Hermione are Harry's friends from first year. How Draconia stands with Harry depends on how Year One went.",
+  "locations": {
+    "bookshop": {
+      "name": "A bookshop in Diagon Alley",
+      "placeholderGradient": "linear-gradient(165deg, #3b2a1e 0%, #7a5a3a 50%, #c9a66b 100%)"
+    },
+    "kings-cross": {
+      "name": "Platform Nine and Three-Quarters, King's Cross",
+      "bg": "kings-cross",
+      "placeholderGradient": "linear-gradient(165deg, #3a3f4a 0%, #6a707a 45%, #b08a5a 85%, #2a2420 100%)"
+    }
+  },
+  "startBeat": "bookshop",
+  "maxImprovTurns": 3,
+  "divergenceThreshold": 99,
+  "carryOver": {
+    "from": "malfoid-year1",
+    "title": "Malfoid: Year One",
+    "prefix": "y1_",
+    "endings": [
+      "end_rivals",
+      "end_spark",
+      "end_together"
+    ],
+    "affection": [
+      "draconia",
+      "ron",
+      "hermione"
+    ],
+    "fresh": {
+      "label": "Start fresh (the book's Year One)",
+      "ending": "end_rivals",
+      "endingTitle": "Rivals",
+      "flags": [
+        "train_refused",
+        "seeker",
+        "duel_trap",
+        "troll_saved",
+        "neville_helped",
+        "draconia_reported",
+        "draconia_refused"
+      ]
+    },
+    "recap": [
+      {
+        "requires": {
+          "flags": [
+            "y1_end_rivals"
+          ]
+        },
+        "text": "Year One ended with Harry and Draconia as rivals; she walked off with her parents at King's Cross without a word."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_end_spark"
+          ]
+        },
+        "text": "Year One ended with something stiff but kind from Draconia at the platform: not friends, but not quite enemies."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_end_together"
+          ]
+        },
+        "text": "In Year One Draconia went through the trapdoor with Harry, Ron and Hermione, and shared their compartment on the way home."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_train_shook_hand"
+          ]
+        },
+        "text": "On the first train Harry shook Draconia's hand."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_train_refused"
+          ]
+        },
+        "text": "On the first train Harry refused Draconia's hand in front of Ron."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_train_door_open"
+          ]
+        },
+        "text": "On the first train Harry turned down Draconia's hand politely, leaving the door open."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_flying_race"
+          ]
+        },
+        "text": "Harry and Draconia raced each other on brooms at the first flying lesson."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_seeker"
+          ]
+        },
+        "text": "Harry is Gryffindor's Seeker."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_christmas_owl"
+          ]
+        },
+        "text": "Harry sent Draconia a Christmas note."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_draconia_warned"
+          ]
+        },
+        "text": "Draconia kept Harry's secret about Hagrid's dragon."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_draconia_reported"
+          ]
+        },
+        "text": "Draconia reported Harry over Hagrid's dragon."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_draconia_stood"
+          ]
+        },
+        "text": "In the Forbidden Forest Harry stood his ground and sent Draconia running for Hagrid."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y1_troll_saved"
+          ]
+        },
+        "text": "Harry and Ron saved Hermione from the troll at Halloween."
+      }
+    ]
+  },
+  "flags": [],
+  "anytimeEndings": [],
+  "beats": [
+    {
+      "id": "bookshop",
+      "when": "August 1992",
+      "timeOfDay": "Morning",
+      "locationId": "bookshop",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "neutral"
+        },
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "DRAFT. Harry runs into Draconia in a crowded Diagon Alley bookshop while shopping with the Weasleys.",
+      "direction": "DRAFT. The bookshop is packed for a famous author's signing. Harry, with Ron, comes face to face with Draconia between the shelves. How she greets him follows from Year One (Before this story): cold and cutting after rivals, stiff but not unkind after not quite enemies, a guarded, almost glad hello if they went through the trapdoor together. Stop when she has spoken and waits to see what Harry does.",
+      "script": {
+        "speaker": "draconia",
+        "emotion": "neutral",
+        "text": "*DRAFT. The bookshop is so full that the shelves seem to lean in. Between two stacks of spellbooks, Draconia Malfoy looks up from a list in her mother's handwriting.*\n\n**Draconia:** \"Potter. Shopping with the Weasleys, I see.\"",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "y1_end_together"
+              ]
+            },
+            "emotion": "shy",
+            "text": "*DRAFT. The bookshop is so full that the shelves seem to lean in. Between two stacks of spellbooks, Draconia Malfoy looks up, and for a moment forgets to look bored.*\n\n**Draconia:** \"Harry. You survived the summer, then. I wasn't worried. I simply wondered.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "y1_end_spark"
+              ]
+            },
+            "text": "*DRAFT. The bookshop is so full that the shelves seem to lean in. Between two stacks of spellbooks, Draconia Malfoy looks up and gives him a short, careful nod.*\n\n**Draconia:** \"Potter. You look as though your relatives fed you twice all summer. Generous of them.\""
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "y1_seeker"
+              ]
+            },
+            "text": "**Draconia:** \"I've been practising, by the way. You won't be the youngest Seeker worth talking about for long.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "y1_draconia_reported"
+              ]
+            },
+            "text": "*Ron goes red, and you both remember the night she told on you over the dragon.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "y1_christmas_owl"
+              ]
+            },
+            "text": "**Draconia:** \"And I still have that ridiculous note your owl brought. For evidence.\""
+          }
+        ]
+      },
+      "branches": [
+        {
+          "intent": "Greet Draconia properly and ask about her summer",
+          "label": "Ask her how her summer was.",
+          "nextBeat": "draft_end",
+          "affection": {
+            "draconia": 1,
+            "ron": -1
+          },
+          "setFlags": [
+            "asked_summer"
+          ]
+        },
+        {
+          "intent": "Ignore Draconia and stay with Ron and the Weasleys",
+          "label": "Turn back to Ron and ignore her.",
+          "nextBeat": "draft_end",
+          "affection": {
+            "ron": 1
+          },
+          "setFlags": [
+            "ignored_her"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "draft_end",
+      "when": "August 1992",
+      "timeOfDay": "Morning",
+      "locationId": "bookshop",
+      "cast": [],
+      "summary": "DRAFT. The end of the placeholder.",
+      "direction": "DRAFT. Close the scene briefly: the crowd pulls them apart. Then end with ending=draft_end.",
+      "script": {
+        "text": "*DRAFT. The crowd surges toward the signing table and pulls you apart. The rest of Year Two is not written yet.*"
+      },
+      "ending": {
+        "id": "draft_end",
+        "title": "To Be Continued"
+      },
+      "branches": []
+    }
+  ]
+}
