@@ -30,7 +30,10 @@ def main():
         if not first:
             time.sleep(PAUSE)
         first = False
-        cmd = ['gflow', 'image', 'i2i' if job['refs'] else 't2i', job['prompt']]
+        # GFLOW names another gflow to run, e.g. "uv run --project ~/git/gflow-cli gflow" for a checkout
+        # whose fix hides Chrome's window on macOS (gflow-cli PR #2080)
+        gflow = os.path.expanduser(os.environ.get('GFLOW', 'gflow')).split()
+        cmd = [os.path.expanduser(w) for w in gflow] + ['image', 'i2i' if job['refs'] else 't2i', job['prompt']]
         for r in job['refs']:
             cmd += ['--ref', os.path.normpath(os.path.join(HERE, r))]
         cmd += ['--model', 'nano3', '--aspect', job.get('aspect', '4:3'), '--count', '1', '--out-file', out]
