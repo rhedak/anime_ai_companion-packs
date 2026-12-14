@@ -6,18 +6,19 @@ summary and direction below is in our own words (the book was used to check orde
 Player: Harry (fixed name), twelve. No romance: the value is still Trust. Counted: `draconia`, `ron`, `hermione` (as in Year One,
 and those three carry over). `[ours?]` = my proposal, waiting for your decision.
 
-`stories-src/malfoid-year2/story.json` is still the **placeholder** (bookshop, then "To Be Continued") that tests the carry-over.
-The real story replaces it once this outline is agreed.
+`stories-src/malfoid-year2/story.json` is the first full draft (2026-12-14), written from this outline; the story file wins where
+they differ (see "Changes while writing" at the end). It has no pictures yet.
 
 ## Carry-over from Year One (decided 2026-12-14)
 
 Starting Year Two asks: **start fresh**, or **continue from** a finished Year One game (the app keeps a copy of every ending
 reached, `finished-<ending>`, and also offers the auto-save and slots that are at an ending).
 
-- Only the three school-year endings carry: `end_rivals`, `end_spark`, `end_together`. The bad endings do not.
-- Year One's flags come over with the prefix `y1_`, and so does the ending (`y1_end_spark`).
+- Only the three school-year endings carry: `rivals`, `spark`, `together` (the ids in Year One's `ending`, not the beat ids
+  `end_rivals` and so on; the placeholder had the beat ids, so no real save would have been offered). The bad endings do not.
+- Year One's flags come over with the prefix `y1_`, and so does the ending (`y1_spark`).
 - Trust for Draconia, Ron and Hermione comes over as it was; every other character starts at 0.
-- **Fresh** is the book's path: ending `end_rivals` ("Rivals"), flags `train_refused`, `seeker`, `duel_trap`,
+- **Fresh** is the book's path: ending `rivals` ("Rivals"), flags `train_refused`, `seeker`, `duel_trap`,
   `troll_saved`, `neville_helped`, `draconia_reported`, `draconia_refused`, and all trust at 0.
 - `recap` gives the brain one sentence per thing that matters from Year One.
 
@@ -105,3 +106,22 @@ Nothing new is needed: routes are `requires` on choices and `variants` / `also` 
 ## Still the same as Year One
 
 No romance (they are twelve), nothing quoted from the books, Trust as the value, no Work-mode hand-off.
+
+## Changes while writing (2026-12-14)
+
+- **Ending ids**: Year Two's endings are `rivals`, `truce`, `together`, `saved`, `expelled`, `closed`, `spiders`, `riddle` (beats
+  `end_…` and `bad_…`). Year Three's carry-over will test `y2_rivals` and so on.
+- **The theft** has four choices: shout for Ron and Percy (fails, Draconia −1, Ron +1), tell her quietly to put it back (fails,
+  no change), keep watch for her (she gets it, +1), and, at trust 2, ask her (she gets it, +1, and Harry knows it was her father's).
+- **Thresholds** were lowered so that a fresh start can reach Draconia joining (trust 4 at `taken`): "she's better than that" on the
+  pitch and the handshake after the match have no gate, bowing back needs 2, telling her at Christmas needs 3. Fetching her costs Ron
+  nothing (his sister is in there).
+- **The diary and Valentine's Day are one scene** (`valentine`), and "give it to a teacher" was dropped: Harry keeps it in both routes,
+  so the Riddle memory always happens.
+- **Stealing it back from Harry** in Draconia's route: from his bag in the Quidditch changing room (the Slytherins had the pitch
+  next), not from the Gryffindor dormitory, which she could not enter. This replaces the `[ours?]` dormitory idea.
+- **Hermione's petrification** (`hermione`) has no trust choice: Draconia's line on the stairs (trust 3, Ginny's route) is text only.
+- **Riddle**: in Ginny's route Harry can ask Hagrid straight out; in Draconia's route he can ask her whether she took it.
+- **Expulsion**: hexing her at the duelling club is a warning (`hexed_duel`); hexing her again on Valentine's Day is `bad_expelled`.
+- **The four `[ours?]` items above are in the draft as written** (she bites the slur back, she goes in because it was her father's book,
+  she stabs the diary, Lucius learns it nearly killed her); say if any should go.
