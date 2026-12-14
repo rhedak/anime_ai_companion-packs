@@ -1,0 +1,54 @@
+"""Draw Year Two's pictures with gflow-cli (Google Flow), one at a time.
+
+    python3 draw.py sheets.json [name ...]
+
+Each entry of the JSON list is {name, refs, prompt, aspect}; refs are paths relative to this folder.
+A picture whose file is already in originals/ is skipped. Draws are two minutes apart (Flow blocks bursts),
+and the run stops on the first failure other than a refused prompt, which is reported and skipped.
+"""
+import json, os, subprocess, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+PAUSE = 120
+
+
+def main():
+    jobs = json.load(open(os.path.join(HERE, sys.argv[1])))
+    only = set(sys.argv[2:])
+    first = True
+    for job in jobs:
+        if only and job['name'] not in only:
+            continue
+        out = os.path.join(HERE, 'originals', job['name'] + '.jpg')
+        if os.path.exists(out):
+            print('have', job['name'], flush=True)
+            continue
+        if not first:
+            time.sleep(PAUSE)
+        first = False
+        cmd = ['gflow', 'image', 'i2i' if job['refs'] else 't2i', job['prompt']]
+        for r in job['refs']:
+            cmd += ['--ref', os.path.normpath(os.path.join(HERE, r))]
+        cmd += ['--model', 'nano3', '--aspect', job.get('aspect', '4:3'), '--count', '1', '--out-file', out]
+        print('draw', job['name'], flush=True)
+        # another gflow run (another session) may hold the signed-in profile: wait for it, never take it
+        env = dict(os.environ, GFLOW_CLI_LEASE_WAIT_SECONDS='900')
+        for attempt in range(6):
+            p = subprocess.run(cmd, capture_output=True, text=True, timeout=1800, env=env)
+            tail = (p.stdout + p.stderr)[-1500:]
+            if 'ProfileLockedError' not in tail:
+                break
+            print('profile busy, waiting', flush=True)
+            time.sleep(PAUSE)
+        if p.returncode != 0 or not os.path.exists(out):
+            refused = 'FILTER' in tail or 'refus' in tail.lower() or 'policy' in tail.lower()
+            print(('REFUSED ' if refused else 'FAILED ') + job['name'], 'exit', p.returncode, '\n' + tail, flush=True)
+            if not refused:
+                sys.exit(1)
+            continue
+        print('done', job['name'], flush=True)
+    print('all done', flush=True)
+
+
+if __name__ == '__main__':
+    main()
