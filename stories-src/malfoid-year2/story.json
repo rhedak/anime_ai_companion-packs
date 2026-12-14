@@ -394,7 +394,8 @@
         {
           "id": "draconia",
           "slot": "right",
-          "emotion": "angry"
+          "emotion": "angry",
+          "look": "draconia-robes"
         }
       ],
       "summary": "Harry, lost in the Floo network, lands in a dark shop in Knockturn Alley and hides in a cabinet. Lucius Malfoy sells things he does not want the Ministry to find and keeps one thing back; he is cold to Draconia, who was beaten in every exam by a Muggle-born girl. They never know Harry was there.",
@@ -409,7 +410,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*At the start of the summer a house-elf called Dobby appeared in your bedroom to beg you not to go back to Hogwarts, and wrecked the Dursleys' dinner party to make sure. Then Ron and the twins pulled the bars off your window with a flying car. Now you are at the Burrow, and your first try at travelling by Floo powder has gone badly wrong.*\n\n*You tumble out of a strange fireplace into a dim shop full of things that should not exist: a shrivelled hand on a cushion, a pack of cards stained brown, a glass eye that turns to watch you. The doorbell jingles. You dive into a tall black cabinet and pull the door almost shut.*\n\n*Through the crack you see Lucius Malfoy, and Draconia behind him in a summer cloak, already bored. Mr Malfoy talks quietly with the shopkeeper about some things he would rather the Ministry did not find in his house. One thing he keeps under his arm, and does not show.*\n\n**Draconia:** \"Father, you said I could have a new broom this year.\"\n\n*Mr Malfoy says that she may have whatever her marks deserve, and that he would like to know how a girl with no wizarding family at all beat her in every examination. Draconia goes very still and says nothing more.*",
+        "text": "*At the start of the summer a house-elf called Dobby appeared in your bedroom to beg you not to go back to Hogwarts, and wrecked the Dursleys' dinner party to make sure. Then Ron and the twins pulled the bars off your window with a flying car. Now you are at the Burrow, and your first try at travelling by Floo powder has gone badly wrong.*\n\n*You tumble out of a strange fireplace into a dim shop full of things that should not exist: a shrivelled hand on a cushion, a pack of cards stained brown, a glass eye that turns to watch you. The doorbell jingles. You dive into a tall black cabinet and pull the door almost shut.*\n\n[picture cabinet-crack] *Through the crack you see Lucius Malfoy, and Draconia behind him in a summer cloak, already bored. Mr Malfoy talks quietly with the shopkeeper about some things he would rather the Ministry did not find in his house. One thing he keeps under his arm, and does not show.*\n\n[picture cabinet-crack] **Draconia:** \"Father, you said I could have a new broom this year.\"\n\n[picture cabinet-crack] *Mr Malfoy says that she may have whatever her marks deserve, and that he would like to know how a girl with no wizarding family at all beat her in every examination. Draconia goes very still and says nothing more.*",
         "also": [
           {
             "requires": {
@@ -420,7 +421,8 @@
             "text": "*At the door he adds that he has also heard about a certain night in June, and the company she kept. She lifts her chin and does not answer him.*"
           }
         ]
-      }
+      },
+      "art": "cabinet-crack"
     },
     {
       "id": "bookshop",
@@ -432,7 +434,8 @@
         {
           "id": "draconia",
           "slot": "left",
-          "emotion": "angry"
+          "emotion": "angry",
+          "look": "draconia-robes"
         },
         {
           "id": "ginny",
@@ -474,7 +477,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*Diagon Alley with the Weasleys, and Hermione waiting outside Flourish and Blotts. Inside, the crowd is there for Gilderoy Lockhart: golden curls, robes the colour of forget-me-nots, and teeth that flash like a camera.*\n\n*He spots your scar, pulls you up beside him for a photograph for the newspaper, and presses his whole set of books into your arms for nothing. You tip them into Ginny's cauldron to get rid of them.*\n\n**Draconia:** \"Can't even buy a book without a photographer, Potter?\"\n\n*Ginny, eleven and about to start her first year, tells her to leave you alone. Then Lucius Malfoy is behind his daughter, a hand on her shoulder, smiling at Mr Weasley. He talks about Ministry pay and bad company, lifts a battered old Transfiguration book out of Ginny's cauldron, looks at it as if it smelled, and drops it back.*\n\n*Mr Weasley goes for him. Books rain off the shelves, the crowd shrieks, and Draconia steps back out of the way, close beside you.*",
+        "text": "*Diagon Alley with the Weasleys, and Hermione waiting outside Flourish and Blotts. Inside, the crowd is there for Gilderoy Lockhart: golden curls, robes the colour of forget-me-nots, and teeth that flash like a camera.*\n\n*He spots your scar, pulls you up beside him for a photograph for the newspaper, and presses his whole set of books into your arms for nothing. You tip them into Ginny's cauldron to get rid of them.*\n\n**Draconia:** \"Can't even buy a book without a photographer, Potter?\"\n\n[picture cauldron-book] *Ginny, eleven and about to start her first year, tells her to leave you alone. Then Lucius Malfoy is behind his daughter, a hand on her shoulder, smiling at Mr Weasley. He talks about Ministry pay and bad company, lifts a battered old Transfiguration book out of Ginny's cauldron, looks at it as if it smelled, and drops it back.*\n\n*Mr Weasley goes for him. Books rain off the shelves, the crowd shrieks, and Draconia steps back out of the way, close beside you.*",
         "also": [
           {
             "requires": {
@@ -504,7 +507,8 @@
             "text": "*You sent her a note at Christmas, and a stiff one came back. Nothing since.*"
           }
         ]
-      }
+      },
+      "art": "cauldron-book"
     },
     {
       "id": "barrier",
@@ -584,7 +588,7 @@
       "script": {
         "speaker": "ron",
         "emotion": "surprised",
-        "text": "*King's Cross, a minute to eleven. The Weasleys vanish through the barrier one after another. You and Ron go last, at a run, and hit solid brick. Trolleys crash, Hedwig shrieks, people stare.*\n\n*The clock strikes eleven. On the other side of the wall, the Hogwarts Express is leaving without you.*\n\n**Ron:** \"Harry. The car. Dad's car can fly.\"",
+        "text": "[picture brick-wall] *King's Cross, a minute to eleven. The Weasleys vanish through the barrier one after another. You and Ron go last, at a run, and hit solid brick. Trolleys crash, Hedwig shrieks, people stare.*\n\n[picture brick-wall] *The clock strikes eleven. On the other side of the wall, the Hogwarts Express is leaving without you.*\n\n[picture brick-wall] **Ron:** \"Harry. The car. Dad's car can fly.\"",
         "also": [
           {
             "requires": {
@@ -596,7 +600,8 @@
             "text": "*Draconia never said what she saw in the bookshop. But while her father and Mr Weasley were rolling on the floor she was not watching the fight at all: she was staring at Ginny's cauldron, white as paper.*"
           }
         ]
-      }
+      },
+      "art": "brick-wall"
     },
     {
       "id": "steal",
@@ -667,7 +672,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Lockhart's first lesson ends with a cage of Cornish pixies loose in the classroom and Lockhart hiding under his desk.*\n\n*At lunch you come into the Great Hall late. Ginny has left her schoolbag under the Gryffindor bench while she talks to a friend further along. Crouched beside it, half hidden by the table, is Draconia. A thin black book is half out of the bag, and her hand is on it.*\n\n*She looks up and sees you. For once she has nothing clever to say.*",
+        "text": "*Lockhart's first lesson ends with a cage of Cornish pixies loose in the classroom and Lockhart hiding under his desk.*\n\n[picture under-the-bench] *At lunch you come into the Great Hall late. Ginny has left her schoolbag under the Gryffindor bench while she talks to a friend further along. Crouched beside it, half hidden by the table, is Draconia. A thin black book is half out of the bag, and her hand is on it.*\n\n[picture under-the-bench] *She looks up and sees you. For once she has nothing clever to say.*",
         "also": [
           {
             "requires": {
@@ -688,7 +693,8 @@
             "text": "*Mr Weasley got you both to school by Floo in time for pudding. Fred and George call it the most boring possible way to arrive.*"
           }
         ]
-      }
+      },
+      "art": "under-the-bench"
     },
     {
       "id": "pitch",
@@ -741,7 +747,7 @@
       "script": {
         "speaker": "hermione",
         "emotion": "angry",
-        "text": "*Wood has the team out at dawn. Colin Creevey, a tiny first-year with a camera, has followed you down from the castle.*\n\n*Then the Slytherin team walks onto the pitch with a note from Snape, every one of them carrying a gleaming new Nimbus Two Thousand and One, a present from Lucius Malfoy. Their new Seeker swings her broom onto her shoulder: Draconia.*\n\n**Hermione:** \"At least nobody on the Gryffindor team had to buy their way in.\"\n\n*Draconia's face goes tight. She calls Hermione the filthiest name there is for a witch born to Muggles. The Slytherins laugh. Every Gryffindor goes for their wand.*",
+        "text": "*Wood has the team out at dawn. Colin Creevey, a tiny first-year with a camera, has followed you down from the castle.*\n\n[picture new-brooms] *Then the Slytherin team walks onto the pitch with a note from Snape, every one of them carrying a gleaming new Nimbus Two Thousand and One, a present from Lucius Malfoy. Their new Seeker swings her broom onto her shoulder: Draconia.*\n\n[picture new-brooms] **Hermione:** \"At least nobody on the Gryffindor team had to buy their way in.\"\n\n[picture new-brooms] *Draconia's face goes tight. She calls Hermione the filthiest name there is for a witch born to Muggles. The Slytherins laugh. Every Gryffindor goes for their wand.*",
         "variants": [
           {
             "requires": {
@@ -749,7 +755,7 @@
                 "draconia": 3
               }
             },
-            "text": "*Wood has the team out at dawn. Colin Creevey, a tiny first-year with a camera, has followed you down from the castle.*\n\n*Then the Slytherin team walks onto the pitch with a note from Snape, every one of them carrying a gleaming new Nimbus Two Thousand and One, a present from Lucius Malfoy. Their new Seeker swings her broom onto her shoulder: Draconia.*\n\n**Hermione:** \"At least nobody on the Gryffindor team had to buy their way in.\"\n\n*Draconia's face goes tight. She opens her mouth to call Hermione the filthiest name there is for a witch born to Muggles, catches your eye, and shuts it again. The Slytherins look at her, puzzled. Ron goes for his wand anyway.*"
+            "text": "*Wood has the team out at dawn. Colin Creevey, a tiny first-year with a camera, has followed you down from the castle.*\n\n[picture new-brooms] *Then the Slytherin team walks onto the pitch with a note from Snape, every one of them carrying a gleaming new Nimbus Two Thousand and One, a present from Lucius Malfoy. Their new Seeker swings her broom onto her shoulder: Draconia.*\n\n[picture new-brooms] **Hermione:** \"At least nobody on the Gryffindor team had to buy their way in.\"\n\n[picture new-brooms] *Draconia's face goes tight. She opens her mouth to call Hermione the filthiest name there is for a witch born to Muggles, catches your eye, and shuts it again. The Slytherins look at her, puzzled. Ron goes for his wand anyway.*"
           }
         ],
         "also": [
@@ -817,7 +823,8 @@
             "text": "*Afterwards Draconia stands very still among her team, as if she has forgotten what she was saying.*"
           }
         ]
-      }
+      },
+      "art": "new-brooms"
     },
     {
       "id": "halloween",
@@ -865,7 +872,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*All term you have heard it now and then: a voice in the walls that nobody else can hear, cold and hungry, talking about killing.*\n\n*You spend Halloween at Nearly Headless Nick's deathday party, in a dungeon full of shivering ghosts and rotting food, and leave hungry. On the stairs you hear the voice again. You run after it, up to the second floor, and stop.*\n\n*Water on the floor. Filch's cat, Mrs Norris, hangs stiff by her tail from a torch bracket. Above her, in red letters a foot high, someone has written on the wall that the Chamber of Secrets is open, and that the heir's enemies had better beware.*\n\n*The feast lets out. The corridor fills with people.*\n\n**Draconia:** \"The Muggle-borns will be next. You'll see.\"",
+        "text": "*All term you have heard it now and then: a voice in the walls that nobody else can hear, cold and hungry, talking about killing.*\n\n*You spend Halloween at Nearly Headless Nick's deathday party, in a dungeon full of shivering ghosts and rotting food, and leave hungry. On the stairs you hear the voice again. You run after it, up to the second floor, and stop.*\n\n[picture wall-message] *Water on the floor. Filch's cat, Mrs Norris, hangs stiff by her tail from a torch bracket. Above her, in red letters a foot high, someone has written on the wall that the Chamber of Secrets is open, and that the heir's enemies had better beware.*\n\n[picture wall-message] *The feast lets out. The corridor fills with people.*\n\n[picture wall-message] **Draconia:** \"The Muggle-borns will be next. You'll see.\"",
         "variants": [
           {
             "requires": {
@@ -873,7 +880,7 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*All term you have heard it now and then: a voice in the walls that nobody else can hear, cold and hungry, talking about killing.*\n\n*You spend Halloween at Nearly Headless Nick's deathday party, in a dungeon full of shivering ghosts and rotting food, and leave hungry. On the stairs you hear the voice again. You run after it, up to the second floor, and stop.*\n\n*Water on the floor. Filch's cat, Mrs Norris, hangs stiff by her tail from a torch bracket. Above her, in red letters a foot high, someone has written on the wall that the Chamber of Secrets is open, and that the heir's enemies had better beware.*\n\n*The feast lets out. The corridor fills with people, and every Slytherin face is there but one.*\n\n*Much later, when the teachers have taken the cat away, Draconia comes up the stairs from the wrong direction. There is something red on her cuff, and when Pansy asks where she has been, she can't say.*"
+            "text": "*All term you have heard it now and then: a voice in the walls that nobody else can hear, cold and hungry, talking about killing.*\n\n*You spend Halloween at Nearly Headless Nick's deathday party, in a dungeon full of shivering ghosts and rotting food, and leave hungry. On the stairs you hear the voice again. You run after it, up to the second floor, and stop.*\n\n[picture wall-message] *Water on the floor. Filch's cat, Mrs Norris, hangs stiff by her tail from a torch bracket. Above her, in red letters a foot high, someone has written on the wall that the Chamber of Secrets is open, and that the heir's enemies had better beware.*\n\n[picture wall-message] *The feast lets out. The corridor fills with people, and every Slytherin face is there but one.*\n\n[picture wall-message] *Much later, when the teachers have taken the cat away, Draconia comes up the stairs from the wrong direction. There is something red on her cuff, and when Pansy asks where she has been, she can't say.*"
           },
           {
             "requires": {
@@ -881,10 +888,11 @@
                 "draconia": 3
               }
             },
-            "text": "*All term you have heard it now and then: a voice in the walls that nobody else can hear, cold and hungry, talking about killing.*\n\n*You spend Halloween at Nearly Headless Nick's deathday party, in a dungeon full of shivering ghosts and rotting food, and leave hungry. On the stairs you hear the voice again. You run after it, up to the second floor, and stop.*\n\n*Water on the floor. Filch's cat, Mrs Norris, hangs stiff by her tail from a torch bracket. Above her, in red letters a foot high, someone has written on the wall that the Chamber of Secrets is open, and that the heir's enemies had better beware.*\n\n*The feast lets out. The corridor fills with people. Draconia pushes to the front, reads the wall, and looks at Hermione for a long moment. She says nothing at all.*"
+            "text": "*All term you have heard it now and then: a voice in the walls that nobody else can hear, cold and hungry, talking about killing.*\n\n*You spend Halloween at Nearly Headless Nick's deathday party, in a dungeon full of shivering ghosts and rotting food, and leave hungry. On the stairs you hear the voice again. You run after it, up to the second floor, and stop.*\n\n[picture wall-message] *Water on the floor. Filch's cat, Mrs Norris, hangs stiff by her tail from a torch bracket. Above her, in red letters a foot high, someone has written on the wall that the Chamber of Secrets is open, and that the heir's enemies had better beware.*\n\n[picture wall-message] *The feast lets out. The corridor fills with people. Draconia pushes to the front, reads the wall, and looks at Hermione for a long moment. She says nothing at all.*"
           }
         ]
-      }
+      },
+      "art": "wall-message"
     },
     {
       "id": "quidditch",
@@ -928,7 +936,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*Rain, wind, and seven green-and-silver players on brooms faster than yours. Draconia flies the way she always does, as if the air belongs to her.*\n\n*One Bludger ignores everyone else. It comes for you, and comes again, and keeps coming.*\n\n**Draconia:** \"Dancing practice, Potter?\"\n\n*The Bludger catches your elbow and something breaks. Then you see it: the Snitch, hovering a hand's width above Draconia's ear, and she hasn't noticed. You dive past her with your good arm out, catch it, and hit the mud.*",
+        "text": "*Rain, wind, and seven green-and-silver players on brooms faster than yours. Draconia flies the way she always does, as if the air belongs to her.*\n\n[picture rogue-bludger] *One Bludger ignores everyone else. It comes for you, and comes again, and keeps coming.*\n\n[picture rogue-bludger] **Draconia:** \"Dancing practice, Potter?\"\n\n[picture rogue-bludger] *The Bludger catches your elbow and something breaks. Then you see it: the Snitch, hovering a hand's width above Draconia's ear, and she hasn't noticed. You dive past her with your good arm out, catch it, and hit the mud.*",
         "variants": [
           {
             "requires": {
@@ -936,10 +944,11 @@
                 "draconia": 3
               }
             },
-            "text": "*Rain, wind, and seven green-and-silver players on brooms faster than yours. Draconia flies the way she always does, as if the air belongs to her.*\n\n*One Bludger ignores everyone else. It comes for you, and comes again, and keeps coming.*\n\n**Draconia:** \"Get out of its way, you idiot!\"\n\n*The Bludger catches your elbow and something breaks. Then you see it: the Snitch, hovering a hand's width above Draconia's ear, and she hasn't noticed. You dive past her with your good arm out, catch it, and hit the mud.*"
+            "text": "*Rain, wind, and seven green-and-silver players on brooms faster than yours. Draconia flies the way she always does, as if the air belongs to her.*\n\n[picture rogue-bludger] *One Bludger ignores everyone else. It comes for you, and comes again, and keeps coming.*\n\n[picture rogue-bludger] **Draconia:** \"Get out of its way, you idiot!\"\n\n[picture rogue-bludger] *The Bludger catches your elbow and something breaks. Then you see it: the Snitch, hovering a hand's width above Draconia's ear, and she hasn't noticed. You dive past her with your good arm out, catch it, and hit the mud.*"
           }
         ]
-      }
+      },
+      "art": "rogue-bludger"
     },
     {
       "id": "duelling",
@@ -1003,7 +1012,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*That night in the hospital wing Dobby the house-elf sat on your bed and owned up: he sealed the barrier and sent the Bludger after you, to make you go home before something terrible happens at Hogwarts. Then they carried in Colin Creevey, petrified, his camera still raised.*\n\n*Hermione has started brewing a forbidden potion in the out-of-order girls' bathroom, so that the three of you can question the one person she is sure about.*\n\n*Then Lockhart opens a duelling club in the Great Hall, with Snape as his assistant. Snape knocks him flat in the first minute. Smiling thinly, he pairs you with Draconia.*\n\n**Draconia:** \"Scared, Potter?\"",
+        "text": "*That night in the hospital wing Dobby the house-elf sat on your bed and owned up: he sealed the barrier and sent the Bludger after you, to make you go home before something terrible happens at Hogwarts. Then they carried in Colin Creevey, petrified, his camera still raised.*\n\n*Hermione has started brewing a forbidden potion in the out-of-order girls' bathroom, so that the three of you can question the one person she is sure about.*\n\n[picture duelling-stage] *Then Lockhart opens a duelling club in the Great Hall, with Snape as his assistant. Snape knocks him flat in the first minute. Smiling thinly, he pairs you with Draconia.*\n\n[picture duelling-stage] **Draconia:** \"Scared, Potter?\"",
         "also": [
           {
             "requires": {
@@ -1018,7 +1027,8 @@
             "text": "*Later that night Draconia came to the hospital-wing door in her dressing gown and asked you in a whisper whether you had seen who brought Colin in. She looked as if she were afraid of the answer.*"
           }
         ]
-      }
+      },
+      "art": "duelling-stage"
     },
     {
       "id": "polyjuice",
@@ -1061,7 +1071,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*Justin Finch-Fletchley and Nearly Headless Nick were found petrified a week after the duelling club, with you standing over them. Half the school now crosses the corridor when you pass.*\n\n*On Christmas Day Hermione's potion is ready. Two drugged cakes later, you and Ron are Crabbe and Goyle, and Draconia, who stayed at school over Christmas, leads you down into the green light of the Slytherin common room.*\n\n**Draconia:** \"I wish I knew who it was. I could help them. Father won't tell me anything, except that last time a Muggle-born died and whoever did it was expelled. He treats me as if I can't keep a secret.\"",
+        "text": "*Justin Finch-Fletchley and Nearly Headless Nick were found petrified a week after the duelling club, with you standing over them. Half the school now crosses the corridor when you pass.*\n\n[picture green-common-room] *On Christmas Day Hermione's potion is ready. Two drugged cakes later, you and Ron are Crabbe and Goyle, and Draconia, who stayed at school over Christmas, leads you down into the green light of the Slytherin common room.*\n\n[picture green-common-room] **Draconia:** \"I wish I knew who it was. I could help them. Father won't tell me anything, except that last time a Muggle-born died and whoever did it was expelled. He treats me as if I can't keep a secret.\"",
         "variants": [
           {
             "requires": {
@@ -1069,10 +1079,11 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*Justin Finch-Fletchley and Nearly Headless Nick were found petrified a week after the duelling club, with you standing over them. Half the school now crosses the corridor when you pass.*\n\n*On Christmas Day Hermione's potion is ready. Two drugged cakes later, you and Ron are Crabbe and Goyle, and Draconia, who stayed at school over Christmas, leads you down into the green light of the Slytherin common room.*\n\n*She sits down by the fire and does not sneer at anyone. She is paler than you have ever seen her, and there is a grey feather caught in her hair.*\n\n**Draconia:** \"Tell me honestly. Have I been acting strangely? I keep losing hours. I wake up with my shoes wet. And there's something I write in at night, and it... it writes back.\""
+            "text": "*Justin Finch-Fletchley and Nearly Headless Nick were found petrified a week after the duelling club, with you standing over them. Half the school now crosses the corridor when you pass.*\n\n[picture green-common-room] *On Christmas Day Hermione's potion is ready. Two drugged cakes later, you and Ron are Crabbe and Goyle, and Draconia, who stayed at school over Christmas, leads you down into the green light of the Slytherin common room.*\n\n[picture green-common-room] *She sits down by the fire and does not sneer at anyone. She is paler than you have ever seen her, and there is a grey feather caught in her hair.*\n\n[picture green-common-room] **Draconia:** \"Tell me honestly. Have I been acting strangely? I keep losing hours. I wake up with my shoes wet. And there's something I write in at night, and it... it writes back.\""
           }
         ]
-      }
+      },
+      "art": "green-common-room"
     },
     {
       "id": "valentine",
@@ -1161,7 +1172,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*In January, while Hermione was in the hospital wing growing out a cat's whiskers, you found a diary in Moaning Myrtle's flooded bathroom, thrown into the cistern. It is fifty years old and completely blank, except for a name on the first page: T. M. Riddle.*\n\n*On Valentine's Day Lockhart sets a crowd of grumpy dwarfs dressed as cupids loose on the school with singing cards. One of them catches you in a crowded corridor, sits on your legs, and sings you a poem about your eyes. Your bag splits. The diary skids across the floor and stops at Draconia's feet.*\n\n**Draconia:** \"What's this, Potter? Your secret diary?\"\n\n*Behind her, Ginny has gone as white as the wall.*",
+        "text": "*In January, while Hermione was in the hospital wing growing out a cat's whiskers, you found a diary in Moaning Myrtle's flooded bathroom, thrown into the cistern. It is fifty years old and completely blank, except for a name on the first page: T. M. Riddle.*\n\n[picture diary-at-her-feet] *On Valentine's Day Lockhart sets a crowd of grumpy dwarfs dressed as cupids loose on the school with singing cards. One of them catches you in a crowded corridor, sits on your legs, and sings you a poem about your eyes. Your bag splits. The diary skids across the floor and stops at Draconia's feet.*\n\n[picture diary-at-her-feet] **Draconia:** \"What's this, Potter? Your secret diary?\"\n\n[picture diary-at-her-feet] *Behind her, Ginny has gone as white as the wall.*",
         "variants": [
           {
             "requires": {
@@ -1189,6 +1200,19 @@
               ]
             },
             "text": "*You remember what Draconia told you at Christmas, about a black book her father hid in Ginny's cauldron.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "diary-at-her-feet",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_took_diary"
+              ]
+            },
+            "id": ""
           }
         ]
       }
@@ -1244,7 +1268,7 @@
       "script": {
         "speaker": "riddle",
         "emotion": "neutral",
-        "text": "*That night you dip your quill and write in the diary. The ink sinks into the page and vanishes. Then, slowly, words come back in a hand that isn't yours. Tom Riddle. He would like to show you something.*\n\n*The page pulls you in. You stand in Hogwarts fifty years ago: a girl is dead, the school may close, and a polite, handsome sixteen-year-old called Riddle catches a huge, clumsy, much younger Hagrid with something hairy and many-legged in a box. Hagrid is expelled for opening the Chamber.*\n\n*You come back on your own bed with Ron shaking you by the shoulder.*\n\n*Three weeks later the diary is gone. Someone turned out everything in your dormitory to find it, and only a Gryffindor could have got in.*",
+        "text": "*That night you dip your quill and write in the diary. The ink sinks into the page and vanishes. Then, slowly, words come back in a hand that isn't yours. Tom Riddle. He would like to show you something.*\n\n[picture the-memory] *The page pulls you in. You stand in Hogwarts fifty years ago: a girl is dead, the school may close, and a polite, handsome sixteen-year-old called Riddle catches a huge, clumsy, much younger Hagrid with something hairy and many-legged in a box. Hagrid is expelled for opening the Chamber.*\n\n*You come back on your own bed with Ron shaking you by the shoulder.*\n\n*Three weeks later the diary is gone. Someone turned out everything in your dormitory to find it, and only a Gryffindor could have got in.*",
         "variants": [
           {
             "requires": {
@@ -1252,10 +1276,11 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*That night you dip your quill and write in the diary. The ink sinks into the page and vanishes. Then, slowly, words come back in a hand that isn't yours. Tom Riddle. He would like to show you something.*\n\n*The page pulls you in. You stand in Hogwarts fifty years ago: a girl is dead, the school may close, and a polite, handsome sixteen-year-old called Riddle catches a huge, clumsy, much younger Hagrid with something hairy and many-legged in a box. Hagrid is expelled for opening the Chamber.*\n\n*You come back on your own bed with Ron shaking you by the shoulder.*\n\n*Three weeks later the diary is gone: someone went through your bag in the changing room while you were showering after practice. The Slytherin team had the pitch next.*"
+            "text": "*That night you dip your quill and write in the diary. The ink sinks into the page and vanishes. Then, slowly, words come back in a hand that isn't yours. Tom Riddle. He would like to show you something.*\n\n[picture the-memory] *The page pulls you in. You stand in Hogwarts fifty years ago: a girl is dead, the school may close, and a polite, handsome sixteen-year-old called Riddle catches a huge, clumsy, much younger Hagrid with something hairy and many-legged in a box. Hagrid is expelled for opening the Chamber.*\n\n*You come back on your own bed with Ron shaking you by the shoulder.*\n\n*Three weeks later the diary is gone: someone went through your bag in the changing room while you were showering after practice. The Slytherin team had the pitch next.*"
           }
         ]
-      }
+      },
+      "art": "the-memory"
     },
     {
       "id": "hermione",
@@ -1290,7 +1315,7 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "sad",
-        "text": "*Hermione had an idea and ran to the library. That is the last thing she did. They find her at the foot of the library stairs with a Ravenclaw prefect, both of them stiff as statues, a small round mirror on the floor beside them.*\n\n*That night you and Ron go down to Hagrid's under the Invisibility Cloak. You have hardly sat down when there is a knock: the Minister for Magic, come to take Hagrid to Azkaban so as to be seen doing something. Then Lucius Malfoy, with an order from the school governors suspending Dumbledore.*\n\n*Hagrid ducks under the door frame on his way out and says, to nobody in particular, that anybody who wanted to find things out would only have to follow the spiders. And somebody should feed Fang.*",
+        "text": "*Hermione had an idea and ran to the library. That is the last thing she did. They find her at the foot of the library stairs with a Ravenclaw prefect, both of them stiff as statues, a small round mirror on the floor beside them.*\n\n[picture hagrid-taken] *That night you and Ron go down to Hagrid's under the Invisibility Cloak. You have hardly sat down when there is a knock: the Minister for Magic, come to take Hagrid to Azkaban so as to be seen doing something. Then Lucius Malfoy, with an order from the school governors suspending Dumbledore.*\n\n[picture hagrid-taken] *Hagrid ducks under the door frame on his way out and says, to nobody in particular, that anybody who wanted to find things out would only have to follow the spiders. And somebody should feed Fang.*",
         "also": [
           {
             "requires": {
@@ -1326,7 +1351,8 @@
             "text": "*Draconia has not been to a meal in a week. Pansy says she is ill. Pansy looks frightened.*"
           }
         ]
-      }
+      },
+      "art": "hagrid-taken"
     },
     {
       "id": "spiders",
@@ -1674,7 +1700,8 @@
         {
           "id": "draconia",
           "slot": "center",
-          "emotion": "angry"
+          "emotion": "angry",
+          "look": "draconia-robes"
         }
       ],
       "ending": {
@@ -1762,7 +1789,8 @@
         {
           "id": "draconia",
           "slot": "center",
-          "emotion": "sad"
+          "emotion": "sad",
+          "look": "draconia-robes"
         }
       ],
       "ending": {

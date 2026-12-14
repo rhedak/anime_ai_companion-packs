@@ -16,7 +16,11 @@ def main():
     jobs = json.load(open(os.path.join(HERE, sys.argv[1])))
     only = set(sys.argv[2:])
     first = True
+    timeouts = 0
+    skip = set(os.environ.get('SKIP', '').split(','))
     for job in jobs:
+        if job['name'] in skip:
+            continue
         if only and job['name'] not in only:
             continue
         out = os.path.join(HERE, 'originals', job['name'] + '.jpg')
@@ -42,10 +46,17 @@ def main():
             time.sleep(PAUSE)
         if p.returncode != 0 or not os.path.exists(out):
             refused = 'FILTER' in tail or 'refus' in tail.lower() or 'policy' in tail.lower()
-            print(('REFUSED ' if refused else 'FAILED ') + job['name'], 'exit', p.returncode, '\n' + tail, flush=True)
-            if not refused:
+            # no picture within Flow's wait after submit: a silent refusal or the day's allowance;
+            # skip it once, stop on the second in a row
+            timeout = 'TransportTimeoutError' in tail
+            if timeout:
+                timeouts += 1
+            print(('REFUSED ' if refused else 'TIMEOUT ' if timeout else 'FAILED ') + job['name'], 'exit', p.returncode,
+                  '\n' + tail[-600:], flush=True)
+            if not refused and not (timeout and timeouts < 2):
                 sys.exit(1)
             continue
+        timeouts = 0
         print('done', job['name'], flush=True)
     print('all done', flush=True)
 

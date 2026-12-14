@@ -163,7 +163,33 @@
   "sheet": "harry-twelve",
   "curls": 0.16
  },
- "backgrounds": {},
+ "backgrounds": {
+  "knockturn": "../../../malfoid-webcomic/bible/refs/places/knockturn_alley_master.jpg",
+  "bookshop": "../../../malfoid-webcomic/bible/refs/places/flourish_blotts_master.png",
+  "kings-cross": "../../../malfoid-webcomic/bible/refs/places/platform_train_side_master.png",
+  "great-hall": "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png",
+  "pitch": "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master.png",
+  "corridor": "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png",
+  "slytherin-common": "../../../malfoid-webcomic/bible/refs/places/ch15_slytherin_common_master.png",
+  "dormitory": "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_boys_dorm_master.png",
+  "hagrids-hut": "../../../malfoid-webcomic/bible/refs/places/ch17_hut_inside_master.png",
+  "forest": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
+  "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",
+  "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png"
+ },
  "endings": {},
- "scenes": {}
+ "scenes": {
+  "cabinet-crack": "originals/scene-cabinet-crack.jpg",
+  "cauldron-book": "originals/scene-cauldron-book.jpg",
+  "brick-wall": "originals/scene-brick-wall.jpg",
+  "under-the-bench": "originals/scene-under-the-bench.jpg",
+  "new-brooms": "originals/scene-new-brooms.jpg",
+  "wall-message": "originals/scene-wall-message.jpg",
+  "rogue-bludger": "originals/scene-rogue-bludger.jpg",
+  "duelling-stage": "originals/scene-duelling-stage.jpg",
+  "green-common-room": "originals/scene-green-common-room.jpg",
+  "diary-at-her-feet": "originals/scene-diary-at-her-feet.jpg",
+  "the-memory": "originals/scene-the-memory.jpg",
+  "hagrid-taken": "originals/scene-hagrid-taken.jpg"
+ }
 }
