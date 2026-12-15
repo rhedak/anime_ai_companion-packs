@@ -247,12 +247,14 @@
           "setFlags": [
             "malkin_kind"
           ],
-          "label": "Ask her about flying, and tell her Hagrid is the best thing that has happened to you."
+          "label": "Ask her about flying, and tell her Hagrid is the best thing that has happened to you.",
+          "reply": "*She talks about flying for a whole minute, quick and bright, as if she has waited all summer for someone to ask. When you say Hagrid is the best thing that has ever happened to you, she blinks, and for once doesn't argue.* **Draconia:** \"Well. He is very large.\" *Then Madam Malkin lets her down from the stool, and she is gone in a swirl of new robes.*"
         },
         {
           "intent": "Is cold or curt with her, or just waits for the fitting to end",
           "nextBeat": "train",
-          "label": "Say nothing much and wait for Madam Malkin to finish."
+          "label": "Say nothing much and wait for Madam Malkin to finish.",
+          "reply": "*You don't say much. She talks on about brooms and families for a while, gives up on you, and when Madam Malkin lets her down from the stool she leaves without saying goodbye.*"
         }
       ],
       "script": {
@@ -294,7 +296,8 @@
           "setFlags": [
             "train_refused"
           ],
-          "label": "Refuse her hand and tell her Ron is worth ten of her."
+          "label": "Refuse her hand and tell her Ron is worth ten of her.",
+          "reply": "*You keep your hands in your pockets and tell her Ron is worth ten of her. Her hand drops. Her cheeks go pink, and she tells you, very coldly, that you'll be sorry you chose like that, and sweeps out with Crabbe and Goyle behind her. Ron grins at you through a mouthful of Chocolate Frog.*"
         },
         {
           "intent": "Refuses her hand but politely, without insulting her, leaving a door open",
@@ -306,7 +309,8 @@
           "setFlags": [
             "train_door_open"
           ],
-          "label": "Decline politely: you'd rather make up your own mind, but no hard feelings."
+          "label": "Decline politely: you'd rather make up your own mind, but no hard feelings.",
+          "reply": "*You tell her you'd rather make up your own mind about people, but no hard feelings. She looks at you as if nobody has ever told her no so politely. Then she nods, once, and goes. Ron lets out a breath he seems to have been holding since the door opened.*"
         },
         {
           "intent": "Shakes her hand, but still stands up for Ron",
@@ -318,7 +322,8 @@
           "setFlags": [
             "train_shook_hand"
           ],
-          "label": "Shake her hand, and tell her to leave Ron alone."
+          "label": "Shake her hand, and tell her to leave Ron alone.",
+          "reply": "*You shake her hand and tell her to leave Ron alone. Her grip is cool and firm, and she smiles as if she has won something. She leaves Ron alone, more or less. Ron doesn't say much for the rest of the journey.*"
         }
       ],
       "script": {
@@ -357,7 +362,8 @@
         {
           "intent": "Anything Harry says to the Hat or does in the first weeks",
           "nextBeat": "flying",
-          "label": "Ask the Hat to put you anywhere but Slytherin."
+          "label": "Ask the Hat to put you anywhere but Slytherin.",
+          "reply": "*You grip the edge of the stool and think, as hard as you can, of anywhere else. Anywhere at all, as long as it isn't the green table. The little voice hums, considering, and sounds almost amused. Then it makes up its mind, and shouts its answer to the whole hall.*"
         }
       ],
       "script": {
@@ -427,7 +433,8 @@
           "setFlags": [
             "seeker"
           ],
-          "label": "Grab a broom and go after her."
+          "label": "Grab a broom and go after her.",
+          "reply": "**Hermione:** \"Harry, no!\" *But your hand is already round the handle of the nearest broom.*"
         },
         {
           "intent": "Stays on the ground as Hermione says",
@@ -435,7 +442,8 @@
           "affection": {
             "hermione": 1
           },
-          "label": "Stay on the ground, as Hermione says."
+          "label": "Stay on the ground, as Hermione says.",
+          "reply": "*Your fingers close on the broom handle, and then you make them let go. Hermione lets out her breath.*"
         },
         {
           "intent": "Calls up to her in a friendly way and turns it into a race between two good flyers instead of a fight",
@@ -452,7 +460,8 @@
               "draconia": 2
             }
           },
-          "label": "Call up to her: race you for it, if you're so good."
+          "label": "Call up to her: race you for it, if you're so good.",
+          "reply": "*Draconia laughs down at you from the oak.* **Draconia:** \"You've never been on a broom in your life, Potter. Come on, then.\" *You grab the nearest one.*"
         }
       ],
       "script": {
@@ -489,7 +498,8 @@
               "draconia": 2
             }
           },
-          "label": "Accept. You'll be there."
+          "label": "Accept. You'll be there.",
+          "reply": "**Draconia:** \"Midnight, then.\" *For a moment she looks almost pleased that you said yes. Then she remembers to sneer, and stalks back to the Slytherin table.*"
         },
         {
           "intent": "Accepts the duel",
@@ -502,7 +512,8 @@
               "draconia": 1
             }
           },
-          "label": "Accept. You'll be there."
+          "label": "Accept. You'll be there.",
+          "reply": "**Draconia:** \"Midnight, then.\" *She smiles a little too widely, and on her way back to her table she bends to whisper something to Crabbe that makes him snigger.*"
         },
         {
           "intent": "Declines the duel",
@@ -510,7 +521,8 @@
           "setFlags": [
             "skipped_duel"
           ],
-          "label": "Turn her down: a duel isn't worth being expelled for."
+          "label": "Turn her down: a duel isn't worth being expelled for.",
+          "reply": "*You tell her a duel isn't worth being expelled for. Draconia says, loudly enough for both tables, that it's exactly what a coward would say, and goes. Hermione looks so relieved she nearly hugs you. Ron looks at his plate.*"
         }
       ],
       "script": {
@@ -559,7 +571,8 @@
               "draconia": 2
             }
           },
-          "label": "Accept. You'll be there."
+          "label": "Accept. You'll be there.",
+          "reply": "**Draconia:** \"Midnight, then.\" *For a moment she looks almost pleased that you said yes. Then she remembers to sneer, and stalks back to the Slytherin table.*"
         },
         {
           "intent": "Accepts the duel",
@@ -572,7 +585,8 @@
               "draconia": 1
             }
           },
-          "label": "Accept. You'll be there."
+          "label": "Accept. You'll be there.",
+          "reply": "**Draconia:** \"Midnight, then.\" *She smiles a little too widely, and on her way back to her table she bends to whisper something to Crabbe that makes him snigger.*"
         },
         {
           "intent": "Declines the duel",
@@ -580,7 +594,8 @@
           "setFlags": [
             "skipped_duel"
           ],
-          "label": "Turn her down: a duel isn't worth being expelled for."
+          "label": "Turn her down: a duel isn't worth being expelled for.",
+          "reply": "*You tell her a duel isn't worth being expelled for. Draconia says, loudly enough for both tables, that it's exactly what a coward would say, and goes. Hermione looks so relieved she nearly hugs you. Ron looks at his plate.*"
         }
       ],
       "script": {
@@ -614,7 +629,8 @@
         {
           "intent": "Any reply, as the term goes on",
           "nextBeat": "halloween",
-          "label": "Go to bed, thinking about the trapdoor."
+          "label": "Go to bed, thinking about the trapdoor.",
+          "reply": "*You lie awake for a long time, listening to Ron snore, and wondering what a three-headed dog could be standing on, and why anybody would keep one in a school.*"
         },
         {
           "intent": "Takes revenge by attacking Draconia with a spell",
@@ -625,7 +641,8 @@
           "setFlags": [
             "hexed_early"
           ],
-          "label": "At breakfast, hex her for setting you up."
+          "label": "At breakfast, hex her for setting you up.",
+          "reply": "*At breakfast you walk straight up to the Slytherin table and hex her. Her porridge spoon flies across the hall, Pansy shrieks, and Professor McGonagall is there before it lands. Ten minutes later you are standing in her office.*"
         }
       ],
       "script": {
@@ -659,7 +676,8 @@
         {
           "intent": "Any reply, as the term goes on",
           "nextBeat": "halloween",
-          "label": "Say goodnight and go back to the tower."
+          "label": "Say goodnight and go back to the tower.",
+          "reply": "**Draconia:** \"Goodnight, Potter.\" *She says it as if it were a dare, and goes off down towards the dungeons. You climb back up to the tower with Ron and Hermione, all of you still breathing hard.*"
         },
         {
           "intent": "Attacks her with a spell as she turns to leave",
@@ -670,7 +688,8 @@
           "setFlags": [
             "hexed_early"
           ],
-          "label": "As she turns to go, hex her for the whole evening."
+          "label": "As she turns to go, hex her for the whole evening.",
+          "reply": "*As she turns to go, you hex her for the whole evening. She stumbles against the banister, and when she looks back her face is hurt, and then very cold. Somebody tells. In the morning, Professor McGonagall sends for you.*"
         }
       ],
       "script": {
@@ -706,7 +725,8 @@
           "setFlags": [
             "troll_saved"
           ],
-          "label": "Go and find her yourselves."
+          "label": "Go and find her yourselves.",
+          "reply": "*You and Ron turn and push the other way through the crowd, down towards the dungeons. Then a stench like a blocked drain in summer reaches you, and round the corner something huge is dragging its feet.*"
         },
         {
           "intent": "Tells a prefect or a teacher instead of going himself",
@@ -714,7 +734,8 @@
           "setFlags": [
             "troll_teacher"
           ],
-          "label": "Find a prefect and tell them."
+          "label": "Find a prefect and tell them.",
+          "reply": "*You find Percy and tell him. He goes very white, straightens his badge, and marches off to find a teacher. Then you and Ron are swept upstairs with everyone else, thinking about Hermione the whole way.*"
         }
       ],
       "script": {
@@ -798,7 +819,8 @@
         {
           "intent": "Any reply, as the year goes on",
           "nextBeat": "quidditch",
-          "label": "Head back to the tower with your new friend."
+          "label": "Head back to the tower with your new friend.",
+          "reply": "*The three of you walk back up to Gryffindor Tower together, still shaking. Nobody says a word about that morning. Nobody needs to.*"
         }
       ],
       "script": {
@@ -832,7 +854,8 @@
         {
           "intent": "Any reply, as winter comes",
           "nextBeat": "christmas",
-          "label": "Start searching the library for Nicolas Flamel."
+          "label": "Start searching the library for Nicolas Flamel.",
+          "reply": "*You spend every spare hour in the library with Ron and Hermione, going through book after book. Nicolas Flamel isn't in any of them, and Hermione takes it personally.*"
         },
         {
           "intent": "Attacks Draconia with a spell although McGonagall has warned him",
@@ -842,7 +865,8 @@
               "hexed_early"
             ]
           },
-          "label": "Go after Draconia with your wand, warning or no warning."
+          "label": "Go after Draconia with your wand, warning or no warning.",
+          "reply": "*You find her outside the Great Hall, and your wand is out before you have thought about it. Filch is there before the spell has even faded.*"
         }
       ],
       "script": {
@@ -915,7 +939,8 @@
         {
           "intent": "Takes Dumbledore's advice and lets the Mirror go",
           "nextBeat": "legs",
-          "label": "Promise him you'll let the Mirror go."
+          "label": "Promise him you'll let the Mirror go.",
+          "reply": "*You promise him. Dumbledore nods as if he believes you, and you find that you mean it. You never go back to the dusty classroom.*"
         },
         {
           "intent": "Lets the Mirror go, and also sends Draconia a Christmas note with Hedwig",
@@ -931,12 +956,14 @@
               "draconia": 2
             }
           },
-          "label": "Let it go, and send Hedwig to Draconia with a Christmas note."
+          "label": "Let it go, and send Hedwig to Draconia with a Christmas note.",
+          "reply": "*You let the mirror go. Before bed you climb up to the Owlery and send Hedwig off into the snow with a short note: Happy Christmas, from Harry. You have no idea what Draconia will make of it.*"
         },
         {
           "intent": "Keeps searching for the Mirror night after night despite the warning",
           "nextBeat": "bad_expelled",
-          "label": "Go looking for the Mirror again anyway."
+          "label": "Go looking for the Mirror again anyway.",
+          "reply": "*You tell him you understand. But the next night you are out under the Cloak again, and the night after that, trying every door.*"
         }
       ],
       "script": {
@@ -994,7 +1021,8 @@
           "setFlags": [
             "neville_helped"
           ],
-          "label": "Help Neville up and ignore her."
+          "label": "Help Neville up and ignore her.",
+          "reply": "*You get Neville up, take his arm, and help him hop off towards the common room without giving Draconia so much as a glance. Hermione undoes the jinx in a moment. Behind you, Pansy has stopped laughing.*"
         },
         {
           "intent": "Challenges her about it, without attacking her",
@@ -1005,7 +1033,8 @@
           "setFlags": [
             "called_her_out"
           ],
-          "label": "Ask her if that was her idea of a fair fight."
+          "label": "Ask her if that was her idea of a fair fight.",
+          "reply": "*You ask her if that was her idea of a fair fight. Pansy laughs louder. Draconia doesn't. She goes pink, says it was only a joke, and walks away before anyone can see her face.*"
         },
         {
           "intent": "Attacks her back with a spell",
@@ -1021,7 +1050,8 @@
               "hexed_early"
             ]
           },
-          "label": "Pay her back with a jinx of your own."
+          "label": "Pay her back with a jinx of your own.",
+          "reply": "*You jinx her right back. Her own legs snap together and she topples into Pansy with a shriek. Neville stares at you as if you had grown a second head, and somewhere behind you a prefect starts shouting for a teacher.*"
         },
         {
           "intent": "Attacks her back with a spell",
@@ -1031,7 +1061,8 @@
               "hexed_early"
             ]
           },
-          "label": "Pay her back with a jinx of your own."
+          "label": "Pay her back with a jinx of your own.",
+          "reply": "*You jinx her right back, in front of half the school, and Professor McGonagall is standing in the doorway of the Great Hall, watching. She has warned you once already.*"
         }
       ],
       "script": {
@@ -1084,7 +1115,8 @@
           "setFlags": [
             "draconia_reported"
           ],
-          "label": "Plan the handover, and hope she keeps quiet."
+          "label": "Plan the handover, and hope she keeps quiet.",
+          "reply": "*You, Ron and Hermione plan it down to the minute: the Cloak, the crate, the tower at midnight. Nobody says it out loud, but all three of you keep glancing at the Slytherin table, where Draconia is smiling to herself.*"
         },
         {
           "intent": "Seeks Draconia out alone and asks her to keep the dragon secret",
@@ -1100,7 +1132,8 @@
               "draconia": 3
             }
           },
-          "label": "Find Draconia alone and ask her to keep the secret."
+          "label": "Find Draconia alone and ask her to keep the secret.",
+          "reply": "*You find her alone by the greenhouses and ask her, plainly, not to tell. She looks at you for a long moment.* **Draconia:** \"A dragon, Potter. In a wooden house.\" *Then she shrugs, and says she supposes she never saw anything.*"
         }
       ],
       "script": {
@@ -1158,7 +1191,8 @@
         {
           "intent": "Any reply, as the weeks go by until the detention",
           "nextBeat": "forest_walk",
-          "label": "Serve your detention."
+          "label": "Serve your detention.",
+          "reply": "*You take it without arguing. For a week half the school hisses when you walk past, and then the note about your detention comes at breakfast: eleven o'clock tonight.*"
         }
       ],
       "script": {
@@ -1208,12 +1242,14 @@
           "setFlags": [
             "asked_flying"
           ],
-          "label": "Ask her what the castle looks like from the air at night."
+          "label": "Ask her what the castle looks like from the air at night.",
+          "reply": "*You ask her what the castle looks like from the air at night. For a while she doesn't answer. Then she tells you: the windows like a hundred candles, the lake as black as ink, the wind so cold up there you can't feel your face. Her breathing slows while she talks.*"
         },
         {
           "intent": "Says little and watches the way",
           "nextBeat": "forest",
-          "label": "Watch the trail and say nothing."
+          "label": "Watch the trail and say nothing.",
+          "reply": "*You watch the silver trail and say nothing. Neither does she. Fang pads on ahead, and the quiet goes on until it is almost comfortable.*"
         },
         {
           "intent": "Mocks her for being frightened",
@@ -1224,7 +1260,8 @@
           "setFlags": [
             "mocked_forest"
           ],
-          "label": "Ask if she wants her father to come and hold her hand."
+          "label": "Ask if she wants her father to come and hold her hand.",
+          "reply": "*You ask if she wants her father to come and hold her hand. She stops. You see her face in the lantern light for a moment, and then she walks on ahead with Fang, faster than before, and says nothing more at all.*"
         }
       ],
       "script": {
@@ -1274,7 +1311,8 @@
               "draconia": 3
             }
           },
-          "label": "Stand your ground, and tell Draconia to run for Hagrid."
+          "label": "Stand your ground, and tell Draconia to run for Hagrid.",
+          "reply": "*You step in front of her without thinking, and when you tell her to run for Hagrid your voice comes out steadier than you feel.*"
         },
         {
           "intent": "Stands his ground, stays with Draconia, or tells her to run for Hagrid",
@@ -1284,7 +1322,8 @@
               "draconia": 2
             }
           },
-          "label": "Stand your ground, and tell Draconia to run for Hagrid."
+          "label": "Stand your ground, and tell Draconia to run for Hagrid.",
+          "reply": "*You step in front of her without thinking, and when you tell her to run for Hagrid your voice comes out steadier than you feel.*"
         },
         {
           "intent": "Runs back the way they came",
@@ -1292,12 +1331,14 @@
           "label": "Run back the way you came.",
           "setFlags": [
             "ran_back"
-          ]
+          ],
+          "reply": "*You turn and run, branches tearing at your robes, but your scar is burning so badly you can hardly see where you are going.*"
         },
         {
           "intent": "Goes after the hooded figure alone, deeper into the forest",
           "nextBeat": "bad_forest",
-          "label": "Go after the hooded figure alone."
+          "label": "Go after the hooded figure alone.",
+          "reply": "*You leave Draconia where she stands and step out into the clearing, after the hooded thing, with your scar on fire.*"
         }
       ],
       "script": {
@@ -1346,7 +1387,8 @@
         {
           "intent": "Any reply, as exams approach",
           "nextBeat": "exams",
-          "label": "Go back to the castle with the others."
+          "label": "Go back to the castle with the others.",
+          "reply": "*Firenze leaves you at the edge of the trees. On the long walk back nobody talks much, and Draconia keeps close beside you the whole way, not quite looking at you.*"
         }
       ],
       "script": {
@@ -1369,7 +1411,8 @@
         {
           "intent": "Any reply, as exams approach",
           "nextBeat": "exams",
-          "label": "Go back to the castle with the others."
+          "label": "Go back to the castle with the others.",
+          "reply": "*You walk back to the castle in the grey light before dawn, your scar still throbbing, with Firenze's question walking along beside you the whole way.*"
         }
       ],
       "script": {
@@ -1424,7 +1467,8 @@
         {
           "intent": "Decides to go through the trapdoor tonight with Ron and Hermione",
           "nextBeat": "trapdoor",
-          "label": "Go through the trapdoor tonight with Ron and Hermione."
+          "label": "Go through the trapdoor tonight with Ron and Hermione.",
+          "reply": "*You look at each other, and nobody needs to say it. Tonight, then. The three of you.*"
         },
         {
           "intent": "Wants Draconia along and goes to find her first",
@@ -1434,12 +1478,14 @@
               "draconia": 2
             }
           },
-          "label": "Find Draconia before you go."
+          "label": "Find Draconia before you go.",
+          "reply": "*Ron groans. Hermione says nothing at all, which is worse. You go and look for Draconia anyway.*"
         },
         {
           "intent": "Decides to leave it to the teachers and stays in bed",
           "nextBeat": "bad_stone_lost",
-          "label": "Leave it to the teachers, and go to bed."
+          "label": "Leave it to the teachers, and go to bed.",
+          "reply": "*You tell each other that McGonagall must know best. Hermione looks miserable. Ron looks relieved, then guilty about it.*"
         }
       ],
       "script": {
@@ -1491,7 +1537,8 @@
               "draconia": 3
             }
           },
-          "label": "Tell her the truth, all of it."
+          "label": "Tell her the truth, all of it.",
+          "reply": "*You tell her everything: the dog, the Stone, Snape, the hooded thing in the Forest. She listens without interrupting once. Then she says, very calmly, that you had better not be wrong about Snape, and that she will be outside the portrait hole at eleven.*"
         },
         {
           "intent": "Tells her the whole truth about the Stone and asks for her help",
@@ -1504,7 +1551,8 @@
               "draconia": 2
             }
           },
-          "label": "Tell her the truth, all of it."
+          "label": "Tell her the truth, all of it.",
+          "reply": "*You tell her everything: the dog, the Stone, Snape, the hooded thing in the Forest. She hears you out, then shakes her head and steps back. She won't tell a soul, she says, but she is not throwing away her whole future on one of your stories. She goes down the stairs and doesn't look back.*"
         },
         {
           "intent": "Tells her the whole truth about the Stone and asks for her help",
@@ -1522,7 +1570,8 @@
               "draconia": 3
             }
           },
-          "label": "Tell her the truth, all of it."
+          "label": "Tell her the truth, all of it.",
+          "reply": "*You tell her everything: the dog, the Stone, Snape, the hooded thing in the Forest. She hears you out, then shakes her head and steps back. She won't tell a soul, she says, but she is not throwing away her whole future on one of your stories. She goes down the stairs and doesn't look back.*"
         },
         {
           "intent": "Praises her flying and says they need her for it",
@@ -1545,7 +1594,8 @@
               "draconia": 4
             }
           },
-          "label": "Tell her you need the best flyer in the year."
+          "label": "Tell her you need the best flyer in the year.",
+          "reply": "*You tell her you need the best flyer in the year. She opens her mouth to say something cutting, and shuts it again. Then, very coolly, she says she will be outside the portrait hole at eleven, since somebody has to keep you alive.*"
         },
         {
           "intent": "Praises her flying and says they need her for it",
@@ -1558,7 +1608,8 @@
               "draconia": 3
             }
           },
-          "label": "Tell her you need the best flyer in the year."
+          "label": "Tell her you need the best flyer in the year.",
+          "reply": "*You tell her you need the best flyer in the year. For a second she looks pleased, then suspicious, and then she laughs at you and says flattery won't get her expelled. She goes down the stairs alone.*"
         },
         {
           "intent": "Praises her flying and says they need her for it",
@@ -1576,7 +1627,8 @@
               "draconia": 4
             }
           },
-          "label": "Tell her you need the best flyer in the year."
+          "label": "Tell her you need the best flyer in the year.",
+          "reply": "*You tell her you need the best flyer in the year. For a second she looks pleased, then suspicious, and then she laughs at you and says flattery won't get her expelled. She goes down the stairs alone.*"
         },
         {
           "intent": "Dares or taunts her into coming",
@@ -1588,7 +1640,8 @@
             "draconia_refused",
             "dared_her"
           ],
-          "label": "Dare her. Unless she's frightened."
+          "label": "Dare her. Unless she's frightened.",
+          "reply": "*You dare her, unless she's frightened. Her eyes go cold. She tells you she doesn't take dares from Gryffindors who want to get themselves expelled, and sweeps off down the stairs. Ron looks delighted.*"
         }
       ],
       "script": {
@@ -1622,7 +1675,8 @@
         {
           "intent": "Goes on through the next door",
           "nextBeat": "chess",
-          "label": "Unlock the next door."
+          "label": "Unlock the next door.",
+          "reply": "*The key turns in the lock with a click, and the next door swings open on darkness.*"
         }
       ],
       "script": {
@@ -1698,7 +1752,8 @@
         {
           "intent": "Goes on through the next door",
           "nextBeat": "chess_four",
-          "label": "Unlock the next door together."
+          "label": "Unlock the next door together.",
+          "reply": "*Draconia lands beside you and hands you the key with a flourish, as if she had done it all herself. The lock turns, and the next door swings open on darkness.*"
         }
       ],
       "script": {
@@ -1752,7 +1807,8 @@
         {
           "intent": "Drinks the potion and goes on through the black fire",
           "nextBeat": "quirrell",
-          "label": "Drink the potion and step into the black fire."
+          "label": "Drink the potion and step into the black fire.",
+          "reply": "*The potion is as cold as ice all the way down. You step into the black flames, and they lick at you without burning.*"
         }
       ],
       "script": {
@@ -1786,7 +1842,8 @@
         {
           "intent": "Drinks the potion and goes on through the black fire",
           "nextBeat": "quirrell",
-          "label": "Drink the potion and step into the black fire."
+          "label": "Drink the potion and step into the black fire.",
+          "reply": "*The potion is as cold as ice all the way down. You step into the black flames, and they lick at you without burning.*"
         }
       ],
       "script": {
@@ -1815,12 +1872,14 @@
         {
           "intent": "Refuses and keeps the Stone from them",
           "nextBeat": "feast",
-          "label": "Refuse. He will never have it."
+          "label": "Refuse. He will never have it.",
+          "reply": "*You tell him he will never have it. The face on the back of his head shrieks with rage, and Quirrell lunges for you.*"
         },
         {
           "intent": "Hands over the Stone",
           "nextBeat": "bad_dark_lord",
-          "label": "Hand over the Stone."
+          "label": "Hand over the Stone.",
+          "reply": "*Your hand goes to your pocket. You think of your mother and father waving at you from the mirror, and you take out the Stone.*"
         }
       ],
       "script": {
@@ -1854,7 +1913,8 @@
               "draconia_joined"
             ]
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you hand in your last library book, pack your trunk, and climb aboard the Hogwarts Express with everyone else.*"
         },
         {
           "intent": "Goes home for the summer",
@@ -1867,7 +1927,8 @@
               "draconia": 3
             }
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you hand in your last library book, pack your trunk, and climb aboard the Hogwarts Express with everyone else.*"
         },
         {
           "intent": "Goes home for the summer",
@@ -1880,7 +1941,8 @@
               "draconia": 2
             }
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you hand in your last library book, pack your trunk, and climb aboard the Hogwarts Express with everyone else.*"
         }
       ],
       "script": {
