@@ -3,13 +3,13 @@
     python3 draw.py sheets.json [name ...]
 
 Each entry of the JSON list is {name, refs, prompt, aspect}; refs are paths relative to this folder.
-A picture whose file is already in originals/ is skipped. Draws are two minutes apart (Flow blocks bursts),
+A picture whose file is already in originals/ is skipped. Draws are 30 s apart (Flow's bot check came from parallel bursts),
 and the run stops on the first failure other than a refused prompt, which is reported and skipped.
 """
 import json, os, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PAUSE = 120
+PAUSE = 30
 
 
 def main():
