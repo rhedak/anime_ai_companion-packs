@@ -1,0 +1,66 @@
+{
+ "storyId": "malfoid-year1",
+ "protagonistName": "Harry",
+ "beatId": "end_together",
+ "day": 1,
+ "when": "June 1992",
+ "timeOfDay": "Afternoon",
+ "locationId": "train",
+ "locationName": "The Hogwarts Express",
+ "bg": "train",
+ "cast": [
+  {
+   "id": "draconia",
+   "slot": "left",
+   "emotion": "happy"
+  },
+  {
+   "id": "hermione",
+   "slot": "center",
+   "emotion": "happy"
+  },
+  {
+   "id": "ron",
+   "slot": "right",
+   "emotion": "neutral"
+  }
+ ],
+ "speaker": "draconia",
+ "speakerName": "Draconia Malfoy",
+ "emotion": "happy",
+ "affection": {
+  "draconia": 9,
+  "ron": 1,
+  "hermione": 2,
+  "neville": 0,
+  "hagrid": 0,
+  "mcgonagall": 0,
+  "snape": 0,
+  "dumbledore": 0,
+  "quirrell": 0
+ },
+ "flags": [
+  "malkin_kind",
+  "train_door_open",
+  "seeker",
+  "flying_race",
+  "draconia_saw_fluffy",
+  "troll_saved",
+  "christmas_owl",
+  "called_her_out",
+  "draconia_warned",
+  "asked_flying",
+  "draconia_stood",
+  "draconia_joined",
+  "told_truth"
+ ],
+ "improvTurns": 0,
+ "divergenceScore": 0,
+ "suggestWorkMode": false,
+ "ending": {
+  "id": "together",
+  "title": "Four Through the Trapdoor"
+ },
+ "turns": [],
+ "updatedAt": 1797299470264
+}
