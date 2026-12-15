@@ -12,7 +12,10 @@ the books or the films; the brain that plays it is told not to quote them either
 
 *Harry Potter*, its characters and related names are trademarks of **Warner Bros. Entertainment Inc. / Wizarding
 World**, and the books are © J.K. Rowling. This scenario is **not affiliated with, endorsed or sponsored by**
-Warner Bros., Wizarding World Digital or J.K. Rowling. This draft has no pictures of its own yet.
+Warner Bros., Wizarding World Digital or J.K. Rowling. The pictures were made with image models. The characters (`sprites/`, `protagonist.webp`) were cut from
+character sheets drawn with Google Flow from the webcomic's sheets, a year older (Dobby's is the webcomic's own sheet).
+`backgrounds/` are that webcomic's room paintings, and the scene and ending pictures (`scenes/`, `endings/`) were made
+with Google Flow from them.
 
 ## Terms
 
