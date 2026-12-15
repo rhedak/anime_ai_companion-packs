@@ -108,4 +108,13 @@ No romance (they are thirteen), nothing quoted from the books, Trust as the valu
 6. **Boggart:** loneliness; family (father, or mother with `y2_saved`) turning away; **Harry at trust 4 or higher**; flag `boggart_harry` colours her ending depending on how Harry reacted.
 7. **The `[ours?]` ideas all stay:** Lupin keeps the map, Snape asks her to watch Harry, she sees the loop on the second pass, Harry's own boggart is a dementor.
 
-Still to do: the first `story.json` draft from this outline.
+Written (2026-12-15): `stories-src/malfoid-year3/story.json`, 22 beats and 7 endings, no pictures. The story file wins where it differs.
+
+## Changes while writing
+
+- **A fifth Time-Turner outcome, `turner_hidden`:** with low trust the player can tell Hermione to stop using it for a while (she drops three subjects, hermione −1). Draconia sees nothing more and the hourglass is still there for the rescue. Without it a low-trust game could never reach `end_rivals`, because every other low-trust Turner route ends in `bad_turner`.
+- **Ending ids:** `rivals`, `truce`, `together`, `turner`, `kiss`, `buckbeak`, `expelled` (Year Four's carry-over would test `y3_rivals` and so on).
+- **`end_together`** needs `turner_covered`, trust 4 or more, and `draconia_covered` or `hogsmeade_helped`; `end_truce` is trust 3 or more otherwise; `end_rivals` is trust 2 or less.
+- **Boggart:** six choices, three for trust 4 or more (sets `boggart_harry` plus `boggart_stood` or `boggart_silent`) and three below.
+- The `[ours?]` ideas are all in: Lupin keeps the map (`map_lost`), Snape asks her to watch Harry, she sees the loop, Harry's own boggart is a dementor.
+- Walkers: both end with no problems; every ending is reached except the anytime `bad_expelled`.
