@@ -1,0 +1,24 @@
+[
+ {
+  "name": "sheet-lupin-adult",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/snape-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a tall adult man in wizard's robes, front view: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a thin, tired man of about thirty-five with soft light-brown hair that has early streaks of grey, a kind lined face with two or three faint pale scars across one cheek and his nose, warm amber-brown eyes and a gentle half smile. He wears a worn, patched, mended brown-grey robe over a faded waistcoat, a frayed scarf and scuffed shoes, and carries nothing. He looks shabby but dignified and very kind. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-sirius-adult",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/snape-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a tall adult man in wizard's robes, front view: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a gaunt man of about thirty-five who was once very handsome, with long, matted, dark shoulder-length hair, hollow cheeks, deep-set grey eyes with dark rings beneath them, stubble, and a wary, wild but not cruel expression. He wears a ragged, faded grey robe hanging loose on his thin frame over a torn grey shirt, worn trousers and bare, dirty feet. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-buckbeak",
+  "refs": [],
+  "aspect": "4:3",
+  "prompt": "Character sheet of a fantasy creature, side view, anime style with clean ink lines and soft cel shading, plain pure white background, centred, no text, no people: a large proud hippogriff, with the head, beak, front legs, talons and chest of a big grey eagle with feathers in shades of grey and silver-white, fierce orange eyes and a sharp curved beak, and the body, back legs and tail of a grey horse, with large folded grey wings. It stands calm and tall, with one front leg slightly lifted."
+ }
+]

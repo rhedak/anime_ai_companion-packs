@@ -1,0 +1,196 @@
+[
+ {
+  "name": "scene-bow-to-buckbeak",
+  "refs": [
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../malfoid-year2/originals/sheet-draconia-twelve-slytherin.jpg",
+   "originals/sheet-buckbeak.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses in a school robe, reference 2 is the platinum-haired girl with two thin braids in a green-trimmed uniform, reference 3 is a grey hippogriff. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and setting. At the edge of a forest near a stone hut on a bright autumn morning, the boy bows low in the foreground to the proud grey hippogriff, which stands tall and bows its head back to him. Behind him the girl stalks forward with her arms folded and her chin up, not bowing, with a scornful look, and a group of students in school robes watch nervously from a distance. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-golden-hourglass",
+  "refs": [
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg",
+   "../malfoid-year2/originals/sheet-draconia-twelve-slytherin.jpg",
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch22_library_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the girl with big bushy brown hair in a red-and-gold-trimmed school robe, reference 2 is the platinum-haired girl with two thin braids in a green-trimmed uniform, reference 3 is the black-haired boy with round glasses. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and room. In a quiet corner of a tall old library behind the shelves, the bushy-haired girl sits at a table, a tiny golden hourglass on a fine chain glinting at her throat; she looks alarmed, a hand rising to hide it. The platinum-haired girl sits opposite with one finger tapping the table, her eyes narrowed and sharp. The black-haired boy sits between them, uneasy. Warm lamp light. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-boggart",
+  "refs": [
+   "originals/sheet-lupin-adult.jpg",
+   "../malfoid-year2/originals/sheet-draconia-twelve-slytherin.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_defence_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the thin shabby man with light-brown hair and a kind face, reference 2 is the platinum-haired girl with two thin braids in a green-trimmed uniform. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and room. In a classroom a tall old wardrobe stands open with dark smoke curling out of it. The platinum-haired girl faces it with her wand raised and her chin high, though her hand shakes; in front of her stands a tall figure made of shadow in a long black cloak, turning its back on her to walk away. The shabby man steps in from the side with his hand raised, calm and protective. Other students watch silently from the edges. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-head-in-the-snow",
+  "refs": [
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../malfoid-year2/originals/sheet-draconia-twelve-slytherin.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the platinum-haired girl with two thin braids, here in a warm winter coat and scarf. Copy their faces and hair. A snowy street in a tiny old village of crooked cottages with smoking chimneys. At the corner of a cottage, only the boy's head floats in mid-air a metre above the snow, as if his body were invisible, grinning and splattered with mud. In front of him the platinum-haired girl stands with two big heavy boys in winter coats, mud on her coat, her mouth open in outrage and shock as she stares at the floating head. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-dark-shapes-on-the-pitch",
+  "refs": [
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheet: reference 1 is the black-haired boy with round glasses in a red-and-gold sports robe. Copy his face, hair and clothes. Reference 2 is the place: copy its style and setting. A broom game pitch in a violent storm, rain slanting, lightning behind the stands. High in the air, the boy falls backward off his broom with his arms flung out, while three tall black hooded shapes with no faces and tattered cloaks rise toward him out of the grey rain, and a pale cold mist spreads across the stands. Dramatic and frightening but with no injury shown. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-silver-stag",
+  "refs": [
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "originals/sheet-lupin-adult.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch19_classroom_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the thin shabby man with light-brown hair. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and room. At night in an empty classroom with the desks pushed back, the boy stands with his wand raised and from its tip leaps a bright silver stag made of light that fills the room with a soft white glow; the shabby man watches with quiet wonder. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-the-dog-at-the-willow",
+  "refs": [
+   "../malfoid-year2/originals/sheet-ron-twelve-gryffindor.jpg",
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg",
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch18_lawn_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the red-haired freckled boy, reference 2 is the girl with big bushy brown hair, reference 3 is the black-haired boy with round glasses. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and setting. At dusk on a school lawn beside a huge, ancient, thrashing tree with heavy whip-like branches, an enormous black dog with pale eyes drags the red-haired boy by the leg into a gap between the roots at the foot of the tree, the boy clutching at the grass. The girl and the black-haired boy run toward them, shouting. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-the-ruined-room",
+  "refs": [
+   "originals/sheet-sirius-adult.jpg",
+   "originals/sheet-lupin-adult.jpg",
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../malfoid-year2/originals/sheet-ron-twelve-gryffindor.jpg",
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the gaunt long-haired man in a ragged grey robe, reference 2 is the thin shabby man with light-brown hair, reference 3 is the black-haired boy with round glasses, reference 4 is the red-haired freckled boy, reference 5 is the girl with big bushy brown hair. Copy their faces, hair and clothes. A ruined, dusty, boarded-up upstairs room of an old house at night, moonlight through the cracks in the shutters, a broken four-poster bed. The gaunt man stands in the middle holding a wand low, the shabby man beside him with a hand on his shoulder, and the three children stand together facing them, the red-haired boy sitting against the bed with his leg stretched out, all of them tense and listening. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-the-silver-light-on-the-lake",
+  "refs": [
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/hogwarts_lake_castle_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheet: reference 1 is the black-haired boy with round glasses. Copy his face, hair and clothes. Reference 2 is the place: copy its style and setting. Near midnight on a dark shore of a huge lake below a castle, the boy lies on the ground near a long-haired man in grey rags; a great crowd of tall black hooded shapes with no faces drifts across the water toward them under a cold mist; far away across the lake on the opposite shore, a bright silver stag made of light gallops toward them and the dark shapes scatter. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-two-of-them",
+  "refs": [
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg",
+   "originals/sheet-buckbeak.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy with round glasses, reference 2 is the girl with big bushy brown hair, reference 3 is a grey hippogriff. Copy their faces, hair and clothes. Reference 4 is the place: copy its style and setting. At sunset at the edge of a dark forest, the boy and the girl crouch hidden behind tree trunks in the foreground, looking down a long hill toward a stone hut and a pumpkin patch where a grey hippogriff is tied to a post; far down the hill, three tiny figures (a boy with glasses, a red-haired boy, a girl) are walking toward the hut under a shimmering cloak. The two children in front look amazed. Golden light. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-flight-to-the-window",
+  "refs": [
+   "originals/sheet-buckbeak.jpg",
+   "originals/sheet-sirius-adult.jpg",
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is a grey hippogriff, reference 2 is the gaunt long-haired man in a ragged grey robe, reference 3 is the black-haired boy with round glasses, reference 4 is the girl with big bushy brown hair. Copy their faces, hair and clothes. At night under a huge full moon, the grey hippogriff beats its wings outside a small barred window high in a tall castle tower, the boy and the girl riding on its back, the girl clutching the boy; the gaunt man is climbing out of the window onto its back, reaching up, and the bars are bent aside. Far below, a dark lake and distant torches. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-rivals",
+  "refs": [
+   "../malfoid-year2/originals/sheet-draconia-twelve-robes.jpg",
+   "../malfoid-year2/originals/sheet-lucius-full.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/platform_train_side_master.png"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin braids in a plain black travelling cloak, reference 2 is the tall pale man with long white-blond hair and a black cane. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. On a busy railway platform beside a scarlet steam train in the afternoon sun, the pale man and the girl walk away together toward an old brick pillar, he with a hand on her shoulder, she carrying her owl cage, her face set and distant, not looking back. Other families crowd the platform behind. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-truce",
+  "refs": [
+   "../malfoid-year2/originals/sheet-draconia-twelve-robes.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_door_master.png"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 illustration for a children's school adventure story. Character sheet: reference 1 is the platinum-haired girl with two thin braids in a plain black cloak. Copy her face, hair and clothes. Reference 2 is the place: copy its style and setting. In a train corridor, the girl stands alone at the open sliding door of a compartment, one hand on the frame, a little stiff and shy, looking at her shoes and then up at someone inside whom we can't see; the afternoon light through the window gives her hair a soft glow. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-together",
+  "refs": [
+   "../malfoid-year2/originals/sheet-draconia-twelve-slytherin.jpg",
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg",
+   "../malfoid-year2/originals/sheet-ron-twelve-gryffindor.jpg",
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_east_master.png"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin braids in a green-trimmed uniform, reference 2 is the black-haired boy with round glasses, reference 3 is the red-haired freckled boy, reference 4 is the girl with big bushy brown hair. Copy their faces, hair and clothes. Reference 5 is the place: copy its style and setting. Inside a train compartment on a warm summer afternoon, the four children sit together: the platinum-haired girl by the window with a chocolate frog in her hand and a small careful smile, the girl with bushy hair beside her, the two boys opposite, all relaxed. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-turner",
+  "refs": [
+   "../malfoid-year2/originals/sheet-hermione-twelve-gryffindor.jpg",
+   "../malfoid-year2/originals/sheet-harry-twelve.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 illustration for a children's school adventure story. Character sheets: reference 1 is the girl with big bushy brown hair, reference 2 is the black-haired boy with round glasses. Copy their faces, hair and clothes. In a long dim infirmary ward at night with rows of white beds and a tall arched window showing the moon, the girl sits on the end of a bed, her hand pressed to her bare throat where a fine golden chain used to hang, her head bowed; the boy sits beside her looking at the window. Quiet and sad. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-kiss",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/hogwarts_lake_castle_master.png"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 illustration for a children's school adventure story. Reference 1 is the place: copy its style. A tall castle tower at night with a small barred window high up, a faint light going out in it; the great moon behind; far below on the dark lake, tiny torches and, in the sky, a distant black cloud-like shape. Nobody is shown. Quiet and sad. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-buckbeak",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 illustration for a children's school adventure story. Reference 1 is the place: copy its style and setting. A pumpkin patch behind a stone hut at sunset: an empty wooden post in the middle with a loose rope lying on the ground, the pumpkins in long shadows, one giant boot-sized footprint in the soil, a sky of deep orange and purple. Nobody is shown. Quiet and sad. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "bg-three-broomsticks",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/cauldron_shop_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "A wide painted background for an anime visual novel, no people: the cosy crowded inside of an old village inn with a low beamed ceiling, a stone fireplace with a roaring fire, round wooden tables with empty tankards and candles, coats on hooks, frosted windows showing a snowy street, warm amber light. Same style as reference 1: soft painted anime background, no text."
+ },
+ {
+  "name": "bg-shrieking-shack",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "A wide painted background for an anime visual novel, no people: a ruined, dusty upstairs room of an old abandoned house at night, boarded windows with moonlight coming through the cracks, torn wallpaper, a broken four-poster bed with a ragged canopy, overturned chairs and claw marks on the floor. Same style as reference 1: soft painted anime background, no text."
+ },
+ {
+  "name": "bg-hospital-wing",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_boys_dorm_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "A wide painted background for an anime visual novel, no people: a long infirmary ward with two rows of white iron-framed beds with white sheets and screens, tall arched windows, shelves of bottles at the far end, soft blue night light with a warm lamp. Same style as reference 1: soft painted anime background, no text."
+ }
+]

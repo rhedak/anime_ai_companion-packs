@@ -151,31 +151,38 @@
   "locations": {
     "diagon-alley": {
       "name": "Diagon Alley",
-      "placeholderGradient": "linear-gradient(165deg, #2a2f4a 0%, #6a5a50 50%, #c9a66b 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #2a2f4a 0%, #6a5a50 50%, #c9a66b 100%)",
+      "bg": "diagon-alley"
     },
     "train": {
       "name": "The Hogwarts Express",
-      "placeholderGradient": "linear-gradient(165deg, #3a1d1d 0%, #8a2f2a 50%, #d9a066 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #3a1d1d 0%, #8a2f2a 50%, #d9a066 100%)",
+      "bg": "train"
     },
     "hagrids-hut": {
       "name": "Hagrid's hut and the edge of the forest",
-      "placeholderGradient": "linear-gradient(165deg, #1d2a1c 0%, #46603a 50%, #a8b27a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #1d2a1c 0%, #46603a 50%, #a8b27a 100%)",
+      "bg": "hagrids-hut"
     },
     "great-hall": {
       "name": "The Great Hall",
-      "placeholderGradient": "linear-gradient(165deg, #141a33 0%, #2c3a6b 50%, #c9a24a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #141a33 0%, #2c3a6b 50%, #c9a24a 100%)",
+      "bg": "great-hall"
     },
     "library": {
       "name": "The library",
-      "placeholderGradient": "linear-gradient(165deg, #1e1410 0%, #4a3622 50%, #a8844e 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #1e1410 0%, #4a3622 50%, #a8844e 100%)",
+      "bg": "library"
     },
     "defence-classroom": {
       "name": "The Defence classroom",
-      "placeholderGradient": "linear-gradient(165deg, #0f0c14 0%, #2a2438 50%, #7a6a8a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #0f0c14 0%, #2a2438 50%, #7a6a8a 100%)",
+      "bg": "defence-classroom"
     },
     "castle-gates": {
       "name": "The castle gates and lawns",
-      "placeholderGradient": "linear-gradient(165deg, #2a3a4a 0%, #5a7a6a 50%, #c0c8a0 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #2a3a4a 0%, #5a7a6a 50%, #c0c8a0 100%)",
+      "bg": "castle-gates"
     },
     "three-broomsticks": {
       "name": "The Three Broomsticks, Hogsmeade",
@@ -183,15 +190,18 @@
     },
     "corridor": {
       "name": "A castle corridor",
-      "placeholderGradient": "linear-gradient(165deg, #14100c 0%, #3a2c20 50%, #8a6a40 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #14100c 0%, #3a2c20 50%, #8a6a40 100%)",
+      "bg": "corridor"
     },
     "dormitory": {
       "name": "The Gryffindor boys' dormitory",
-      "placeholderGradient": "linear-gradient(165deg, #1a0a0a 0%, #4a1a18 50%, #a0603a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #1a0a0a 0%, #4a1a18 50%, #a0603a 100%)",
+      "bg": "dormitory"
     },
     "pitch": {
       "name": "The Quidditch pitch",
-      "placeholderGradient": "linear-gradient(165deg, #8fb0d8 0%, #c8d8e8 50%, #7a9a5a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #8fb0d8 0%, #c8d8e8 50%, #7a9a5a 100%)",
+      "bg": "pitch"
     },
     "shrieking-shack": {
       "name": "The Shrieking Shack",
@@ -199,7 +209,8 @@
     },
     "lake": {
       "name": "The lake",
-      "placeholderGradient": "linear-gradient(165deg, #0a1220 0%, #1f3a5a 50%, #7a9ab0 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #0a1220 0%, #1f3a5a 50%, #7a9ab0 100%)",
+      "bg": "lake"
     },
     "hospital-wing": {
       "name": "The hospital wing",
@@ -207,15 +218,18 @@
     },
     "tower": {
       "name": "The tower window, high above the lake",
-      "placeholderGradient": "linear-gradient(165deg, #0a0a1a 0%, #1a2040 50%, #4a5a8a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #0a0a1a 0%, #1a2040 50%, #4a5a8a 100%)",
+      "bg": "tower"
     },
     "kings-cross": {
       "name": "King's Cross",
-      "placeholderGradient": "linear-gradient(165deg, #3a3f4a 0%, #6a707a 50%, #b08a5a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #3a3f4a 0%, #6a707a 50%, #b08a5a 100%)",
+      "bg": "kings-cross"
     },
     "privet-drive": {
       "name": "Privet Drive",
-      "placeholderGradient": "linear-gradient(165deg, #1a1a1a 0%, #3a3a3a 50%, #7a7a7a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #1a1a1a 0%, #3a3a3a 50%, #7a7a7a 100%)",
+      "bg": "privet-drive"
     }
   },
   "startBeat": "leaky",
@@ -527,8 +541,9 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "happy",
-        "text": "*Hagrid's first lesson as a teacher is at the edge of the forest. The books bite, and Hagrid has brought something else to meet you: a hippogriff, half horse, half eagle, with orange eyes that do not blink. \"Beautiful, isn't he?\" says Hagrid. \"Buckbeak. But proud. You bow, and you wait, and you never insult him.\"*\n\n*Harry bows, and Buckbeak bows back, and you are allowed to ride him a little, and you forget for a few wonderful minutes everything about dementors.*\n\n*Draconia has been watching with her arms folded and her mouth curled. \"I am not going to bow to a chicken,\" she says, loudly. She walks straight toward the hippogriff without bowing at all.*"
-      }
+        "text": "*Hagrid's first lesson as a teacher is at the edge of the forest. The books bite, and Hagrid has brought something else to meet you: a hippogriff, half horse, half eagle, with orange eyes that do not blink. \"Beautiful, isn't he?\" says Hagrid. \"Buckbeak. But proud. You bow, and you wait, and you never insult him.\"*\n\n*Harry bows, and Buckbeak bows back, and you are allowed to ride him a little, and you forget for a few wonderful minutes everything about dementors.*\n\n[picture bow-to-buckbeak] *Draconia has been watching with her arms folded and her mouth curled. \"I am not going to bow to a chicken,\" she says, loudly. She walks straight toward the hippogriff without bowing at all.*"
+      },
+      "art": "bow-to-buckbeak"
     },
     {
       "id": "sling",
@@ -738,8 +753,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "thinking",
-        "text": "*Hermione has signed up for every lesson Hogwarts has, which cannot be done, and somehow she does it. You haven't asked how. She has dark circles under her eyes and she is never late.*\n\n*Draconia finds the two of you in the library, in the corner behind the Charms shelves, and sits down across from Hermione as if she had been invited.*\n\n**Draconia:** \"You came out of Arithmancy this morning at ten. You came out of Defence at ten, too. Ten past, if I'm generous.\" *She taps one finger on the table.* \"And you have a chain round your neck with something gold on the end. I do read, Granger. I know exactly what that is.\"\n\n*Hermione goes the colour of the tablecloth.*"
-      }
+        "text": "*Hermione has signed up for every lesson Hogwarts has, which cannot be done, and somehow she does it. You haven't asked how. She has dark circles under her eyes and she is never late.*\n\n*Draconia finds the two of you in the library, in the corner behind the Charms shelves, and sits down across from Hermione as if she had been invited.*\n\n[picture golden-hourglass] **Draconia:** \"You came out of Arithmancy this morning at ten. You came out of Defence at ten, too. Ten past, if I'm generous.\" *She taps one finger on the table.* \"And you have a chain round your neck with something gold on the end. I do read, Granger. I know exactly what that is.\"\n\n[picture golden-hourglass] *Hermione goes the colour of the tablecloth.*"
+      },
+      "art": "golden-hourglass"
     },
     {
       "id": "boggart",
@@ -859,7 +875,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "happy",
-        "text": "*Professor Lupin's first Defence lesson is held in the staff room, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is Harry's turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n*A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n*Her father is standing in front of her. Lucius Malfoy, in his long black cloak, looks at her coldly and says, in a very quiet voice, that he doesn't want anything to do with her anymore. He says it as if reading out a bill. Then he turns his back on her and walks away, and she does not move.*",
+        "text": "*Professor Lupin's first Defence lesson is held in the staff room, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is Harry's turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n[picture boggart] *A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart] *Her father is standing in front of her. Lucius Malfoy, in his long black cloak, looks at her coldly and says, in a very quiet voice, that he doesn't want anything to do with her anymore. He says it as if reading out a bill. Then he turns his back on her and walks away, and she does not move.*",
         "variants": [
           {
             "requires": {
@@ -878,7 +894,20 @@
                 "draconia": 3
               }
             },
-            "text": "*Professor Lupin's first Defence lesson is held in the staff room, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is Harry's turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n*A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n*Her mother is standing in front of her. Narcissa, in the pale blue she wears at King's Cross, looks at her for a moment as if she were a stranger and says, very gently, that she can't do this any more and that Draconia should go. She turns her back. The wand shakes in Draconia's hand.*"
+            "text": "*Professor Lupin's first Defence lesson is held in the staff room, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is Harry's turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n[picture boggart] *A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart] *Her mother is standing in front of her. Narcissa, in the pale blue she wears at King's Cross, looks at her for a moment as if she were a stranger and says, very gently, that she can't do this any more and that Draconia should go. She turns her back. The wand shakes in Draconia's hand.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "boggart",
+        "variants": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 4
+              }
+            },
+            "id": ""
           }
         ]
       }

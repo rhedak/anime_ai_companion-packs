@@ -1,0 +1,88 @@
+{
+ "story": "../../stories-src/malfoid-year3",
+ "sheets": "sheets",
+ "masks": "masks",
+ "faceEdits": "face-edits",
+ "canvas": [
+  560,
+  960
+ ],
+ "protagonist": {
+  "id": "harry",
+  "sheet": "harry-twelve",
+  "curls": 0.16
+ },
+ "characters": [
+  {
+   "id": "lupin",
+   "sheet": "lupin-adult",
+   "height": 880,
+   "head": 0.3,
+   "face": [
+    24,
+    34,
+    78,
+    84
+   ],
+   "who": "man",
+   "expressions": [],
+   "restoreHands": true
+  },
+  {
+   "id": "sirius",
+   "sheet": "sirius-adult",
+   "height": 900,
+   "head": 0.3,
+   "face": [
+    24,
+    34,
+    78,
+    84
+   ],
+   "who": "man",
+   "expressions": [],
+   "restoreHands": true
+  }
+ ],
+ "backgrounds": {
+  "diagon-alley": "../../../malfoid-webcomic/bible/refs/places/diagon_alley_master.png",
+  "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",
+  "hagrids-hut": "../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png",
+  "great-hall": "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png",
+  "library": "../../../malfoid-webcomic/bible/refs/places/ch22_library_master.png",
+  "defence-classroom": "../../../malfoid-webcomic/bible/refs/places/ch17_defence_master.png",
+  "castle-gates": "../../../malfoid-webcomic/bible/refs/places/ch18_lawn_master.png",
+  "corridor": "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png",
+  "dormitory": "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_boys_dorm_master.png",
+  "pitch": "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master.png",
+  "lake": "../../../malfoid-webcomic/bible/refs/places/hogwarts_lake_castle_master.png",
+  "tower": "../../../malfoid-webcomic/bible/refs/places/ch17_astronomy_master.png",
+  "kings-cross": "../../../malfoid-webcomic/bible/refs/places/platform_train_side_master.png",
+  "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png",
+  "three-broomsticks": "originals/bg-three-broomsticks.jpg",
+  "shrieking-shack": "originals/bg-shrieking-shack.jpg",
+  "hospital-wing": "originals/bg-hospital-wing.jpg"
+ },
+ "endings": {
+  "rivals": "originals/end-rivals.jpg",
+  "truce": "originals/end-truce.jpg",
+  "together": "originals/end-together.jpg",
+  "turner": "originals/end-turner.jpg",
+  "kiss": "originals/end-kiss.jpg",
+  "buckbeak": "originals/end-buckbeak.jpg",
+  "expelled": "../malfoid-year2/originals/end-expelled.jpg"
+ },
+ "scenes": {
+  "bow-to-buckbeak": "originals/scene-bow-to-buckbeak.jpg",
+  "golden-hourglass": "originals/scene-golden-hourglass.jpg",
+  "boggart": "originals/scene-boggart.jpg",
+  "head-in-the-snow": "originals/scene-head-in-the-snow.jpg",
+  "dark-shapes-on-the-pitch": "originals/scene-dark-shapes-on-the-pitch.jpg",
+  "silver-stag": "originals/scene-silver-stag.jpg",
+  "the-dog-at-the-willow": "originals/scene-the-dog-at-the-willow.jpg",
+  "the-ruined-room": "originals/scene-the-ruined-room.jpg",
+  "the-silver-light-on-the-lake": "originals/scene-the-silver-light-on-the-lake.jpg",
+  "two-of-them": "originals/scene-two-of-them.jpg",
+  "flight-to-the-window": "originals/scene-flight-to-the-window.jpg"
+ }
+}
