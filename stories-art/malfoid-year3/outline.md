@@ -98,13 +98,14 @@ new idea is `time_short`, a plain flag the last two beats test.
 
 No romance (they are thirteen), nothing quoted from the books, Trust as the value, no Work-mode hand-off.
 
-## Open decisions (please answer)
+## Decided (2026-12-15)
 
-1. **When the Time-Turner is told:** does she tell only if Harry threatens her or ignores her for a month (`turner_known` → `turner_told`), or can she tell at once if trust is low? (Draft: both, by trust.)
-2. **`bad_turner` at the end, not at the telling:** the story goes on with Hermione's schedule cut and ends in the hospital wing. Or end it at the telling? (Draft: the end, so the player feels it.)
-3. **Does `buckbeak_unhurt` still have a case?** The book's Lucius would invent one. (Draft: he tries and the Committee has nothing.)
-4. **`y2_saved` flavour:** is a Lucius who is quieter with her right for the story, or does he stay exactly himself? (Draft: quieter.)
-5. **`bad_buckbeak`:** keep it, or is a lost hippogriff too much of a bad end for something that does not change the book's end? (Draft: keep it, soft.)
-6. **The boggart scene (decided: loneliness, family turning away, Harry at high trust).** Still open: the threshold for Harry (draft: trust ≥ 4), whether it is her mother or father when trust is low (draft: father, mother with `y2_saved`), and whether Draconia remembers it later (draft: a flag `boggart_harry`, which makes her stiffer or warmer at the end depending on what Harry did).
-7. **Dementor costumes:** her team's prank at the match: yes (book) unless trust is high. OK?
-8. **The `[ours?]` items:** Lupin keeping the map, Snape asking her to watch Harry, her seeing the loop at the end. Keep any?
+1. **Time-Turner:** she tells by trust (at once if trust is low, or after a threat, or after a month of being ignored). The story goes on with Hermione's schedule cut and ends in the hospital wing, `bad_turner`.
+2. **`buckbeak_unhurt`:** Lucius invents a complaint anyway; the Committee has nothing to hold and Buckbeak stays safe.
+3. **`bad_buckbeak`:** kept, soft (the execution goes ahead off-screen; an empty pumpkin patch).
+4. **`y2_saved`:** Lucius is quieter with her and less pushy about Buckbeak; still himself to everyone else.
+5. **Dementor-costume prank:** she stops it at trust 3 or higher (`draconia_stopped_prank`); below that it happens as in the book.
+6. **Boggart:** loneliness; family (father, or mother with `y2_saved`) turning away; **Harry at trust 4 or higher**; flag `boggart_harry` colours her ending depending on how Harry reacted.
+7. **The `[ours?]` ideas all stay:** Lupin keeps the map, Snape asks her to watch Harry, she sees the loop on the second pass, Harry's own boggart is a dementor.
+
+Still to do: the first `story.json` draft from this outline.
