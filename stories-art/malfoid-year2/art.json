@@ -9,6 +9,26 @@
  ],
  "characters": [
   {
+   "id": "lucius",
+   "sheet": "lucius-full",
+   "height": 935,
+   "head": 0.3,
+   "face": [
+    24,
+    32,
+    78,
+    82
+   ],
+   "who": "man",
+   "expressions": [
+    "angry",
+    "happy"
+   ],
+   "tolerance": 14,
+   "slivers": false,
+   "restoreHands": true
+  },
+  {
    "id": "riddle",
    "sheet": "riddle-sixteen",
    "height": 885,
@@ -177,7 +197,16 @@
   "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",
   "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png"
  },
- "endings": {},
+ "endings": {
+  "rivals": "originals/end-rivals.jpg",
+  "truce": "originals/end-truce.jpg",
+  "together": "originals/end-together.jpg",
+  "saved": "originals/end-saved.jpg",
+  "expelled": "originals/end-expelled.jpg",
+  "closed": "originals/end-closed.jpg",
+  "spiders": "originals/end-spiders.jpg",
+  "riddle": "originals/end-riddle.jpg"
+ },
  "scenes": {
   "cabinet-crack": "originals/scene-cabinet-crack.jpg",
   "cauldron-book": "originals/scene-cauldron-book.jpg",
@@ -190,6 +219,12 @@
   "green-common-room": "originals/scene-green-common-room.jpg",
   "diary-at-her-feet": "originals/scene-diary-at-her-feet.jpg",
   "the-memory": "originals/scene-the-memory.jpg",
-  "hagrid-taken": "originals/scene-hagrid-taken.jpg"
+  "hagrid-taken": "originals/scene-hagrid-taken.jpg",
+  "the-hollow": "originals/scene-the-hollow.jpg",
+  "torn-page": "originals/scene-torn-page.jpg",
+  "chamber-ginny": "originals/scene-chamber-ginny.jpg",
+  "chamber-draconia": "originals/scene-chamber-draconia.jpg",
+  "chamber-joined": "originals/scene-chamber-joined.jpg",
+  "the-sock": "originals/scene-the-sock.jpg"
  }
 }

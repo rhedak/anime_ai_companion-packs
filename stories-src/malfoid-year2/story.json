@@ -1378,7 +1378,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*You follow the spiders into the Forest with Fang whimpering at your heels, deeper than you have ever been, down into a hollow where the spiders are the size of horses.*\n\n*Aragog is the oldest: blind, grey, with pincers that click. He was the thing in Hagrid's box fifty years ago, and he never killed anyone. The creature in the castle is one that spiders fear above all others, and the girl who died was found in a bathroom. That is all he will say.*\n\n*His children are closing in, and he makes it plain he will not stop them.*",
+        "text": "*You follow the spiders into the Forest with Fang whimpering at your heels, deeper than you have ever been, down into a hollow where the spiders are the size of horses.*\n\n[picture the-hollow] *Aragog is the oldest: blind, grey, with pincers that click. He was the thing in Hagrid's box fifty years ago, and he never killed anyone. The creature in the castle is one that spiders fear above all others, and the girl who died was found in a bathroom. That is all he will say.*\n\n[picture the-hollow] *His children are closing in, and he makes it plain he will not stop them.*",
         "also": [
           {
             "requires": {
@@ -1389,7 +1389,8 @@
             "text": "*Somewhere behind you, headlights flare between the trees.*"
           }
         ]
-      }
+      },
+      "art": "the-hollow"
     },
     {
       "id": "taken",
@@ -1437,7 +1438,7 @@
       "script": {
         "speaker": "ron",
         "emotion": "sad",
-        "text": "*Professor McGonagall says the Mandrakes will be ready within days, and everyone who was petrified will wake. You visit Hermione once more and see what nobody else noticed: a page torn from a library book, crushed in her stiff fist.*\n\n*The basilisk: the king of serpents, whose stare kills, whom spiders run from, and whom a rooster's crow can kill. Under it, in Hermione's writing, one word: pipes. Nobody has died yet because nobody looked it straight in the eye. A mirror, a camera, a ghost, water on the floor.*\n\n*Then every student is sent to their house and the teachers to the staff room. Under the first message on the second-floor wall there is a new one: a girl has been taken into the Chamber, and that is where she will stay. The teachers send Lockhart in after her. He goes to his office to get ready.*\n\n**Ron:** \"It's Ginny. Harry, it's Ginny.\"",
+        "text": "*Professor McGonagall says the Mandrakes will be ready within days, and everyone who was petrified will wake. You visit Hermione once more and see what nobody else noticed: a page torn from a library book, crushed in her stiff fist.*\n\n[picture torn-page] *The basilisk: the king of serpents, whose stare kills, whom spiders run from, and whom a rooster's crow can kill. Under it, in Hermione's writing, one word: pipes. Nobody has died yet because nobody looked it straight in the eye. A mirror, a camera, a ghost, water on the floor.*\n\n*Then every student is sent to their house and the teachers to the staff room. Under the first message on the second-floor wall there is a new one: a girl has been taken into the Chamber, and that is where she will stay. The teachers send Lockhart in after her. He goes to his office to get ready.*\n\n**Ron:** \"It's Ginny. Harry, it's Ginny.\"",
         "variants": [
           {
             "requires": {
@@ -1445,10 +1446,11 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*Professor McGonagall says the Mandrakes will be ready within days, and everyone who was petrified will wake. You visit Hermione once more and see what nobody else noticed: a page torn from a library book, crushed in her stiff fist.*\n\n*The basilisk: the king of serpents, whose stare kills, whom spiders run from, and whom a rooster's crow can kill. Under it, in Hermione's writing, one word: pipes. Nobody has died yet because nobody looked it straight in the eye. A mirror, a camera, a ghost, water on the floor.*\n\n*Then every student is sent to their house and the teachers to the staff room. Under the first message on the second-floor wall there is a new one: a girl has been taken into the Chamber, and that is where she will stay. The teachers send Lockhart in after her. He goes to his office to get ready.*\n\n*It is Draconia Malfoy. In the Gryffindor common room someone says the Parselmouth has finally gone for a Slytherin, and Ron is the only one who doesn't look at you.*\n\n**Ron:** \"Something was wrong with her all year. We all saw it, and nobody did anything.\""
+            "text": "*Professor McGonagall says the Mandrakes will be ready within days, and everyone who was petrified will wake. You visit Hermione once more and see what nobody else noticed: a page torn from a library book, crushed in her stiff fist.*\n\n[picture torn-page] *The basilisk: the king of serpents, whose stare kills, whom spiders run from, and whom a rooster's crow can kill. Under it, in Hermione's writing, one word: pipes. Nobody has died yet because nobody looked it straight in the eye. A mirror, a camera, a ghost, water on the floor.*\n\n*Then every student is sent to their house and the teachers to the staff room. Under the first message on the second-floor wall there is a new one: a girl has been taken into the Chamber, and that is where she will stay. The teachers send Lockhart in after her. He goes to his office to get ready.*\n\n*It is Draconia Malfoy. In the Gryffindor common room someone says the Parselmouth has finally gone for a Slytherin, and Ron is the only one who doesn't look at you.*\n\n**Ron:** \"Something was wrong with her all year. We all saw it, and nobody did anything.\""
           }
         ]
-      }
+      },
+      "art": "torn-page"
     },
     {
       "id": "chamber",
@@ -1496,7 +1498,7 @@
       "script": {
         "speaker": "riddle",
         "emotion": "neutral",
-        "text": "*Lockhart is packing when you get to his office. He admits he never did any of it: other people did, and he wiped their memories. You take his wand and march him to Moaning Myrtle's bathroom, where Myrtle tells you, quite cheerfully, how she died: a boy talking in a strange language, a pair of great yellow eyes by the sinks, and then nothing.*\n\n*On one tap there is a tiny scratched snake. You speak to it, and the sink sinks away into a pipe wide enough for a man.*\n\n*Under the school, Lockhart grabs Ron's wand and tries to wipe your memories. The spell backfires and the tunnel roof comes down between you and Ron. You go on alone, through a round door of carved serpents, into a long dark chamber of snake pillars and a giant stone face.*\n\n*Ginny lies at its foot, cold as marble. Beside her stands a tall, handsome boy of sixteen, a little blurred at the edges: Tom Riddle. He has your wand.*\n\n**Riddle:** \"She told me everything, you know. Her brothers, her hand-me-down robes, a famous boy who barely knew her name. And when I was strong enough, she did everything I asked.\"\n\n*He writes his own name in the air with your wand, and the letters shuffle themselves into another: Lord Voldemort.*\n\n*Dumbledore's phoenix comes out of nowhere, singing, and drops the ragged Sorting Hat at your feet. Riddle hisses at the statue, and its mouth opens. The serpent is coming. Fawkes flies at its eyes and blinds it, and from inside the Hat your hand closes on the hilt of a silver sword.*",
+        "text": "*Lockhart is packing when you get to his office. He admits he never did any of it: other people did, and he wiped their memories. You take his wand and march him to Moaning Myrtle's bathroom, where Myrtle tells you, quite cheerfully, how she died: a boy talking in a strange language, a pair of great yellow eyes by the sinks, and then nothing.*\n\n*On one tap there is a tiny scratched snake. You speak to it, and the sink sinks away into a pipe wide enough for a man.*\n\n*Under the school, Lockhart grabs Ron's wand and tries to wipe your memories. The spell backfires and the tunnel roof comes down between you and Ron. You go on alone, through a round door of carved serpents, into a long dark chamber of snake pillars and a giant stone face.*\n\n[picture chamber-ginny] *Ginny lies at its foot, cold as marble. Beside her stands a tall, handsome boy of sixteen, a little blurred at the edges: Tom Riddle. He has your wand.*\n\n[picture chamber-ginny] **Riddle:** \"She told me everything, you know. Her brothers, her hand-me-down robes, a famous boy who barely knew her name. And when I was strong enough, she did everything I asked.\"\n\n[picture chamber-ginny] *He writes his own name in the air with your wand, and the letters shuffle themselves into another: Lord Voldemort.*\n\n*Dumbledore's phoenix comes out of nowhere, singing, and drops the ragged Sorting Hat at your feet. Riddle hisses at the statue, and its mouth opens. The serpent is coming. Fawkes flies at its eyes and blinds it, and from inside the Hat your hand closes on the hilt of a silver sword.*",
         "variants": [
           {
             "requires": {
@@ -1504,7 +1506,7 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*Lockhart is packing when you get to his office. He admits he never did any of it: other people did, and he wiped their memories. You take his wand and march him to Moaning Myrtle's bathroom, where Myrtle tells you, quite cheerfully, how she died: a boy talking in a strange language, a pair of great yellow eyes by the sinks, and then nothing.*\n\n*On one tap there is a tiny scratched snake. You speak to it, and the sink sinks away into a pipe wide enough for a man.*\n\n*Under the school, Lockhart grabs Ron's wand and tries to wipe your memories. The spell backfires and the tunnel roof comes down between you and Ron. You go on alone, through a round door of carved serpents, into a long dark chamber of snake pillars and a giant stone face.*\n\n*Draconia lies at its foot, cold as marble, her pale hair spread over the stone. Beside her stands a tall, handsome boy of sixteen, a little blurred at the edges: Tom Riddle. He has your wand.*\n\n**Riddle:** \"She wrote to me every night. About her father, who is never pleased. About a Gryffindor she couldn't make out, who kept getting in her way. Imagine it: a Malfoy, opening Slytherin's Chamber. She never once knew she was doing it.\"\n\n*He writes his own name in the air with your wand, and the letters shuffle themselves into another: Lord Voldemort.*\n\n*Dumbledore's phoenix comes out of nowhere, singing, and drops the ragged Sorting Hat at your feet. Riddle hisses at the statue, and its mouth opens. The serpent is coming. Fawkes flies at its eyes and blinds it, and from inside the Hat your hand closes on the hilt of a silver sword.*"
+            "text": "*Lockhart is packing when you get to his office. He admits he never did any of it: other people did, and he wiped their memories. You take his wand and march him to Moaning Myrtle's bathroom, where Myrtle tells you, quite cheerfully, how she died: a boy talking in a strange language, a pair of great yellow eyes by the sinks, and then nothing.*\n\n*On one tap there is a tiny scratched snake. You speak to it, and the sink sinks away into a pipe wide enough for a man.*\n\n*Under the school, Lockhart grabs Ron's wand and tries to wipe your memories. The spell backfires and the tunnel roof comes down between you and Ron. You go on alone, through a round door of carved serpents, into a long dark chamber of snake pillars and a giant stone face.*\n\n[picture chamber-draconia] *Draconia lies at its foot, cold as marble, her pale hair spread over the stone. Beside her stands a tall, handsome boy of sixteen, a little blurred at the edges: Tom Riddle. He has your wand.*\n\n[picture chamber-draconia] **Riddle:** \"She wrote to me every night. About her father, who is never pleased. About a Gryffindor she couldn't make out, who kept getting in her way. Imagine it: a Malfoy, opening Slytherin's Chamber. She never once knew she was doing it.\"\n\n[picture chamber-draconia] *He writes his own name in the air with your wand, and the letters shuffle themselves into another: Lord Voldemort.*\n\n*Dumbledore's phoenix comes out of nowhere, singing, and drops the ragged Sorting Hat at your feet. Riddle hisses at the statue, and its mouth opens. The serpent is coming. Fawkes flies at its eyes and blinds it, and from inside the Hat your hand closes on the hilt of a silver sword.*"
           },
           {
             "requires": {
@@ -1512,7 +1514,28 @@
                 "draconia_joined"
               ]
             },
-            "text": "*Lockhart is packing when you get to his office. He admits he never did any of it: other people did, and he wiped their memories. You take his wand and march him to Moaning Myrtle's bathroom, where Myrtle tells you, quite cheerfully, how she died: a boy talking in a strange language, a pair of great yellow eyes by the sinks, and then nothing.*\n\n*On one tap there is a tiny scratched snake. You speak to it, and the sink sinks away into a pipe wide enough for a man.*\n\n*Under the school, Lockhart grabs Ron's wand and tries to wipe your memories. The spell backfires and the tunnel roof comes down between you and Ron. Draconia is on your side of the fall, coughing dust. You go on together, through a round door of carved serpents, into a long dark chamber of snake pillars and a giant stone face.*\n\n*Ginny lies at its foot, cold as marble. Beside her stands a tall, handsome boy of sixteen, a little blurred at the edges: Tom Riddle. He has your wand.*\n\n**Riddle:** \"A Malfoy. Your father would be so proud to see you here, at my side, where you belong.\"\n\n**Draconia:** \"No.\" *Just that. Her wand hand is shaking, but she says it.*\n\n*He writes his own name in the air with your wand, and the letters shuffle themselves into another: Lord Voldemort.*\n\n*Dumbledore's phoenix comes out of nowhere, singing, and drops the ragged Sorting Hat at your feet. Riddle hisses at the statue, and its mouth opens. The serpent is coming. Fawkes flies at its eyes and blinds it, and from inside the Hat your hand closes on the hilt of a silver sword.*"
+            "text": "*Lockhart is packing when you get to his office. He admits he never did any of it: other people did, and he wiped their memories. You take his wand and march him to Moaning Myrtle's bathroom, where Myrtle tells you, quite cheerfully, how she died: a boy talking in a strange language, a pair of great yellow eyes by the sinks, and then nothing.*\n\n*On one tap there is a tiny scratched snake. You speak to it, and the sink sinks away into a pipe wide enough for a man.*\n\n*Under the school, Lockhart grabs Ron's wand and tries to wipe your memories. The spell backfires and the tunnel roof comes down between you and Ron. Draconia is on your side of the fall, coughing dust. You go on together, through a round door of carved serpents, into a long dark chamber of snake pillars and a giant stone face.*\n\n[picture chamber-joined] *Ginny lies at its foot, cold as marble. Beside her stands a tall, handsome boy of sixteen, a little blurred at the edges: Tom Riddle. He has your wand.*\n\n[picture chamber-joined] **Riddle:** \"A Malfoy. Your father would be so proud to see you here, at my side, where you belong.\"\n\n[picture chamber-joined] **Draconia:** \"No.\" *Just that. Her wand hand is shaking, but she says it.*\n\n[picture chamber-joined] *He writes his own name in the air with your wand, and the letters shuffle themselves into another: Lord Voldemort.*\n\n*Dumbledore's phoenix comes out of nowhere, singing, and drops the ragged Sorting Hat at your feet. Riddle hisses at the statue, and its mouth opens. The serpent is coming. Fawkes flies at its eyes and blinds it, and from inside the Hat your hand closes on the hilt of a silver sword.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "chamber-ginny",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_took_diary"
+              ]
+            },
+            "id": "chamber-draconia"
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_joined"
+              ]
+            },
+            "id": "chamber-joined"
           }
         ]
       }
@@ -1560,7 +1583,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "neutral",
-        "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron.*\n\n*Mr Malfoy says nothing at all, and sweeps out. The diary is still in your hand. So is your sock.*",
+        "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron.*\n\n[picture the-sock] *Mr Malfoy says nothing at all, and sweeps out. The diary is still in your hand. So is your sock.*",
         "variants": [
           {
             "requires": {
@@ -1568,7 +1591,7 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In McGonagall's office Draconia sits wrapped in a blanket and will not stop shaking. She keeps saying she didn't know, she didn't know. Dumbledore is back: the governors have changed their minds. He says she will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*He hasn't been told. Dumbledore tells him, very gently, that this diary was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her.*\n\n*Lucius Malfoy looks at the diary with the hole through it for a long time. For once he has nothing to say. He leaves. The diary is still in your hand. So is your sock.*"
+            "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In McGonagall's office Draconia sits wrapped in a blanket and will not stop shaking. She keeps saying she didn't know, she didn't know. Dumbledore is back: the governors have changed their minds. He says she will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*He hasn't been told. Dumbledore tells him, very gently, that this diary was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her.*\n\n[picture the-sock] *Lucius Malfoy looks at the diary with the hole through it for a long time. For once he has nothing to say. He leaves. The diary is still in your hand. So is your sock.*"
           },
           {
             "requires": {
@@ -1576,7 +1599,7 @@
                 "draconia_stabbed_diary"
               ]
             },
-            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.* *It was her hand, he adds, that put an end to the diary.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n*He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
+            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.* *It was her hand, he adds, that put an end to the diary.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n[picture the-sock] *He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
           },
           {
             "requires": {
@@ -1584,10 +1607,11 @@
                 "draconia_joined"
               ]
             },
-            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n*He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
+            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n[picture the-sock] *He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
           }
         ]
-      }
+      },
+      "art": "the-sock"
     },
     {
       "id": "feast",
