@@ -1,0 +1,230 @@
+{
+ "story": "../../stories-src/malfoid-year2",
+ "sheets": "sheets",
+ "masks": "masks",
+ "faceEdits": "face-edits",
+ "canvas": [
+  560,
+  960
+ ],
+ "characters": [
+  {
+   "id": "lucius",
+   "sheet": "lucius-full",
+   "height": 935,
+   "head": 0.3,
+   "face": [
+    24,
+    32,
+    78,
+    82
+   ],
+   "who": "man",
+   "expressions": [
+    "angry",
+    "happy"
+   ],
+   "tolerance": 14,
+   "slivers": false,
+   "restoreHands": true
+  },
+  {
+   "id": "riddle",
+   "sheet": "riddle-sixteen",
+   "height": 885,
+   "head": 0.34,
+   "face": [
+    22,
+    40,
+    80,
+    88
+   ],
+   "who": "young man",
+   "expressions": [
+    "happy",
+    "angry"
+   ],
+   "restoreHands": true
+  },
+  {
+   "id": "ron",
+   "sheet": "ron-twelve-gryffindor",
+   "height": 805,
+   "head": 0.34,
+   "face": [
+    24,
+    40,
+    78,
+    80
+   ],
+   "who": "boy",
+   "expressions": [
+    "happy",
+    "surprised",
+    "sad",
+    "angry"
+   ],
+   "keep": "Keep all the brown freckles across his nose and both cheeks, clearly visible.",
+   "curls": 0.16
+  },
+  {
+   "id": "draconia",
+   "sheet": "draconia-twelve-slytherin",
+   "height": 770,
+   "head": 0.34,
+   "face": [
+    22,
+    42,
+    80,
+    84
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "angry",
+    "sad"
+   ],
+   "tolerance": 12,
+   "slivers": false,
+   "handPockets": false,
+   "restoreHands": true
+  },
+  {
+   "id": "draconia-robes",
+   "sheet": "draconia-twelve-robes",
+   "height": 770,
+   "head": 0.34,
+   "face": [
+    22,
+    42,
+    80,
+    84
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "angry",
+    "sad"
+   ],
+   "tolerance": 12,
+   "slivers": false,
+   "handPockets": false,
+   "restoreHands": true
+  },
+  {
+   "id": "hermione",
+   "sheet": "hermione-twelve-gryffindor",
+   "height": 765,
+   "head": 0.38,
+   "face": [
+    22,
+    40,
+    78,
+    82
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "angry",
+    "sad",
+    "thinking"
+   ],
+   "curls": 0.075,
+   "skip": [
+    "thinking"
+   ]
+  },
+  {
+   "id": "ginny",
+   "sheet": "ginny-eleven-gryffindor",
+   "height": 720,
+   "head": 0.34,
+   "face": [
+    25,
+    52,
+    78,
+    92
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "sad",
+    "angry"
+   ],
+   "curls": 0.16
+  },
+  {
+   "id": "dobby",
+   "sheet": "dobby",
+   "height": 520,
+   "head": 0.5,
+   "face": [
+    20,
+    22,
+    80,
+    92
+   ],
+   "who": "house-elf",
+   "expressions": [
+    "happy",
+    "sad"
+   ]
+  }
+ ],
+ "protagonist": {
+  "id": "harry",
+  "sheet": "harry-twelve",
+  "curls": 0.16
+ },
+ "backgrounds": {
+  "knockturn": "../../../malfoid-webcomic/bible/refs/places/knockturn_alley_master.jpg",
+  "bookshop": "../../../malfoid-webcomic/bible/refs/places/flourish_blotts_master.png",
+  "kings-cross": "../../../malfoid-webcomic/bible/refs/places/platform_train_side_master.png",
+  "great-hall": "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png",
+  "pitch": "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master.png",
+  "corridor": "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png",
+  "slytherin-common": "../../../malfoid-webcomic/bible/refs/places/ch15_slytherin_common_master.png",
+  "dormitory": "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_boys_dorm_master.png",
+  "hagrids-hut": "../../../malfoid-webcomic/bible/refs/places/ch17_hut_inside_master.png",
+  "forest": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
+  "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",
+  "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png"
+ },
+ "endings": {
+  "rivals": "originals/end-rivals.jpg",
+  "truce": "originals/end-truce.jpg",
+  "together": "originals/end-together.jpg",
+  "saved": "originals/end-saved.jpg",
+  "expelled": "originals/end-expelled.jpg",
+  "closed": "originals/end-closed.jpg",
+  "spiders": "originals/end-spiders.jpg",
+  "riddle": "originals/end-riddle.jpg"
+ },
+ "scenes": {
+  "cabinet-crack": "originals/scene-cabinet-crack.jpg",
+  "cauldron-book": "originals/scene-cauldron-book.jpg",
+  "brick-wall": "originals/scene-brick-wall.jpg",
+  "under-the-bench": "originals/scene-under-the-bench.jpg",
+  "new-brooms": "originals/scene-new-brooms.jpg",
+  "wall-message": "originals/scene-wall-message.jpg",
+  "rogue-bludger": "originals/scene-rogue-bludger.jpg",
+  "duelling-stage": "originals/scene-duelling-stage.jpg",
+  "green-common-room": "originals/scene-green-common-room.jpg",
+  "diary-at-her-feet": "originals/scene-diary-at-her-feet.jpg",
+  "the-memory": "originals/scene-the-memory.jpg",
+  "hagrid-taken": "originals/scene-hagrid-taken.jpg",
+  "the-hollow": "originals/scene-the-hollow.jpg",
+  "torn-page": "originals/scene-torn-page.jpg",
+  "chamber-ginny": "originals/scene-chamber-ginny.jpg",
+  "chamber-draconia": "originals/scene-chamber-draconia.jpg",
+  "chamber-joined": "originals/scene-chamber-joined.jpg",
+  "the-sock": "originals/scene-the-sock.jpg"
+ }
+}

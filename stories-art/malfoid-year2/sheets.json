@@ -1,0 +1,69 @@
+[
+ {
+  "name": "sheet-harry-twelve",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/harry-eleven-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "(drawn by hand on 2026-12-14, see prompts.md)"
+ },
+ {
+  "name": "sheet-draconia-twelve-slytherin",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/draconia-eleven-slytherin-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a girl aged 11, front view. Redraw exactly the same character one year older, aged 12: a little taller, the face very slightly less round, otherwise unchanged. Keep the same long platinum-white hair with the two thin braids, the same pale grey-green eyes and calm proud face, the same school uniform: black robe with green lining, grey jumper with green trim, green and silver striped tie, grey pleated skirt, white knee socks and black shoes. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-draconia-twelve-robes",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/draconia-eleven-robes-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a girl aged 11, front view. Redraw exactly the same character one year older, aged 12: a little taller, the face very slightly less round, otherwise unchanged. Keep the same long platinum-white hair with the two thin braids, the same pale grey-green eyes and calm proud face, the same plain black robe with a silver clasp at the collar, black tights and black boots. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-ron-twelve-gryffindor",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/ron-weasley-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a boy aged 11, front view. Redraw exactly the same character one year older, aged 12: a little taller, the face very slightly less round, otherwise unchanged. Keep the same untidy red hair, all the brown freckles across his nose and both cheeks, the same blue eyes, the same school uniform: black robe with red and gold trim, grey jumper, red and gold tie, grey trousers and black shoes. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-hermione-twelve-gryffindor",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/hermione-granger-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a girl aged 11, front view. Redraw exactly the same character one year older, aged 12: a little taller, the face very slightly less round, otherwise unchanged. Keep the same big bushy curly brown hair, the same brown eyes and bright face, the same school uniform: black robe with red and gold trim, grey jumper, red and gold tie, grey pleated skirt, white knee socks and black shoes. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-ginny-eleven-gryffindor",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/ginny-weasley-front.png",
+   "../../../malfoid-webcomic/bible/refs/hermione-granger-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a full-body character sheet of a red-haired girl, front view: copy her face, her long wavy red hair, her brown eyes and the art style exactly. Reference 2 shows a school uniform: dress her in exactly that uniform, black robe with red and gold trim, grey jumper, red and gold tie, grey pleated skirt, white knee socks and black shoes. Draw her aged eleven, a small shy first-year, a little shorter than the girl in reference 2. Copy nothing else from reference 2: not her face and not her hair. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-riddle-sixteen",
+  "refs": [
+   "originals/sheet-draconia-twelve-slytherin.jpg",
+   "originals/sheet-harry-twelve.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 and reference 2 are character sheets: copy their art style exactly, and dress the new character in the same school uniform as reference 1 (black robe with green lining, grey jumper, green and silver striped tie), with grey trousers and polished black shoes and a small silver prefect badge on the robe. Do not copy either face. Draw a new character: a tall, handsome, pale boy of sixteen with neat short dark hair parted at the side, dark eyes and a calm, polite, slightly cold smile, very tidy, in an old-fashioned 1940s way. He is clearly older and taller than the children of the references. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms at the sides, no text, no other people."
+ },
+ {
+  "name": "sheet-lucius-full",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/lucius-turnaround.png",
+   "originals/sheet-harry-twelve.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character turnaround of a tall pale man with long white-blond hair, black robes and a silver-topped black cane: copy his face, hair, clothes and cane exactly, from the front view on the left. Reference 2 shows only how a full-body sheet is framed: copy that framing, not the boy. Draw the man alone in a full-body front view, from the top of his head to his polished black shoes, standing straight and facing the viewer, one hand resting on the cane's silver snake head, the other arm at his side. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, no text, no other people."
+ }
+]
