@@ -404,7 +404,8 @@
         {
           "intent": "Waits until they have gone, then gets out of the shop",
           "nextBeat": "bookshop",
-          "label": "Wait until they've gone, then get out of there."
+          "label": "Wait until they've gone, then get out of there.",
+          "reply": "*You wait in the dark until the doorbell jingles again and they are gone. Then you slip out into Knockturn Alley, where Hagrid finds you, covered in soot, and walks you back into the sunshine before anyone else can.*"
         }
       ],
       "script": {
@@ -455,7 +456,8 @@
           "setFlags": [
             "draconia_saw_diary"
           ],
-          "label": "Step back beside Draconia: is your father always like this?"
+          "label": "Step back beside Draconia: is your father always like this?",
+          "reply": "**Draconia:** \"Always.\" *She doesn't look at you when she says it, and she doesn't move away either. Then her eyes go past you, to her father's hand coming out of Ginny's cauldron, and stay there.*"
         },
         {
           "intent": "Helps Ron and the others pull Mr Weasley out of the fight",
@@ -463,7 +465,8 @@
           "affection": {
             "ron": 1
           },
-          "label": "Help Ron pull his dad out of it."
+          "label": "Help Ron pull his dad out of it.",
+          "reply": "*You get hold of the back of Mr Weasley's robes, Ron gets his arm, and Hagrid wades in through the books to lift him clear. Mr Weasley has a split lip and a grin, and Ron says it's the best thing that's happened all summer.*"
         },
         {
           "intent": "Laughs at Lucius Malfoy so that Draconia can hear",
@@ -471,7 +474,8 @@
           "affection": {
             "draconia": -1
           },
-          "label": "Laugh at her father, loudly enough for her to hear."
+          "label": "Laugh at her father, loudly enough for her to hear.",
+          "reply": "*You laugh at Lucius Malfoy, loudly. Draconia hears it. Her face shuts like a door, and she follows her father out of the shop without looking at you once.*"
         }
       ],
       "script": {
@@ -540,7 +544,8 @@
               "draconia_saw_diary"
             ]
           },
-          "label": "Fly the car to Hogwarts."
+          "label": "Fly the car to Hogwarts.",
+          "reply": "*You and Ron heave the trunks into the boot and Hedwig onto the back seat, and the old car climbs over London into the clouds. All afternoon you follow the scarlet train north. After dark the castle comes up too fast; you land in a tree that fights back, Ron's wand snaps, and the car throws you both out and drives off into the forest by itself. Snape is waiting at the door.*"
         },
         {
           "intent": "Flies Mr Weasley's car to Hogwarts with Ron",
@@ -556,7 +561,8 @@
               "draconia_saw_diary"
             ]
           },
-          "label": "Fly the car to Hogwarts."
+          "label": "Fly the car to Hogwarts.",
+          "reply": "*You and Ron heave the trunks into the boot and Hedwig onto the back seat, and the old car climbs over London into the clouds. All afternoon you follow the scarlet train north. After dark the castle comes up too fast; you land in a tree that fights back, Ron's wand snaps, and the car throws you both out and drives off into the forest by itself. Snape is waiting at the door.*"
         },
         {
           "intent": "Waits by the barrier for Ron's parents",
@@ -569,7 +575,8 @@
               "draconia_saw_diary"
             ]
           },
-          "label": "Wait for Ron's parents."
+          "label": "Wait for Ron's parents.",
+          "reply": "*You sit down on your trunks and wait. Ten minutes later Mr and Mrs Weasley come back through the barrier, white in the face, and find you there. Mrs Weasley sends an owl to Professor McGonagall, and that evening you arrive at school by Floo, sooty, very late, and in no trouble at all.*"
         },
         {
           "intent": "Waits by the barrier for Ron's parents",
@@ -582,7 +589,8 @@
               "draconia_saw_diary"
             ]
           },
-          "label": "Wait for Ron's parents."
+          "label": "Wait for Ron's parents.",
+          "reply": "*You sit down on your trunks and wait. Ten minutes later Mr and Mrs Weasley come back through the barrier, white in the face, and find you there. Mrs Weasley sends an owl to Professor McGonagall, and that evening you arrive at school by Floo, sooty, very late, and in no trouble at all.*"
         }
       ],
       "script": {
@@ -630,7 +638,8 @@
             "theft_failed",
             "called_percy"
           ],
-          "label": "Shout for Ron and Percy."
+          "label": "Shout for Ron and Percy.",
+          "reply": "*You shout, and Ron and Percy are there in seconds. Draconia lets go of the book as if it were hot. Percy takes ten points from Slytherin in his loudest prefect's voice, and as she walks away she gives you a look you won't forget in a hurry.*"
         },
         {
           "intent": "Tells her quietly to put it back",
@@ -638,7 +647,8 @@
           "setFlags": [
             "theft_failed"
           ],
-          "label": "Tell her, quietly, to put it back."
+          "label": "Tell her, quietly, to put it back.",
+          "reply": "*You tell her, very quietly, to put it back. For a long moment she doesn't move. Then she pushes the book down into Ginny's bag, gets up, and walks away without a word, and Ginny never knows that anything happened.*"
         },
         {
           "intent": "Looks away and keeps watch so that she can take it",
@@ -649,7 +659,8 @@
           "setFlags": [
             "draconia_took_diary"
           ],
-          "label": "Look away, and keep watch for her."
+          "label": "Look away, and keep watch for her.",
+          "reply": "*You turn your back and watch the doors instead. Behind you there is a rustle. When you look round again Draconia is walking out of the hall with her bag held tight against her side. She doesn't thank you, but at the door she looks back once.*"
         },
         {
           "intent": "Crouches beside her and asks what she is doing, without giving her away",
@@ -666,7 +677,8 @@
               "draconia": 2
             }
           },
-          "label": "Crouch down beside her: what are you doing?"
+          "label": "Crouch down beside her: what are you doing?",
+          "reply": "**Draconia:** \"It's my father's. I saw him put it in her cauldron, and I'm taking it back before it gets her into trouble.\" *She slides it under her robes, and the two of you walk out of the hall side by side as if you had only stopped to tie a shoe.*"
         }
       ],
       "script": {
@@ -724,7 +736,8 @@
             "hermione": 1,
             "draconia": -1
           },
-          "label": "Tell Draconia exactly what you think of her."
+          "label": "Tell Draconia exactly what you think of her.",
+          "reply": "*You tell her exactly what you think of her, every word, in front of both teams. Hermione's eyes are very bright. Draconia goes red to the ears, and for once nobody in green is laughing.*"
         },
         {
           "intent": "Tells Draconia she is better than that word",
@@ -733,7 +746,8 @@
             "draconia": 1,
             "hermione": 1
           },
-          "label": "Tell Draconia she's better than that."
+          "label": "Tell Draconia she's better than that.",
+          "reply": "*You tell her she's better than that word, and you say it as if you believe it. The Slytherins jeer. Draconia doesn't. She looks at you, then at Hermione, then turns her broom round and walks off the pitch without another word.*"
         },
         {
           "intent": "Gets Ron off the pitch before it gets worse",
@@ -741,7 +755,8 @@
           "affection": {
             "ron": 1
           },
-          "label": "Get Ron off the pitch."
+          "label": "Get Ron off the pitch.",
+          "reply": "*You get hold of Ron's arm before his wand is all the way up and haul him off the pitch, still shouting. Hermione comes after you. Behind you, the laughing has stopped.*"
         }
       ],
       "script": {
@@ -861,12 +876,14 @@
           "setFlags": [
             "told_voice"
           ],
-          "label": "Tell Dumbledore about the voice."
+          "label": "Tell Dumbledore about the voice.",
+          "reply": "*You tell Dumbledore about the voice. He listens without moving, looking at you over his half-moon spectacles, and asks whether it has said anything else. Then he thanks you, and asks you to come straight to him if you ever hear it again.*"
         },
         {
           "intent": "Keeps the voice to himself, Ron and Hermione",
           "nextBeat": "quidditch",
-          "label": "Say nothing about the voice. Not yet."
+          "label": "Say nothing about the voice. Not yet.",
+          "reply": "*You keep it to yourself. Lockhart is already telling everyone how he could have saved the cat, and the last thing the school needs is a boy who hears voices in the walls. Ron and Hermione don't tell anyone either.*"
         }
       ],
       "script": {
@@ -916,7 +933,8 @@
           "affection": {
             "draconia": 1
           },
-          "label": "Hold out your good hand to her."
+          "label": "Hold out your good hand to her.",
+          "reply": "*You hold out your good hand from the mud. Draconia stares at it, then at the Snitch in your other fist. She doesn't take it. But she doesn't sneer either, and before her team pulls her away she says, low, that the Bludger was nothing to do with her.*"
         },
         {
           "intent": "Waves the Snitch in her face",
@@ -925,12 +943,14 @@
             "draconia": -1,
             "ron": 1
           },
-          "label": "Wave the Snitch at her."
+          "label": "Wave the Snitch at her.",
+          "reply": "*You wave the Snitch at her from the mud. Ron whoops from the stands. Draconia goes white, then red, and kicks off into the rain without a word.*"
         },
         {
           "intent": "Says nothing and lets himself be carried off",
           "nextBeat": "duelling",
-          "label": "Say nothing. Let them carry you off."
+          "label": "Say nothing. Let them carry you off.",
+          "reply": "*You say nothing. Lockhart bounds over to mend your arm, waves his wand, and every bone in it vanishes. They carry you up to the hospital wing with an arm like a rubber glove.*"
         }
       ],
       "script": {
@@ -979,7 +999,8 @@
         {
           "intent": "Duels her properly, by the rules",
           "nextBeat": "polyjuice",
-          "label": "Duel her properly, by the rules."
+          "label": "Duel her properly, by the rules.",
+          "reply": "*You bow, she bows, and on three you both raise your wands. Her spell knocks you flat and yours knocks her flat. Then a snake bursts out of the end of her wand, and you hear yourself speaking to it, and the whole hall goes very quiet.*"
         },
         {
           "intent": "Hexes her while she is still bowing",
@@ -990,7 +1011,8 @@
           "setFlags": [
             "hexed_duel"
           ],
-          "label": "Hex her while she's still bowing."
+          "label": "Hex her while she's still bowing.",
+          "reply": "*You hex her while she is still bowing. She goes down hard. Snape gives you a long look, and Professor McGonagall, passing, says your name once, very quietly. Draconia gets up white with fury and sets a snake on you, and when you speak to it the whole hall goes silent.*"
         },
         {
           "intent": "Bows back properly, and means it",
@@ -1006,7 +1028,8 @@
               "draconia": 2
             }
           },
-          "label": "Bow back properly, and mean it."
+          "label": "Bow back properly, and mean it.",
+          "reply": "*You bow back properly, and mean it. Draconia blinks, then bows again, deeper. Your spells cross in the air and you both end up on the floor, laughing, until Snape sets a snake down between you, and you hear yourself talking to it, and nobody in the hall is laughing any more.*"
         }
       ],
       "script": {
@@ -1049,7 +1072,8 @@
         {
           "intent": "Keeps the disguise and keeps her talking",
           "nextBeat": "valentine",
-          "label": "Keep the disguise, and keep her talking."
+          "label": "Keep the disguise, and keep her talking.",
+          "reply": "*You keep your borrowed face and let her talk. She talks for an hour about her father, the Chamber and the girl who beats her at everything, until your hair begins to darken in the firelight and you and Ron have to run for it.*"
         },
         {
           "intent": "Tells her who he really is",
@@ -1065,7 +1089,8 @@
               "draconia": 3
             }
           },
-          "label": "Tell her who you really are."
+          "label": "Tell her who you really are.",
+          "reply": "*You tell her who you really are. For a moment she only stares at Goyle's face saying your words. Then she laughs, once, shakily, and makes you both swear never to tell a soul. She doesn't throw you out. She lets you go before the potion wears off.*"
         }
       ],
       "script": {
@@ -1117,7 +1142,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Snatch it back."
+          "label": "Snatch it back.",
+          "reply": "*You snatch the diary out of her hands. She lets it go with a sneer for the whole corridor, but her eyes follow it into your split bag, and so do Ginny's.*"
         },
         {
           "intent": "Lets her look, then holds out his hand for it",
@@ -1130,7 +1156,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Let her look. Then hold out your hand."
+          "label": "Let her look. Then hold out your hand.",
+          "reply": "*She flicks through the empty pages and frowns at the name on the first one, as if she has seen that book somewhere before. Then she puts it in your hand.* **Draconia:** \"It's empty, Potter. Like your head.\" *But she says it quietly.*"
         },
         {
           "intent": "Asks her quietly what is wrong",
@@ -1143,7 +1170,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Ask her, quietly, what's wrong."
+          "label": "Ask her, quietly, what's wrong.",
+          "reply": "*You ask her, quietly, what's wrong. She opens her mouth, and for a moment you think she is going to tell you. Then she steps round the diary as if it might bite and walks away fast. You pick it up yourself.*"
         },
         {
           "intent": "Snatches the diary back before she can touch it",
@@ -1156,7 +1184,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Snatch it back before she can touch it."
+          "label": "Snatch it back before she can touch it.",
+          "reply": "*You snatch it up before she can touch it. She flinches back as if you had struck her, and for a second her face looks almost relieved. Then she shoves past you and is gone.*"
         },
         {
           "intent": "Hexes her again after being warned at the duelling club",
@@ -1166,7 +1195,8 @@
               "hexed_duel"
             ]
           },
-          "label": "Hex her, the way you did at the duelling club."
+          "label": "Hex her, the way you did at the duelling club.",
+          "reply": "*Your wand is out before you have thought about it. The hex catches her full in the chest and throws her against the wall, and the corridor goes dead quiet around you.*"
         }
       ],
       "script": {
@@ -1236,7 +1266,8 @@
         {
           "intent": "Tells Ron and Hermione, and they agree not to ask Hagrid yet",
           "nextBeat": "hermione",
-          "label": "Tell Ron and Hermione. Don't ask Hagrid. Not yet."
+          "label": "Tell Ron and Hermione. Don't ask Hagrid. Not yet.",
+          "reply": "*You tell Ron and Hermione everything you saw in the diary. Hermione says it could all be a mistake. Ron reminds you of the dragon egg Hagrid won in a pub. You agree not to ask him. Not yet.*"
         },
         {
           "intent": "Goes to Hagrid and asks him straight out",
@@ -1249,7 +1280,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Go and ask Hagrid straight out."
+          "label": "Go and ask Hagrid straight out.",
+          "reply": "*You go down to the hut and ask him straight out. Hagrid goes red, then very pale, and says he never opened anything, never, and that is all he will say. He doesn't offer you a rock cake. He doesn't look at you.*"
         },
         {
           "intent": "Goes to Draconia and asks whether she took the diary",
@@ -1262,7 +1294,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Find Draconia and ask her if she took it."
+          "label": "Find Draconia and ask her if she took it.",
+          "reply": "*She says she threw that book away months ago because it frightened her, and that she doesn't know how it could be gone again. She is shaking. When you push, she denies everything else, and then she runs.*"
         }
       ],
       "script": {
@@ -1301,7 +1334,8 @@
         {
           "intent": "Follows the spiders into the Forbidden Forest tonight",
           "nextBeat": "spiders",
-          "label": "Follow the spiders. Tonight."
+          "label": "Follow the spiders. Tonight.",
+          "reply": "*You and Ron wait until the castle is asleep, then go down under the Invisibility Cloak to let Fang out. In the light of your wand a thin line of spiders is hurrying away from the hut, into the trees.*"
         },
         {
           "intent": "Stays in the castle",
@@ -1309,7 +1343,8 @@
           "setFlags": [
             "no_spiders"
           ],
-          "label": "Don't follow them. Stay in the castle."
+          "label": "Don't follow them. Stay in the castle.",
+          "reply": "*You stay in the castle. Ron says he doesn't care what Hagrid said: nothing on earth would get him into that forest after spiders. Down at the empty hut, Fang howls all night.*"
         }
       ],
       "script": {
@@ -1367,12 +1402,14 @@
         {
           "intent": "Runs for it",
           "nextBeat": "taken",
-          "label": "Run!"
+          "label": "Run!",
+          "reply": "*You run. Branches whip your face, Ron is yelling, Fang is ahead of you howling, and the clicking of a thousand legs follows you until the trees thin out and the lights of the castle show through them.*"
         },
         {
           "intent": "Stays to ask Aragog what the monster is",
           "nextBeat": "bad_spiders",
-          "label": "Stay. Ask him what the monster is."
+          "label": "Stay. Ask him what the monster is.",
+          "reply": "*You stay where you are. Ron is pulling at your sleeve and Fang is whining against your legs, but you have come too far to leave without knowing.*"
         }
       ],
       "script": {
@@ -1411,7 +1448,8 @@
         {
           "intent": "Goes with Ron to Lockhart's office to tell him what they know",
           "nextBeat": "chamber",
-          "label": "Go with Ron to Lockhart's office."
+          "label": "Go with Ron to Lockhart's office.",
+          "reply": "*You and Ron go to tell Lockhart everything you know: the serpent, the pipes, the bathroom. He is a teacher. He has said all year that he knows where the Chamber is.*"
         },
         {
           "intent": "Fetches Draconia before going to Lockhart",
@@ -1427,12 +1465,14 @@
               "draconia": 4
             }
           },
-          "label": "Fetch Draconia first. She's coming too."
+          "label": "Fetch Draconia first. She's coming too.",
+          "reply": "*You go to fetch Draconia. She listens to all of it without a word, white to the lips, and then she goes to get her wand.*"
         },
         {
           "intent": "Leaves it to the teachers",
           "nextBeat": "bad_closed",
-          "label": "Leave it to the teachers."
+          "label": "Leave it to the teachers.",
+          "reply": "*You leave it to the teachers. They are the grown-ups; they will know what to do. Ron doesn't argue. He doesn't speak to you again that night.*"
         }
       ],
       "script": {
@@ -1471,7 +1511,8 @@
         {
           "intent": "Takes the sword and fights the serpent",
           "nextBeat": "office",
-          "label": "Take the sword. Fight it."
+          "label": "Take the sword. Fight it.",
+          "reply": "*You take the sword. The blind serpent strikes at the sound of you, again and again, and when it comes down with its jaws wide you drive the blade up through the roof of its mouth. A fang snaps off in your arm. You pull it out, fall to your knees by the diary and stab it with the fang. Ink pours out, Riddle screams and is gone, Fawkes weeps on the wound, and the girl on the floor opens her eyes.*"
         },
         {
           "intent": "Fights the serpent and shouts to Draconia to destroy the diary",
@@ -1487,12 +1528,14 @@
               "draconia_joined"
             ]
           },
-          "label": "Fight it, and shout to Draconia: the diary!"
+          "label": "Fight it, and shout to Draconia: the diary!",
+          "reply": "*You shout to Draconia, and take the sword. The serpent comes for you, blind and furious, and you drive the blade up through its mouth; a fang snaps off in your arm. While the poison burns, Draconia pulls the fang out of you and drives it into the diary with both hands. Riddle screams and comes apart like smoke. Fawkes weeps on your arm, and Ginny opens her eyes.*"
         },
         {
           "intent": "Drops the sword and begs Riddle to let her go",
           "nextBeat": "bad_riddle",
-          "label": "Drop the sword and beg Riddle to let her go."
+          "label": "Drop the sword and beg Riddle to let her go.",
+          "reply": "*You look at the girl on the floor, and at the great head rising out of the statue's mouth, and you can't do it.*"
         }
       ],
       "script": {
@@ -1572,12 +1615,14 @@
           "setFlags": [
             "dobby_free"
           ],
-          "label": "Put your sock in the diary, and give it back to him."
+          "label": "Put your sock in the diary, and give it back to him.",
+          "reply": "*You push your sock into the ruined diary, run after him down the corridor and hold it out. Mr Malfoy rips the sock off without looking at it and flings it aside, straight at the elf.*"
         },
         {
           "intent": "Lets Lucius Malfoy go",
           "nextBeat": "feast",
-          "label": "Let him go."
+          "label": "Let him go.",
+          "reply": "*You let him go. Dobby trails out after his master, looks back at you once from the door, and the door closes on him.*"
         }
       ],
       "script": {
@@ -1637,7 +1682,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you pack your trunk, give back the last of Lockhart's books, and climb aboard the scarlet train with everyone else.*"
         },
         {
           "intent": "Goes home for the summer",
@@ -1650,7 +1696,8 @@
               "draconia_took_diary"
             ]
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you pack your trunk, give back the last of Lockhart's books, and climb aboard the scarlet train with everyone else.*"
         },
         {
           "intent": "Goes home for the summer",
@@ -1664,7 +1711,8 @@
               "draconia": 3
             }
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you pack your trunk, give back the last of Lockhart's books, and climb aboard the scarlet train with everyone else.*"
         },
         {
           "intent": "Goes home for the summer",
@@ -1678,7 +1726,8 @@
               "draconia": 2
             }
           },
-          "label": "Go home for the summer."
+          "label": "Go home for the summer.",
+          "reply": "*The next morning you pack your trunk, give back the last of Lockhart's books, and climb aboard the scarlet train with everyone else.*"
         }
       ],
       "script": {
