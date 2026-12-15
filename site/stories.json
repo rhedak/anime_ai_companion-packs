@@ -19,6 +19,25 @@
       "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Philosopher's Stone. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
       "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Gemini; all made with image models.",
       "aiMade": true
+    },
+    {
+      "id": "malfoid-year2",
+      "title": "Malfoid: Year Two",
+      "version": "1",
+      "sizes": {
+        "archiveBytes": 12540416,
+        "filesBytes": 12472824
+      },
+      "hashes": {
+        "sha256": "39028e09f042423eebb8b24cb587e418cc76682d0913293da194e12fbb54dc30"
+      },
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year2-v1/story-malfoid-year2-v1.tar",
+      "files": 85,
+      "subtitle": "Harry's second year, with Draconia",
+      "blurb": "An unofficial fan retelling of Harry's second year at Hogwarts in which Draco Malfoy is a girl: Draconia. Someone is opening the Chamber of Secrets, and her father has slipped something into a Weasley's cauldron. Carry over your Year One, or start fresh, and decide whether Draconia sees it.",
+      "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Chamber of Secrets. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
+      "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Google Flow; all made with image models.",
+      "aiMade": true
     }
   ]
 }
