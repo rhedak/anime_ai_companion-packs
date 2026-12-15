@@ -27,7 +27,7 @@ concurrency:
 
 env:
   COMPANION_REPO: rhedak/anime_ai_companion
-  COMPANION_REF: 0e43b6ca1b7fdd8a4d82229d59c4fae4b9f3bb7d
+  COMPANION_REF: 25a9ae1920a2ee761fe4d9f44aa031d14c043c89
 
 jobs:
   publish:
