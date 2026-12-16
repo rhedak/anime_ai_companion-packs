@@ -3,7 +3,7 @@
 Story id `malfoid-year2`. Ships from the packs repo, never bundled, like Year One. Unofficial, non-commercial fan work; every
 summary and direction below is in our own words (the book was used to check order and facts only, nothing is quoted).
 
-Player: Harry (fixed name), twelve. No romance: the value is still Trust. Counted: `draconia`, `ron`, `hermione` (as in Year One,
+Player: Harry (fixed name), twelve. Romance may develop, very slowly and as fits their age (see the rules in story.json); the counted value is still Trust. Counted: `draconia`, `ron`, `hermione` (as in Year One,
 and those three carry over). `[ours?]` = my proposal, waiting for your decision.
 
 `stories-src/malfoid-year2/story.json` is the first full draft (2026-12-14), written from this outline; the story file wins where
@@ -105,7 +105,7 @@ Nothing new is needed: routes are `requires` on choices and `variants` / `also` 
 
 ## Still the same as Year One
 
-No romance (they are twelve), nothing quoted from the books, Trust as the value, no Work-mode hand-off.
+Romance only very slowly (they are twelve: shyness and noticing, at most holding hands), nothing quoted from the books, Trust as the value, no Work-mode hand-off.
 
 ## Changes while writing (2026-12-14)
 

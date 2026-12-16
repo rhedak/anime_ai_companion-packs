@@ -3,7 +3,7 @@
 Story id `malfoid-year3`. Ships from the packs repo, never bundled, like Years One and Two. Unofficial, non-commercial fan work;
 every summary and direction is in our own words (the book is used only to check order and facts, nothing is quoted).
 
-Player: Harry (fixed name), thirteen. No romance: the value is still Trust. Counted: `draconia`, `ron`, `hermione` (they carry over
+Player: Harry (fixed name), thirteen. Romance may develop, very slowly and as fits their age (see the rules in story.json); the counted value is still Trust. Counted: `draconia`, `ron`, `hermione` (they carry over
 from Year Two). `[ours?]` = my proposal, waiting for your decision.
 
 ## The rule for the whole year (the owner's, 2026-12-15)
@@ -96,7 +96,7 @@ new idea is `time_short`, a plain flag the last two beats test.
 
 ## Still the same as Years One and Two
 
-No romance (they are thirteen), nothing quoted from the books, Trust as the value, no Work-mode hand-off.
+Romance only very slowly (they are thirteen: shyness and noticing, at most holding hands), nothing quoted from the books, Trust as the value, no Work-mode hand-off.
 
 ## Decided (2026-12-15)
 
@@ -118,3 +118,12 @@ Written (2026-12-15): `stories-src/malfoid-year3/story.json`, 22 beats and 7 end
 - **Boggart:** six choices, three for trust 4 or more (sets `boggart_harry` plus `boggart_stood` or `boggart_silent`) and three below.
 - The `[ours?]` ideas are all in: Lupin keeps the map (`map_lost`), Snape asks her to watch Harry, she sees the loop, Harry's own boggart is a dementor.
 - Walkers: both end with no problems; every ending is reached except the anytime `bad_expelled`.
+
+## After the play-throughs (16 December 2026)
+
+- The owner's rule: no romance is for Year One only. From Year Two it may grow slowly, as in the books.
+- `caught` is now two beats: `caught` (Snape, only if Harry was seen) and `caught_clear`, so no sprite stands where nobody is.
+- `patronus`, `fall` and `lake` have no `art`: the app shows a picture on a scene's last paragraph, and these show an earlier moment.
+  The demo still shows them (the `[picture ...]` marks).
+- Carried numbers are capped at 2 (`carryOver.cap`), so a good Year Two does not open every trust choice at once. The cap needs an
+  app release with that setting; older versions ignore it and carry the full numbers.
