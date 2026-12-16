@@ -16,11 +16,23 @@ and references. `python3 draw.py sheets.json` and `python3 draw.py scenes.json` 
   says. Fudge and Lucius have no sprite (they never appear in a cast).
 - Backgrounds: 14 from the webcomic's places. Missing (drawn with the scenes): `three-broomsticks`, `shrieking-shack`, `hospital-wing`.
 
-## Not drawn yet: Flow's daily allowance ran out
+## Drawn on 2026-12-16 (the rest; nothing left to draw)
 
-After the third scene Flow answered "usage limit" (`ModelQuotaReachedError`, exit 47, nothing charged; the webcomic drew earlier the same day).
-Still to draw: scenes `head-in-the-snow`, `dark-shapes-on-the-pitch`, `silver-stag`, `the-dog-at-the-willow`, `the-ruined-room`,
-`the-silver-light-on-the-lake`, `two-of-them`, `flight-to-the-window`; endings `rivals`, `truce`, `together`, `turner`, `kiss`,
-`buckbeak` (`expelled` is Year Two's); backgrounds above. Then `story_art.py art.json places`, and put `art` and `[picture …]` into
-the beats (`head-in-the-snow` → hogsmeade, `dark-shapes-on-the-pitch` → fall, `silver-stag` → patronus, `the-dog-at-the-willow` → willow,
-`the-ruined-room` → shack, `the-silver-light-on-the-lake` → lake, `two-of-them` → rescue, `flight-to-the-window` → tower).
+After the allowance reset: the 8 remaining scenes, the endings `rivals`, `truce`, `together`, `turner`, `kiss`, `buckbeak`, and the
+backgrounds `three-broomsticks`, `shrieking-shack`, `hospital-wing`. No limit and no bot check.
+
+- The first run stopped before drawing anything: gflow could not find Flow's "new project" button (exit 23, twice). It was drawn
+  into an existing project instead (`GFLOW_PROJECT=10bfcea9-f198-4ef9-9cc5-a6cf319da039`, "gflow install check 2").
+- `the-ruined-room` was drawn twice: the first had a blood stain on the red-haired boy's trouser leg. The prompt now says nobody
+  is hurt (`make_prompts.py`, `scenes.json`).
+
+Small flaws seen, kept:
+
+- `head-in-the-snow`: the floating head has a bit of shirt collar fading into the wall.
+- `dark-shapes-on-the-pitch`: the pitch has a wooden rim and short goal hoops.
+- `the-dog-at-the-willow`: the tree reads as an old oak more than a willow.
+- `the-silver-light-on-the-lake`: the man lies unconscious (no wounds), the boy has faint scratches, and the man's legs behind the
+  boy are confused (one wears a shoe, though his sheet is barefoot).
+- `end-rivals`: the owl she carries is snowy white.
+- `end-turner`: the outline says nobody is shown; the prompt, and so the picture, has Hermione and Harry, and a chain is still visible.
+- `end-kiss`: the distant "black cloud" looks like an ink blot near the top.

@@ -186,7 +186,8 @@
     },
     "three-broomsticks": {
       "name": "The Three Broomsticks, Hogsmeade",
-      "placeholderGradient": "linear-gradient(165deg, #2a1a10 0%, #6a4222 50%, #e0a050 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #2a1a10 0%, #6a4222 50%, #e0a050 100%)",
+      "bg": "three-broomsticks"
     },
     "corridor": {
       "name": "A castle corridor",
@@ -205,7 +206,8 @@
     },
     "shrieking-shack": {
       "name": "The Shrieking Shack",
-      "placeholderGradient": "linear-gradient(165deg, #0c0a0a 0%, #2a2018 50%, #6a5030 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #0c0a0a 0%, #2a2018 50%, #6a5030 100%)",
+      "bg": "shrieking-shack"
     },
     "lake": {
       "name": "The lake",
@@ -214,7 +216,8 @@
     },
     "hospital-wing": {
       "name": "The hospital wing",
-      "placeholderGradient": "linear-gradient(165deg, #1a2020 0%, #4a5a5a 50%, #b0c0b8 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #1a2020 0%, #4a5a5a 50%, #b0c0b8 100%)",
+      "bg": "hospital-wing"
     },
     "tower": {
       "name": "The tower window, high above the lake",
@@ -1098,7 +1101,20 @@
                 "hogsmeade_seen"
               ]
             },
-            "text": "*You come in through the one-eyed witch and run into Snape, at the top of the passage, as if he had been standing there for an hour.*\n\n**Snape:** \"I had a most interesting report, Potter. A head. In the snow.\" *He holds out his hand.* \"Whatever is in your pockets, I will see it.\"\n\n*You think of Draconia at the gate, with Crabbe and Goyle, and of the speed with which she must have run.*"
+            "text": "[picture head-in-the-snow] *You come in through the one-eyed witch and run into Snape, at the top of the passage, as if he had been standing there for an hour.*\n\n**Snape:** \"I had a most interesting report, Potter. A head. In the snow.\" *He holds out his hand.* \"Whatever is in your pockets, I will see it.\"\n\n*You think of Draconia at the gate, with Crabbe and Goyle, and of the speed with which she must have run.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "hogsmeade_seen"
+              ]
+            },
+            "id": "head-in-the-snow"
           }
         ]
       }
@@ -1168,8 +1184,9 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*It is a very bad day for flying. Rain, wind, and lightning over the forest. You see the Snitch near the ground and go after it, and then the cold comes, and the screaming, and three tall hooded shapes are drifting up through the rain toward you.*\n\n*You hear your mother. You fall, a very long way.*\n\n*In the Slytherin stand Draconia has stopped cheering. She is standing very still with her hand over her mouth, and for once nobody next to her says anything clever.*\n\n*When you wake, you are in the hospital wing, with Ron and Hermione, and the news that your broom flew into the Whomping Willow and is in several hundred pieces.*"
-      }
+        "text": "*It is a very bad day for flying. Rain, wind, and lightning over the forest. You see the Snitch near the ground and go after it, and then the cold comes, and the screaming, and three tall hooded shapes are drifting up through the rain toward you.*\n\n[picture dark-shapes-on-the-pitch] *You hear your mother. You fall, a very long way.*\n\n[picture dark-shapes-on-the-pitch] *In the Slytherin stand Draconia has stopped cheering. She is standing very still with her hand over her mouth, and for once nobody next to her says anything clever.*\n\n*When you wake, you are in the hospital wing, with Ron and Hermione, and the news that your broom flew into the Whomping Willow and is in several hundred pieces.*"
+      },
+      "art": "dark-shapes-on-the-pitch"
     },
     {
       "id": "firebolt",
@@ -1384,7 +1401,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "happy",
-        "text": "*Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, a single word. For a week you get nothing, and then a thin silver mist, and then, one night, a shape.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three tall hooded shapes are drifting toward you.*",
+        "text": "[picture silver-stag] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, a single word. For a week you get nothing, and then a thin silver mist, and then, one night, a shape.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three tall hooded shapes are drifting toward you.*",
         "variants": [
           {
             "requires": {
@@ -1392,10 +1409,11 @@
                 "draconia": 3
               }
             },
-            "text": "*Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, a single word. For a week you get nothing, and then a thin silver mist, and then, one night, a shape.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch, three hooded figures wait by the stands. But somebody is arguing with them in a furious whisper.*"
+            "text": "[picture silver-stag] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, a single word. For a week you get nothing, and then a thin silver mist, and then, one night, a shape.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch, three hooded figures wait by the stands. But somebody is arguing with them in a furious whisper.*"
           }
         ]
-      }
+      },
+      "art": "silver-stag"
     },
     {
       "id": "exams",
@@ -1589,7 +1607,7 @@
       "script": {
         "speaker": "sirius",
         "emotion": "neutral",
-        "text": "*The dog drags Ron down into the roots of the tree and out into a ruined house. The dog is not a dog. The thin, wild man who rises is Sirius Black, and he has not come for you.*\n\n*He has come for Scabbers.*\n\n*The truth comes out quickly, in a bare room, as a hundred small pieces falling into place. Professor Lupin arrives and says he is on Black's side. Snape bursts in under your own father's old Cloak, and you, who do not mean to, disarm him. Then the moon comes out and Lupin gets very quiet, and Black says: \"Get out, now, all of you.\"*\n\n*In the confusion a small rat slips out of a sleeve and into the grass. Peter Pettigrew is gone.*",
+        "text": "[picture the-dog-at-the-willow] *The dog drags Ron down into the roots of the tree and out into a ruined house. The dog is not a dog. The thin, wild man who rises is Sirius Black, and he has not come for you.*\n\n[picture the-ruined-room] *He has come for Scabbers.*\n\n[picture the-ruined-room] *The truth comes out quickly, in a bare room, as a hundred small pieces falling into place. Professor Lupin arrives and says he is on Black's side. Snape bursts in under your own father's old Cloak, and you, who do not mean to, disarm him. Then the moon comes out and Lupin gets very quiet, and Black says: \"Get out, now, all of you.\"*\n\n[picture the-ruined-room] *In the confusion a small rat slips out of a sleeve and into the grass. Peter Pettigrew is gone.*",
         "also": [
           {
             "requires": {
@@ -1600,7 +1618,8 @@
             "text": "*Somewhere far away across the grounds a bell has begun to ring, and lanterns are moving down from the castle. They are coming a good deal sooner than they should.*"
           }
         ]
-      }
+      },
+      "art": "the-ruined-room"
     },
     {
       "id": "lake",
@@ -1647,8 +1666,9 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*By the lake, nearly midnight, the cold comes down again. A hundred shapes, a hundred hoods, a hundred whispers. You see your mother's face, and then you do not see anything at all.*\n\n*Across the water, a silver light. A shape like an animal, galloping across the lake, and the dark shapes scatter. Then the world goes out.*\n\n*You wake in the hospital wing, with Hermione, and Professor Dumbledore standing beside you, very grave. Sirius Black has been found and taken to a room at the top of the castle, to wait for the dementors' kiss at midnight.*"
-      }
+        "text": "[picture the-silver-light-on-the-lake] *By the lake, nearly midnight, the cold comes down again. A hundred shapes, a hundred hoods, a hundred whispers. You see your mother's face, and then you do not see anything at all.*\n\n[picture the-silver-light-on-the-lake] *Across the water, a silver light. A shape like an animal, galloping across the lake, and the dark shapes scatter. Then the world goes out.*\n\n*You wake in the hospital wing, with Hermione, and Professor Dumbledore standing beside you, very grave. Sirius Black has been found and taken to a room at the top of the castle, to wait for the dementors' kiss at midnight.*"
+      },
+      "art": "the-silver-light-on-the-lake"
     },
     {
       "id": "hospital",
@@ -1742,7 +1762,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "thinking",
-        "text": "*The world runs backward, and when it stops you are standing in the same room three hours earlier, with the sun low over the lawn. You slip out of a side door and across the grounds to the trees at the edge of the forest. You can see Hagrid's hut, and the pumpkin patch behind it, and a hippogriff tied to a post.*\n\n*And down the hill, tiny and clear, Harry and Ron and Hermione, going to see Hagrid under the Cloak. You, three hours ago. It is the strangest thing you have ever seen.*",
+        "text": "[picture two-of-them] *The world runs backward, and when it stops you are standing in the same room three hours earlier, with the sun low over the lawn. You slip out of a side door and across the grounds to the trees at the edge of the forest. You can see Hagrid's hut, and the pumpkin patch behind it, and a hippogriff tied to a post.*\n\n[picture two-of-them] *And down the hill, tiny and clear, Harry and Ron and Hermione, going to see Hagrid under the Cloak. You, three hours ago. It is the strangest thing you have ever seen.*",
         "also": [
           {
             "requires": {
@@ -1753,7 +1773,8 @@
             "text": "*High on the lawn above you, a slim figure in a Slytherin scarf has stopped dead. She is looking at the two of you, and then down the hill at the two of you, and then at the two of you again. She puts a hand over her mouth, and, very deliberately, turns around and walks the other way.*"
           }
         ]
-      }
+      },
+      "art": "two-of-them"
     },
     {
       "id": "tower",
@@ -1803,7 +1824,7 @@
       "script": {
         "speaker": "sirius",
         "emotion": "surprised",
-        "text": "*Buckbeak lifts into the night. The castle falls away and then rises again, a dark mountain of windows, and at the top there is one small barred window with a pale face in it.*\n\n*You and Hermione pull the bars loose, and Sirius Black climbs out onto the hippogriff's back as if he had been expecting you all his life. The stairs below are alive with torches. Voices are coming up.*",
+        "text": "*Buckbeak lifts into the night. The castle falls away and then rises again, a dark mountain of windows, and at the top there is one small barred window with a pale face in it.*\n\n[picture flight-to-the-window] *You and Hermione pull the bars loose, and Sirius Black climbs out onto the hippogriff's back as if he had been expecting you all his life. The stairs below are alive with torches. Voices are coming up.*",
         "also": [
           {
             "requires": {
@@ -1815,7 +1836,8 @@
             "text": "*You have a little more time than you thought you would, and you have the oddest sense that someone, somewhere, has made a small difference.*"
           }
         ]
-      }
+      },
+      "art": "flight-to-the-window"
     },
     {
       "id": "feast",
