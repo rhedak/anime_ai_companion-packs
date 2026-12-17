@@ -23,15 +23,15 @@
     {
       "id": "malfoid-year2",
       "title": "Malfoid: Year Two",
-      "version": "1",
+      "version": "2",
       "sizes": {
         "archiveBytes": 12540416,
-        "filesBytes": 12472824
+        "filesBytes": 12472998
       },
       "hashes": {
-        "sha256": "39028e09f042423eebb8b24cb587e418cc76682d0913293da194e12fbb54dc30"
+        "sha256": "58a4f2081ebc13e724e4cd28dd8aebdc6bcb10cb0da1a48f840e4e429a730add"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year2-v1/story-malfoid-year2-v1.tar",
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year2-v2/story-malfoid-year2-v2.tar",
       "files": 85,
       "subtitle": "Harry's second year, with Draconia",
       "blurb": "An unofficial fan retelling of Harry's second year at Hogwarts in which Draco Malfoy is a girl: Draconia. Someone is opening the Chamber of Secrets, and her father has slipped something into a Weasley's cauldron. Carry over your Year One, or start fresh, and decide whether Draconia sees it.",
