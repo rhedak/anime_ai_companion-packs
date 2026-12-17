@@ -38,6 +38,25 @@
       "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Chamber of Secrets. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
       "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Google Flow; all made with image models.",
       "aiMade": true
+    },
+    {
+      "id": "malfoid-year3",
+      "title": "Malfoid: Year Three",
+      "version": "1",
+      "sizes": {
+        "archiveBytes": 10439168,
+        "filesBytes": 10384817
+      },
+      "hashes": {
+        "sha256": "50eb16fe5d57d2346fe07eb7303807d02c1de009dbcc220c4abb7d04b534053c"
+      },
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year3-v1/story-malfoid-year3-v1.tar",
+      "files": 69,
+      "subtitle": "Harry's third year, with Draconia",
+      "blurb": "An unofficial fan retelling of Harry's third year at Hogwarts in which Draco Malfoy is a girl: Draconia. A murderer is loose, dementors guard the school, and how Harry treats Draconia decides whether she helps him sneak into Hogsmeade or catches him, keeps a friend's secret or tells it, and whether she stands with him on the night of a rescue. Carry over your Year Two, or start fresh.",
+      "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Prisoner of Azkaban. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
+      "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Google Flow; all made with image models.",
+      "aiMade": true
     }
   ]
 }
