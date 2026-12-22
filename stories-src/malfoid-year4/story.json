@@ -8,7 +8,7 @@
   "affectionLabel": "Trust",
   "workModeHandoff": false,
   "rules": [
-    "This is an unofficial, non-commercial fan retelling of the fourth Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently.",
+    "This is an unofficial, non-commercial fan retelling of the fourth Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently. Her name is Draconia: nobody, however unkind, ever calls her Draco.",
     "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
     "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
     "Harry, Draconia, Ron and Hermione are fourteen. Romance may grow, slowly, as in the books and as fits their age: shyness, a blush, a dance, jealousy, a held hand, at most a kiss on the cheek. Nothing more physical than that, and it never takes over a scene.",
@@ -1392,7 +1392,7 @@
         }
       ],
       "summary": "The golden egg only screams, until it is opened under water: something Harry will miss has been taken.",
-      "direction": "February. The egg screams when opened in air; under water it sings that the champions must recover what they would miss most from the bottom of the lake within an hour. If 'told_cedric', Cedric repays him with the hint about the bath. Harry has to learn a way to breathe under water. Do not say or guess who will be taken. Stop for Harry's choice.",
+      "direction": "February. The egg screams when opened in air; it sings only under water, that the champions must recover what they would miss most from the bottom of the lake within an hour. Nobody suggests water to him unless Cedric does. If 'told_cedric', Cedric repays him with the hint about the bath. Harry has to learn a way to breathe under water. Do not say or guess who will be taken. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Work out the song in the bath.",
@@ -1586,7 +1586,7 @@
         }
       ],
       "summary": "At the bottom of the lake, tied and asleep among the hostages, is Draconia: she is what Harry would miss most.",
-      "direction": "The second task, a grey February morning. Harry eats gillyweed, grows gills and goes down through the weed past the merpeople to the village square. Among the sleeping hostages is Draconia, her pale hair drifting. There is also Cho (for Cedric), Fleur's little sister, and one more for Krum (Hermione, unless Harry took her to the ball; then a friend from Krum's school). Harry must free his own; he can wait to be sure the others are saved, or go. Nobody is in real danger, but Harry does not know that. Stop for Harry's choice.",
+      "direction": "The second task, a grey February morning. Harry eats gillyweed, grows gills and goes down through the weed past the merpeople to the village square. Among the sleeping hostages is Draconia, her pale hair drifting. There is also Cho (for Cedric), Fleur's little sister, and one more for Krum: Hermione, who went to the ball with Krum. Only if the flag ball_hermione is set is Krum's hostage instead a girl from his own school. Harry must free his own; he can wait to be sure the others are saved, or go. Nobody is in real danger, but Harry does not know that. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Wait until all of them are safe.",
@@ -2243,7 +2243,7 @@
         }
       ],
       "summary": "The potion wears off in a graveyard. Lucius Malfoy, summoned to Voldemort's side, finds his daughter standing with Harry Potter.",
-      "direction": "The cup carries them to a dark graveyard. The potion runs out as they land: where Cedric stood, Draconia is on her knees in robes too big for her. Pettigrew recognizes her and freezes with his wand up: nobody dares kill a Malfoy before her father comes. Voldemort rises with Harry's blood and calls his followers. Lucius Malfoy arrives masked, then sees his daughter beside Harry and takes off the mask without meaning to. It is the climax of the year: she is terrified, of the thing she fears most. Then the duel: the golden thread, the echoes of the dead, Harry's parents, the run for the cup. No torture described, nothing gory, and she is not hurt. Stop for Harry's choice: what he does about her.",
+      "direction": "The cup carries them to a dark graveyard. The potion runs out as they land: where Cedric stood, Draconia is on her knees in robes too big for her. Pettigrew recognizes her and freezes with his wand up: nobody dares kill a Malfoy before her father comes. Voldemort rises with Harry's blood and calls his followers. Lucius Malfoy arrives masked, then sees his daughter beside Harry and takes off the mask without meaning to. It is the climax of the year: she is terrified, of the thing she fears most. No torture described, nothing gory, and she is not hurt. Stop for Harry's choice at the moment Lucius has called her and Voldemort turns to Harry: what Harry does about her. Do not start the duel or the escape before he has chosen.",
       "branches": [
         {
           "intent": "Put yourself between her and all of them.",
@@ -2353,7 +2353,7 @@
         }
       ],
       "summary": "Harry and Draconia come back together with the cup. The false Moody is unmasked.",
-      "direction": "Harry and Draconia land in front of the stands with the cup: everyone expected Cedric. Moody hurries them inside and reveals himself: he put Harry's name in the Goblet and made the cup a Portkey. Dumbledore arrives and Moody is young Crouch. In the hospital wing Draconia is asked to say what she saw, which means naming her father. If 'cover_story', she and Harry must keep up in public that they are enemies, and only Dumbledore hears the truth. Stop for Harry's choice.",
+      "direction": "Begin with how they get away, as Harry chose: Voldemort makes Harry duel, their wands lock in a golden thread, the echoes of the dead and Harry's parents come out of it, and at their word he breaks it and they reach the cup. The potion wore off in the graveyard: she comes back as herself, in Cedric's robes that are too big for her. Harry and Draconia land in front of the stands with the cup: everyone expected Cedric. Moody hurries them inside and reveals himself: he put Harry's name in the Goblet and made the cup a Portkey. Dumbledore arrives and Moody is young Crouch. In the hospital wing Draconia is asked to say what she saw, which means naming her father. If 'cover_story', she and Harry must keep up in public that they are enemies, and only Dumbledore hears the truth. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Tell her she doesn't have to say it.",
@@ -2449,7 +2449,7 @@
         }
       ],
       "summary": "The last feast. Dumbledore says plainly that Voldemort is back, and Draconia has to decide what she does with her glass.",
-      "direction": "The leaving feast, hung in black if Cedric died, otherwise plain and subdued. Dumbledore tells the school that Voldemort has returned, though the Ministry does not wish it said. He asks them to raise their glasses, to Cedric or to the truth. What Draconia does: with 'cover_story' she stays seated in public, and tips her cup only where Harry can see; with 'stood_open', or trust 8 or more, or a ball together and a real history, she stands and says aloud that she believes Harry; with trust 5 or more she raises her glass without a word; below that she stays seated among her house. Stop for Harry's choice.",
+      "direction": "The leaving feast, hung in black only if Cedric died, otherwise plain and subdued. Dumbledore tells the school that Voldemort has returned, though the Ministry does not wish it said. If the flag cedric_died is set the toast is to Cedric Diggory's memory. If 'cedric_lived' is set nobody has died: Cedric sits with the Hufflepuffs, there is no black and no toast to him, and Dumbledore asks them to drink to the truth. What Draconia does: with 'cover_story' she stays seated in public, and tips her cup only where Harry can see; with 'stood_open', or trust 8 or more, or a ball together and a real history, she stands and says aloud that she believes Harry; with trust 5 or more she raises her glass without a word; below that she stays seated among her house. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Look for her at the Slytherin table.",

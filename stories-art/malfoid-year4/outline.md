@@ -85,3 +85,10 @@ beat or a branch for each. Thresholds are first guesses; the walkers must show e
 About 27 beats. New sprites (story only): Cedric, Cho, Krum, Fleur, Moody, Pettigrew, Voldemort, Parvati; dress looks for Draconia,
 Harry's bust, Hermione, Ron. Backgrounds: the stadium, the woods, the Great Hall dressed, the arena, the lake shore, the maze, the graveyard.
 Six ending pictures. That is several days of the image allowance.
+
+## Haiku play-test (22 December 2026)
+Four games in the app: the best route and the cover-story route from a made-up strong Year Three save, a fresh game, the first-task
+bad end. Fixed in the directions: Pansy said "Draco"; the graveyard played the duel before the choice; the last feast toasted a
+living Cedric; the potion seemed to be still wearing off after the graveyard; Ron suggested water for the egg; Krum's hostage was
+a stranger although Hermione had gone with Krum. Left to the small model: eye colour drifts, odd third-person slips, a closing
+line that repeats the ending's summary.
