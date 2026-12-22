@@ -33,7 +33,7 @@ her change who stands where. Two things can leave the path for good: **Cedric ma
 | 5 | `dragons` | The night before task one | Harry learns of the dragons. | Tell Cedric (the book) → `told_cedric` · Keep it to himself |
 | 6 | `standin` | Same night, only trust ≥ 5 and history | She offers to take his place with Polyjuice: she flies better than he admits, and she cannot watch. | **Refuse her kindly** → +2, `refused_standin` · Refuse sharply → −1 · **Accept** → `bad_standin` |
 | 7 | `task_one` | 24 Nov | The dragon; the egg; Ron comes back (ron +1). | Free reply |
-| 8 | `ball_ask` | Dec | Harry has to ask someone, before Krum asks Hermione. One ask. | Draconia: yes at trust ≥ 5 → `ball_draconia`; otherwise no · Hermione: yes at hermione ≥ 3 → `ball_hermione`, ron −2; otherwise no · Cho: always no (she goes with Cedric) |
+| 8 | `ball_ask` | Dec | Harry has to ask someone, before Krum asks Hermione. One ask. | Draconia: yes at trust ≥ 6 → `ball_draconia`; otherwise no · Hermione: yes at hermione ≥ 3 → `ball_hermione`, ron −2; otherwise no · Cho: always no (she goes with Cedric) |
 | 9 | `ball` | Christmas | By partner: Draconia; Hermione; or, after a refusal, Parvati (the book). If not with Harry, Draconia goes with her house and Hermione with Krum. | Dance, talk, or sit out. With Draconia: the courtyard, +1 |
 | 10 | `skeeter` | Jan | Skeeter prints about Hagrid, and about whoever Harry danced with. | Defend her (+1) · Keep your head down |
 | 11 | `egg` | Feb | The song: something Harry would miss. Cedric's tip about the bath (if `told_cedric`). | Free reply |
@@ -65,6 +65,13 @@ her change who stands where. Two things can leave the path for good: **Cedric ma
 ## For Year Five
 `y4_cedric_lived`, `y4_stood_open`, `y4_cover_story`, `y4_lucius_saw`, `y4_ball_draconia`, `y4_hostage_draconia`. In the graveyard
 routes with her there are two witnesses to the return, Harry and Draconia. Cedric lives but never saw Voldemort.
+
+## Changes while writing (22 December 2026)
+- She goes through with the third task alone with trust 6 and a history, or trust 8 without one; **Help her** works at 6 for anyone.
+- Draconia says yes to the ball at trust 6 (5 opened too much to a fresh game).
+- From a fresh start only the first-task offer (`standin`, `bad_standin`), the ball with Draconia and the Harry badge are closed; a very kind fresh game can reach the rest.
+- `return` is two beats (`return_dead`, `return_lived`). The story file wins where it differs.
+- Pictures so far are Year Three's sprites and room paintings.
 
 ## Changes to Year Three (the only earlier year touched)
 - `feast`: one or two lines where she mentions her father has tickets and expects a "memorable year", so the World Cup box is set up.
