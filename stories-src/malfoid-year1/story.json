@@ -1993,7 +1993,7 @@
           {
             "requires": {
               "minAffection": {
-                "ron": 3
+                "ron": 1
               }
             },
             "text": "*Ron has saved you the last treacle tart. He pretends he hasn't.*"
@@ -2001,7 +2001,7 @@
           {
             "requires": {
               "minAffection": {
-                "hermione": 3
+                "hermione": 2
               }
             },
             "text": "*Hermione, who has already planned your summer reading, hands you the list and then, suddenly, hugs you.*"
@@ -2158,15 +2158,10 @@
           {
             "requires": {
               "flags": [
-                "mirror_again"
-              ]
-            },
-            "text": "*You could not stay away. Filch found you a fourth time, and a fifth, and after the last one Professor McGonagall did not shout. That was the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*"
-          },
-          {
-            "requires": {
-              "flags": [
                 "hexed_early"
+              ],
+              "notFlags": [
+                "mirror_again"
               ]
             },
             "text": "*You had been told. Professor McGonagall said it once, quietly, and she meant it. This time Draconia goes to the hospital wing and you go to her office, and she does not shout. That is the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*"

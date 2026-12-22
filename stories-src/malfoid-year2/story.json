@@ -1005,16 +1005,6 @@
             },
             "text": "*Rain, wind, and seven green-and-silver players on brooms faster than yours. Draconia flies the way she always does, as if the air belongs to her.*\n\n[picture rogue-bludger] *One Bludger ignores everyone else. It comes for you, and comes again, and keeps coming.*\n\n[picture rogue-bludger] **Draconia:** \"Get out of its way, you idiot!\"\n\n[picture rogue-bludger] *The Bludger catches your elbow and something breaks. Then you see it: the Snitch, hovering a hand's width above Draconia's ear, and she hasn't noticed. You dive past her with your good arm out, catch it, and hit the mud.*"
           }
-        ],
-        "also": [
-          {
-            "requires": {
-              "flags": [
-                "bowed"
-              ]
-            },
-            "text": "*She bowed back to you at the duelling club. She seems to be trying to forget that she did.*"
-          }
         ]
       },
       "art": "rogue-bludger"
@@ -1154,6 +1144,16 @@
               ]
             },
             "text": "*Justin Finch-Fletchley and Nearly Headless Nick were found petrified a week after the duelling club, with you standing over them. Half the school now crosses the corridor when you pass.*\n\n[picture green-common-room] *On Christmas Day Hermione's potion is ready. Two drugged cakes later, you and Ron are Crabbe and Goyle, and Draconia, who stayed at school over Christmas, leads you down into the green light of the Slytherin common room.*\n\n[picture green-common-room] *She sits down by the fire and does not sneer at anyone. She is paler than you have ever seen her, and there is a grey feather caught in her hair.*\n\n[picture green-common-room] **Draconia:** \"Tell me honestly. Have I been acting strangely? I keep losing hours. I wake up with my shoes wet. And there's something I write in at night, and it... it writes back.\""
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "bowed"
+              ]
+            },
+            "text": "*She bowed back to you at the duelling club. She seems to be trying to forget that she did.*"
           }
         ]
       },
