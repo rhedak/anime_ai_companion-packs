@@ -134,3 +134,4 @@ Written (2026-12-15): `stories-src/malfoid-year3/story.json`, 22 beats and 7 end
 - Time-Turner: with trust 2 asking her works; with trust 3 leaving it works too; `turner_hidden` Hermione takes it out again for exam week.
 - Black breaks into the tower in February, not at Halloween.
 - The boggart has a picture for each shape (father, mother, Harry); ten more scenes have pictures.
+- With `turner_told` nobody goes back in time, so the lake has no silver stag: Dumbledore drives the dementors off, the choice asks what happens to Sirius, and `hospital` stops before midnight so the ending is told only in `bad_turner`.

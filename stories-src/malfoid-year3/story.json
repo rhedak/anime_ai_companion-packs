@@ -1751,8 +1751,8 @@
           "emotion": "sad"
         }
       ],
-      "summary": "Pettigrew is unmasked and escapes when the full moon comes out. By the lake dementors close in on Harry and Sirius, a silver shape drives them off, and Harry thinks he saw his father.",
-      "direction": "Lupin and Black force the rat back into Peter Pettigrew: small, balding, nine fingers, whining. Sirius offers Harry a home once his name is clear. The full moon comes out; Lupin has not taken his potion (never show the transformation), and Pettigrew becomes a rat and escapes. By the lake a hundred dementors close in on Harry and Sirius; Harry's charm gives only mist; across the water a silver stag drives them off, and he thinks the figure behind it is his father. He wakes in the hospital wing; Sirius is locked in the tower to await the dementor's kiss. With 'draconia_informed' the minister and dementors reached the grounds an hour sooner and there is less time: set 'time_short'. Never show the kiss. Stop for Harry's choice.",
+      "summary": "Pettigrew is unmasked and escapes when the full moon comes out. By the lake dementors close in on Harry and Sirius, and Harry goes under.",
+      "direction": "Lupin and Black force the rat back into Peter Pettigrew: small, balding, nine fingers, whining. Sirius offers Harry a home once his name is clear. The full moon comes out; Lupin has not taken his potion (never show the transformation), and Pettigrew becomes a rat and escapes. By the lake a hundred dementors close in on Harry and Sirius; Harry's charm gives only mist; across the water a silver stag drives them off, and he thinks the figure behind it is his father. With 'turner_told' there is no silver stag and no figure across the water, and Harry must not be shown or told of either: nothing comes, he goes under, and Professor Dumbledore reaches the shore in time to drive the dementors back. He wakes in the hospital wing; Sirius is locked in the tower to await the dementor's kiss. With 'draconia_informed' the minister and dementors reached the grounds an hour sooner and there is less time: set 'time_short'. Never show the kiss. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Tell Dumbledore what you saw across the water.",
@@ -1765,6 +1765,9 @@
           "requires": {
             "flags": [
               "draconia_informed"
+            ],
+            "notFlags": [
+              "turner_told"
             ]
           }
         },
@@ -1775,7 +1778,19 @@
           "reply": "*You tell Dumbledore about the light across the lake, and the shape, and who was standing behind it. He looks at you for a very long moment. \"The people we lose have a way of turning up in us,\" he says, and that is all he says.*",
           "requires": {
             "notFlags": [
-              "draconia_informed"
+              "draconia_informed",
+              "turner_told"
+            ]
+          }
+        },
+        {
+          "intent": "Ask Dumbledore what will happen to Sirius.",
+          "nextBeat": "hospital",
+          "label": "Ask Dumbledore what will happen to Sirius.",
+          "reply": "*You ask him what happens to Sirius now. Dumbledore does not soften it. \"The minister has made up his mind,\" he says, \"and tonight I have no proof to change it with.\"*",
+          "requires": {
+            "flags": [
+              "turner_told"
             ]
           }
         }
@@ -1783,7 +1798,17 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "[picture the-ruined-room] *Lupin and Black point their wands at the rat together. There is a flash, and on the floor where it was crouches a small, balding man with watery eyes and nine fingers.*\n\n[picture the-ruined-room] **Pettigrew:** \"Harry. You look so like James. He would have shown me mercy...\"\n\n[picture the-ruined-room] *It is true, all of it. You can see it in the way he cannot look at any of you. It is decided that he goes up to the castle alive: the dementors can have him, and Sirius can be a free man.*\n\n[picture the-ruined-room] **Sirius:** *on the way up through the tunnel, not looking at you* \"When my name's cleared... if you wanted a different place to spend the summers...\"\n\n*Then the clouds break and the full moon comes out, and Professor Lupin, who forgot his potion tonight, stops walking. In the noise and dark that follow, a small rat slips into the grass. Peter Pettigrew is gone.*\n\n[picture the-silver-light-on-the-lake] *Sirius is hurt. You find him by the lake, and the cold finds you both: dementors, a hundred of them. You try the charm. Silver mist, and nothing more.*\n\n[picture the-silver-light-on-the-lake] *As you go under you see it across the water: an animal made of silver light, galloping, and behind it, on the far bank, someone with untidy black hair.*\n\n[picture the-silver-light-on-the-lake] *For one moment you are certain that it is your father.*\n\n*You wake in the hospital wing, with Hermione beside you and Professor Dumbledore standing over you, very grave. Sirius has been locked in a room at the top of a tower, to wait for the dementor's kiss at midnight.*"
+        "text": "[picture the-ruined-room] *Lupin and Black point their wands at the rat together. There is a flash, and on the floor where it was crouches a small, balding man with watery eyes and nine fingers.*\n\n[picture the-ruined-room] **Pettigrew:** \"Harry. You look so like James. He would have shown me mercy...\"\n\n[picture the-ruined-room] *It is true, all of it. You can see it in the way he cannot look at any of you. It is decided that he goes up to the castle alive: the dementors can have him, and Sirius can be a free man.*\n\n[picture the-ruined-room] **Sirius:** *on the way up through the tunnel, not looking at you* \"When my name's cleared... if you wanted a different place to spend the summers...\"\n\n*Then the clouds break and the full moon comes out, and Professor Lupin, who forgot his potion tonight, stops walking. In the noise and dark that follow, a small rat slips into the grass. Peter Pettigrew is gone.*\n\n[picture the-silver-light-on-the-lake] *Sirius is hurt. You find him by the lake, and the cold finds you both: dementors, a hundred of them. You try the charm. Silver mist, and nothing more.*\n\n[picture the-silver-light-on-the-lake] *As you go under you see it across the water: an animal made of silver light, galloping, and behind it, on the far bank, someone with untidy black hair.*\n\n[picture the-silver-light-on-the-lake] *For one moment you are certain that it is your father.*\n\n*You wake in the hospital wing, with Hermione beside you and Professor Dumbledore standing over you, very grave. Sirius has been locked in a room at the top of a tower, to wait for the dementor's kiss at midnight.*",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "turner_told"
+              ]
+            },
+            "text": "[picture the-ruined-room] *Lupin and Black point their wands at the rat together. There is a flash, and on the floor where it was crouches a small, balding man with watery eyes and nine fingers.*\n\n[picture the-ruined-room] **Pettigrew:** \"Harry. You look so like James. He would have shown me mercy...\"\n\n[picture the-ruined-room] *It is true, all of it. You can see it in the way he cannot look at any of you. It is decided that he goes up to the castle alive: the dementors can have him, and Sirius can be a free man.*\n\n[picture the-ruined-room] **Sirius:** *on the way up through the tunnel, not looking at you* \"When my name's cleared... if you wanted a different place to spend the summers...\"\n\n*Then the clouds break and the full moon comes out, and Professor Lupin, who forgot his potion tonight, stops walking. In the noise and dark that follow, a small rat slips into the grass. Peter Pettigrew is gone.*\n\n*Sirius is hurt. You find him by the lake, and the cold finds you both: dementors, a hundred of them. You try the charm. Silver mist, and nothing more.*\n\n*The cold closes over you. You look for something, anything, across the black water. Nothing comes. The last thing you know is Sirius lying still beside you.*\n\n*You wake in the hospital wing, with Hermione beside you and Professor Dumbledore standing over you, very grave. He reached the lake in time to drive them off, he says, and no further than that could he help. Sirius has been locked in a room at the top of a tower, to wait for the dementor's kiss at midnight.*"
+          }
+        ]
       }
     },
     {
@@ -1805,7 +1830,7 @@
         }
       ],
       "summary": "Dumbledore hints at a way to save more than one innocent life: three turns of an hourglass. If Hermione has no hourglass, there is nothing to turn.",
-      "direction": "The hospital wing, a little before midnight. Dumbledore is alone with Harry and Hermione for a moment. He says that the door of the room where Black is locked is on the seventh floor, that it will not be opened until midnight, that a great deal can be done in an evening, and that an innocent person may be saved, perhaps more than one. He tells them to turn a certain thing three times, and leaves, locking the door behind him. If Hermione has her Time-Turner ('turner_told' not set), her hand goes to it, but she does not turn it until Harry asks her to; then they go back three hours. With 'turner_told' there is no Time-Turner: it is in McGonagall's desk. The two can do nothing but wait for midnight, and the story ends in the hospital wing with the empty chain; set the ending quietly (bad_turner). Stop for Harry's choice.",
+      "direction": "The hospital wing, a little before midnight. Dumbledore is alone with Harry and Hermione for a moment. He says that the door of the room where Black is locked is on the seventh floor, that it will not be opened until midnight, that a great deal can be done in an evening, and that an innocent person may be saved, perhaps more than one. He tells them to turn a certain thing three times, and leaves, locking the door behind him. If Hermione has her Time-Turner ('turner_told' not set), her hand goes to it, but she does not turn it until Harry asks her to; then they go back three hours. With 'turner_told' there is no Time-Turner: it is in McGonagall's desk. Hermione reaches for it and there is nothing there. Stop well before midnight: do not tell what happens at midnight or in the morning and do not end the story here; the player's choice leads to that. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Ask Hermione to turn it. Three turns.",
@@ -1819,9 +1844,9 @@
           }
         },
         {
-          "intent": "Ask Hermione to turn it.",
+          "intent": "Ask Hermione for the Time-Turner.",
           "nextBeat": "bad_turner",
-          "label": "Ask Hermione to turn it.",
+          "label": "Ask Hermione for the Time-Turner.",
           "reply": "*Hermione's hand goes to her neck, and finds nothing there. \"They took it,\" she says. \"Professor McGonagall took it. Harry, they took it.\"*",
           "requires": {
             "flags": [
