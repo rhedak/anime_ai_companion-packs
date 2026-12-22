@@ -1,11 +1,19 @@
 [
  {
+  "name": "sheet-hermione-14",
+  "refs": [
+   "../malfoid-year2/sheets/hermione-twelve-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a schoolgirl at twelve with a mass of long curly brown hair, brown eyes and warm light-brown skin. Draw the same girl, with the same curls, eyes and skin and a bright, attentive, closed-mouth smile. Keep the same eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Reference 1 shows the child at twelve; draw the same person at fourteen, and the difference in age must be obvious at a glance. Do not copy the body proportions or the face shape of reference 1: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face with a more defined chin and nose, and eyes noticeably smaller in the face. Still a young teenager, not an adult. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
   "name": "sheet-draconia-14",
   "refs": [
    "../malfoid-year2/sheets/draconia-twelve-slytherin-front.png"
   ],
   "aspect": "9:16",
-  "prompt": "Reference 1 is a character sheet of a schoolgirl at twelve with very long white-blonde hair, two thin braids at the front and pale blue-green eyes, a cool, composed look. Draw the same girl, with the same hair and braids, the same eyes and the same composed, slightly proud expression. Keep the same face shape, eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Now two years older, fourteen years old: noticeably taller, about seven heads tall, longer legs and arms, a slightly narrower, older face, still clearly a young teenager. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+  "prompt": "Reference 1 is a character sheet of a schoolgirl at twelve with very long white-blonde hair, two thin braids at the front and pale blue-green eyes, a cool, composed look. Draw the same girl, with the same hair and braids, the same eyes and the same composed, slightly proud expression. Keep the same eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Reference 1 shows the child at twelve; draw the same person at fourteen, and the difference in age must be obvious at a glance. Do not copy the body proportions or the face shape of reference 1: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face with a more defined chin and nose, and eyes noticeably smaller in the face. Still a young teenager, not an adult. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
  },
  {
   "name": "sheet-harry-14",
@@ -13,15 +21,7 @@
    "../malfoid-year2/sheets/harry-twelve-front.png"
   ],
   "aspect": "9:16",
-  "prompt": "Reference 1 is a character sheet of a schoolboy at twelve with untidy black hair, round glasses, bright green eyes and a small lightning-shaped scar on his forehead. Draw the same boy, thin, with the same hair, glasses, eyes and scar and a calm, slightly guarded expression. Keep the same face shape, eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Now two years older, fourteen years old: noticeably taller, about seven heads tall, longer legs and arms, a slightly narrower, older face, still clearly a young teenager. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
- },
- {
-  "name": "sheet-hermione-14",
-  "refs": [
-   "../malfoid-year2/sheets/hermione-twelve-gryffindor-front.png"
-  ],
-  "aspect": "9:16",
-  "prompt": "Reference 1 is a character sheet of a schoolgirl at twelve with a mass of long curly brown hair, brown eyes and warm light-brown skin. Draw the same girl, with the same curls, eyes and skin and a bright, attentive, closed-mouth smile. Keep the same face shape, eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Now two years older, fourteen years old: noticeably taller, about seven heads tall, longer legs and arms, a slightly narrower, older face, still clearly a young teenager. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+  "prompt": "Reference 1 is a character sheet of a schoolboy at twelve with untidy black hair, round glasses, bright green eyes and a small lightning-shaped scar on his forehead. Draw the same boy, thin, with the same hair, glasses, eyes and scar and a calm, slightly guarded expression. Keep the same eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Reference 1 shows the child at twelve; draw the same person at fourteen, and the difference in age must be obvious at a glance. Do not copy the body proportions or the face shape of reference 1: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face with a more defined chin and nose, and eyes noticeably smaller in the face. Still a young teenager, not an adult. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
  },
  {
   "name": "sheet-ron-14",
@@ -29,6 +29,6 @@
    "../malfoid-year2/sheets/ron-twelve-gryffindor-front.png"
   ],
   "aspect": "9:16",
-  "prompt": "Reference 1 is a character sheet of a schoolboy at twelve with untidy ginger hair, freckles and dark eyes. Draw the same boy, now lanky and the tallest of his friends, with slightly longer ginger hair, the same freckles and eyes and an easy, lopsided half smile. Keep the same face shape, eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Now two years older, fourteen years old: noticeably taller, about seven heads tall, longer legs and arms, a slightly narrower, older face, still clearly a young teenager. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+  "prompt": "Reference 1 is a character sheet of a schoolboy at twelve with untidy ginger hair, freckles and dark eyes. Draw the same boy, now lanky and the tallest of his friends, with slightly longer ginger hair, the same freckles and eyes and an easy, lopsided half smile. Keep the same eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Reference 1 shows the child at twelve; draw the same person at fourteen, and the difference in age must be obvious at a glance. Do not copy the body proportions or the face shape of reference 1: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face with a more defined chin and nose, and eyes noticeably smaller in the face. Still a young teenager, not an adult. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
  }
 ]

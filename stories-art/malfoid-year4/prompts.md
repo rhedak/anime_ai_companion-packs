@@ -7,3 +7,6 @@ The plan is `art-plan.md`.
 `sheet-draconia-14`, `sheet-harry-14`, `sheet-ron-14` drawn first try. `sheet-hermione-14` hit Flow's bot check (exit 10, not
 charged). `draw.py` took that for a refused prompt and went on to Ron about 30 s later, against the one-hour rule; `draw.py` now stops
 the run on a bot check.
+
+The first three looked nearly as young as the age 11 and 12 sheets (the prompt kept the face shape), so they are kept as
+`sheet-*-14-first.jpg` and all four are drawn with a prompt that asks for a smaller head, longer legs and face, and smaller eyes.
