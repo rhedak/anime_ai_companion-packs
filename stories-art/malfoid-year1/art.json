@@ -249,8 +249,8 @@
  },
  "scenes": {
   "fitting": "originals/scene-fitting.png",
-  "offered-hand": "originals/scene-offered-hand.png",
-  "under-the-hat": "originals/scene-under-the-hat.png",
+  "offered-hand": "originals/scene-offered-hand-flat.jpg",
+  "under-the-hat": "originals/scene-under-the-hat-fair.jpg",
   "remembrall": "originals/scene-remembrall.png",
   "the-catch": "originals/scene-the-catch.png",
   "the-challenge": "originals/scene-the-challenge.png",
@@ -277,6 +277,7 @@
   "man-at-mirror": "originals/scene-man-at-mirror.jpeg",
   "feast-red": "originals/scene-feast-red.jpeg",
   "feast-shared": "originals/scene-feast-shared.jpeg",
-  "mirror-alone": "originals/scene-mirror-alone.jpg"
+  "mirror-alone": "originals/scene-mirror-alone.jpg",
+  "dragon-egg": "originals/scene-dragon-egg.jpg"
  }
 }
