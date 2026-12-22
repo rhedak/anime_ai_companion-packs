@@ -100,3 +100,6 @@ Needed to ship it:
 
 Later (Year 2):
 8. **Carry-over**: start Year 2 from a Year 1 ending save (flags and bond).
+
+## Revision, 22 December 2026
+- Pictures no longer give things away (Dumbledore, Draconia at the window). Looking for the Mirror again has its own expulsion text; with trust 4 the dragon plan gets her warning them, not reporting them. Small Ron and Hermione lines at the feast.

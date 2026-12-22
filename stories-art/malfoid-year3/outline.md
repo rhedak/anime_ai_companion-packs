@@ -127,3 +127,10 @@ Written (2026-12-15): `stories-src/malfoid-year3/story.json`, 22 beats and 7 end
   The demo still shows them (the `[picture ...]` marks).
 - Carried numbers are capped at 2 (`carryOver.cap`), so a good Year Two does not open every trust choice at once. The cap needs an
   app release with that setting; older versions ignore it and carry the full numbers.
+
+## Revision, 22 December 2026 (after a review of all three years)
+- The Shrieking Shack now tells the whole story on the page (the four friends, the Secret-Keeper, the rat with a toe missing), set up by the pub and by Scabbers in December and February.
+- New beat `stag` between `rescue` and `tower`: Harry goes to see who cast the Patronus and finds it was him. The lessons only give silver mist, so the stag appears for the first time at the lake.
+- Time-Turner: with trust 2 asking her works; with trust 3 leaving it works too; `turner_hidden` Hermione takes it out again for exam week.
+- Black breaks into the tower in February, not at Halloween.
+- The boggart has a picture for each shape (father, mother, Harry); ten more scenes have pictures.

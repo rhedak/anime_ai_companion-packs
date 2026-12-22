@@ -394,7 +394,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*You blew up your aunt, climbed out of a window, and ended up on a purple bus that threw you across half of England. Then the minister himself found you, and, to your great surprise, did not punish you. He told you to stay in Diagon Alley and keep out of trouble. Something about a man called Black, who has broken out of the wizards' prison.*\n\n*You are on the way back from the ice cream parlour when Draconia comes out of Flourish and Blotts with her mother, a heavy book wrapped in a string. She is thirteen now and a hand taller. She sees you and stops, and her mother's glove tightens on her shoulder.*\n\n**Draconia:** \"Potter. They let you out, then.\" *She says it as if it is the same joke she told last year, and she doesn't quite manage the smile.*",
+        "text": "*You blew up your aunt, climbed out of a window, and ended up on a purple bus that threw you across half of England. Then the Minister for Magic himself found you and, to your great surprise, did not punish you.*\n\n**Fudge:** \"Stay in Diagon Alley, there's a good lad. There's a man called Black on the loose, broken out of Azkaban. Nobody has ever done that before.\"\n\n*Since then you have done your homework outside the ice cream parlour and stopped every day at the broom shop, where a Firebolt lies on a velvet stand, far too expensive to think about.*\n\n[picture outside-the-bookshop] *Today, on the way back, Draconia comes out of Flourish and Blotts beside her mother, a heavy book tied with string against her chest. She is thirteen now and a hand taller. She sees you and stops, and her mother's glove tightens on her shoulder.*\n\n[picture outside-the-bookshop] **Draconia:** \"Potter. They let you out, then.\" *It is meant to be the same sort of thing she said last year. She doesn't quite manage the smile.* \"Father says Black is looking for someone. You might try staying indoors.\"",
         "also": [
           {
             "requires": {
@@ -419,7 +419,7 @@
                 "y2_draconia_stabbed_diary"
               ]
             },
-            "text": "*She keeps her left sleeve pulled right down over her hand.*"
+            "text": "*She keeps her left sleeve pulled over her wrist, where the diary's ink splashed her. It never quite washed off.*"
           },
           {
             "requires": {
@@ -430,7 +430,8 @@
             "text": "*Somewhere in the crowd, a very small elf with a very large grin is carrying a parcel too big for him, and he waves at you before he disappears.*"
           }
         ]
-      }
+      },
+      "art": "outside-the-bookshop"
     },
     {
       "id": "express",
@@ -476,7 +477,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "neutral",
-        "text": "*The train stops in the middle of nowhere. The lamps go out. The cold comes up from the floor, and a tall thing in a hood glides down the corridor and stops at your door.*\n\n*You hear your mother. Very faintly, very far off, and then you hear nothing at all.*\n\n*When you come round, a pale, shabby man you have never seen is holding out a piece of chocolate, and the thing is gone. \"Eat,\" says Professor Lupin. \"It helps more than you would think.\"*\n\n*A few minutes later, in the corridor, Draconia goes past with Crabbe and Goyle. She is the colour of paper. She sees you looking, and for once she doesn't have a clever thing to say.*",
+        "text": "*The scarlet train is deep in the hills when it stops. The lamps go out. Frost creeps across the window, and Ron's breath smokes.*\n\n**Ron:** \"We can't be there. It's hours yet.\"\n\n[picture the-cold-on-the-train] *Something tall and hooded fills the doorway. It draws a long, rattling breath, and the cold goes right into you.*\n\n[picture the-cold-on-the-train] *You hear a woman screaming, very faintly, very far off. Then you hear nothing at all.*\n\n*When you come round, the shabby man who had been asleep by the window is holding out a slab of chocolate, and the thing is gone.*\n\n**Lupin:** \"Eat. It helps more than you would think. That was a dementor, one of the guards of Azkaban. It was looking for Black.\"\n\n**Hermione:** \"Harry, you went completely stiff. Didn't you hear yourself?\"\n\n*A few minutes later, in the corridor, Draconia goes past with Crabbe and Goyle. She is the colour of paper, with one hand on the wall. She sees you looking, and for once she has nothing clever to say.*",
         "also": [
           {
             "requires": {
@@ -487,7 +488,8 @@
             "text": "*She looks at the dark window more than at you. You remember where it was dark and cold last year, and wonder whether she is thinking of it too.*"
           }
         ]
-      }
+      },
+      "art": "the-cold-on-the-train"
     },
     {
       "id": "creatures",
@@ -547,7 +549,7 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "happy",
-        "text": "*Hagrid's first lesson as a teacher is at the edge of the forest. The books bite, and Hagrid has brought something else to meet you: a hippogriff, half horse, half eagle, with orange eyes that do not blink. \"Beautiful, isn't he?\" says Hagrid. \"Buckbeak. But proud. You bow, and you wait, and you never insult him.\"*\n\n*You bow, and Buckbeak bows back, and you are allowed to ride him a little, and you forget for a few wonderful minutes everything about dementors.*\n\n[picture bow-to-buckbeak] *Draconia has been watching with her arms folded and her mouth curled. \"I am not going to bow to a chicken,\" she says, loudly. She walks straight toward the hippogriff without bowing at all.*"
+        "text": "*Hagrid's first lesson as a teacher is at the edge of the forest. The books bite, and Hagrid has brought something else to meet you: a hippogriff, half horse, half eagle, with orange eyes that do not blink.*\n\n**Hagrid:** \"Beautiful, isn' he? Buckbeak. But proud. Yeh bow, an' yeh wait, an' yeh never insult him. It migh' be the last thing yeh do.\"\n\n*You bow, and after a long, long look Buckbeak bows back. Hagrid heaves you up, and for a few wonderful minutes you fly over the paddock and forget everything about dementors.*\n\n**Ron:** \"You're alive! Blimey. Hagrid, can I have a go?\"\n\n[picture bow-to-buckbeak] *Draconia has been watching with her arms folded and her mouth curled.*\n\n[picture bow-to-buckbeak] **Draconia:** \"If Potter can do it, anyone can. I am not going to bow to a chicken.\" *She walks straight towards the hippogriff without bowing at all.*"
       },
       "art": "bow-to-buckbeak"
     },
@@ -632,7 +634,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*The next morning Draconia sweeps into the Great Hall with her arm in a sling and a bandage that goes on a good deal further than the scratch deserves. She tells everyone who will listen, and several who won't, that she nearly lost it, that the animal is a menace, and that her father will hear about it. Pansy fusses. Crabbe carries her bag.*\n\n*Ron whispers that it was a scratch. Hermione, for once, agrees with him and does not look pleased about it.*",
+        "text": "[picture the-sling] *The next morning Draconia sweeps into the Great Hall with her arm in a sling and a bandage that goes on a good deal further than the scratch deserves.*\n\n[picture the-sling] **Draconia:** \"I very nearly lost it. That animal is a menace and that oaf should never have been let near a class. I have written to Father.\"\n\n*Pansy fusses. Crabbe carries her bag.*\n\n**Ron:** \"It was a scratch. I've had worse off Scabbers.\"\n\n**Hermione:** \"Her father is on the committee for dangerous creatures, Ron. If this goes to them, Hagrid could lose his job. Buckbeak could lose a lot more.\"",
         "variants": [
           {
             "requires": {
@@ -641,6 +643,19 @@
               ]
             },
             "text": "*Draconia takes her seat at the Slytherin table without a word about yesterday. Her arm is perfectly fine. She says nothing about the hippogriff, and when Pansy asks, she says it was all right, and changes the subject.*\n\n*In Potions she is almost civil, which, for her, is a very strange thing to watch.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "the-sling",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "buckbeak_unhurt"
+              ]
+            },
+            "id": ""
           }
         ]
       }
@@ -735,7 +750,7 @@
           "intent": "Tell Hermione to stop using it for a while, and say nothing.",
           "nextBeat": "boggart",
           "label": "Tell Hermione to stop using it for a while, and say nothing.",
-          "reply": "*You tell Draconia she is imagining things, and you tell Hermione, that evening, to put the hourglass in her trunk and give up half her lessons until the end of term. She does it, white-faced, and for weeks she is tired and cross and drops three subjects. Draconia watches her carefully in the corridors. After a while there is nothing to see.*",
+          "reply": "*You tell Draconia she is imagining things, and you tell Hermione, that evening, to lock the hourglass in her trunk and give up some of her lessons until the exams. She does it, white-faced, and for weeks she is tired and cross and behind. Draconia watches her carefully in the corridors. After a while there is nothing to see.*",
           "affection": {
             "hermione": -1
           },
@@ -782,7 +797,7 @@
         }
       ],
       "summary": "In Lupin's boggart lesson everyone faces what they fear most. Harry's is a dementor. Draconia's is being left alone: her family turning away and telling her they want nothing to do with her. With enough trust, it turns into Harry.",
-      "direction": "Lupin's first real lesson: a boggart in a wardrobe, which turns into whatever frightens the person facing it, and the spell Riddikulus, which needs a funny picture and a laugh. Harry's boggart is a dementor; Lupin steps in quickly. Draconia's biggest fear is loneliness: it takes the shape of someone she belongs to turning away from her and saying they don't want her. By default it is her father; with 'y2_saved' it is her mother; with Harry's trust 4 or higher it is Harry himself, turning his back and saying he wants nothing to do with her. She freezes; Lupin steps in and the shape collapses into smoke; the room is quiet; Draconia never says what she saw and the class does not ask. Do not make the class cruel: Pansy opens her mouth and Ron, of all people, tells her to shut up. If it was Harry's shape, Harry is shaken, and the brain remembers it ('boggart_harry'). Stop for Harry's choice.",
+      "direction": "Lupin's first real lesson: a boggart in a wardrobe, which turns into whatever frightens the person facing it, and the spell Riddikulus, which needs a funny picture and a laugh. Harry's boggart is a dementor; Lupin steps in quickly. Draconia's biggest fear is loneliness: it takes the shape of someone she belongs to turning away from her and saying they don't want her. By default it is her father; with 'y2_saved' it is her mother; with Harry's trust 4 or higher it is Harry himself, turning his back and saying he wants nothing to do with her. She freezes; Lupin steps in and the shape collapses into smoke; the room is quiet; Draconia never says what she saw and the class does not ask. Do not make the class cruel: Pansy opens her mouth and Ron, of all people, tells her to shut up. If it was Harry's shape, Harry is shaken, and the brain remembers it ('boggart_harry'). Casting the spell for her sets 'boggart_spell', stepping in front of her sets 'boggart_stood'. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Step in front of her.",
@@ -812,7 +827,7 @@
           },
           "setFlags": [
             "boggart_harry",
-            "boggart_stood"
+            "boggart_spell"
           ],
           "requires": {
             "minAffection": {
@@ -863,7 +878,27 @@
           "requires": {
             "maxAffection": {
               "draconia": 3
-            }
+            },
+            "notFlags": [
+              "y2_saved"
+            ]
+          }
+        },
+        {
+          "intent": "Cast the spell for her.",
+          "nextBeat": "hogsmeade",
+          "label": "Cast the spell for her.",
+          "reply": "*You turn her mother into something silly and the room laughs. It is the wrong thing. She rounds on you, shaking, and says she didn't need help, and that you never ever do that again. She storms out. Ron whistles through his teeth.*",
+          "affection": {
+            "draconia": -1
+          },
+          "requires": {
+            "maxAffection": {
+              "draconia": 3
+            },
+            "flags": [
+              "y2_saved"
+            ]
           }
         },
         {
@@ -881,7 +916,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "happy",
-        "text": "*Professor Lupin's first Defence lesson is held in the Defence classroom, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is your turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n[picture boggart] *A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart] *Her father is standing in front of her. Lucius Malfoy, in his long black cloak, looks at her coldly and says, in a very quiet voice, that he doesn't want anything to do with her anymore. He says it as if reading out a bill. Then he turns his back on her and walks away, and she does not move.*",
+        "text": "*Professor Lupin's first Defence lesson is held around a wardrobe that is rattling by itself.*\n\n**Lupin:** \"There's a boggart in there. It becomes the thing you fear most. The spell is simple. The difficult part is being able to laugh.\"\n\n*When it is your turn a hooded figure drifts out and the room goes cold. Lupin steps between at once, and with a crack the thing is a ball of smoke again. He doesn't explain. He doesn't need to.*\n\n*A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart-father] *Her father is standing in front of her in his long black cloak. He looks at her as if she were a bill to be settled.*\n\n[picture boggart-father] **The boggart, in Lucius Malfoy's voice:** \"I have no further use for you. Do not write. Do not come home.\"\n\n[picture boggart-father] *He turns his back and walks away, and she does not move.*",
         "variants": [
           {
             "requires": {
@@ -889,23 +924,20 @@
                 "draconia": 4
               }
             },
-            "text": "*Professor Lupin's first Defence lesson is held in the Defence classroom, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is your turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n*A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n*Harry is standing in front of her. You. In your own school robes, with your own face, looking at her coldly, and saying in your own voice that you want nothing to do with her and never did. Then you turn your back and walk away, and she does not move.*\n\n*The whole room has gone silent. You are the only one who knows that it isn't you.*"
+            "text": "*Professor Lupin's first Defence lesson is held around a wardrobe that is rattling by itself.*\n\n**Lupin:** \"There's a boggart in there. It becomes the thing you fear most. The spell is simple. The difficult part is being able to laugh.\"\n\n*When it is your turn a hooded figure drifts out and the room goes cold. Lupin steps between at once, and with a crack the thing is a ball of smoke again. He doesn't explain. He doesn't need to.*\n\n*A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart-harry] *You are standing in front of her. You, in your own school robes, with your own face.*\n\n[picture boggart-harry] **The boggart, in your voice:** \"I don't want anything to do with you. I never did.\"\n\n[picture boggart-harry] *Then you turn your back on her and walk away, and she does not move. The whole room has gone silent. You are the only one who knows that it isn't you.*"
           },
           {
             "requires": {
               "flags": [
                 "y2_saved"
-              ],
-              "maxAffection": {
-                "draconia": 3
-              }
+              ]
             },
-            "text": "*Professor Lupin's first Defence lesson is held in the Defence classroom, around a wardrobe that is rattling by itself. \"There's a boggart in there,\" he says cheerfully. \"It becomes the thing you fear most. The spell is simple. The difficult part is to be able to laugh.\"*\n\n*One by one, you go up. When it is your turn the wardrobe door flies open, and a hooded figure drifts out, and the room goes cold. Lupin steps between in a moment, and the shape turns into a silver orb, and then, with a crack, a ball of smoke. He doesn't explain. He doesn't need to.*\n\n[picture boggart] *A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart] *Her mother is standing in front of her. Narcissa, in the pale blue she wears at King's Cross, looks at her for a moment as if she were a stranger and says, very gently, that she can't do this any more and that Draconia should go. She turns her back. The wand shakes in Draconia's hand.*"
+            "text": "*Professor Lupin's first Defence lesson is held around a wardrobe that is rattling by itself.*\n\n**Lupin:** \"There's a boggart in there. It becomes the thing you fear most. The spell is simple. The difficult part is being able to laugh.\"\n\n*When it is your turn a hooded figure drifts out and the room goes cold. Lupin steps between at once, and with a crack the thing is a ball of smoke again. He doesn't explain. He doesn't need to.*\n\n*A few turns later it is Draconia's. She lifts her wand, her chin high.*\n\n[picture boggart-mother] *Her mother is standing in front of her, in the pale blue she wears at King's Cross. She looks at Draconia as if at a stranger.*\n\n[picture boggart-mother] **The boggart, in Narcissa Malfoy's voice:** \"I can't do this any more. You had better go.\"\n\n[picture boggart-mother] *She turns her back. The wand shakes in Draconia's hand.*"
           }
         ]
       },
       "art": {
-        "id": "boggart",
+        "id": "boggart-father",
         "variants": [
           {
             "requires": {
@@ -913,7 +945,15 @@
                 "draconia": 4
               }
             },
-            "id": ""
+            "id": "boggart-harry"
+          },
+          {
+            "requires": {
+              "flags": [
+                "y2_saved"
+              ]
+            },
+            "id": "boggart-mother"
           }
         ]
       }
@@ -995,8 +1035,9 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*It is Halloween, and the third-years are allowed to go to Hogsmeade. You aren't. Uncle Vernon would not sign your form, and McGonagall cannot, and you have been told to sit in the library and be glad you are alive.*\n\n*Fred and George stop you in the corridor, and give you a plain old piece of parchment and a password. When you say it, a map of the whole school draws itself on the page, every room, every passage, and every person in it, a tiny dot with a name. There is a way to the village, through the hump of a one-eyed witch, on the third floor.*\n\n*You put on the Cloak. At the front gate Filch is checking names, and a little way off, in a warm coat, with Crabbe and Goyle, Draconia is waiting for the carriage.*"
-      }
+        "text": "*It is Halloween, and the third-years are allowed to go to Hogsmeade. You aren't. Uncle Vernon would not sign your form, and McGonagall will not.*\n\n*Fred and George catch you in an empty corridor and give you a plain old piece of parchment and a password.*\n\n**Fred:** \"We've learned all we can from it. Your need is greater. Don't forget to wipe it.\"\n\n*A map of the whole school draws itself across the page: every room, every passage, and every person in it, a small moving dot with a name. One passage runs to the village, through the hump of a one-eyed witch.*\n\n[picture the-gate] *You put on the Cloak. At the front gate Filch is checking names, and a little way off, in a warm coat, with Crabbe and Goyle, Draconia is waiting for the carriage.*\n\n[picture the-gate] **Draconia:** \"Poor Potter. All alone in the castle.\" *She says it to Crabbe, but not very loudly, and she looks twice at the place where your feet have marked the frost.*"
+      },
+      "art": "the-gate"
     },
     {
       "id": "broomsticks",
@@ -1045,7 +1086,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*Hogsmeade is wonderful. Honeydukes is the best sweet shop in the world, and there is a haunted house on the hill. Then you duck into the Three Broomsticks, and the warmth and noise close round you under the Cloak like a blanket.*\n\n*You are under a table when you hear the voices of Professor McGonagall, Hagrid and the minister of magic. They are talking about Black. They say he was your father's best friend. They say he betrayed your mother and father, and that the Dark Lord came to Godric's Hollow because of him.*\n\n*You stay very still. Nobody has told you any of this. Not in thirteen years.*",
+        "text": "*Hogsmeade is wonderful. Honeydukes is the best sweet shop in the world, and there is a haunted house on the hill. Then you duck into the Three Broomsticks, and the warmth and noise close round you under the Cloak like a blanket.*\n\n[picture the-pub] *You are under a table when Professor McGonagall, Hagrid and the Minister for Magic sit down at it.*\n\n[picture the-pub] **Fudge:** \"Black was James Potter's closest friend. Best man at the wedding. Godfather to the boy.\"\n\n[picture the-pub] **McGonagall:** \"And when the Potters went into hiding, he was the one person who could give them away. Within a week they were dead.\"\n\n[picture the-pub] **Hagrid:** \"An' little Peter Pettigrew went after him. Never a brave lad, Peter.\"\n\n[picture the-pub] **Fudge:** \"Blew him apart, and a street full of Muggles with him. The biggest piece they found was one finger. Black stood there laughing. And now he's out, and we think we know who he wants.\"\n\n*You stay very still. Nobody has told you any of this. Not in thirteen years.*",
         "also": [
           {
             "requires": {
@@ -1056,7 +1097,8 @@
             "text": "*Somewhere behind you, across the pub, a cool voice that sounds like Draconia's says to someone that she has been here with a friend all afternoon, and has the bill to prove it.*"
           }
         ]
-      }
+      },
+      "art": "the-pub"
     },
     {
       "id": "caught",
@@ -1075,19 +1117,10 @@
       "direction": "Evening, back at the castle. Draconia has told Snape, who is waiting by the witch's statue, very pleased, and takes the map from Harry's pocket; he cannot make it work, it insults him in writing, and Lupin, passing, tells Snape quietly that it is a joke-shop trick and takes it himself, saying he will deal with it. Harry gets away with a warning and Lupin keeps the map ('map_lost'); he is glad and uneasy. Stop when Snape demands what is in Harry's pocket.",
       "branches": [
         {
-          "intent": "Say it's a joke-shop trick.",
+          "intent": "Say anything about what is in your pocket, or nothing.",
           "nextBeat": "lady",
           "label": "Say it's a joke-shop trick.",
           "reply": "*\"A joke-shop trick, sir,\" you say. Snape's lip curls. The parchment writes insults at him in a very polite hand, and he goes a very ugly colour. Professor Lupin, passing, takes it quietly from his hand. \"I'll deal with this,\" he says. You do not get it back.*",
-          "setFlags": [
-            "map_lost"
-          ]
-        },
-        {
-          "intent": "Say nothing.",
-          "nextBeat": "lady",
-          "label": "Say nothing.",
-          "reply": "*You say nothing. Snape takes the map out of your pocket and reads it, and the parchment writes insults at him in a very polite hand until Professor Lupin, passing, takes it from his hand and says he will deal with it. You do not get it back.*",
           "setFlags": [
             "map_lost"
           ]
@@ -1096,7 +1129,7 @@
       "script": {
         "speaker": "snape",
         "emotion": "angry",
-        "text": "*You come in through the one-eyed witch and run into Snape, at the top of the passage, as if he had been standing there for an hour.*\n\n**Snape:** \"I had a most interesting report, Potter. A head. In the snow.\" *He holds out his hand.* \"Whatever is in your pockets, I will see it.\"\n\n[picture head-in-the-snow] *You think of Draconia at the gate, with Crabbe and Goyle, and of the speed with which she must have run.*"
+        "text": "*You come in through the one-eyed witch and run into Snape, at the top of the passage, as if he had been standing there for an hour.*\n\n**Snape:** \"I had a most interesting report, Potter. A head. In the snow.\" *He holds out his hand.* \"Whatever is in your pockets, I will see it.\"\n\n[picture head-in-the-snow] *You think of Draconia at the gate, with Crabbe and Goyle, and of the speed with which she must have run.*\n\n*A door opens along the corridor. Professor Lupin looks from Snape to you to the pocket, with mild interest.*\n\n**Snape:** \"Stay, Lupin. You may find this instructive. I believe it was made by someone who thought himself very funny.\""
       },
       "art": "head-in-the-snow"
     },
@@ -1120,7 +1153,17 @@
       "script": {
         "speaker": "narrator",
         "emotion": "thinking",
-        "text": "*You come in through the one-eyed witch and get back, all out of breath, into the third-floor corridor. Nobody is there. You push the map into your pocket and walk down the stairs as if you had been in the library the whole afternoon.*"
+        "text": "*You come in through the one-eyed witch and get back, out of breath, into the third-floor corridor. Nobody is there. You push the map into your pocket and walk down the stairs as if you had been in the library the whole afternoon.*\n\n*Hermione is waiting at the portrait hole with her arms full of books and her mouth a thin line.*\n\n**Hermione:** \"You went. With Black out there. Harry, you went.\"\n\n**Ron:** \"Course he went. Did you bring any Honeydukes?\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "hogsmeade_unseen"
+              ]
+            },
+            "text": "*Draconia never once looked your way at the gate. You find yourself wondering whether that was luck.*"
+          }
+        ]
       }
     },
     {
@@ -1136,20 +1179,20 @@
           "emotion": "surprised"
         }
       ],
-      "summary": "That night in the Great Hall the school is told that Black has got into the castle: the portrait of the Fat Lady was slashed and Ron's bed curtains were cut.",
-      "direction": "That night the feast is cut short: Black has been in the castle, and in Gryffindor Tower. The Fat Lady's portrait was torn to ribbons, and in Ron's dormitory his bed curtains were slashed in the night. The school sleeps in the Great Hall in sleeping bags for the night, with the teachers on guard, and Dumbledore says quietly that Black has gone. Draconia, in the next sleeping bag along the Slytherin side, is more afraid than she shows: her father has been silent about Black. If Harry is near her she says only that Slytherins would not have let him in. Short scene. Stop for a free reply.",
+      "summary": "That night the Fat Lady's portrait is found slashed: Black has been in the castle. The school sleeps in the Great Hall.",
+      "direction": "That night the feast is cut short: Black has been in the castle. The Fat Lady's portrait is torn to ribbons and Peeves says Black did it when she would not let him in without the password; he never got into the tower. (He gets into the boys' dormitory months later, in February.) The school sleeps in the Great Hall in sleeping bags with the teachers on guard, and Dumbledore says quietly that Black has gone. Draconia, in a sleeping bag along the Slytherin side, is more afraid than she shows: her father has been silent about Black. If Harry is near her she says only that Slytherins would not have let him in. Short scene. Stop for a free reply.",
       "branches": [
         {
           "intent": "Try to sleep.",
           "nextBeat": "fall",
           "label": "Try to sleep.",
-          "reply": "*You try. Nobody sleeps much that night. At some point you realise that Black came for you, and that the curtains cut were Ron's, and that you do not know why.*"
+          "reply": "*You try. Nobody sleeps much that night. You lie looking at the stars in the ceiling and wondering how a man walks into a castle full of dementors and out again.*"
         }
       ],
       "script": {
         "speaker": "ron",
         "emotion": "surprised",
-        "text": "*That night the feast is cut short. Dumbledore says that Sirius Black has been in the castle. Somebody tore the portrait of the Fat Lady to ribbons, and then went up to the Gryffindor boys' dormitory and cut the curtains round Ron's bed.*\n\n*All the students sleep in the Great Hall, in sleeping bags, under the enchanted ceiling, with the teachers on guard. Near you, on the Slytherin side, Draconia lies very still with her eyes open. She does not look like someone who feels safer for having teachers on guard.*"
+        "text": "*The Halloween feast is barely over when the Gryffindors stop dead on the stairs. The Fat Lady's portrait hangs in ribbons, and she is gone from it.*\n\n**Peeves:** \"Very cross he was, when she wouldn't let him in without the password. Nasty temper he's got, that Sirius Black.\"\n\n*All the students sleep in the Great Hall, in sleeping bags, under the enchanted ceiling, with the teachers on guard.*\n\n**Ron:** *whispering* \"Why tonight? He must have known we'd all be at the feast. So what did he want in an empty tower?\"\n\n*Near you, on the Slytherin side, Draconia lies very still with her eyes open. She does not look like someone who feels safer for having teachers on guard.*"
       }
     },
     {
@@ -1188,7 +1231,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*It is a very bad day for flying. Rain, wind, and lightning over the forest. You see the Snitch near the ground and go after it, and then the cold comes, and the screaming, and three tall hooded shapes are drifting up through the rain toward you.*\n\n[picture dark-shapes-on-the-pitch] *You hear your mother. You fall, a very long way.*\n\n[picture dark-shapes-on-the-pitch] *In the Slytherin stand Draconia has stopped cheering. She is standing very still with her hand over her mouth, and for once nobody next to her says anything clever.*\n\n*When you wake, you are in the hospital wing, with Ron and Hermione, and the news that your broom flew into the Whomping Willow and is in several hundred pieces.*"
+        "text": "*It is a very bad day for flying: rain, wind, and lightning over the forest.*\n\n**Wood:** \"Get the Snitch, Potter, or die trying.\"\n\n*You see it near the ground and go after it, and then the cold comes, and the screaming, and tall hooded shapes are drifting up through the rain towards you.*\n\n[picture dark-shapes-on-the-pitch] *You hear your mother. You fall, a very long way.*\n\n[picture dark-shapes-on-the-pitch] *In the Slytherin stand Draconia has stopped cheering. She is standing very still with her hand over her mouth, and for once nobody next to her says anything clever.*\n\n*When you wake you are in the hospital wing, with Ron and Hermione at the bedside.*\n\n**Hermione:** \"Dumbledore was furious. He slowed you down, and then he sent them off the grounds.\"\n\n**Ron:** \"Harry... your broom. It flew into the Whomping Willow. We, er, brought the bits.\""
       }
     },
     {
@@ -1236,7 +1279,7 @@
       "script": {
         "speaker": "hermione",
         "emotion": "thinking",
-        "text": "*On Christmas morning a long thin parcel is on your bed. No card. You tear off the paper, and Ron makes a noise like a kettle.*\n\n*It is a Firebolt, the fastest racing broom in the world, the one you saw in the window last week and did not let yourself want.*\n\n*Hermione comes in, sees it, and goes pale. \"Who would send you that?\" she says, \"And with Sirius Black in the castle?\" Ten minutes later she is in Professor McGonagall's office, and half an hour after that your broom is gone, to be taken apart for curses.*",
+        "text": "[picture the-broom] *On Christmas morning there is a long thin parcel on your bed. No card. You tear off the paper, and Ron makes a noise like a kettle.*\n\n[picture the-broom] *It is a Firebolt, the one you used to stop and look at in Diagon Alley in August and did not let yourself want.*\n\n[picture the-broom] **Hermione:** \"Who would send you that? Without a name? With Sirius Black after you?\"\n\n**Ron:** \"Who cares who sent it! And keep that cat off my bed. He's been after Scabbers again. Look at him, he's skin and bone, and he's a toe short as it is.\"\n\n*Ten minutes later Hermione is in Professor McGonagall's office, and half an hour after that your broom is gone, to be taken apart for curses.*",
         "also": [
           {
             "requires": {
@@ -1255,7 +1298,8 @@
             "text": "*A second parcel, tied with a sock, comes from Dobby, who has written you a very long letter with very few commas.*"
           }
         ]
-      }
+      },
+      "art": "the-broom"
     },
     {
       "id": "hearing",
@@ -1271,7 +1315,7 @@
         }
       ],
       "summary": "Buckbeak's hearing before the Committee. Lucius sits on it. What Draconia said about her arm decides whether Buckbeak lives.",
-      "direction": "Spring: Buckbeak's hearing before the Committee for the Disposal of Dangerous Creatures. Lucius, who sits on it, is the one who complained. With 'injury_played_up' the Committee sentences Buckbeak to be executed (the book): Hagrid is shattered. With 'injury_admitted' Draconia has sent in her own written statement saying it was only a scratch and she did not bow; the decision is put off to the summer. With 'buckbeak_unhurt' nobody was hurt: no one, Lucius included, speaks of a wound or an injury on record, and Lucius tries to build a case on nothing; the Committee has nothing to hold and puts it off. With 'y2_saved' Lucius is quieter and the Committee notices he has lost some of his edge. Harry, Hermione and Ron have spent weeks in the library for Hagrid. Never show Draconia at the hearing. Stop for Harry's choice.",
+      "direction": "Spring: Buckbeak's hearing before the Committee for the Disposal of Dangerous Creatures. Lucius, who sits on it, is the one who complained. With 'injury_played_up' the Committee sentences Buckbeak to be executed (the book): Hagrid is shattered. With 'injury_admitted' Draconia has sent in her own written statement saying it was only a scratch and she did not bow; the decision is put off to the summer. With 'buckbeak_unhurt' nobody was hurt: no one, Lucius included, speaks of a wound or an injury on record, and Lucius tries to build a case on nothing; the Committee has nothing to hold and puts it off. With 'y2_saved' Lucius is quieter and the Committee notices he has lost some of his edge. Harry, Hermione and Ron have spent weeks in the library for Hagrid. Never show Draconia at the hearing. Stop for Harry's choice. In February Black got into the boys' dormitory and slashed Ron's bed curtains, and afterwards Scabbers disappeared with a spot of blood and ginger hairs left behind, so Ron blames Hermione's cat: tell this first.",
       "branches": [
         {
           "intent": "Go to Hagrid and sit with him.",
@@ -1306,7 +1350,7 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "sad",
-        "text": "*In the spring, there is a hearing in London, the Committee for the Disposal of Dangerous Creatures. You and Hermione and Hagrid read everything there is about hippogriffs. Hagrid is so anxious he forgets all the words.*\n\n*Lucius Malfoy sits on the Committee, in the middle of the table. He is very polite. He is very patient. He reads out Draconia's injury as if it were a dreadful tragedy, and the Committee, which is very afraid of him, votes that Buckbeak must be executed.*\n\n*Hagrid cries for most of the evening. You say nothing, because there is nothing to say.*",
+        "text": "*In February you wake to Ron screaming. Black has stood over his bed with a knife, slashed the curtains, and fled. A little later Scabbers vanishes, leaving a spot of blood on the sheet and some long ginger hairs, and Ron will not speak to Hermione at all.*\n\n*In the spring there is a hearing in London, the Committee for the Disposal of Dangerous Creatures. You and Hermione have read Hagrid everything there is about hippogriffs.*\n\n*Lucius Malfoy sits in the middle of the table, very polite and very patient. He reads out Draconia's injury as if it were a dreadful tragedy, and the Committee, which is very afraid of him, votes that Buckbeak must be executed.*\n\n[picture the-hearing-news] *That evening you find Hagrid in his hut, among the law books.*\n\n[picture the-hearing-news] **Hagrid:** \"I forgot all me words. Jus' stood there. They're goin' ter kill him, Harry, an' it's my fault fer bringin' him ter class.\"",
         "variants": [
           {
             "requires": {
@@ -1314,7 +1358,7 @@
                 "injury_admitted"
               ]
             },
-            "text": "*In the spring, there is a hearing in London, the Committee for the Disposal of Dangerous Creatures. Lucius Malfoy sits in the middle of the table, polite and patient, and begins to read out his daughter's injury as a dreadful tragedy.*\n\n*Then the clerk hands round a second paper: a short statement, in a young and furious handwriting, from Draconia herself. It says that it was a scratch, that she did not bow, and that the hippogriff was provoked. Lucius reads it twice. His jaw is very tight. The Committee, which is afraid of him but not that afraid, puts off its decision to the summer.*\n\n*Hagrid weeps all the way home, from happiness this time.*"
+            "text": "*In February you wake to Ron screaming. Black has stood over his bed with a knife, slashed the curtains, and fled. A little later Scabbers vanishes, leaving a spot of blood on the sheet and some long ginger hairs, and Ron will not speak to Hermione at all.*\n\n*In the spring there is a hearing in London, the Committee for the Disposal of Dangerous Creatures. You and Hermione have read Hagrid everything there is about hippogriffs.*\n\n*Lucius Malfoy sits in the middle of the table, polite and patient, and begins to read out his daughter's injury as a dreadful tragedy.*\n\n*Then the clerk hands round a second paper: a short statement in a young and furious handwriting, from Draconia herself. It says that it was a scratch, that she did not bow, and that the hippogriff was provoked. Lucius reads it twice. The Committee, which is afraid of him but not that afraid, puts off its decision to the summer.*\n\n[picture the-hearing-news] *That evening you find Hagrid in his hut, among the law books.*\n\n[picture the-hearing-news] **Hagrid:** *crying, from happiness this time* \"She wrote it. That Malfoy girl. Wouldn've believed it if I hadn' seen it.\""
           },
           {
             "requires": {
@@ -1322,7 +1366,7 @@
                 "buckbeak_unhurt"
               ]
             },
-            "text": "*In the spring, there is a hearing in London. Lucius Malfoy sits on the Committee, polite and patient, and says that a dangerous beast has been kept at a school. He tries very hard to make a case out of nothing: a daughter who was frightened, a hippogriff that glared at her.*\n\n*But the Committee has nothing to hold: no injury, no bite, no scratch, nothing but a Malfoy's feelings, and the Committee, for once, is not frightened enough. It puts off its decision to the summer. Lucius leaves the room without looking at anybody.*"
+            "text": "*In February you wake to Ron screaming. Black has stood over his bed with a knife, slashed the curtains, and fled. A little later Scabbers vanishes, leaving a spot of blood on the sheet and some long ginger hairs, and Ron will not speak to Hermione at all.*\n\n*In the spring there is a hearing in London, the Committee for the Disposal of Dangerous Creatures. You and Hermione have read Hagrid everything there is about hippogriffs.*\n\n*Lucius Malfoy says that a dangerous beast has been kept at a school. He tries very hard to make a case out of nothing: a daughter who was frightened, a hippogriff that glared at her. There is no wound on record, and the Committee, for once, is not frightened enough. It puts off its decision to the summer.*\n\n[picture the-hearing-news] *That evening you find Hagrid in his hut, among the law books.*\n\n[picture the-hearing-news] **Hagrid:** \"Put off! Not finished, mind. Malfoy don' like losin'. But Beaky's got till summer.\""
           }
         ],
         "also": [
@@ -1332,10 +1376,11 @@
                 "y2_saved"
               ]
             },
-            "text": "*Lucius says all the right words in all the right places, but his voice has no edge, and the Committee notices. Once, he looks at the empty chair where a daughter might have sat, and loses his place in his notes.*"
+            "text": "*Hagrid says that once Mr Malfoy started to say \"my daughter\", stopped, and had to begin the sentence again. He has not sounded so sure of anything since last summer.*"
           }
         ]
-      }
+      },
+      "art": "the-hearing-news"
     },
     {
       "id": "patronus",
@@ -1356,7 +1401,7 @@
         }
       ],
       "summary": "Lupin teaches Harry the Patronus Charm, the only real shield against a dementor. At the last match Draconia and her friends try to scare Harry with fake dementors, or do not.",
-      "direction": "Spring. Harry asks Lupin to teach him to fight dementors, and in the evenings in an empty classroom Lupin teaches him the Patronus, a charm that needs a happy memory and a stronger one every time; Harry's first attempts are a trickle of silver mist, and then a shape. In the last match, against Ravenclaw, Harry sees three dementors drifting toward him in the stands, tries the charm, and one of them is the empty robe of Draconia's team: she and her friends have dressed as dementors to scare him, as a joke. If trust is 3 or more she has not done it: she saw them reaching for the robes and stopped them ('draconia_stopped_prank'); the match is clean and Harry catches the Snitch. If not, he casts the Patronus at the fake dementors, which sends the pranksters flying, and McGonagall is angrier than Harry has ever seen her. Stop for Harry's choice.",
+      "direction": "Spring. Harry asks Lupin to teach him to fight dementors, and in the evenings in an empty classroom Lupin teaches him the Patronus, a charm that needs a happy memory and a stronger one every time; Harry's first attempts are a trickle of silver mist, and then a shape. In the last match, against Ravenclaw, Harry sees three dementors drifting toward him in the stands, tries the charm, and one of them is the empty robe of Draconia's team: she and her friends have dressed as dementors to scare him, as a joke. If trust is 3 or more she has not done it: she saw them reaching for the robes and stopped them ('draconia_stopped_prank'); the match is clean and Harry catches the Snitch. If not, he casts the Patronus at the fake dementors, which sends the pranksters flying, and McGonagall is angrier than Harry has ever seen her. Stop for Harry's choice. In the lessons Harry only manages silver mist or a shapeless burst, never a full animal: the stag appears for the first time on the night of the rescue.",
       "branches": [
         {
           "intent": "Watch them stop at the edge of the pitch.",
@@ -1379,7 +1424,7 @@
           "intent": "Cast the Patronus at the hooded figures.",
           "nextBeat": "exams",
           "label": "Cast the Patronus at the hooded figures.",
-          "reply": "*You cast the Patronus, and the silver stag runs straight at them, and three hooded figures fall in a heap on the grass, and out of the heap come Crabbe, Goyle, and a very furious Draconia, with a cloak on her head. McGonagall is angrier than you have ever seen her. Draconia says nothing to you for a month.*",
+          "reply": "*You cast the charm, and a great burst of silver runs straight at them, and three hooded figures fall in a heap on the grass, and out of the heap come Crabbe, Goyle, and a very furious Draconia with a cloak over her head. McGonagall is angrier than you have ever seen her. Draconia does not say a word to you for weeks.*",
           "affection": {
             "draconia": -1
           },
@@ -1404,7 +1449,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "happy",
-        "text": "[picture silver-stag] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, a single word. For a week you get nothing, and then a thin silver mist, and then, one night, a shape.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three tall hooded shapes are drifting toward you.*",
+        "text": "[picture the-silver-mist] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, two words. For a week you get nothing, and then a thin silver mist.*\n\n[picture the-silver-mist] **Lupin:** \"That is already more than most grown wizards manage. The full shape may come, or it may not. You'll know it when it matters.\"\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three tall hooded shapes are drifting towards you.*",
         "variants": [
           {
             "requires": {
@@ -1412,10 +1457,11 @@
                 "draconia": 3
               }
             },
-            "text": "[picture silver-stag] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, a single word. For a week you get nothing, and then a thin silver mist, and then, one night, a shape.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch, three hooded figures wait by the stands. But somebody is arguing with them in a furious whisper.*"
+            "text": "[picture the-silver-mist] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, two words. For a week you get nothing, and then a thin silver mist.*\n\n[picture the-silver-mist] **Lupin:** \"That is already more than most grown wizards manage. The full shape may come, or it may not. You'll know it when it matters.\"\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three hooded figures wait by the stands. But somebody is arguing with them in a furious whisper.*"
           }
         ]
-      }
+      },
+      "art": "the-silver-mist"
     },
     {
       "id": "exams",
@@ -1431,7 +1477,7 @@
         }
       ],
       "summary": "Exam week. Hermione is exhausted and furious, and Draconia, if she knows the secret, has had weeks to decide.",
-      "direction": "June, the exams. Hermione is close to breaking under the load; she walks out of Divination crying; Ron and she make up, a little. Black has been seen at the castle again. If 'turner_known': Draconia has had since October to decide what to do with what she knows. Harry can go to her first and ask (trust 3: she says nothing and means it, 'turner_covered') or leave it ('turner_told': she tells McGonagall, who takes the hourglass; it is the end of the year and Hermione sits the exams as best she can, without it). If 'turner_told' already, Hermione is working with half the lessons and is exhausted and very tired; if 'turner_covered', she is exhausted and still has it. Stop for Harry's choice.",
+      "direction": "June, the exams. Hermione is close to breaking under the load; she walks out of Divination crying. Black has been seen at the castle again. With 'turner_known', Draconia has had since October to decide: Harry can ask her (trust 2 or more: she keeps it, 'turner_covered'), leave it (trust 3 or more she keeps it anyway, 'turner_covered'; lower, she tells McGonagall and the hourglass is taken, 'turner_told'), or, if she does not like him at all, get Hermione to hide it ('turner_hidden'). With 'turner_told' Hermione has no hourglass and fewer exams. With 'turner_hidden' it stayed in her trunk until this week and she has it on again now. With 'turner_covered' she is exhausted and still has it. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Go and ask Draconia to keep the secret.",
@@ -1441,6 +1487,23 @@
           "affection": {
             "draconia": 1
           },
+          "setFlags": [
+            "turner_covered"
+          ],
+          "requires": {
+            "flags": [
+              "turner_known"
+            ],
+            "minAffection": {
+              "draconia": 2
+            }
+          }
+        },
+        {
+          "intent": "Leave it, and trust her.",
+          "nextBeat": "willow",
+          "label": "Leave it. Trust her.",
+          "reply": "*You leave it. All week you wait for McGonagall to send for Hermione, and she never does. On the last day Draconia passes you in the entrance hall, looks at the chain, looks at you, and raises one eyebrow, as if to say: you might have asked.*",
           "setFlags": [
             "turner_covered"
           ],
@@ -1464,7 +1527,27 @@
           "requires": {
             "flags": [
               "turner_known"
-            ]
+            ],
+            "maxAffection": {
+              "draconia": 2
+            }
+          }
+        },
+        {
+          "intent": "Get Hermione to put the hourglass away before Draconia can act.",
+          "nextBeat": "willow",
+          "label": "Get Hermione to hide the hourglass until the exams are over.",
+          "reply": "*Hermione argues for an hour and then gives in. She begs one professor for a later sitting and another for a second room, and locks the hourglass in her trunk. When McGonagall asks, there is nothing round her neck to see.*",
+          "setFlags": [
+            "turner_hidden"
+          ],
+          "requires": {
+            "flags": [
+              "turner_known"
+            ],
+            "maxAffection": {
+              "draconia": 1
+            }
           }
         },
         {
@@ -1484,7 +1567,7 @@
       "script": {
         "speaker": "hermione",
         "emotion": "sad",
-        "text": "*It is exam week. Hermione looks as if she has not slept since October. In Divination she walks out in tears, and you do not dare to ask her why. It has been a long, hard, strange year, with a murderer outside the gates and no broom.*",
+        "text": "*It is exam week. Hermione looks as if she has not slept since October. In Divination she walks out in tears.*\n\n**Hermione:** \"I'm not going back. She can give me a fail. I don't care.\" *A long pause.* \"I care.\"\n\n*It has been a long, hard, strange year, with a murderer outside the gates.*",
         "also": [
           {
             "requires": {
@@ -1492,7 +1575,15 @@
                 "turner_told"
               ]
             },
-            "text": "*Hermione is sitting every exam she has left without the little gold hourglass, and with the remaining ones she is as sharp as ever. She says it is a relief. She isn't quite telling the truth.*"
+            "text": "*Professor McGonagall took the little gold hourglass back in October. Hermione is sitting what is left of her exams without it, and says it is a relief. She isn't quite telling the truth.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "turner_hidden"
+              ]
+            },
+            "text": "*The hourglass has been at the bottom of her trunk since October. For exam week, with three papers at the same hour, she has taken it out again and hidden the chain under her collar.*"
           },
           {
             "requires": {
@@ -1584,8 +1675,19 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*The last evening of term is hot and gold. You, Ron and Hermione are going down to Hagrid's under the Cloak, and you have nearly reached the lawn when a voice says your name.*\n\n*Draconia is standing by the Whomping Willow's fence with her hands behind her back. She does not look as though she is there by accident.*\n\n**Draconia:** \"Professor Snape asked me to keep an eye out for you, Potter. Quite a few of us were asked.\" *She stops and looks at the empty air where your voice came from.* \"I'm not sure what I'm supposed to do if I see you.\"\n\n*Behind her, in the grass, you can just see Hagrid's lit window.*"
-      }
+        "text": "*The last evening of term is hot and gold. You, Ron and Hermione are going down to Hagrid's under the Cloak, and you have nearly reached the lawn when a voice says your name.*\n\n[picture the-lawn] *Draconia is standing by the old willow with her hands behind her back. She does not look as though she is there by accident.*\n\n[picture the-lawn] **Draconia:** \"Professor Snape asked me to keep an eye out for you, Potter. Quite a few of us were asked.\" *She looks at the empty air your voice came from.* \"I haven't decided what I'm supposed to do if I see you.\"\n\n*Behind her, down the slope, you can just see Hagrid's lit window.*",
+        "also": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 5
+              }
+            },
+            "text": "*She has been waiting a long time: there is a plait of grass in her fingers, very neatly done. When she sees you notice it she drops it at once, and turns pink.*"
+          }
+        ]
+      },
+      "art": "the-lawn"
     },
     {
       "id": "shack",
@@ -1600,20 +1702,20 @@
           "emotion": "angry"
         }
       ],
-      "summary": "The dog drags Ron through the roots to the Shrieking Shack. There Harry meets Sirius Black, learns the truth, and Professor Lupin turns out to be his father's old friend. Snape bursts in.",
-      "direction": "Under the Willow, through a tunnel, up into a ruined house. The black dog is Sirius Black, an animagus, and he has not come for Harry: he has come for Ron's rat Scabbers, who is Peter Pettigrew, the real traitor, who has been hiding as a pet for twelve years. Lupin arrives, and he is on Black's side: they were all friends at school, and he tells the three of them the truth. Snape, who has followed with the Cloak, bursts in, and Harry, furious, disarms him. Lupin, it turns out, is a werewolf; tonight is the full moon and he has forgotten his potion. Never show the transformation. Scabbers escapes in the confusion. Sirius is still blamed for it. In the 'draconia_informed' route Snape has arrived much earlier than he should, and the minister and some dementors are already on their way: the brain should mention that a distant bell has begun to ring. Stop for Harry's choice.",
+      "summary": "The dog drags Ron to the Shrieking Shack. There Harry meets Sirius Black and learns from him and Lupin that Peter Pettigrew, hiding as Ron's rat, betrayed Harry's parents. Snape bursts in.",
+      "direction": "Under the Willow, through a tunnel, up into a ruined house. The black dog is Sirius Black, an animagus, and he has not come for Harry but for Ron's rat. Lupin arrives and is on Black's side. Make the story clear: four school friends (James, Sirius, Peter Pettigrew, Lupin the werewolf; the other three learned to become a stag, a dog and a rat for his sake); Sirius was never the Secret-Keeper, he had James and Lily use Peter, who sold them to Voldemort; Peter then framed Sirius, cut off his own finger to seem dead and has been Ron's rat Scabbers, who has a toe missing, for twelve years; Sirius saw him in a newspaper picture of the Weasleys. Then Snape, who took Harry's Cloak from under the willow, bursts in with his wand on Black. End the scene there, before the rat is made to change back. In the 'draconia_informed' route Snape has arrived much earlier than he should, and the minister and dementors are already on their way: mention a distant bell. Stop for Harry's choice.",
       "branches": [
         {
-          "intent": "Let the men talk. You want to hear it all.",
+          "intent": "Disarm Snape so that the story can be finished and proved.",
           "nextBeat": "lake",
-          "label": "Let the men talk. You want to hear it all.",
-          "reply": "*You listen. Lupin and Black speak over each other, and Ron's leg is broken, and Hermione is very pale. When it is over you believe every word.*"
+          "label": "Disarm Snape. You want the proof.",
+          "reply": "*You want to know whether it is true, and there is one way. Your spell goes off almost before you have thought about it, and Snape hits the wall and stays there.*"
         },
         {
           "intent": "Stand between Snape and Sirius.",
           "nextBeat": "lake",
           "label": "Stand between Snape and Sirius.",
-          "reply": "*You stand between Snape and the man he wants. \"He is innocent,\" you say. \"Listen.\" Ron, from the floor, says the same. Hermione, who has not stopped trembling, says it too.*",
+          "reply": "*You step between them. \"Get out of the way, Potter,\" says Snape, and you don't, and Ron's spell and Hermione's go off with yours, and Snape hits the wall and stays there.*",
           "affection": {
             "ron": 1
           }
@@ -1622,7 +1724,7 @@
       "script": {
         "speaker": "sirius",
         "emotion": "neutral",
-        "text": "[picture the-dog-at-the-willow] *The dog drags Ron down into the roots of the tree and out into a ruined house. The dog is not a dog. The thin, wild man who rises is Sirius Black, and he has not come for you.*\n\n[picture the-ruined-room] *He has come for Scabbers.*\n\n[picture the-ruined-room] *The truth comes out quickly, in a bare room, as a hundred small pieces falling into place. Professor Lupin arrives and says he is on Black's side. Snape bursts in under your own father's old Cloak, and you, who do not mean to, disarm him. Then the moon comes out and Lupin gets very quiet, and Black says: \"Get out, now, all of you.\"*\n\n[picture the-ruined-room] *In the confusion a small rat slips out of a sleeve and into the grass. Peter Pettigrew is gone.*",
+        "text": "[picture the-dog-at-the-willow] *A great black dog comes out of the dusk, takes Ron by the leg and drags him down among the roots of the Whomping Willow. You and Hermione go after him, along a low earth tunnel, up into a ruined house.*\n\n[picture the-ruined-room] *Ron lies by an old four-poster with his leg broken. The dog is not a dog. The thin, wild man standing where it was is Sirius Black, and your wand is pointing at his chest.*\n\n[picture the-ruined-room] **Sirius:** \"I'm not going to hurt you. I came for one thing. The thing in that boy's pocket.\"\n\n[picture the-ruined-room] *Scabbers, who was not dead after all, squeals and fights in Ron's fist. The door bangs: Professor Lupin. He looks at Black for a long moment, and puts his arms round him.*\n\n[picture the-ruined-room] **Lupin:** \"There were four of us at school. James, Sirius, Peter and me. I am a werewolf, and the other three taught themselves to turn into animals so that I would not be alone at the full moon. A stag, a dog, and a rat.\"\n\n[picture the-ruined-room] **Sirius:** \"Everyone thinks I was your parents' Secret-Keeper. At the last moment I talked them into using Peter instead. Who would think of Peter? He went straight to Voldemort.\"\n\n[picture the-ruined-room] **Sirius:** \"When I cornered him, he shouted to the whole street that it was me, blew it apart, cut off his own finger and went down the drain as a rat. Then I saw a newspaper picture of this family, with a rat on the boy's shoulder. A rat with a toe missing.\"\n\n[picture the-ruined-room] *Ron looks down at his hand. He does not let go, but his face has gone grey.*\n\n[picture the-ruined-room] *Then something pulls a cloak off thin air by the door. It is your own Cloak, which you dropped under the willow, and out of it steps Snape, with his wand aimed at Black and a look of pure joy.*\n\n[picture the-ruined-room] **Snape:** \"Twelve years I have waited for this. Do give me a reason.\"",
         "also": [
           {
             "requires": {
@@ -1649,14 +1751,14 @@
           "emotion": "sad"
         }
       ],
-      "summary": "By the lake Harry's Patronus, or someone's, saves him and Sirius from a hundred dementors. Then the hospital wing.",
-      "direction": "By the lake, near midnight: Harry and Sirius are surrounded by dementors, there are a hundred of them, and the cold is a sort of sleep. Just before he goes down, Harry sees a silver stag across the water, driving them off. He wakes in the hospital wing; Sirius has been taken to the tower to await the dementor's kiss. With 'draconia_informed' the minister, an official and two dementors reached the grounds an hour sooner than they would have, and there is less time before Sirius is taken: set 'time_short'. Stop for Harry's choice. Never show the kiss; use only the sense of a clock.",
+      "summary": "Pettigrew is unmasked and escapes when the full moon comes out. By the lake dementors close in on Harry and Sirius, a silver shape drives them off, and Harry thinks he saw his father.",
+      "direction": "Lupin and Black force the rat back into Peter Pettigrew: small, balding, nine fingers, whining. Sirius offers Harry a home once his name is clear. The full moon comes out; Lupin has not taken his potion (never show the transformation), and Pettigrew becomes a rat and escapes. By the lake a hundred dementors close in on Harry and Sirius; Harry's charm gives only mist; across the water a silver stag drives them off, and he thinks the figure behind it is his father. He wakes in the hospital wing; Sirius is locked in the tower to await the dementor's kiss. With 'draconia_informed' the minister and dementors reached the grounds an hour sooner and there is less time: set 'time_short'. Never show the kiss. Stop for Harry's choice.",
       "branches": [
         {
-          "intent": "Say you saw a stag across the water.",
+          "intent": "Tell Dumbledore what you saw across the water.",
           "nextBeat": "hospital",
-          "label": "Say you saw a stag across the water.",
-          "reply": "*You tell Dumbledore about the stag. He looks at you for a very long moment. \"Interesting,\" he says, which is all he says.*",
+          "label": "Tell Dumbledore you think you saw your father.",
+          "reply": "*You tell Dumbledore about the light across the lake, and the shape, and who was standing behind it. He looks at you for a very long moment. \"The people we lose have a way of turning up in us,\" he says, and that is all he says.*",
           "setFlags": [
             "time_short"
           ],
@@ -1667,10 +1769,10 @@
           }
         },
         {
-          "intent": "Say you saw a stag across the water.",
+          "intent": "Tell Dumbledore what you saw across the water.",
           "nextBeat": "hospital",
-          "label": "Say you saw a stag across the water.",
-          "reply": "*You tell Dumbledore about the stag. He looks at you for a very long moment. \"Interesting,\" he says, which is all he says.*",
+          "label": "Tell Dumbledore you think you saw your father.",
+          "reply": "*You tell Dumbledore about the light across the lake, and the shape, and who was standing behind it. He looks at you for a very long moment. \"The people we lose have a way of turning up in us,\" he says, and that is all he says.*",
           "requires": {
             "notFlags": [
               "draconia_informed"
@@ -1681,7 +1783,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "[picture the-silver-light-on-the-lake] *By the lake, nearly midnight, the cold comes down again. A hundred shapes, a hundred hoods, a hundred whispers. You see your mother's face, and then you do not see anything at all.*\n\n[picture the-silver-light-on-the-lake] *Across the water, a silver light. A shape like an animal, galloping across the lake, and the dark shapes scatter. Then the world goes out.*\n\n*You wake in the hospital wing, with Hermione, and Professor Dumbledore standing beside you, very grave. Sirius Black has been found and taken to a room at the top of the castle, to wait for the dementors' kiss at midnight.*"
+        "text": "[picture the-ruined-room] *Lupin and Black point their wands at the rat together. There is a flash, and on the floor where it was crouches a small, balding man with watery eyes and nine fingers.*\n\n[picture the-ruined-room] **Pettigrew:** \"Harry. You look so like James. He would have shown me mercy...\"\n\n[picture the-ruined-room] *It is true, all of it. You can see it in the way he cannot look at any of you. It is decided that he goes up to the castle alive: the dementors can have him, and Sirius can be a free man.*\n\n[picture the-ruined-room] **Sirius:** *on the way up through the tunnel, not looking at you* \"When my name's cleared... if you wanted a different place to spend the summers...\"\n\n*Then the clouds break and the full moon comes out, and Professor Lupin, who forgot his potion tonight, stops walking. In the noise and dark that follow, a small rat slips into the grass. Peter Pettigrew is gone.*\n\n[picture the-silver-light-on-the-lake] *Sirius is hurt. You find him by the lake, and the cold finds you both: dementors, a hundred of them. You try the charm. Silver mist, and nothing more.*\n\n[picture the-silver-light-on-the-lake] *As you go under you see it across the water: an animal made of silver light, galloping, and behind it, on the far bank, someone with untidy black hair.*\n\n[picture the-silver-light-on-the-lake] *For one moment you are certain that it is your father.*\n\n*You wake in the hospital wing, with Hermione beside you and Professor Dumbledore standing over you, very grave. Sirius has been locked in a room at the top of a tower, to wait for the dementor's kiss at midnight.*"
       }
     },
     {
@@ -1731,7 +1833,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "happy",
-        "text": "*Dumbledore comes in as the clocks strike eleven. He stands for a while looking at the two of you, and then says, very mildly, that Black is in the room at the top of the tower and that the dementors will come at midnight, and that, in a case like this, one can do a great deal in an evening.*\n\n*\"Three turns, I should think,\" he says. \"It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" He goes out, and the key turns in the lock.*\n\n*Hermione's hand has gone to the chain at her neck.*",
+        "text": "*Dumbledore comes in as the clocks strike eleven. The minister will not listen, he says. Black is in the room at the top of the tower, and the dementors will come at midnight.*\n\n**Dumbledore:** \"Three turns, I should think. It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" *He goes out, and the key turns in the lock.*\n\n[picture three-turns] *Hermione's hand has gone to the chain at her neck.*\n\n[picture three-turns] **Hermione:** \"It's how I've been getting to lessons. I wasn't allowed to tell. Harry, we can go back, but nobody must see us. Nobody. Not even us.\"",
         "variants": [
           {
             "requires": {
@@ -1739,7 +1841,20 @@
                 "turner_told"
               ]
             },
-            "text": "*Dumbledore comes in as the clocks strike eleven. He stands for a while looking at the two of you, and then says, very mildly, that Black is in the room at the top of the tower and that the dementors will come at midnight, and that, in a case like this, one can do a great deal in an evening.*\n\n*\"Three turns, I should think,\" he says. \"It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" He goes out, and the key turns in the lock.*\n\n*Hermione's hand starts towards her neck, out of habit, and stops.*"
+            "text": "*Dumbledore comes in as the clocks strike eleven. The minister will not listen, he says. Black is in the room at the top of the tower, and the dementors will come at midnight.*\n\n**Dumbledore:** \"Three turns, I should think. It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" *He goes out, and the key turns in the lock.*\n\n*Hermione's hand starts towards her neck, out of habit, and stops.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "three-turns",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "turner_told"
+              ]
+            },
+            "id": ""
           }
         ]
       }
@@ -1767,7 +1882,7 @@
       "branches": [
         {
           "intent": "Free Buckbeak.",
-          "nextBeat": "tower",
+          "nextBeat": "stag",
           "label": "Free Buckbeak.",
           "reply": "*You wait for the right moment and free Buckbeak while Hagrid is at the door. Buckbeak looks at you for a long time and bows, and you bow back, deeply. Then you and Hermione lead him quietly into the trees.*"
         },
@@ -1786,7 +1901,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "thinking",
-        "text": "[picture two-of-them] *The world runs backward, and when it stops you are standing in the same room three hours earlier, with the sun low over the lawn. You slip out of a side door and across the grounds to the trees at the edge of the forest. You can see Hagrid's hut, and the pumpkin patch behind it, and a hippogriff tied to a post.*\n\n[picture two-of-them] *And down the hill, tiny and clear, Harry and Ron and Hermione, going to see Hagrid under the Cloak. You, three hours ago. It is the strangest thing you have ever seen.*",
+        "text": "[picture two-of-them] *The world runs backward, and when it stops the sun is low over the lawn. You slip out of a side door and across the grounds to the trees at the edge of the forest. You can see Hagrid's hut, the pumpkin patch behind it, and a hippogriff tied to a post.*\n\n[picture two-of-them] *And down the hill, tiny and clear, Harry and Ron and Hermione are going to see Hagrid under the Cloak. You, three hours ago. It is the strangest thing you have ever seen.*\n\n[picture two-of-them] **Hermione:** *whispering* \"A locked room at the top of a tower. How does anybody get to a window that high?\" *You both look at Buckbeak.*",
         "also": [
           {
             "requires": {
@@ -1795,10 +1910,76 @@
               ]
             },
             "text": "*High on the lawn above you, a slim figure in a Slytherin scarf has stopped dead. She is looking at the two of you, and then down the hill at the two of you, and then at the two of you again. She puts a hand over her mouth, and, very deliberately, turns around and walks the other way.*"
+          },
+          {
+            "requires": {
+              "notFlags": [
+                "injury_played_up"
+              ]
+            },
+            "text": "*Buckbeak has not been condemned. You are not saving him, only borrowing him, and if this works Hagrid may never see him again. You try not to think about Hagrid's face.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "injury_played_up"
+              ]
+            },
+            "text": "*The axe is due at sunset. If this works, it saves two.*"
           }
         ]
       },
       "art": "two-of-them"
+    },
+    {
+      "id": "stag",
+      "day": 1,
+      "when": "June 1994",
+      "timeOfDay": "Night",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "surprised"
+        }
+      ],
+      "summary": "Hidden with Buckbeak, Harry goes to the lake to see who cast the Patronus, and realises that nobody else is coming: it was him.",
+      "direction": "Hidden in the forest with Buckbeak, Harry and Hermione hear the noise of the night happening again. Harry goes to the edge of the lake to see the person he took for his father. On the far bank his earlier self and Sirius are going down under the dementors, and nobody comes. Harry understands that the figure he saw was himself, and that it has to be him now. End the scene there, wand raised, before the charm. Stop for which memory he holds.",
+      "script": {
+        "speaker": "narrator",
+        "emotion": "thinking",
+        "text": "*You wait among the trees with Buckbeak while the evening happens all over again: the willow, a howl, shouting. When the cold begins to come down over the lake, you cannot stay hidden.*\n\n**Hermione:** \"Harry, nobody must see you!\"\n\n*But all you can think of is the figure on the far bank, and who you took it for. You want to see him with your own eyes.*\n\n[picture nobody-comes] *Across the water you can see yourself on your knees beside Sirius, and the hoods closing over you both. You wait for your father. The far end of the bank stays empty. Nobody comes.*\n\n[picture nobody-comes] *And then you understand. Untidy black hair, glasses, the same outline. You did not see your father. You saw this. Nobody else is coming, because it was you.*\n\n[picture nobody-comes] *You raise your wand. You need the best memory you have, now.*"
+      },
+      "art": "nobody-comes",
+      "branches": [
+        {
+          "intent": "Think of Ron and Hermione.",
+          "nextBeat": "tower",
+          "label": "Think of Ron and Hermione, and cast it.",
+          "reply": "*You think of Ron laughing with his mouth full, and Hermione's face when she wakes you from a nightmare, and hold on to it, and shout the words. It bursts out of your wand, not mist this time: a stag, huge and silver and whole. It gallops out over the black water and the dementors break in front of it. Across the lake, a boy who is you looks up, and goes under, believing in his father. Then the stag trots back, bows its head, and is gone.*",
+          "affection": {
+            "hermione": 1
+          }
+        },
+        {
+          "intent": "Think of a home with Sirius and of your parents.",
+          "nextBeat": "tower",
+          "label": "Think of the home Sirius offered you, and cast it.",
+          "reply": "*You think of a room with your own name on the door and someone in the kitchen who knew your mother, and hold on to it, and shout the words. It bursts out of your wand, not mist this time: a stag, huge and silver and whole. It gallops out over the black water and the dementors break in front of it. Across the lake, a boy who is you looks up, and goes under, believing in his father. Then the stag trots back, bows its head, and is gone.*"
+        },
+        {
+          "intent": "Think of Draconia.",
+          "nextBeat": "tower",
+          "label": "Think of a girl who did not walk away, and cast it.",
+          "reply": "*You think of a pale girl who said she would not be unkind, and meant it, and hold on to it, and shout the words. It bursts out of your wand, not mist this time: a stag, huge and silver and whole. It gallops out over the black water and the dementors break in front of it. Across the lake, a boy who is you looks up, and goes under, believing in his father. Then the stag trots back, bows its head, and is gone.*",
+          "requires": {
+            "minAffection": {
+              "draconia": 5
+            }
+          }
+        }
+      ]
     },
     {
       "id": "tower",
@@ -1826,7 +2007,7 @@
           "intent": "Stop to look for Pettigrew.",
           "nextBeat": "feast",
           "label": "Stop to look for Pettigrew.",
-          "reply": "*You hold Buckbeak at the window, searching the dark grounds for a small grey shape. You see nothing. When you look back, the stairs below are bright with torches and the first of the dementors has reached the door.*",
+          "reply": "*You hold Buckbeak at the window, searching the dark grounds for a small grey shape, and see nothing. \"Leave him,\" says Sirius. \"Harry. Leave him.\" You wheel away as the first torch reaches the door, and nobody inside sees more than a shadow against the moon.*",
           "requires": {
             "notFlags": [
               "time_short"
@@ -1848,7 +2029,7 @@
       "script": {
         "speaker": "sirius",
         "emotion": "surprised",
-        "text": "*Buckbeak lifts into the night. The castle falls away and then rises again, a dark mountain of windows, and at the top there is one small barred window with a pale face in it.*\n\n[picture flight-to-the-window] *You and Hermione pull the bars loose, and Sirius Black climbs out onto the hippogriff's back as if he had been expecting you all his life. The stairs below are alive with torches. Voices are coming up.*",
+        "text": "[picture the-stag-is-mine] *The last of the silver light is still fading off the water as you run back to the trees, where Hermione has Buckbeak by the rope and is staring at you with her mouth open.*\n\n*Buckbeak lifts into the night. The castle falls away and then rises again, a dark mountain of windows, and at the top there is one small barred window with a pale face in it.*\n\n[picture flight-to-the-window] *Hermione's charm springs the lock, and Sirius Black climbs out on to the hippogriff's back as if he had been expecting you all his life.*\n\n[picture flight-to-the-window] **Sirius:** \"You came. Both of you. How did you... no. Don't tell me. Fly.\"\n\n[picture flight-to-the-window] *The stairs below the room are alive with torches. Voices are coming up.*",
         "also": [
           {
             "requires": {
@@ -1877,7 +2058,7 @@
         }
       ],
       "summary": "The end of term: Black is gone, Lupin leaves, the broom comes back, and Harry has a godfather he cannot yet live with.",
-      "direction": "The end of the year. Black has vanished; the school does not know where; nobody can prove Harry had a hand in it. Snape is furious. Lupin resigns, because a letter from Snape has told the school what he is; he gives Harry the map back (if 'map_lost') or tells him he saw it in his pocket (otherwise) and says goodbye. The Firebolt returns. A letter from Sirius arrives, with a promise. The ending is picked by condition, as in the earlier years. Let Harry react as the year ends.",
+      "direction": "The end of the year. Black has vanished; the school does not know where; nobody can prove Harry had a hand in it. Snape is furious. Lupin resigns, because a letter from Snape has told the school what he is; he gives Harry the map back (if 'map_lost') or tells him he saw it in his pocket (otherwise) and says goodbye. The Firebolt returns. A letter from Sirius arrives, with a promise. The ending is picked by condition, as in the earlier years. Let Harry react as the year ends. Buckbeak went with Sirius. The letter says Sirius sent the Firebolt, signs Harry's Hogsmeade form and gives Ron a small owl.",
       "branches": [
         {
           "intent": "Go home for the summer.",
@@ -1965,7 +2146,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "happy",
-        "text": "*The next morning Sirius Black has escaped, and the school is in an uproar, and everyone is sure that Harry Potter must have had something to do with it, and nobody can prove it. Snape is livid. Dumbledore is pleased, in a quiet way.*\n\n*Lupin leaves, quietly, before the end of term; the news that he is a werewolf had somehow got out. You find him at his desk, packing. He tells you that your father would be proud of you, and that Black is free, and that you will see him again.*\n\n*The Firebolt comes back, safe. A hundred miles away on a hilltop, a man on a hippogriff is writing you a letter that you'll get tomorrow, and at the end of it is a promise.*",
+        "text": "*By morning Sirius Black has escaped, the school is in an uproar, and everyone is sure that Harry Potter had something to do with it, and nobody can prove it.*\n\n**Snape:** \"Potter did it. I know he did it.\" **Dumbledore:** \"Unless he can be in two places at once, Severus, I don't see how.\"\n\n*The news that Professor Lupin is a werewolf has somehow got out, and he is packing before the end of term.*\n\n**Lupin:** \"I nearly bit three of my students. They're not wrong to want me gone. Your father would be proud of you, Harry. I am.\"\n\n*Ron has no rat. Hagrid has no hippogriff, and keeps looking at the sky.*",
         "also": [
           {
             "requires": {
@@ -1981,7 +2162,11 @@
                 "map_lost"
               ]
             },
-            "text": "*\"Look after that,\" he says, with a nod at the pocket where the map is, as if he had never seen it before.*"
+            "text": "**Lupin:** \"Look after that,\" *with a nod at the pocket where the map is, as if he had never seen it before.*"
+          },
+          {
+            "requires": {},
+            "text": "*A small owl finds you at breakfast with a letter in a ragged hand. Sirius is safe, Buckbeak is eating well, and the Firebolt was from him: thirteen birthdays' worth of presents. At the end there is a signed permission to visit Hogsmeade, and a little owl for Ron.*"
           },
           {
             "requires": {
@@ -1990,6 +2175,38 @@
               ]
             },
             "text": "*At the Slytherin table Draconia sits very straight, with her mother's hand on her arm, and eats almost nothing. Her father is not there.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "injury_played_up"
+              ]
+            },
+            "text": "**Hagrid:** \"He didn' die, though, did he? Wherever he is. That's enough fer me.\""
+          },
+          {
+            "requires": {
+              "notFlags": [
+                "turner_told"
+              ]
+            },
+            "text": "*Hermione drops Muggle Studies, gives the hourglass back to McGonagall herself, and sleeps for eleven hours.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "hermione": 4
+              }
+            },
+            "text": "*Hermione saves you the seat beside her without being asked. She has started doing that.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "ron": 4
+              }
+            },
+            "text": "**Ron:** \"You and me, mate. Even when you're off flying hippogriffs without me.\""
           }
         ]
       }
@@ -2013,7 +2230,17 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*At King's Cross, Draconia is standing with her father, in a dark travelling cloak, with a trunk and an owl. She does not look at you. Her father says something in her ear, and she nods, and then they are gone through the barrier without a backward glance.*\n\n*On the other side the Dursleys are waiting by the car. You hold a letter in your pocket, and for the first time in your life you know where you will go if it gets too bad.*"
+        "text": "*At King's Cross, Draconia is standing with her father, in a dark travelling cloak, with a trunk and an owl. She does not look at you. Her father says something in her ear, and she nods, and then they are gone through the barrier without a backward glance.*\n\n*On the other side the Dursleys are waiting by the car. You hold a letter in your pocket, and for the first time in your life you know where you will go if it gets too bad.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_informed"
+              ]
+            },
+            "text": "*You think of a bell ringing across the grounds, and of who sent for it.*"
+          }
+        ]
       },
       "ending": {
         "id": "rivals",
@@ -2034,12 +2261,12 @@
         }
       ],
       "summary": "Ending: on the train Draconia stops at the door of Harry's compartment and says something stiff but kind.",
-      "direction": "The train home. Draconia comes down the corridor with Crabbe and Goyle, stops at the open door of Harry's compartment and sends the other two ahead. She says, stiffly, what she can: that Black was a fool, that Lupin was the only good teacher they had, that if anyone asks, she knew nothing about what happened at the tower; and that she hopes next year is quieter. With 'boggart_harry' and 'boggart_stood' she says something about the lesson, very briefly, in a voice she has not used with Harry before: that he was there. With 'boggart_harry' and 'boggart_silent' she is stiffer than she needs to be: she says she would rather the class forgot about the boggart. With 'injury_admitted' she mentions the statement; she is not sorry. Close quietly, and mark the ending.",
+      "direction": "The train home. Draconia comes down the corridor with Crabbe and Goyle, stops at the open door of Harry's compartment and sends the other two ahead. She says, stiffly, what she can: that Black was a fool, that Lupin was the only good teacher they had, that if anyone asks, she knew nothing about what happened at the tower; and that she hopes next year is quieter. With 'boggart_harry' and 'boggart_stood' she says something about the lesson, very briefly, in a voice she has not used with Harry before: that he was there. With 'boggart_harry' and 'boggart_silent' she is stiffer than she needs to be: she says she would rather the class forgot about the boggart. With 'injury_admitted' she mentions the statement; she is not sorry. Close quietly, and mark the ending. With 'draconia_informed' she admits, barely, that she did not know Snape's report would bring dementors. With 'boggart_spell' she mentions the silly shape instead.",
       "branches": [],
       "script": {
         "speaker": "draconia",
         "emotion": "shy",
-        "text": "*On the train home Draconia stops at the door of your compartment. Crabbe and Goyle are behind her, and she tells them to go on without her. They do.*\n\n**Draconia:** \"I wanted to say that Lupin was the only decent teacher we had.\" *She looks at her shoes.* \"And that if anyone asks, I didn't see anything at the tower.\" *She hesitates.* \"I hope next year will be quieter. For all of us.\"\n\n*She goes. It is the stiffest, most careful thing she has ever said to you, and you are surprised how much it means.*",
+        "text": "*On the train home Draconia stops at the door of your compartment. Crabbe and Goyle are behind her, and she tells them to go on without her. They do.*\n\n**Draconia:** \"I wanted to say that Lupin was the only decent teacher we had.\" *She looks at her shoes.* \"And that if anyone asks, I didn't see anything at the tower.\" *She hesitates.* \"I hope next year will be quieter. For all of us.\"",
         "also": [
           {
             "requires": {
@@ -2064,6 +2291,50 @@
               ]
             },
             "text": "*\"And I'm not sorry about the statement,\" she says. \"Hagrid should feed that bird something better.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_informed"
+              ]
+            },
+            "text": "*\"About Snape.\" She does not look at you. \"I didn't know they would bring those things.\" You wait. That seems to be all there is, and it is more than you expected.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "hogsmeade_seen"
+              ]
+            },
+            "text": "*\"And next time you go for a walk in the snow, keep your head on.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "turner_hidden"
+              ]
+            },
+            "text": "*\"Tell Granger to keep that chain somewhere better than her neck.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "boggart_spell"
+              ]
+            },
+            "text": "*\"A banana skin,\" she says from the door. \"Honestly.\" Her mouth does something that is nearly a smile.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "thanked_draconia"
+              ]
+            },
+            "text": "*A corner of your letter is showing from her pocket. She pushes it down.*"
+          },
+          {
+            "requires": {},
+            "text": "*She goes. It is the stiffest, most careful thing she has ever said to you, and you are surprised how much it means.*"
           }
         ]
       },
@@ -2101,7 +2372,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "happy",
-        "text": "*On the train home, there is a knock at the compartment door. It is Draconia. This time she does not stop in the doorway. She sits down on the bench across from you, next to Hermione, who moves her feet.*\n\n*For a minute nobody says anything. Then Ron, who has gone red to the ears, silently holds out a Chocolate Frog. She takes it. She looks at it. She says, very carefully, \"Thank you, Weasley.\"*\n\n*It is a long, quiet, strange ride home. At King's Cross, she is the last one off the train, and she looks back, once.*",
+        "text": "*On the train home, there is a knock at the compartment door. It is Draconia. This time she does not stop in the doorway. She sits down on the bench across from you, next to Hermione, who moves her feet.*\n\n*For a minute nobody says anything. Then Ron, who has gone red to the ears, silently holds out a Chocolate Frog. She takes it. She looks at it. She says, very carefully, \"Thank you, Weasley.\"*",
         "also": [
           {
             "requires": {
@@ -2118,6 +2389,34 @@
               ]
             },
             "text": "*\"I still have your alibi, Potter,\" she says, \"if you ever need it. No charge.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_informed"
+              ]
+            },
+            "text": "*\"About Snape,\" she says, when the others are arguing. \"I was angry. I'd do it differently.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "spoke_diagon"
+              ]
+            },
+            "text": "*\"You asked how my summer was,\" she says to the window, somewhere past York. \"In August. Nobody else did.\"*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 6
+              }
+            },
+            "text": "*The train lurches, and her hand lands on yours on the seat. For the length of one field neither of you moves it. Then she takes it back, very pink, and asks Ron what he thinks he is staring at.*"
+          },
+          {
+            "requires": {},
+            "text": "*It is a long, quiet, strange ride home. At King's Cross, she is the last one off the train, and she looks back, once.*"
           }
         ]
       },

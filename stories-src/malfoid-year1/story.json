@@ -934,7 +934,7 @@
         }
       ],
       "summary": "Harry stays at Hogwarts for Christmas with Ron. An invisibility cloak that belonged to his father arrives from an unknown sender, and under it he finds the Mirror of Erised, which shows him his family. On the third night Dumbledore is waiting and explains the Mirror; it will be moved, and Harry should not look for it again.",
-      "direction": "Before the holidays Draconia made a snide remark in Potions about people who have no home to go back to; she has gone home to the Manor, and so has Hermione. Christmas morning: a hand-knitted jumper from Mrs Weasley, and a cloak of silvery fabric with an unsigned note saying it was his father's. Under the Cloak Harry wanders the castle at night, nearly gets caught in the Restricted Section, and finds a disused classroom with a tall mirror: in it he sees his mother and father and a crowd of relatives, waving at him. He comes back the next night with Ron, and alone on the third. Tonight Dumbledore is sitting on a desk behind him and explains gently what the Mirror really shows (only what the one looking in it longs for, which is no help and can trap a person for good), and that it will be moved tomorrow. If Draconia's trust is 2 or more, you may let Harry notice Hedwig restless in the Owlery with nothing to carry this Christmas: a small hook, never a suggestion. Stop for Harry's answer to Dumbledore.",
+      "direction": "Before the holidays Draconia made a snide remark in Potions about people who have no home to go back to; she has gone home to the Manor, and so has Hermione. Christmas morning: a hand-knitted jumper from Mrs Weasley, and a cloak of silvery fabric with an unsigned note saying it was his father's. Under the Cloak Harry wanders the castle at night, nearly gets caught in the Restricted Section, and finds a disused classroom with a tall mirror: in it he sees his mother and father and a crowd of relatives, waving at him. He comes back the next night with Ron, and alone on the third. Tonight Dumbledore is sitting on a desk behind him and explains gently what the Mirror really shows (only what the one looking in it longs for, which is no help and can trap a person for good), and that it will be moved tomorrow. If Draconia's trust is 2 or more, you may let Harry notice Hedwig restless in the Owlery with nothing to carry this Christmas: a small hook, never a suggestion. Stop for Harry's answer to Dumbledore. If Harry says he will go on looking for the Mirror anyway, that sets 'mirror_again' and ends in expulsion.",
       "branches": [
         {
           "intent": "Takes Dumbledore's advice and lets the Mirror go",
@@ -963,13 +963,16 @@
           "intent": "Keeps searching for the Mirror night after night despite the warning",
           "nextBeat": "bad_expelled",
           "label": "Go looking for the Mirror again anyway.",
-          "reply": "*You tell him you understand. But the next night you are out under the Cloak again, and the night after that, trying every door.*"
+          "reply": "*You tell him you understand. But the next night you are out under the Cloak again, and the night after that, trying every door.*",
+          "setFlags": [
+            "mirror_again"
+          ]
         }
       ],
       "script": {
         "speaker": "dumbledore",
         "emotion": "neutral",
-        "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n[picture mirror-family] *Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n[picture mirror-family] *Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"",
+        "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n[picture mirror-alone] *Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n[picture mirror-family] *Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"",
         "variants": [
           {
             "requires": {
@@ -977,7 +980,7 @@
                 "draconia": 2
               }
             },
-            "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n[picture mirror-family] *Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n[picture mirror-family] *Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"\n\n*On your way back you pass the Owlery. Hedwig is restless: nobody has given her a single letter to carry all Christmas.*"
+            "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n[picture mirror-alone] *Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n[picture mirror-family] *Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"\n\n*On your way back you pass the Owlery. Hedwig is restless: nobody has given her a single letter to carry all Christmas.*"
           }
         ],
         "also": [
@@ -1107,7 +1110,7 @@
         }
       ],
       "summary": "In the new year the three of them learn that Flamel made the Philosopher's Stone, which is what the dog guards. In spring Hagrid's dragon egg hatches in his hut: a Norwegian Ridgeback he calls Norbert. Draconia is seen peering in at the window and runs off. Ron's brother Charlie's friends will collect Norbert from the tallest tower at midnight on Saturday.",
-      "direction": "Compress the months: the Chocolate Frog card that names Flamel, the Stone and the Elixir of Life; a Quidditch match against Hufflepuff that Snape referees (if Harry is the Seeker he ends it in minutes); Harry overhearing Snape threatening Quirrell in the forest. Then: Hagrid, who won a dragon egg from a hooded stranger in the pub, has hatched it in the fire. The baby dragon sneezes sparks and bites Ron's hand. A face at the window: Draconia, who has seen everything and runs. Charlie Weasley answers Ron's letter: friends of his will take the dragon from the top of the tallest tower at midnight on Saturday. Stop for Harry's plan.",
+      "direction": "Compress the months: the Chocolate Frog card that names Flamel, the Stone and the Elixir of Life; a Quidditch match against Hufflepuff that Snape referees (if Harry is the Seeker he ends it in minutes); Harry overhearing Snape threatening Quirrell in the forest. Then: Hagrid, who won a dragon egg from a hooded stranger in the pub, has hatched it in the fire. The baby dragon sneezes sparks and bites Ron's hand. A face at the window: Draconia, who has seen everything and runs. Charlie Weasley answers Ron's letter: friends of his will take the dragon from the top of the tallest tower at midnight on Saturday. Stop for Harry's plan. Just planning the handover does not give the secret away for certain: with low trust Draconia reports them ('draconia_reported'); with trust 4 or more she means to keep quiet and comes to warn them ('draconia_warned').",
       "branches": [
         {
           "intent": "Plans the midnight handover in any other way",
@@ -1116,7 +1119,26 @@
             "draconia_reported"
           ],
           "label": "Plan the handover, and hope she keeps quiet.",
-          "reply": "*You, Ron and Hermione plan it down to the minute: the Cloak, the crate, the tower at midnight. Nobody says it out loud, but all three of you keep glancing at the Slytherin table, where Draconia is smiling to herself.*"
+          "reply": "*You, Ron and Hermione plan it down to the minute: the Cloak, the crate, the tower at midnight. Nobody says it out loud, but all three of you keep glancing at the Slytherin table, where Draconia is smiling to herself.*",
+          "requires": {
+            "maxAffection": {
+              "draconia": 3
+            }
+          }
+        },
+        {
+          "intent": "Plans the midnight handover in any other way",
+          "nextBeat": "dragon_night",
+          "setFlags": [
+            "draconia_warned"
+          ],
+          "label": "Plan the handover, and hope she keeps quiet.",
+          "reply": "*You, Ron and Hermione plan it down to the minute: the Cloak, the crate, the tower at midnight. All three of you keep glancing at the Slytherin table. Draconia looks back, once, then very deliberately opens a book and holds it up in front of her face.*",
+          "requires": {
+            "minAffection": {
+              "draconia": 4
+            }
+          }
         },
         {
           "intent": "Seeks Draconia out alone and asks her to keep the dragon secret",
@@ -1139,7 +1161,7 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "happy",
-        "text": "*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*In February Professor Snape, of all people, insists on refereeing Gryffindor's match against Hufflepuff. Not long after, from the edge of the forest, you hear him corner Professor Quirrell and ask where his loyalties lie.*\n\n[picture dragon-hatched] *Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n[picture dragon-hatched] **Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n[picture dragon-hatched] *Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*",
+        "text": "*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*In February Professor Snape, of all people, insists on refereeing Gryffindor's match against Hufflepuff. Not long after, from the edge of the forest, you hear him corner Professor Quirrell and ask where his loyalties lie.*\n\n[picture dragon-egg] *Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n[picture dragon-egg] **Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n[picture dragon-hatched] *Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*",
         "also": [
           {
             "requires": {
@@ -1967,6 +1989,22 @@
               ]
             },
             "text": "*Neville is telling anyone who will listen that you stood by him in January, and that he would still get in your way again.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "ron": 3
+              }
+            },
+            "text": "*Ron has saved you the last treacle tart. He pretends he hasn't.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "hermione": 3
+              }
+            },
+            "text": "*Hermione, who has already planned your summer reading, hands you the list and then, suddenly, hugs you.*"
           }
         ]
       },
@@ -2110,13 +2148,21 @@
         "title": "Back to the Cupboard"
       },
       "summary": "Bad ending: Harry is expelled. His wand is snapped, and he is sent back to the Dursleys and the cupboard under the stairs.",
-      "direction": "McGonagall's face, Dumbledore's silence, a short letter. The wand snaps. Uncle Vernon's satisfaction, the cupboard door closing, and somewhere far away the year at Hogwarts going on without him. Close quietly and sadly, and mark the ending. If 'hexed_early' is set, he was warned after attacking a student and did it again.",
+      "direction": "McGonagall's face, Dumbledore's silence, a short letter. The wand snaps. Uncle Vernon's satisfaction, the cupboard door closing, and somewhere far away the year at Hogwarts going on without him. Close quietly and sadly, and mark the ending. If 'hexed_early' is set, he was warned after attacking a student and did it again. If 'mirror_again' is set, this is instead because he went on looking for the Mirror at night against the headmaster's advice; say nothing about an attack on a student.",
       "branches": [],
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
         "text": "*You could not stay away. Filch found you a fourth time, and a fifth, and after the last one Professor McGonagall did not shout. That was the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*",
         "variants": [
+          {
+            "requires": {
+              "flags": [
+                "mirror_again"
+              ]
+            },
+            "text": "*You could not stay away. Filch found you a fourth time, and a fifth, and after the last one Professor McGonagall did not shout. That was the worst of it.*\n\n*A short letter, a snapped wand, the train south alone. Uncle Vernon's smile at the station. The cupboard door closes, and far away in the north the school year goes on without you.*"
+          },
           {
             "requires": {
               "flags": [

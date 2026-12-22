@@ -75,14 +75,27 @@
  "scenes": {
   "bow-to-buckbeak": "originals/scene-bow-to-buckbeak.jpg",
   "golden-hourglass": "originals/scene-golden-hourglass.jpg",
-  "boggart": "originals/scene-boggart.jpg",
   "head-in-the-snow": "originals/scene-head-in-the-snow.jpg",
   "dark-shapes-on-the-pitch": "originals/scene-dark-shapes-on-the-pitch.jpg",
-  "silver-stag": "originals/scene-silver-stag.jpg",
   "the-dog-at-the-willow": "originals/scene-the-dog-at-the-willow.jpg",
   "the-ruined-room": "originals/scene-the-ruined-room.jpg",
   "the-silver-light-on-the-lake": "originals/scene-the-silver-light-on-the-lake.jpg",
   "two-of-them": "originals/scene-two-of-them.jpg",
-  "flight-to-the-window": "originals/scene-flight-to-the-window.jpg"
+  "flight-to-the-window": "originals/scene-flight-to-the-window.jpg",
+  "the-stag-is-mine": "originals/scene-the-stag-is-mine.jpg",
+  "boggart-father": "originals/scene-boggart-father.jpg",
+  "boggart-mother": "originals/scene-boggart-mother.jpg",
+  "boggart-harry": "originals/scene-boggart-harry.jpg",
+  "the-silver-mist": "originals/scene-the-silver-mist.jpg",
+  "the-sling": "originals/scene-the-sling.jpg",
+  "outside-the-bookshop": "originals/scene-outside-the-bookshop.jpg",
+  "the-cold-on-the-train": "originals/scene-the-cold-on-the-train.jpg",
+  "the-gate": "originals/scene-the-gate.jpg",
+  "the-broom": "originals/scene-the-broom.jpg",
+  "the-lawn": "originals/scene-the-lawn.jpg",
+  "three-turns": "originals/scene-three-turns.jpg",
+  "the-pub": "originals/scene-the-pub.jpg",
+  "the-hearing-news": "originals/scene-the-hearing-news.jpg",
+  "nobody-comes": "originals/scene-nobody-comes.jpg"
  }
 }

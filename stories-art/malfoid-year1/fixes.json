@@ -1,0 +1,36 @@
+[
+ {
+  "name": "scene-mirror-alone",
+  "refs": [
+   "originals/scene-mirror-family.jpeg"
+  ],
+  "prompt": "Reference 1 is a finished illustration. Redraw it with the same composition, characters, faces, clothes, room, colours, lighting and art style, with one change: remove the old man in purple robes entirely, leaving only the empty classroom where he sat. The boy kneeling before the mirror is alone in the room. No panel borders, no text.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-dragon-egg",
+  "refs": [
+   "originals/scene-dragon-hatched.jpeg"
+  ],
+  "prompt": "Reference 1 is a finished illustration. Redraw it with the same composition, characters, faces, clothes, room, colours, lighting and art style, with one change: the window on the left is empty, showing only daylight and greenery outside: nobody is looking in. No panel borders, no text.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-under-the-hat-fair",
+  "refs": [
+   "originals/scene-under-the-hat.png"
+  ],
+  "prompt": "Reference 1 is a finished illustration. Redraw it with the same composition, characters, faces, clothes, room, colours, lighting and art style, with one change: the boy under the hat has the same pale fair skin as a light-skinned English boy, instead of tanned skin. No panel borders, no text.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-offered-hand-flat",
+  "refs": [
+   "originals/scene-offered-hand.png",
+   "originals/scene-bowing.jpeg",
+   "originals/scene-dungeon-stairs.jpeg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration. Reference 1 shows the moment to draw: the platinum-haired girl with two long thin braids holds out her hand towards the viewer, in a train compartment. References 2 and 3 show the art style and how she looks: copy that style exactly, with clean ink lines, flat cel shading, the same young face of an eleven year old and her school robe. Draw her from the waist up, seen by the person she is offering her hand to, cool and expectant, with the wooden compartment door behind her. No panel borders, no text."
+ }
+]

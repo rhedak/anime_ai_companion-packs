@@ -125,3 +125,6 @@ Romance only very slowly (they are twelve: shyness and noticing, at most holding
 - **Expulsion**: hexing her at the duelling club is a warning (`hexed_duel`); hexing her again on Valentine's Day is `bad_expelled`.
 - **The four `[ours?]` items above are in the draft as written** (she bites the slur back, she goes in because it was her father's book,
   she stabs the diary, Lucius learns it nearly killed her); say if any should go.
+
+## Revision, 22 December 2026
+- With trust 3 the pitch choices fit the slur she bit back. In her diary route Harry can tell McGonagall or stay close to her, and the ending answers it. Earlier choices that nothing read now show up as a line. Without the car they outrun the spiders.

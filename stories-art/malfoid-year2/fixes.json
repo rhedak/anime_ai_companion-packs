@@ -1,0 +1,10 @@
+[
+ {
+  "name": "scene-brick-wall-no-train",
+  "refs": [
+   "originals/scene-brick-wall.jpg"
+  ],
+  "prompt": "Reference 1 is a finished illustration. Redraw it with the same composition, characters, faces, clothes, room, colours, lighting and art style, with one change: there is no train and no steam anywhere: this is the ordinary side of a London railway station, with plain modern-era platforms, ordinary travellers looking round in surprise, and the brick pillar the two boys have crashed into. No panel borders, no text.",
+  "aspect": "4:3"
+ }
+]

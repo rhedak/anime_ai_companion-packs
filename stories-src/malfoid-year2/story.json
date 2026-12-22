@@ -41,7 +41,7 @@
       "pack": "",
       "role": "second-year in Slytherin; only child of Lucius and Narcissa Malfoy",
       "age": 12,
-      "personality": "Raised as a proper pure-blood lady: perfect posture, lessons every day, and her father's opinions on houses, blood and Muggle-borns repeated as if they were her own. Flying is where she feels fully alive, and she cares about it more than about family pride. Proud, quick to boast and to sneer, stung whenever someone outdoes her, and curious about Harry since the robe shop, which she would never admit. This year her father bought her a place as Slytherin's Seeker, and is colder to her than ever since a Muggle-born beat her in every exam. This year her father bought her a place as Slytherin's Seeker, and is colder to her than ever since a Muggle-born beat her in every exam. This year her father bought her a place as Slytherin's Seeker, and is colder to her than ever since a Muggle-born beat her in every exam. This year her father bought her a place as Slytherin's Seeker, and is colder to her than ever since a Muggle-born beat her in every exam.",
+      "personality": "Raised as a proper pure-blood lady: perfect posture, lessons every day, and her father's opinions on houses, blood and Muggle-borns repeated as if they were her own. Flying is where she feels fully alive, and she cares about it more than about family pride. Proud, quick to boast and to sneer, stung whenever someone outdoes her, and curious about Harry since the robe shop, which she would never admit. This year her father bought her a place as Slytherin's Seeker, and is colder to her than ever since a Muggle-born beat her in every exam.",
       "voice": "A polished drawl that copies her father when she is showing off; sharper and faster when she is stung; when she talks about flying her sentences run on and she forgets to sound superior. Denies any kindness the moment she has done it.",
       "speechPitch": 1.2
     },
@@ -727,7 +727,7 @@
         }
       ],
       "summary": "At Wood's dawn practice the Slytherin team arrives with seven new brooms from Lucius Malfoy and Draconia as their new Seeker. Hermione says nobody in Gryffindor had to buy a place. What Draconia answers, and what Harry does about it, come next.",
-      "direction": "If 'y1_seeker' is not set, Wood took Harry on at the September trials, so he is Seeker now. Colin Creevey, a small Muggle-born first-year with a camera, follows Harry everywhere. The Slytherin team turns up with a note from Snape for the pitch, every one with a new Nimbus 2001 from Lucius Malfoy, and Draconia as their new Seeker. Hermione says nobody on the Gryffindor team had to buy their way in. If Draconia's trust is under 3, she calls Hermione 'Mudblood', the vilest slur for a Muggle-born; the Slytherins laugh. At 3 or more she starts to say it, catches Harry's eye and bites it off. Either way Ron goes for his wand: with 'flying_car' his taped wand backfires and he spends the morning at Hagrid's being sick slugs, and Hagrid explains what the word means; otherwise Harry and Hermione drag his arm down in time. If 'draconia_took_diary' is set, she seems oddly blank afterwards, as if she had lost what she was saying. Stop for Harry's reply.",
+      "direction": "If 'y1_seeker' is not set, Wood took Harry on at the September trials, so he is Seeker now. Colin Creevey, a small Muggle-born first-year with a camera, follows Harry everywhere. The Slytherin team turns up with a note from Snape for the pitch, every one with a new Nimbus 2001 from Lucius Malfoy, and Draconia as their new Seeker. Hermione says nobody on the Gryffindor team had to buy their way in. If Draconia's trust is under 3, she calls Hermione 'Mudblood', the vilest slur for a Muggle-born; the Slytherins laugh. At 3 or more she starts to say it, catches Harry's eye and bites it off. Either way Ron goes for his wand: with 'flying_car' his taped wand backfires and he spends the morning at Hagrid's being sick slugs, and Hagrid explains what the word means; otherwise Harry and Hermione drag his arm down in time. If 'draconia_took_diary' is set, she seems oddly blank afterwards, as if she had lost what she was saying. Stop for Harry's reply. At trust 3 or more Harry can tell her he saw her stop herself, or back Hermione up.",
       "branches": [
         {
           "intent": "Tells Draconia exactly what he thinks of her",
@@ -737,7 +737,12 @@
             "draconia": -1
           },
           "label": "Tell Draconia exactly what you think of her.",
-          "reply": "*You tell her exactly what you think of her, every word, in front of both teams. Hermione's eyes are very bright. Draconia goes red to the ears, and for once nobody in green is laughing.*"
+          "reply": "*You tell her exactly what you think of her, every word, in front of both teams. Hermione's eyes are very bright. Draconia goes red to the ears, and for once nobody in green is laughing.*",
+          "requires": {
+            "maxAffection": {
+              "draconia": 2
+            }
+          }
         },
         {
           "intent": "Tells Draconia she is better than that word",
@@ -747,7 +752,41 @@
             "hermione": 1
           },
           "label": "Tell Draconia she's better than that.",
-          "reply": "*You tell her she's better than that word, and you say it as if you believe it. The Slytherins jeer. Draconia doesn't. She looks at you, then at Hermione, then turns her broom round and walks off the pitch without another word.*"
+          "reply": "*You tell her she's better than that word, and you say it as if you believe it. The Slytherins jeer. Draconia doesn't. She looks at you, then at Hermione, then turns her broom round and walks off the pitch without another word.*",
+          "requires": {
+            "maxAffection": {
+              "draconia": 2
+            }
+          }
+        },
+        {
+          "intent": "Tells Draconia that he saw her stop herself",
+          "nextBeat": "halloween",
+          "affection": {
+            "draconia": 1
+          },
+          "requires": {
+            "minAffection": {
+              "draconia": 3
+            }
+          },
+          "label": "Tell her you saw her stop.",
+          "reply": "*\"You didn't say it,\" you tell her, too quietly for the others. Her ears go pink. \"I didn't say anything,\" she says, and kicks off before you can answer. She flies very badly for the next ten minutes.*"
+        },
+        {
+          "intent": "Takes Hermione's side and says Draconia earned that remark",
+          "nextBeat": "halloween",
+          "affection": {
+            "hermione": 1,
+            "draconia": -1
+          },
+          "requires": {
+            "minAffection": {
+              "draconia": 3
+            }
+          },
+          "label": "Back Hermione up.",
+          "reply": "*You say Hermione is only telling the truth. Draconia looks at you as if you had taken something from her. \"Of course,\" she says. She mounts her broom and does not look down again.*"
         },
         {
           "intent": "Gets Ron off the pitch before it gets worse",
@@ -965,6 +1004,16 @@
               }
             },
             "text": "*Rain, wind, and seven green-and-silver players on brooms faster than yours. Draconia flies the way she always does, as if the air belongs to her.*\n\n[picture rogue-bludger] *One Bludger ignores everyone else. It comes for you, and comes again, and keeps coming.*\n\n[picture rogue-bludger] **Draconia:** \"Get out of its way, you idiot!\"\n\n[picture rogue-bludger] *The Bludger catches your elbow and something breaks. Then you see it: the Snitch, hovering a hand's width above Draconia's ear, and she hasn't noticed. You dive past her with your good arm out, catch it, and hit the mud.*"
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "bowed"
+              ]
+            },
+            "text": "*She bowed back to you at the duelling club. She seems to be trying to forget that she did.*"
           }
         ]
       },
@@ -1230,6 +1279,15 @@
               ]
             },
             "text": "*You remember what Draconia told you at Christmas, about a black book her father hid in Ginny's cauldron.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "called_percy"
+              ]
+            },
+            "text": "*Percy still asks now and then whether any Slytherin has been near his sister's bag.*",
+            "before": true
           }
         ]
       },
@@ -1261,7 +1319,7 @@
         }
       ],
       "summary": "Harry writes in the diary and it writes back: Tom Riddle, sixteen, fifty years ago. He shows Harry a memory in which he catches Hagrid with a monster, and Hagrid is expelled for opening the Chamber. Weeks later the diary is stolen.",
-      "direction": "Harry writes in the diary; the ink vanishes and an answer appears in another hand: Tom Riddle, who offers to show him the night the Chamber was last opened. Harry falls into the page: Hogwarts fifty years ago, a girl dead, the school about to close; Riddle, polite and handsome and a model student, catches thirteen-year-old Hagrid with a huge hairy creature in a box, and Hagrid is expelled. Riddle is charming and helpful in his writing; never let it show yet that he is anything else. Harry wakes on his bed with Ron shaking him. Weeks later the diary is gone: in Ginny's route someone turned out Harry's dormitory, which only a Gryffindor could enter; in Draconia's route someone went through his bag in the Quidditch changing room while he showered, and the Slytherins had the pitch next. If Harry goes to Draconia in her route, she says she threw that book away because it frightened her and does not know how it could be gone again; she is terrified and denies everything else. If Harry goes to Hagrid, Hagrid is upset and says he never opened anything, and will not say more. Stop for Harry's reply.",
+      "direction": "Harry writes in the diary; the ink vanishes and an answer appears in another hand: Tom Riddle, who offers to show him the night the Chamber was last opened. Harry falls into the page: Hogwarts fifty years ago, a girl dead, the school about to close; Riddle, polite and handsome and a model student, catches thirteen-year-old Hagrid with a huge hairy creature in a box, and Hagrid is expelled. Riddle is charming and helpful in his writing; never let it show yet that he is anything else. Harry wakes on his bed with Ron shaking him. Weeks later the diary is gone: in Ginny's route someone turned out Harry's dormitory, which only a Gryffindor could enter; in Draconia's route someone went through his bag in the Quidditch changing room while he showered, and the Slytherins had the pitch next. If Harry goes to Draconia in her route, she says she threw that book away because it frightened her and does not know how it could be gone again; she is terrified and denies everything else. If Harry goes to Hagrid, Hagrid is upset and says he never opened anything, and will not say more. Stop for Harry's reply. In her route Harry can also tell McGonagall something is wrong with Draconia ('told_teacher'; nothing is found yet) or stay close to her ('stood_by').",
       "branches": [
         {
           "intent": "Tells Ron and Hermione, and they agree not to ask Hagrid yet",
@@ -1296,6 +1354,37 @@
           },
           "label": "Find Draconia and ask her if she took it.",
           "reply": "*She says she threw that book away months ago because it frightened her, and that she doesn't know how it could be gone again. She is shaking. When you push, she denies everything else, and then she runs.*"
+        },
+        {
+          "intent": "Tells Professor McGonagall that something is wrong with Draconia",
+          "nextBeat": "hermione",
+          "setFlags": [
+            "told_teacher"
+          ],
+          "requires": {
+            "flags": [
+              "draconia_took_diary"
+            ]
+          },
+          "label": "Tell McGonagall that something is wrong with her.",
+          "reply": "*You don't say a word about the book, only that Draconia is not herself. Professor McGonagall looks at you for a long moment and sends her to Madam Pomfrey, who finds nothing but a girl who has not been sleeping. Draconia knows who sent her. She does not speak to you for a week.*"
+        },
+        {
+          "intent": "Stays near Draconia and keeps an eye on her",
+          "nextBeat": "hermione",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "stood_by"
+          ],
+          "requires": {
+            "flags": [
+              "draconia_took_diary"
+            ]
+          },
+          "label": "Stay close to her, and watch.",
+          "reply": "*You start turning up where she is: the library, the steps, the end of her table. \"Haven't you got Gryffindors to bother?\" she says. But the third time she moves her bag so you can sit.*"
         }
       ],
       "script": {
@@ -1384,6 +1473,24 @@
             },
             "before": true,
             "text": "*Draconia has not been to a meal in a week. Pansy says she is ill. Pansy looks frightened.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "asked_hagrid"
+              ]
+            },
+            "text": "*Hagrid has not quite looked you in the eye since you asked him about the Chamber.*",
+            "before": true
+          },
+          {
+            "requires": {
+              "flags": [
+                "asked_draconia"
+              ]
+            },
+            "text": "*Since you asked her about the diary, Draconia has crossed the corridor whenever she sees you coming.*",
+            "before": true
           }
         ]
       },
@@ -1397,7 +1504,7 @@
       "locationId": "forest",
       "cast": [],
       "summary": "With Fang, Harry and Ron follow a trail of spiders deep into the Forbidden Forest, to Aragog, the monster from Hagrid's box fifty years ago. He never opened the Chamber; the creature in the castle is one spiders fear above all; the girl who died was found in a bathroom. Then his children close in.",
-      "direction": "A trail of spiders into the Forest, Fang whimpering. Deep in, a hollow of webs and spiders the size of carthorses. Aragog, old, blind and grey, the size of an elephant, was hatched by Hagrid and was the thing in the box: he never harmed anyone and never left the cupboard; the girl who died was found in a bathroom; the monster in the castle is one his kind fear above all and will not name. Aragog's children will not be denied the boys, and he will not stop them. Stop as they close in. Running: Mr Weasley's flying car, gone wild in the forest, crashes out of the trees; they throw Fang in and escape. Staying to ask one more question is the bad ending.",
+      "direction": "A trail of spiders into the Forest, Fang whimpering. Deep in, a hollow of webs and spiders the size of carthorses. Aragog, old, blind and grey, the size of an elephant, was hatched by Hagrid and was the thing in the box: he never harmed anyone and never left the cupboard; the girl who died was found in a bathroom; the monster in the castle is one his kind fear above all and will not name. Aragog's children will not be denied the boys, and he will not stop them. Stop as they close in. Running: with 'flying_car', Mr Weasley's flying car, gone wild in the forest, crashes out of the trees; they throw Fang in and escape. Without it (they waited for the Weasleys and the car never came to Hogwarts) they outrun the spiders to the edge of the forest. Staying to ask one more question is the bad ending.",
       "branches": [
         {
           "intent": "Runs for it",
@@ -1424,6 +1531,14 @@
               ]
             },
             "text": "*Somewhere behind you, headlights flare between the trees.*"
+          },
+          {
+            "requires": {
+              "notFlags": [
+                "flying_car"
+              ]
+            },
+            "text": "*There is no car to come for you. You seize Fang's collar, Ron fires sparks over his shoulder, and you run until your lungs burn and the clicking falls away behind you at the edge of the trees.*"
           }
         ]
       },
@@ -1487,6 +1602,26 @@
               ]
             },
             "text": "*Professor McGonagall says the Mandrakes will be ready within days, and everyone who was petrified will wake. You visit Hermione once more and see what nobody else noticed: a page torn from a library book, crushed in her stiff fist.*\n\n[picture torn-page] *The basilisk: the king of serpents, whose stare kills, whom spiders run from, and whom a rooster's crow can kill. Under it, in Hermione's writing, one word: pipes. Nobody has died yet because nobody looked it straight in the eye. A mirror, a camera, a ghost, water on the floor.*\n\n*Then every student is sent to their house and the teachers to the staff room. Under the first message on the second-floor wall there is a new one: a girl has been taken into the Chamber, and that is where she will stay. The teachers send Lockhart in after her. He goes to his office to get ready.*\n\n*It is Draconia Malfoy. In the Gryffindor common room someone says the Parselmouth has finally gone for a Slytherin, and Ron is the only one who doesn't look at you.*\n\n**Ron:** \"Something was wrong with her all year. We all saw it, and nobody did anything.\""
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "told_voice"
+              ]
+            },
+            "text": "*The voice in the walls. You told Dumbledore you had heard it, and he believed you; now he is gone, and there is nobody else to tell but a teacher who will believe nothing.*",
+            "before": true
+          },
+          {
+            "requires": {
+              "flags": [
+                "no_spiders"
+              ]
+            },
+            "text": "*You never followed the spiders. You will have to work this out without whatever was at the end of them.*",
+            "before": true
           }
         ]
       },
@@ -1607,7 +1742,7 @@
         }
       ],
       "summary": "Fawkes carries them up out of the pipe. Dumbledore is back. Lucius Malfoy storms in with Dobby at his heels, and Harry has a sock and the ruined diary.",
-      "direction": "Fawkes carries everyone up the pipe: Ron, the girl, Lockhart (who now remembers nothing and finds it all marvellous), Harry, and Draconia if 'draconia_joined'. McGonagall's office, then Dumbledore, back because the governors changed their minds. Ginny's route: Mr and Mrs Weasley; Ginny sobs that she never meant it. Draconia's route: Draconia wrapped in a blanket, shaking, saying she did not know. The girl will not be punished: older and cleverer wizards have been led astray by Voldemort; she goes to the hospital wing. Dumbledore tells Harry the Hat put him in Gryffindor because he asked, and only a true Gryffindor could have drawn the sword. With 'draconia_joined', Dumbledore says she went into her own house's Chamber to bring back a Gryffindor girl, and (with 'draconia_stabbed_diary') that it was her hand that finished the diary. Lucius Malfoy bursts in with Dobby. Dumbledore says the governors called him back on hearing someone had threatened to curse their families; then he holds up the ruined diary. Ginny's route: he wonders mildly how it reached a first-year's cauldron; Lucius says nothing. Draconia's route: Lucius has not been told; Dumbledore says gently that this was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her; Lucius looks at it for a long time, says nothing at all, and leaves (leave open whether he goes to the hospital wing). Harry still holds the diary and has a sock. Stop for Harry's choice: his plan is to stuff the sock into the diary and hand it back, so that Lucius throws it to Dobby and frees him. If he does ('dobby_free'), Dobby catches the sock, is free, and when Lucius goes for Harry, Dobby throws him back with a snap of his fingers; never quote the book's lines.",
+      "direction": "Fawkes carries everyone up the pipe: Ron, the girl, Lockhart (who now remembers nothing and finds it all marvellous), Harry, and Draconia if 'draconia_joined'. McGonagall's office, then Dumbledore, back because the governors changed their minds. Ginny's route: Mr and Mrs Weasley; Ginny sobs that she never meant it. Draconia's route: Draconia wrapped in a blanket, shaking, saying she did not know. The girl will not be punished: older and cleverer wizards have been led astray by Voldemort; she goes to the hospital wing. Dumbledore tells Harry the Hat put him in Gryffindor because he asked, and only a true Gryffindor could have drawn the sword. With 'draconia_joined', Dumbledore says she went into her own house's Chamber to bring back a Gryffindor girl, and (with 'draconia_stabbed_diary') that it was her hand that finished the diary. Lucius Malfoy bursts in with Dobby. Dumbledore says the governors called him back on hearing someone had threatened to curse their families; then he holds up the ruined diary. Ginny's route: he wonders mildly how it reached a first-year's cauldron; Lucius says nothing. Draconia's route: Lucius has not been told; Dumbledore says gently that this was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her; Lucius looks at it for a long time, says nothing at all, and leaves (leave open whether he goes to the hospital wing). Harry still holds the diary and has a sock. Stop for Harry's choice: his plan is to stuff the sock into the diary and hand it back, so that Lucius throws it to Dobby and frees him. If he does ('dobby_free'), Dobby catches the sock, is free, and when Lucius goes for Harry, Dobby throws him back with a snap of his fingers; never quote the book's lines. If 'told_teacher' or 'stood_by' is set, Harry's watching over her that spring was what he could do about the diary; do not pretend he saved her from it.",
       "branches": [
         {
           "intent": "Puts his sock in the diary and hands it to Lucius Malfoy, so that Dobby is freed",
@@ -1759,6 +1894,22 @@
               ]
             },
             "text": "*Dumbledore gives Draconia fifty points for going into the Chamber after a Gryffindor girl. The Slytherins don't know whether to cheer. In the end, they do.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "ron": 4
+              }
+            },
+            "text": "*Ron, who has been very quiet about his sister, punches your arm and leaves it at that. It is a lot.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "hermione": 4
+              }
+            },
+            "text": "*\"Next year,\" says Hermione, \"we are going to have a perfectly ordinary term.\" She looks at you. \"We could try.\"*"
           }
         ]
       }
@@ -1871,7 +2022,7 @@
         "title": "The Girl in the Chamber"
       },
       "summary": "Ending: Draconia was taken into the Chamber and Harry brought her back. On the platform she stands apart from her father and looks for Harry.",
-      "direction": "King's Cross. Draconia is on the platform with her mother; her father stands a little apart and does not take her arm. With trust 3 or more, she leaves them, comes to Harry, and says stiffly that she is told she owes him her life and does not know what to do about that yet; she does not want anyone to know she wrote about him in that diary. With less, she looks across at him from beside her mother, holds his eye, and nods once before she turns away. Close the year, and mark the ending.",
+      "direction": "King's Cross. Draconia is on the platform with her mother; her father stands a little apart and does not take her arm. With trust 3 or more, she leaves them, comes to Harry, and says stiffly that she is told she owes him her life and does not know what to do about that yet; she does not want anyone to know she wrote about him in that diary. With less, she looks across at him from beside her mother, holds his eye, and nods once before she turns away. Close the year, and mark the ending. If she mentions that day: with 'draconia_took_diary' she knows he kept watch for her and will not have him blame himself; with 'told_teacher' or 'stood_by' she remembers that he noticed.",
       "branches": [],
       "script": {
         "speaker": "draconia",
@@ -1884,7 +2035,61 @@
                 "draconia": 3
               }
             },
-            "text": "*At King's Cross Draconia stands with her mother. Her father is a step apart from them, and he doesn't take her arm.*\n\n*She leaves them and walks straight over to you.*\n\n**Draconia:** \"I'm told I owe you my life, Potter. I don't know what to do about that yet.\" *She looks at her shoes.* \"And whatever that thing said I wrote about you, I didn't.\"\n\n*She goes back to her mother before you can answer. At the barrier she looks back.*"
+            "text": "*At King's Cross Draconia stands with her mother. Her father is a step apart from them, and he doesn't take her arm.*\n\n*She leaves them and walks straight over to you.*\n\n**Draconia:** \"I'm told I owe you my life, Potter. I don't know what to do about that yet.\" *She looks at her shoes.* \"And whatever that thing said I wrote about you, I didn't.\""
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_took_diary"
+              ],
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "**Draconia:** \"You kept watch for me, that day.\" *Her chin comes up.* \"Don't you dare decide that makes it your fault. It was my hand.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "told_teacher"
+              ],
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "**Draconia:** \"And you told McGonagall.\" *A pause.* \"I was so angry. I think it was the only time all spring that anyone asked how I was sleeping.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "stood_by"
+              ],
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "**Draconia:** \"You kept sitting down next to me.\" *She does not look at you.* \"Some days that was the only thing I remembered properly.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_took_diary"
+              ],
+              "maxAffection": {
+                "draconia": 2
+              }
+            },
+            "text": "*You think of the day in the Great Hall when you turned your back and watched the doors for her. You will not do that again without asking what you are keeping watch for.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "*She goes back to her mother before you can answer. At the barrier she looks back.*"
           }
         ]
       }

@@ -36,3 +36,8 @@ Small flaws seen, kept:
 - `end-rivals`: the owl she carries is snowy white.
 - `end-turner`: the outline says nobody is shown; the prompt, and so the picture, has Hermione and Harry, and a chain is still visible.
 - `end-kiss`: the distant "black cloud" looks like an ink blot near the top.
+
+## 22 December 2026 (review fixes)
+Prompts and references are in `fixes.json` next to this file (and in Year One's and Year Two's). Drawn and looked at:
+the-stag-is-mine, boggart-father, boggart-mother, boggart-harry, and Year One's mirror-alone. The rest stopped at Flow's
+usage limit; run `python3 <year>/draw.py fixes.json` again, then `story_art.py <art.json> places <names>`.
