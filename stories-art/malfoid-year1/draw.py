@@ -53,7 +53,7 @@ def main():
             time.sleep(PAUSE)
         if p.returncode == 47 or 'ModelQuotaReachedError' in tail:
             # gflow 0.118+ reads Flow's "usage limit" reply: the model's quota is used up, nothing charged
-            print('LIMIT', job['name'], 'exit', p.returncode, '(Flow usage limit, not charged)', flush=True)
+            print('LIMIT', job['name'], 'exit', p.returncode, '(Flow usage limit, not charged)\n' + tail[-600:], flush=True)
             sys.exit(2)
         if p.returncode != 0 or not os.path.exists(out):
             refused = 'FILTER' in tail or 'refus' in tail.lower() or 'policy' in tail.lower()
