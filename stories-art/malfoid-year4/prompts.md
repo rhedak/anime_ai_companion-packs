@@ -1,0 +1,9 @@
+# Year Four pictures (gflow-cli, from 2026-12-22)
+
+`sheets.json` has the exact prompts and references; `python3 draw.py sheets.json` draws what is not in `originals/` yet.
+The plan is `art-plan.md`.
+
+## 22 December 2026
+`sheet-draconia-14`, `sheet-harry-14`, `sheet-ron-14` drawn first try. `sheet-hermione-14` hit Flow's bot check (exit 10, not
+charged). `draw.py` took that for a refused prompt and went on to Ron about 30 s later, against the one-hour rule; `draw.py` now stops
+the run on a bot check.
