@@ -39,5 +39,10 @@ Small flaws seen, kept:
 
 ## 22 December 2026 (review fixes)
 Prompts and references are in `fixes.json` next to this file (and in Year One's and Year Two's). Drawn and looked at:
-the-stag-is-mine, boggart-father, boggart-mother, boggart-harry, and Year One's mirror-alone. The rest stopped at Flow's
-usage limit; run `python3 <year>/draw.py fixes.json` again, then `story_art.py <art.json> places <names>`.
+the-stag-is-mine, boggart-father, boggart-mother, boggart-harry, and Year One's mirror-alone. The other 15 stopped at
+Flow's daily limit and were drawn after it reset the same day; all are built and in the stories.
+
+- `the-lawn` was drawn twice. The first had her hands at her sides (the text has them behind her back) and looked
+  pasted on; the prompt now says how she stands.
+- Small things kept: in `the-gate` Harry under the Cloak reads a little like a ghost, and in `offered-hand-flat` (Year
+  One) Draconia looks a bit older than eleven.
