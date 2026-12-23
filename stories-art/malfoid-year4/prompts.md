@@ -10,3 +10,5 @@ the run on a bot check.
 
 The first three looked nearly as young as the age 11 and 12 sheets (the prompt kept the face shape), so they are kept as
 `sheet-*-14-first.jpg` and all four are drawn with a prompt that asks for a smaller head, longer legs and face, and smaller eyes.
+
+Second set (about 09:10, all first try): Harry and Hermione read clearly older, Ron a little, Draconia hardly at all.
