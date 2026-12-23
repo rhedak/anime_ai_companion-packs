@@ -47,3 +47,10 @@ prompts are in `scenes.json`. No refusals. `expelled` reuses Year Two's picture,
 `end-together` was drawn twice. The first (`end-together-first.jpg`) had her asleep on his shoulder, which the story only does at very
 high affection, and gave him brown eyes. It was drawn again with the shape asked for in the prompt only (the shape buttons were not on
 screen), and still came out 3:4.
+
+## Second-batch scenes (23 December 2026, Gemini website)
+`green-skull`, `her-in-the-woods`, `the-goblet`, `the-dragon`, `ball-with-hermione`, `the-single-hair`, `the-basin`, `the-cup`
+(4:3, 2304x1728), one chat each with Nano Banana 3; references and prompts are in `scenes.json`. No refusals. `the-goblet` answered
+"I seem to be encountering an error" once and was made by Try again, unchanged. None were redrawn.
+Small things seen: in `the-goblet` every table wears the same colours; in `the-single-hair` the hair is too small to see; the runes
+round the basin are letter-like shapes.

@@ -182,5 +182,80 @@
   ],
   "aspect": "3:4",
   "prompt": "Tall 3:4 illustration for a children's school adventure story. Character sheet: reference 1 is the platinum-haired girl of fourteen with two thin braids. Copy her face, hair and clothes. Reference 2 is the place: copy its style and setting. A grey winter afternoon. The girl sits completely alone in an empty train compartment, a trunk at her feet, hands folded in her lap, looking out at the snowy countryside, pale and quiet. Faint reflection in the window. Sad but gentle. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-green-skull",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Reference 1 is the place: copy its style and setting. Night over a dark forest and a distant field of small camping tents with lanterns. High in the sky hangs an enormous glowing green skull made of mist and stars, a snake curling from its mouth. Tiny silhouettes of people look up from the field. Ominous but not gory. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-her-in-the-woods",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the black-haired boy of fourteen with round glasses and bright green eyes. Copy their faces, eye colours and hair. Reference 3 is the place: copy its style and setting. Night in the woods, lit faintly green from above. The girl, with no cloak, hugs her own arms and is trembling, frightened and pale, looking up through the branches. The boy stands a step away, worried, watching her. Both wear plain casual summer clothes. Quiet and tense, not gory. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-the-goblet",
+  "refs": [
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy of fourteen with round glasses and bright green eyes. Copy their faces, eye colours and hair. Reference 2 is the place: copy its style and setting. An autumn evening in a great hall. A tall rough wooden goblet on a stand burns with red fire and throws a single charred scrap of parchment into the air. The boy stands alone in his school uniform in the foreground, stunned and pale, while rows of students at long tables turn to stare at him. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-the-dragon",
+  "refs": [
+   "originals/sheet-harry-14.jpg",
+   "originals/bg-arena.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy of fourteen with round glasses and bright green eyes. Copy their faces, eye colours and hair. Reference 2 is the place: copy its style and setting. A bright cold day in a rocky arena. The boy, in his school robes, flies low and fast on a wooden racing broomstick, leaning into a turn, a golden egg under one arm, his shoulder sleeve torn. Behind him a huge black spiked dragon rears over a nest of eggs, wings spread. Exciting, not gory. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-ball-with-hermione",
+  "refs": [
+   "originals/sheet-hermione-gown.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the girl with brown hair in a long dress, reference 2 is the black-haired boy of fourteen with round glasses and bright green eyes. Copy their faces, eye colours and hair. Reference 3 is the place: copy its style and setting. A winter ball in a great hall hung with silver frost. The girl, her hair pinned up and wearing her long dress from reference 1, and the boy, who wears plain black formal robes with a white shirt, dance a polite waltz at arm's length, both smiling a little awkwardly as friends. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-the-single-hair",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "originals/sheet-cedric.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch26_library_hall.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the tall handsome older boy with brown hair. Copy their faces, eye colours and hair. Reference 3 is the place: copy its style and setting. An old school library on a winter afternoon. In the foreground the girl, in her school uniform, sits at a table and carefully folds a small white handkerchief round a single short brown hair, her eyes intent and secretive. Behind her the tall older boy walks away from the next table with books under his arm, not noticing. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-the-basin",
+  "refs": [
+   "originals/sheet-harry-14.jpg",
+   "originals/bg-office.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy of fourteen with round glasses and bright green eyes. Copy their faces, eye colours and hair. Reference 2 is the place: copy its style and setting. A candlelit round study. The boy, in his school uniform, bends alone over a shallow stone basin filled with swirling silver light that shines up into his face and on his glasses. Faint misty shapes of a courtroom rise in the glow. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-the-cup",
+  "refs": [
+   "originals/sheet-harry-14.jpg",
+   "originals/sheet-cedric.jpg",
+   "originals/bg-maze.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the black-haired boy of fourteen with round glasses and bright green eyes, reference 2 is the tall handsome older boy with brown hair. Copy their faces, eye colours and hair. Reference 3 is the place: copy its style and setting. Night inside a giant hedge maze. A shining silver-blue trophy cup stands on a stone plinth in the middle distance and lights the mist. The boy with glasses leans on one side because his leg hurts; the taller older boy stands with his weight on one hip and his chin up, and gestures toward the cup. Both wear plain dark sports clothes and hold wands. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  }
 ]
