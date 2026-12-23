@@ -54,5 +54,37 @@
   ],
   "aspect": "9:16",
   "prompt": "Reference 1 is a character sheet of a young schoolgirl. Draw the same girl, with the same face, eyes, skin and hair colour, no longer in school uniform but dressed for a winter ball: a bright rose-pink gown with a thin gold trim and small gold bracelets; her long black braid is woven with a gold thread. She is drawn here at fourteen, two or three years older than in reference 1, noticeably taller with a longer face, still a young teenager. The dress is modest and suitable for a school dance for fourteen-year-olds: a high neckline, long or elbow-length sleeves, a full floor-length skirt, simple low shoes. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-cedric",
+  "refs": [
+   "originals/sheet-harry-14.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a tall, athletic seventeen-year-old schoolboy with neat, short dark-brown hair, grey eyes, a straight nose and an open, fair, friendly face. He wears a school uniform with a white shirt, grey V-neck jumper, grey trousers, black shoes and an open black school robe with a warm yellow lining and yellow-and-black tie and trim. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-cho",
+  "refs": [
+   "originals/sheet-hermione-14.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a fifteen-year-old East Asian schoolgirl with long, straight, glossy black hair, dark eyes and a gentle, pretty smile. She wears a school uniform with a white shirt, grey V-neck jumper, knee-length grey pleated skirt, white knee socks, black shoes and an open black school robe with a deep blue lining and blue-and-bronze tie and trim. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-moody",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/snape-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a grizzled, broad old man, a battle-worn former lawman, with a mane of dark grey hair, a deeply scarred face with a chunk missing from his nose, one small dark eye and one much larger bright electric-blue artificial eye held by a leather strap, a long worn brown travelling coat over dark clothes, one ordinary leg in a boot and one wooden leg ending in a clawed foot, and a tall wooden staff held upright in one hand. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-voldemort-risen",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/voldemort-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a very tall, thin, pale man for a fantasy story with a completely bald smooth head, a flat face with two narrow slits instead of a nose, thin lips and red eyes, long thin fingers, bare pale feet, wearing a plain flowing black robe. He is calm and cold, not gory. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
  }
 ]

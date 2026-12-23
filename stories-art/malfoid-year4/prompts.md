@@ -20,3 +20,6 @@ The gflow sheet of the second set was renamed by the owner to `sheet-draconia-21
 The first gflow draw hit the bot check (not charged), so all three were drawn on Gemini's website (Nano Banana 3, 9:16, 1512x2688),
 one chat each, first try, with the prompts and references of `sheets.json` (`sheet-draconia-gown`, `sheet-hermione-gown`,
 `sheet-parvati-gown`). Gemini's weekly limit was 94% used before the first.
+
+## New people (23 December 2026, Gemini website)
+Cedric, Cho, Moody and the risen Voldemort, 9:16, one chat each, first try; prompts and style references in `sheets.json`.
