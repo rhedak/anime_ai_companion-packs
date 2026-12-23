@@ -61,25 +61,22 @@ def shell(*, depth, title, description, path, image, image_alt, body):
 """
 
 
-def trailer(year):
-    vid = year.get("youtube")
-    if not vid:
-        return ""
-    name = f"Trailer for {year['short']}"
-    return (f'<figure class="video"><a href="https://youtube.com/shorts/{vid}" data-youtube="{vid}" data-title="{escape(name)}">'
-            f'<img src="{{up}}media/trailer-{year["id"].removeprefix("malfoid-")}.jpg" width="540" height="960" alt="{escape(name)}">'
-            f'<span class="go" aria-hidden="true">▶</span></a><figcaption>{escape(year["short"])}</figcaption></figure>')
+def trailer(t, up):
+    vid, name = t["youtube"], f"Trailer for {t['name']}"
+    return (f'<figure class="video"><a href="https://youtube.com/watch?v={vid}" data-youtube="{vid}" data-title="{escape(name)}">'
+            f'<img src="{up}media/{t["image"]}" width="540" height="960" alt="{escape(name)}">'
+            f'<span class="go" aria-hidden="true">▶</span></a><figcaption>{escape(t["name"])}</figcaption></figure>')
 
 
-def trailers(years, up):
-    frames = "".join(trailer(y).replace("{up}", up) for y in years)
-    if not frames:
+def trailers(shown, up):
+    if not shown:
         return ""
-    return (f'<h2>{"Trailers" if len(years) > 1 else "Trailer"}</h2><div class="videos">{frames}</div>'
+    frames = "".join(trailer(t, up) for t in shown)
+    return (f'<h2>{"Trailers" if len(shown) > 1 else "Trailer"}</h2><div class="videos">{frames}</div>'
             '<p class="note">A video plays from YouTube, and nothing is loaded from there until you press it.</p>')
 
 
-def landing(years):
+def landing(years, videos):
     cards = []
     for y in years:
         more = f'<a class="button quiet" href="{y["id"].removeprefix("malfoid-")}/">About and pictures</a>' if "page" in y else ""
@@ -110,18 +107,19 @@ you did. Some scenes only appear that way. You can also start fresh at the start
   <li><b>Add your own scenes</b>: in the app's Work mode an agent can extend a copy of a story.
   See <a href="{APP}/story-mode.html">Story mode</a>.</li>
 </ul>
-{trailers(years, "")}"""
+{trailers(videos, "")}"""
     return shell(depth=0, title=TITLE, description=PITCH, path="malfoid/", image="malfoid/media/banner.jpg",
                  image_alt="Harry and Draconia dancing at the Yule Ball", body=body)
 
 
-def figure(story, folder, name, label):
+def figure(story, folder, name, label, carried=False):
     src = f"../../stories/{story}/{folder}/{name}.webp"
     w, h = (1600, 1200) if folder == "scenes" else (1050, 1400)
-    return f'<a href="{src}"><img src="{src}" width="{w}" height="{h}" loading="lazy" alt="{escape(label)}"></a>'
+    link = f'<a href="{src}"><img src="{src}" width="{w}" height="{h}" loading="lazy" alt="{escape(label)}">'
+    return link + ('<span class="tag">Carried save only</span></a>' if carried else "</a>")
 
 
-def year_page(y):
+def year_page(y, videos):
     sid, page = y["id"], y["page"]
     folder = ROOT / "stories-src" / sid
     scenes = sorted(p.stem for p in (folder / "scenes").glob("*.webp"))
@@ -130,10 +128,14 @@ def year_page(y):
     if missing:
         raise SystemExit(f"{sid}: no such scene: {', '.join(missing)}")
     hidden = [n for n in scenes if n not in page["open"]]
+    carried = set(page.get("carried", []))
+    wrong = [c for c in carried if not (folder / f"{c}.webp").is_file()]
+    if wrong:
+        raise SystemExit(f"{sid}: no such picture: {', '.join(wrong)}")
     label = lambda n: n.replace("-", " ").capitalize()
     shown = "".join(figure(sid, "scenes", n, label(n)) for n in page["open"])
-    spoiled = "".join(figure(sid, "scenes", n, label(n)) for n in hidden)
-    ends = "".join(figure(sid, "endings", n, "Ending: " + label(n)) for n in endings)
+    spoiled = "".join(figure(sid, "scenes", n, label(n), f"scenes/{n}" in carried) for n in hidden)
+    ends = "".join(figure(sid, "endings", n, "Ending: " + label(n), f"endings/{n}" in carried) for n in endings)
     body = f"""<p class="crumb"><a href="../">← {escape(TITLE)}</a></p>
 <header class="hero">
   <img src="../../play/{sid}/preview.jpg" width="1200" height="630" alt="">
@@ -144,7 +146,7 @@ def year_page(y):
 {"".join(f"<p>{escape(t)}</p>" for t in page['description'])}
 <h2>Choices that matter</h2>
 <ul>{"".join(f"<li>{escape(t)}</li>" for t in page['choices'])}</ul>
-{trailers([y], "../")}
+{trailers([t for t in videos if sid in t["years"]], "../")}
 <h2>Scenes</h2>
 <div class="gallery">{shown}</div>
 <details>
@@ -162,13 +164,14 @@ def year_page(y):
 
 
 def main():
-    years = json.loads((ROOT / "stories-art/malfoid-pages/pages.json").read_text())["years"]
-    (OUT / "index.html").write_text(landing(years))
+    data = json.loads((ROOT / "stories-art/malfoid-pages/pages.json").read_text())
+    years, videos = data["years"], data["trailers"]
+    (OUT / "index.html").write_text(landing(years, videos))
     for y in years:
         if "page" in y:
             d = OUT / y["id"].removeprefix("malfoid-")
             d.mkdir(exist_ok=True)
-            (d / "index.html").write_text(year_page(y))
+            (d / "index.html").write_text(year_page(y, videos))
     print("wrote", OUT)
 
 

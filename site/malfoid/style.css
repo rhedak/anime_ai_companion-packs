@@ -30,6 +30,8 @@ img { max-width: 100%; height: auto; display: block; }
 .gallery { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); margin: .6rem 0; }
 .gallery.endings { grid-template-columns: repeat(auto-fill, minmax(min(11rem, 45%), 1fr)); }
 .gallery img { width: 100%; border-radius: 8px; }
+.gallery a { position: relative; display: block; }
+.tag { position: absolute; left: .4rem; bottom: .4rem; padding: .1rem .5rem; border-radius: 999px; background: rgb(0 0 0 / .75); color: var(--gold); font-size: .75rem; }
 details { margin-top: .75rem; }
 summary { cursor: pointer; padding: .7rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
 footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem; }
