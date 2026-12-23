@@ -14,8 +14,8 @@ the books or the films; the brain that plays it is told not to quote them either
 World**, and the books are © J.K. Rowling. This scenario is **not affiliated with, endorsed or sponsored by**
 Warner Bros., Wizarding World Digital or J.K. Rowling. The pictures were
 made with image models: character sheets, backgrounds, scene and ending pictures drawn with Google Flow, Gemini and
-(one sheet) Grok Imagine, from the webcomic's sheets and room paintings. The sprites of some people are those of earlier
-years.
+(one sheet) Grok Imagine, from the webcomic's sheets and room paintings. Faces for the expressions were
+edited with FLUX.2 klein on the author's own computer. The sprites of some people are those of earlier years.
 
 ## Terms
 

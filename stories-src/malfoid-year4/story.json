@@ -379,6 +379,11 @@
           "emotion": "neutral"
         },
         {
+          "id": "lucius",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
           "id": "ron",
           "slot": "left",
           "emotion": "happy"
@@ -418,7 +423,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*The stadium is bigger than anything you have ever seen, and louder. Mr Weasley has got the best seats in it, high in the top box.*\n\n*The Malfoys have the seats just behind. Lucius Malfoy says something pleasant and poisonous about what Mr Weasley must have sold to get his. Beside him, Draconia is sitting very upright in green, pretending that she has not seen you.*",
+        "text": "[picture the-top-box] *The stadium is bigger than anything you have ever seen, and louder. Mr Weasley has got the best seats in it, high in the top box.*\n\n*The Malfoys have the seats just behind. Lucius Malfoy says something pleasant and poisonous about what Mr Weasley must have sold to get his. Beside him, Draconia is sitting very upright in green, pretending that she has not seen you.*",
         "also": [
           {
             "requires": {
@@ -437,7 +442,8 @@
             "text": "*You have not spoken since June. Neither of you starts.*"
           }
         ]
-      }
+      },
+      "art": "the-top-box"
     },
     {
       "id": "dark_mark",
@@ -457,7 +463,7 @@
       "branches": [
         {
           "intent": "Ask her what exactly she heard.",
-          "nextBeat": "goblet",
+          "nextBeat": "ferret",
           "label": "Ask her what exactly she heard.",
           "reply": "*\"That's all. I don't know.\" She hugs her arms. \"If I knew, I would not be standing in a wood telling you.\" But she does not take any of it back.*",
           "affection": {
@@ -474,7 +480,7 @@
         },
         {
           "intent": "Ask her what exactly she heard.",
-          "nextBeat": "goblet",
+          "nextBeat": "ferret",
           "label": "Ask her what exactly she heard.",
           "reply": "*\"I'm not telling you anything,\" she says at once. \"Forget I spoke.\" You don't, and she sees that you don't.*",
           "setFlags": [
@@ -488,7 +494,7 @@
         },
         {
           "intent": "Say her father is one of the masks.",
-          "nextBeat": "goblet",
+          "nextBeat": "ferret",
           "label": "Say her father is one of the masks.",
           "reply": "*She stares at you. \"Go and find your friends, Potter.\" Her voice cracks on your name. She walks off the other way, straight into the dark.*",
           "affection": {
@@ -497,7 +503,7 @@
         },
         {
           "intent": "Get her away from the crowd first.",
-          "nextBeat": "goblet",
+          "nextBeat": "ferret",
           "label": "Get her away from the crowd first.",
           "reply": "*You take her by the sleeve and pull her further in, and she lets you. When the shouting is far off she takes her arm back. \"You didn't see that,\" she says. She means the shaking.*",
           "affection": {
@@ -511,6 +517,70 @@
         "text": "*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n[picture her-in-the-woods] *In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n[picture her-in-the-woods] **Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n[picture green-skull] *Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
       },
       "art": "green-skull"
+    },
+    {
+      "id": "ferret",
+      "day": 1,
+      "when": "September 1994",
+      "timeOfDay": "Afternoon",
+      "locationId": "corridor",
+      "cast": [
+        {
+          "id": "moody",
+          "slot": "center",
+          "emotion": "angry"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "angry"
+        },
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "surprised"
+        }
+      ],
+      "summary": "The new Defence teacher, Moody, turns Draconia into a ferret in the entrance hall.",
+      "direction": "September, the entrance hall. Draconia, showing off for her house, says something nasty about Ron's family and draws her wand as Harry turns away. The new Defence teacher, Alastor Moody, scarred, with a wooden leg and a magical eye that looks every way at once, turns her into a white ferret and bounces her on the flagstones until Professor McGonagall stops him. She is changed back, humiliated and frightened, not injured. Later Moody teaches the forbidden curses and takes a special, friendly interest in Harry. Nobody suspects him. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Tell him to stop.",
+          "nextBeat": "goblet",
+          "label": "Tell him to stop.",
+          "reply": "*\"That's enough!\" The eye swings round and looks at you for a long moment. Then he grins, and lets her drop. She does not thank you. She does not look at you at all, very carefully.*",
+          "setFlags": [
+            "stopped_moody"
+          ]
+        },
+        {
+          "intent": "Laugh with the others.",
+          "nextBeat": "goblet",
+          "label": "Laugh with the others.",
+          "reply": "*It is very funny, for about three bounces. Then she is a girl again, on her knees with her hair all over her face, and she has seen you laughing.*",
+          "affection": {
+            "draconia": -1
+          }
+        },
+        {
+          "intent": "Fetch Professor McGonagall.",
+          "nextBeat": "goblet",
+          "label": "Fetch Professor McGonagall.",
+          "reply": "*McGonagall comes at a run. Professors, she says in a voice like a whip, do not use Transfiguration as a punishment. Hermione looks proud of you all evening.*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "stopped_moody"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "moody",
+        "emotion": "angry",
+        "text": "*Draconia is telling the entrance hall what sort of house Ron lives in. You turn your back on her, and something cracks past your ear.*\n\n[picture the-ferret] *\"Not behind his back!\" The new Defence teacher stumps across the floor, and where she stood there is a small white ferret, going up in the air and down again.*\n\n*That week he shows your class three curses that nobody is allowed to use, and afterwards asks you to tea. You think he is the best teacher you have had in a while.*"
+      },
+      "art": "the-ferret"
     },
     {
       "id": "goblet",
@@ -562,12 +632,21 @@
           "affection": {
             "draconia": 1
           }
+        },
+        {
+          "intent": "Smile back at Cho, the one friendly face.",
+          "nextBeat": "badges",
+          "label": "Smile back at Cho, the one friendly face.",
+          "reply": "*She is one of the few who does not look away. \"Good luck,\" she says on the stairs, though she is wearing his badge. \"I mean it.\"*",
+          "affection": {
+            "cho": 1
+          }
         }
       ],
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "[picture the-goblet] *Three names come out of the Goblet, and three champions go through the little door. Then the fire turns red again and spits out one more scrap of parchment.*\n\n[picture the-goblet] **Dumbledore:** \"Harry Potter.\"\n\n*Nobody claps. Later, in the dormitory, Ron is lying on his bed with his back half turned.*\n\n**Ron:** \"You could've told me how you did it. That's all.\"\n\n*Hermione finds you next morning with toast wrapped in a napkin. She, at least, has not asked.*",
+        "text": "[picture the-goblet] *Since October there have been guests: a blue carriage full of students from France, a black ship full of them from the north, and a golden line round the Goblet that nobody under seventeen can cross.*\n\n[picture the-goblet] *Three names come out of the Goblet, and three champions go through the little door. Then the fire turns red again and spits out one more scrap of parchment.*\n\n[picture the-goblet] **Dumbledore:** \"Harry Potter.\"\n\n*Nobody claps. Later, in the dormitory, Ron is lying on his bed with his back half turned.*\n\n**Ron:** \"You could've told me how you did it. That's all.\"\n\n*Hermione finds you next morning with toast wrapped in a napkin. She, at least, has not asked.*",
         "also": [
           {
             "requires": {
@@ -759,7 +838,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*The badges come out one Monday. Draconia is standing where the whole corridor has to pass her.*\n\n*On her robes is a plain badge, lettered by hand: she is cheering for Cedric Diggory. She has not pressed it to make it say anything else.*",
+        "text": "[picture badge-cedric] *The badges come out one Monday. Draconia is standing where the whole corridor has to pass her.*\n\n[picture badge-cedric] *On her robes is a plain badge, lettered by hand: she is cheering for Cedric Diggory. She has not pressed it to make it say anything else.*",
         "variants": [
           {
             "requires": {
@@ -784,10 +863,20 @@
             },
             "text": "[picture badge-stinks] *The badges come out one Monday. Press them and SUPPORT CEDRIC DIGGORY turns green and says POTTER STINKS.*\n\n[picture badge-stinks] *Draconia is handing them out from a box.* **Draconia:** \"Have one, Potter. Free to champions who cheated.\""
           }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "stopped_moody"
+              ]
+            },
+            "text": "*She has not mentioned the ferret. She has not forgotten who spoke up, either.*"
+          }
         ]
       },
       "art": {
-        "id": "",
+        "id": "badge-cedric",
         "variants": [
           {
             "requires": {
@@ -820,7 +909,7 @@
       "day": 1,
       "when": "23 November 1994",
       "timeOfDay": "Night",
-      "locationId": "hagrids-hut",
+      "locationId": "woods",
       "cast": [
         {
           "id": "hagrid",
@@ -947,8 +1036,9 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "happy",
-        "text": "*Hagrid takes you into the forest without saying why. Then there is a roar, and fire lights up the trees: four enormous dragons in four enormous pens.*\n\n**Hagrid:** \"Beau'iful, ain't they? Yeh never saw me show yeh.\"\n\n*Madame Maxime has seen them, so Fleur knows. Karkaroff has seen them, so Krum knows. Only Cedric will walk out tomorrow with no idea.*"
-      }
+        "text": "[picture the-pens] *Hagrid takes you into the forest without saying why. Then there is a roar, and fire lights up the trees: four enormous dragons in four enormous pens.*\n\n**Hagrid:** \"Beau'iful, ain't they? Yeh never saw me show yeh.\"\n\n*Madame Maxime has seen them, so Fleur knows. Karkaroff has seen them, so Krum knows. Only Cedric will walk out tomorrow with no idea.*"
+      },
+      "art": "the-pens"
     },
     {
       "id": "standin",
@@ -964,7 +1054,7 @@
         }
       ],
       "summary": "Draconia has a flask of Polyjuice Potion and an offer: she will take Harry's place in front of the dragon.",
-      "direction": "Late, an empty corridor. Draconia is waiting with a small flask. It is Polyjuice Potion (she has been brewing since the night of the Goblet). She offers to drink it and take Harry's place in the first task: she is a better flyer than he admits, and she cannot sit in the stands and watch. It is the bravest and worst idea she has had. She is frightened of being refused. If Harry accepts, it goes wrong: the potion wears off in front of the dragon. Refusing her kindly matters enormously to her. Stop for Harry's choice.",
+      "direction": "Late, an empty corridor. Draconia is waiting with a small flask. It is Polyjuice Potion (she began brewing it in September, after what her father let slip, without knowing what she would need it for; when Harry's name came out she knew). She offers to drink it and take Harry's place in the first task: she is a better flyer than he admits, and she cannot sit in the stands and watch. It is the bravest and worst idea she has had. She is frightened of being refused. If Harry accepts, it goes wrong: the potion wears off in front of the dragon. Refusing her kindly matters enormously to her. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Refuse, and tell her why it matters that she asked.",
@@ -991,16 +1081,13 @@
           "intent": "Take her up on it.",
           "nextBeat": "bad_standin",
           "label": "Take her up on it.",
-          "reply": "*You pull out a hair and give it to her. Her hand is shaking when she takes it. Neither of you says good night.*",
-          "setFlags": [
-            "took_standin"
-          ]
+          "reply": "*You pull out a hair and give it to her. Her hand is shaking when she takes it. Neither of you says good night.*"
         }
       ],
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "[picture the-flask] *She is waiting on the stairs below the common room, holding a small flask so tightly that her knuckles are white.*\n\n[picture the-flask] **Draconia:** \"Polyjuice. I started it the night your name came out.\" *She does not look at you.* \"I need one hair. I drink it, I walk out there, I fly. I'm good, Potter. I'm not going to sit in a stand and watch you be eaten.\""
+        "text": "[picture the-flask] *She is waiting on the stairs below the common room, holding a small flask so tightly that her knuckles are white.*\n\n[picture the-flask] **Draconia:** \"Polyjuice. I started it in September, after what Father said. I didn't know what for. I do now.\" *She does not look at you.* \"I need one hair. I drink it, I walk out there, I fly. I'm good, Potter. I'm not going to sit in a stand and watch you be eaten.\""
       },
       "art": "the-flask"
     },
@@ -1045,13 +1132,41 @@
           "reply": "*She is on her feet, both hands over her mouth. When she sees you see her, she sits down very fast.*",
           "affection": {
             "draconia": 1
+          },
+          "requires": {
+            "minAffection": {
+              "draconia": 2
+            }
+          }
+        },
+        {
+          "intent": "Look for her in the stands.",
+          "nextBeat": "ball_ask",
+          "label": "Look for her in the stands.",
+          "reply": "*She is at the front of her house with her box of badges beside her, and she is not pressing hers. You choose to count that.*",
+          "affection": {
+            "draconia": 1
+          },
+          "requires": {
+            "maxAffection": {
+              "draconia": 1
+            }
+          }
+        },
+        {
+          "intent": "Stop to talk to Cho outside the tent.",
+          "nextBeat": "ball_ask",
+          "label": "Stop to talk to Cho outside the tent.",
+          "reply": "*She has waited in the cold. She asks to see your shoulder, winces properly, and says she was frightened for both of you.*",
+          "affection": {
+            "cho": 1
           }
         }
       ],
       "script": {
         "speaker": "ron",
         "emotion": "surprised",
-        "text": "[picture the-dragon] *The Horntail is crouched over her eggs, and she is looking at you. You raise your wand and shout for your broom, and for one awful moment nothing happens. Then you hear it coming.*\n\n[picture the-dragon] *It is the best flying you have ever done. When you land with the golden egg your shoulder is torn and you hardly feel it.*\n\n*Ron is in the tent, the colour of porridge.* **Ron:** \"Whoever put your name in that thing, I reckon they're trying to do you in.\" *From Ron, this is an apology.*",
+        "text": "[picture the-dragon] *The Horntail is crouched over her eggs, and she is looking at you. You raise your wand and shout for your broom, and for one awful moment nothing happens. Then you hear it coming.*\n\n[picture the-dragon] *It is the best flying you have ever done. When you land with the golden egg your shoulder is torn and you hardly feel it.*\n\n*Ron is in the tent, the colour of porridge.* **Ron:** \"Someone wants you dead. I can see it now. Nobody would sign up for that.\" *From Ron, this is an apology.*",
         "also": [
           {
             "requires": {
@@ -1097,7 +1212,7 @@
         }
       ],
       "summary": "There is to be a Yule Ball, champions open it, and Harry has to ask someone before someone else does.",
-      "direction": "December. The champions open the Yule Ball and Harry needs a partner. Krum has been hovering in the library and will ask Hermione soon. Harry may ask one of three: Draconia, Hermione or Cho Chang. Draconia says yes at trust 6 or more, and otherwise no (proudly, and not without minding). Hermione says yes if Harry has been a good friend to her (hermione 3 or more), and otherwise has 'already been asked'. Cho is kind and always says no: she is going with Cedric. A refused Harry ends up taking Parvati Patil. Stop for Harry's choice.",
+      "direction": "December. The champions open the Yule Ball and Harry needs a partner. Krum has been hovering in the library and will ask Hermione soon. Harry may ask one of three: Draconia, Hermione or Cho Chang. Draconia says yes at trust 6 or more, and otherwise no (proudly, and not without minding). Hermione says yes if Harry has been a good friend to her (hermione 3 or more), and otherwise has 'already been asked'. Cho says yes only if Harry has made time for her this year (cho 2 or more); otherwise she is kind and says no, she is going with Cedric. A refused Harry ends up taking Parvati Patil. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Ask Draconia.",
@@ -1122,7 +1237,7 @@
           "label": "Ask Draconia.",
           "reply": "*She stares at you. \"Is this a joke? Did Weasley put you up to it?\" \"No.\" \"Then no.\" She picks up her books, and drops one, and leaves it.*",
           "setFlags": [
-            "refused_ball"
+            "she_said_no"
           ],
           "requires": {
             "maxAffection": {
@@ -1153,9 +1268,6 @@
           "nextBeat": "ball_parvati",
           "label": "Ask Hermione.",
           "reply": "*\"I'm sorry, Harry. Someone's already asked me.\" She will not say who.*",
-          "setFlags": [
-            "refused_ball"
-          ],
           "requires": {
             "maxAffection": {
               "hermione": 2
@@ -1167,8 +1279,27 @@
           "nextBeat": "ball_parvati",
           "label": "Ask Cho.",
           "reply": "*She is very nice about it, which is worst. \"I've said I'd go with Cedric. I'm sorry, Harry.\"*",
+          "requires": {
+            "maxAffection": {
+              "cho": 1
+            }
+          }
+        },
+        {
+          "intent": "Ask Cho.",
+          "nextBeat": "ball_cho",
+          "label": "Ask Cho.",
+          "reply": "*She hesitates for a long moment. \"Cedric asked, and I hadn't answered him yet.\" Another moment. \"All right, Harry. Yes.\"*",
+          "requires": {
+            "minAffection": {
+              "cho": 2
+            }
+          },
+          "affection": {
+            "cho": 1
+          },
           "setFlags": [
-            "refused_ball"
+            "ball_cho"
           ]
         }
       ],
@@ -1284,9 +1415,61 @@
       "script": {
         "speaker": "hermione",
         "emotion": "happy",
-        "text": "*Hermione comes down the stairs and for a second you do not know who it is.* **Hermione:** \"Don't. If you say anything about my hair, I'm going back up.\"\n\n[picture ball-with-hermione] *Across the hall Draconia is dancing with a boy from her house and looking at nothing over his shoulder.*"
+        "text": "[picture ball-with-hermione] *Hermione comes down the stairs and for a second you do not know who it is.* **Hermione:** \"Don't. If you say anything about my hair, I'm going back up.\"\n\n[picture ball-with-hermione] *Across the hall Draconia is dancing with a boy from her house and looking at nothing over his shoulder.*"
       },
       "art": "ball-with-hermione"
+    },
+    {
+      "id": "ball_cho",
+      "day": 1,
+      "when": "25 December 1994",
+      "timeOfDay": "Night",
+      "locationId": "great-hall-ball",
+      "cast": [
+        {
+          "id": "cho",
+          "slot": "center",
+          "emotion": "happy",
+          "look": "cho-gown"
+        }
+      ],
+      "summary": "The Yule Ball: Harry opens it with Cho.",
+      "direction": "Christmas night, the Great Hall all silver frost. Harry opens the ball with Cho Chang, who wears a pale blue gown and is kind about his dancing. Cedric has come with someone else and is perfectly polite, which does not help. Draconia is with her own house and does not look, or tries not to. Shy and light: at most a held hand. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Dance until the music stops.",
+          "nextBeat": "skeeter",
+          "label": "Dance until the music stops.",
+          "reply": "*She laughs more than you expected, mostly at your feet. For two hours you are not a champion at all.*",
+          "affection": {
+            "cho": 1
+          }
+        },
+        {
+          "intent": "Walk with her in the courtyard.",
+          "nextBeat": "skeeter",
+          "label": "Walk with her in the courtyard.",
+          "reply": "*It is cold, and the roses are full of lights. She talks about her home and her broom, and lets you hold her hand as far as the steps.*",
+          "affection": {
+            "cho": 1
+          }
+        },
+        {
+          "intent": "Catch Draconia's eye across the hall.",
+          "nextBeat": "skeeter",
+          "label": "Catch Draconia's eye across the hall.",
+          "reply": "*She holds it for a moment longer than she means to, and then turns her whole back.*",
+          "affection": {
+            "draconia": 1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "cho",
+        "emotion": "happy",
+        "text": "[picture ball-with-cho] *The doors open and you walk in with Cho on your arm, and for once the whole school staring is not entirely dreadful.*\n\n[picture ball-with-cho] **Cho:** \"Count in threes,\" *she says under the music.* \"No, out of your head. I can see your lips.\""
+      },
+      "art": "ball-with-cho"
     },
     {
       "id": "ball_parvati",
@@ -1380,6 +1563,34 @@
           }
         },
         {
+          "intent": "Defend Hermione in front of everyone.",
+          "nextBeat": "egg",
+          "label": "Defend Hermione in front of everyone.",
+          "reply": "*You say, loudly enough for the next table, what you think of the woman. Hermione tells you it was not necessary, and saves you the last of the marmalade.*",
+          "requires": {
+            "flags": [
+              "ball_hermione"
+            ]
+          },
+          "affection": {
+            "hermione": 1
+          }
+        },
+        {
+          "intent": "Sit with Cho while they stare.",
+          "nextBeat": "egg",
+          "label": "Sit with Cho while they stare.",
+          "reply": "*You sit down beside her in front of all of them. She says that was kind, and that Cedric said so too, which is worse.*",
+          "requires": {
+            "flags": [
+              "ball_cho"
+            ]
+          },
+          "affection": {
+            "cho": 1
+          }
+        },
+        {
           "intent": "Speak up for Hagrid.",
           "nextBeat": "egg",
           "label": "Speak up for Hagrid.",
@@ -1417,6 +1628,22 @@
               ]
             },
             "text": "*Under her photograph it says that the Malfoy girl has thrown herself at the boy who made her father's friends run. She is reading it very slowly, and her face has no colour at all.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "ball_hermione"
+              ]
+            },
+            "text": "*Under a bad photograph it says that Miss Granger is collecting famous boys. Hermione reads it twice and butters her toast very hard.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "ball_cho"
+              ]
+            },
+            "text": "*Under a photograph of the two of you it asks what Cedric Diggory thinks. Cho puts the paper face down and leaves her breakfast.*"
           }
         ]
       }
@@ -1511,10 +1738,10 @@
           }
         },
         {
-          "intent": "Ask Hermione to research breathing underwater.",
+          "intent": "Ask Hermione to help with the egg.",
           "nextBeat": "hostage_draconia",
-          "label": "Ask Hermione to research breathing underwater.",
-          "reply": "*She reads for three weeks. In the end it is gillyweed, pushed into your hand on the morning itself.*",
+          "label": "Ask Hermione to help with the egg.",
+          "reply": "*Hermione wonders whether a thing that screams in air might do something else in water. It does: it sings that you will have an hour at the bottom of the lake. Then she reads for three weeks, and on the morning itself pushes gillyweed into your hand.*",
           "affection": {
             "hermione": 1
           },
@@ -1525,10 +1752,10 @@
           }
         },
         {
-          "intent": "Ask Hermione to research breathing underwater.",
+          "intent": "Ask Hermione to help with the egg.",
           "nextBeat": "hostage_draconia",
-          "label": "Ask Hermione to research breathing underwater.",
-          "reply": "*She reads for three weeks. In the end it is gillyweed, pushed into your hand on the morning itself.*",
+          "label": "Ask Hermione to help with the egg.",
+          "reply": "*Hermione wonders whether a thing that screams in air might do something else in water. It does: it sings that you will have an hour at the bottom of the lake. Then she reads for three weeks, and on the morning itself pushes gillyweed into your hand.*",
           "affection": {
             "hermione": 1
           },
@@ -1542,10 +1769,10 @@
           }
         },
         {
-          "intent": "Ask Hermione to research breathing underwater.",
+          "intent": "Ask Hermione to help with the egg.",
           "nextBeat": "hostage_hermione",
-          "label": "Ask Hermione to research breathing underwater.",
-          "reply": "*She reads for three weeks. In the end it is gillyweed, pushed into your hand on the morning itself.*",
+          "label": "Ask Hermione to help with the egg.",
+          "reply": "*Hermione wonders whether a thing that screams in air might do something else in water. It does: it sings that you will have an hour at the bottom of the lake. Then she reads for three weeks, and on the morning itself pushes gillyweed into your hand.*",
           "affection": {
             "hermione": 1
           },
@@ -1559,10 +1786,10 @@
           }
         },
         {
-          "intent": "Ask Hermione to research breathing underwater.",
+          "intent": "Ask Hermione to help with the egg.",
           "nextBeat": "hostage_hermione",
-          "label": "Ask Hermione to research breathing underwater.",
-          "reply": "*She reads for three weeks. In the end it is gillyweed, pushed into your hand on the morning itself.*",
+          "label": "Ask Hermione to help with the egg.",
+          "reply": "*Hermione wonders whether a thing that screams in air might do something else in water. It does: it sings that you will have an hour at the bottom of the lake. Then she reads for three weeks, and on the morning itself pushes gillyweed into your hand.*",
           "affection": {
             "hermione": 1
           },
@@ -1580,10 +1807,10 @@
           }
         },
         {
-          "intent": "Ask Hermione to research breathing underwater.",
+          "intent": "Ask Hermione to help with the egg.",
           "nextBeat": "hostage_ron",
-          "label": "Ask Hermione to research breathing underwater.",
-          "reply": "*She reads for three weeks. In the end it is gillyweed, pushed into your hand on the morning itself.*",
+          "label": "Ask Hermione to help with the egg.",
+          "reply": "*Hermione wonders whether a thing that screams in air might do something else in water. It does: it sings that you will have an hour at the bottom of the lake. Then she reads for three weeks, and on the morning itself pushes gillyweed into your hand.*",
           "affection": {
             "hermione": 1
           },
@@ -1629,7 +1856,7 @@
         }
       ],
       "summary": "At the bottom of the lake, tied and asleep among the hostages, is Draconia: she is what Harry would miss most.",
-      "direction": "The second task, a grey February morning. Harry eats gillyweed, grows gills and goes down through the weed past the merpeople to the village square. Among the sleeping hostages is Draconia, her pale hair drifting. There is also Cho (for Cedric), Fleur's little sister, and one more for Krum: Hermione, who went to the ball with Krum. Only if the flag ball_hermione is set is Krum's hostage instead a girl from his own school. Harry must free his own; he can wait to be sure the others are saved, or go. Nobody is in real danger, but Harry does not know that. Stop for Harry's choice.",
+      "direction": "The second task, a grey February morning. Harry eats gillyweed, grows gills and goes down through the weed past the merpeople to the village square. Among the sleeping hostages is Draconia, her pale hair drifting. There is also Cho (for Cedric, even if the flag ball_cho is set), Fleur's little sister, and one more for Krum: Hermione, who went to the ball with Krum. Only if the flag ball_hermione is set is Krum's hostage instead a girl from his own school. Harry must free his own; he can wait to be sure the others are saved, or go. Nobody is in real danger, but Harry does not know that. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Wait until all of them are safe.",
@@ -1701,8 +1928,9 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to a statue, fast asleep. One of them has a great deal of brown hair.*"
-      }
+        "text": "[picture under-the-lake-hermione] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to a statue, fast asleep. One of them has a great deal of brown hair.*\n\n[picture under-the-lake-hermione] *Her eyes are shut and there is frost-white weed in her hair. A merman with a spear watches to see what you will take, and whether you will take only that.*"
+      },
+      "art": "under-the-lake-hermione"
     },
     {
       "id": "hostage_ron",
@@ -1733,7 +1961,7 @@
           "intent": "Take him and go.",
           "nextBeat": "crouch",
           "label": "Take him and go.",
-          "reply": "*You haul him to the surface. \"Wet, this, isn't it?\" says Ron.*",
+          "reply": "*You haul him to the surface. He spits out half the lake. \"Bit damp,\" says Ron.*",
           "affection": {
             "ron": 1
           }
@@ -1742,8 +1970,9 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to a statue, fast asleep. One has red hair and a very large pair of feet.*"
-      }
+        "text": "[picture under-the-lake-ron] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to a statue, fast asleep. One has red hair and a very large pair of feet.*\n\n[picture under-the-lake-ron] *Bubbles leak from his nose. The hour is nearly gone, nobody has come for the little girl, and a merman with a spear shows you one finger: one hostage each.*"
+      },
+      "art": "under-the-lake-ron"
     },
     {
       "id": "after_lake",
@@ -1789,8 +2018,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "shy",
-        "text": "*Madam Pomfrey has given you each a blanket. Draconia has hers pulled up over her wet hair. People keep looking.*\n\n**Draconia:** \"They choose the hostages,\" *she says, very fast.* \"The judges. They make mistakes. I expect they drew lots.\""
-      }
+        "text": "[picture after-the-lake] *Madam Pomfrey has given you each a blanket. Draconia has hers pulled up over her wet hair. People keep looking.*\n\n[picture after-the-lake] **Draconia:** \"They choose the hostages,\" *she says, very fast.* \"The judges. They make mistakes. I expect they drew lots.\""
+      },
+      "art": "after-the-lake"
     },
     {
       "id": "crouch",
@@ -1798,13 +2028,7 @@
       "when": "May 1995",
       "timeOfDay": "Night",
       "locationId": "woods",
-      "cast": [
-        {
-          "id": "dumbledore",
-          "slot": "center",
-          "emotion": "thinking"
-        }
-      ],
+      "cast": [],
       "summary": "Mr Crouch, one of the judges, stumbles out of the forest raving, and then vanishes.",
       "direction": "A May evening. The champions have been shown the third task: a maze grown on the Quidditch pitch. Afterwards, at the forest's edge, Mr Crouch staggers out, raving, trying to reach Dumbledore with something he says is his fault. Harry has to get help; by the time it comes, Crouch has gone. Stop for Harry's choice.",
       "branches": [
@@ -1921,7 +2145,7 @@
         }
       ],
       "summary": "Ingredients are gone from Snape's stores again. Harry is blamed, and knows the recipe.",
-      "direction": "Snape says someone has been stealing boomslang skin and other things from his stores and accuses Harry. Harry knows from Year Two what those are for: Polyjuice Potion. It takes a month to brew. And Draconia has been watching Cedric Diggory, and has something of his wrapped in a handkerchief: a hair. Harry can ask her, watch, or tell Snape. Stop for Harry's choice.",
+      "direction": "Snape says someone has been stealing boomslang skin and other things from his stores and accuses Harry. Harry knows from Year Two what those are for: Polyjuice Potion. It takes a month to brew. If trust in Draconia is 6 or more, she has been watching Cedric Diggory and has something of his wrapped in a handkerchief: a hair. With trust 2 to 5 she has started something and will give it up. With trust 1 or less she has nothing to do with it and Harry only suspects her out of habit: never show her trying to protect him. Harry can ask her, watch, or tell Snape. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Ask her what she is brewing.",
@@ -1940,6 +2164,9 @@
           "label": "Ask her what she is brewing.",
           "reply": "*\"Nothing that concerns you,\" says Draconia, which is as good as a signed statement. She does not ask you how you know.* *Whatever it was, she never finishes it: one evening you find the cauldron scrubbed clean.*",
           "requires": {
+            "minAffection": {
+              "draconia": 2
+            },
             "maxAffection": {
               "draconia": 5
             }
@@ -1962,6 +2189,9 @@
           "label": "Watch her, and say nothing.",
           "reply": "*You watch. She goes to the second-floor bathroom a great deal for someone who has one of her own.* *Whatever it was, she never finishes it: one evening you find the cauldron scrubbed clean.*",
           "requires": {
+            "minAffection": {
+              "draconia": 2
+            },
             "maxAffection": {
               "draconia": 5
             }
@@ -1976,14 +2206,69 @@
             "draconia": -2
           },
           "setFlags": [
-            "plot_stopped"
+            "plot_stopped",
+            "told_snape"
+          ],
+          "requires": {
+            "minAffection": {
+              "draconia": 2
+            }
+          }
+        },
+        {
+          "intent": "Ask her what she is brewing.",
+          "nextBeat": "pensieve",
+          "label": "Ask her what she is brewing.",
+          "reply": "*\"Brewing? Go and be mad somewhere else, Potter.\" You search her face and find nothing but contempt. It may even be honest.*",
+          "requires": {
+            "maxAffection": {
+              "draconia": 1
+            }
+          }
+        },
+        {
+          "intent": "Watch her, and say nothing.",
+          "nextBeat": "pensieve",
+          "label": "Watch her, and say nothing.",
+          "reply": "*You watch. She does her homework, sneers at first-years and goes to bed. Whoever robbed Snape, you never see her do a thing about it.*",
+          "requires": {
+            "maxAffection": {
+              "draconia": 1
+            }
+          }
+        },
+        {
+          "intent": "Tell Snape who has been at his stores.",
+          "nextBeat": "pensieve",
+          "label": "Tell Snape who has been at his stores.",
+          "reply": "*Snape searches, with loathing for both of you, and finds nothing at all. Draconia looks at you as if you were something on her shoe.*",
+          "requires": {
+            "maxAffection": {
+              "draconia": 1
+            }
+          },
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "told_snape"
           ]
         }
       ],
       "script": {
         "speaker": "snape",
         "emotion": "angry",
-        "text": "**Snape:** \"Boomslang skin, Potter. Lacewing flies. I know what they make, and I know who has made it before.\"\n\n[picture the-single-hair] *So do you. It takes a month. In the library, Draconia is folding a handkerchief round something very small: a single brown hair. Cedric Diggory has just left the next table.*"
+        "text": "**Snape:** \"Boomslang skin, Potter. Lacewing flies. I know what they make, and I know who has made it before.\"\n\n[picture the-single-hair] *So do you. It takes a month. In the library, Draconia is folding a handkerchief round something very small: a single brown hair. Cedric Diggory has just left the next table.*",
+        "variants": [
+          {
+            "requires": {
+              "maxAffection": {
+                "draconia": 1
+              }
+            },
+            "text": "**Snape:** \"Boomslang skin, Potter. Lacewing flies. I know what they make, and I know who has made it before.\"\n\n*So do you. It takes a month. In the library Draconia sees you looking at her, and pulls her bag closer with a face of pure dislike. With her, that could mean anything.*"
+          }
+        ]
       },
       "art": "the-single-hair"
     },
@@ -2124,7 +2409,12 @@
           },
           "setFlags": [
             "told_lucius_name"
-          ]
+          ],
+          "requires": {
+            "notFlags": [
+              "told_snape"
+            ]
+          }
         },
         {
           "intent": "Keep it from her.",
@@ -2136,7 +2426,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "thinking",
-        "text": "[picture the-basin] *The stone basin is full of something silver. You bend to look, and fall.*\n\n*A dim courtroom. A thin man in chains is giving names to save himself, and one of them is Lucius Malfoy. Later, a boy screams at Mr Crouch from the chair, and calls him Father.*\n\n**Dumbledore:** \"Curiosity is not a sin, Harry. It is time to come out, though.\""
+        "text": "[picture the-basin] *The stone basin is full of something silver. You bend to look, and fall.*\n\n*A dim courtroom. A thin man in chains is giving names to save himself, and one of them is Lucius Malfoy. Later, a boy screams at Mr Crouch from the chair, and calls him Father.*\n\n**Dumbledore:** \"It is easy to lose a whole afternoon in there, Harry. Up you come.\""
       },
       "art": "the-basin"
     },
@@ -2239,13 +2529,8 @@
       "cast": [
         {
           "id": "pettigrew",
-          "slot": "left",
+          "slot": "center",
           "emotion": "neutral"
-        },
-        {
-          "id": "voldemort",
-          "slot": "right",
-          "emotion": "angry"
         }
       ],
       "summary": "The cup is a Portkey to a graveyard. Cedric is killed, and Voldemort returns.",
@@ -2259,13 +2544,33 @@
           "setFlags": [
             "cedric_died"
           ]
+        },
+        {
+          "intent": "Hold on a moment longer, to hear them.",
+          "nextBeat": "return_dead",
+          "label": "Hold on a moment longer, to hear them.",
+          "reply": "*Your father says your name. You would stand there for ever. Instead you break the thread, run, and get one hand on Cedric's sleeve and one on the cup.*",
+          "setFlags": [
+            "cedric_died"
+          ]
         }
       ],
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*The world yanks sideways. Grass, gravestones, a dark house on a hill. A hooded man is coming, carrying a bundle, and a high voice says a few cold words. A green flash. Cedric is lying on the grass, and does not get up.*\n\n*What follows you will see for a long time: the cauldron, the man who rises out of it, the masked circle. Then your wand and his are joined by a thread of gold, and out of it come shapes you know from photographs.*\n\n**Harry's mother:** \"When the thread breaks, run.\""
-      }
+        "text": "*The world yanks sideways. Long grass, leaning gravestones, a dark house on a hill. A hooded man is coming between the graves with a bundle in his arms, and your scar splits with pain.*\n\n[picture graveyard-cedric] *A high, thin voice says a few cold words. A green flash. Cedric is lying on the grass with his eyes open, and does not get up.*\n\n*You are tied against a stone. What follows you will see for a long time: the cauldron, your own blood, the man who rises out of the smoke and feels his face with long fingers.*\n\n*Then the masked circle, and a voice among them you have heard before. He has you untied, because he wants them to watch you lose.*\n\n[picture the-gold-thread] *Your wand and his are joined by a thread of gold, and out of it come shapes you know from photographs.*\n\n[picture the-gold-thread] **Harry's mother:** \"When the thread breaks, run.\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "plot_stopped"
+              ]
+            },
+            "text": "*At least, you think, she is in a stand with the whole school round her, and not here.*"
+          }
+        ]
+      },
+      "art": "the-gold-thread"
     },
     {
       "id": "graveyard_draconia",
@@ -2285,9 +2590,9 @@
           "emotion": "surprised"
         },
         {
-          "id": "voldemort",
+          "id": "pettigrew",
           "slot": "left",
-          "emotion": "angry"
+          "emotion": "neutral"
         }
       ],
       "summary": "The potion wears off in a graveyard. Lucius Malfoy, summoned to Voldemort's side, finds his daughter standing with Harry Potter.",
@@ -2311,7 +2616,7 @@
           "intent": "Shout that she brought you to them.",
           "nextBeat": "return_lived",
           "label": "Shout that she brought you to them.",
-          "reply": "*\"You tricked me!\" you shout, and shove her toward him. She understands before he does. She spits at your feet and walks to her father, and in the confusion of the golden light she is the one who kicks the cup within your reach.*",
+          "reply": "*\"You tricked me!\" you shout, and shove her toward him. She understands before he does. She spits at your feet and goes after you with her nails out, \"Don't you dare run, Potter!\", and in the confusion of the golden light she is the one who drags you both onto the cup.*",
           "setFlags": [
             "cedric_lived",
             "lucius_saw",
@@ -2335,7 +2640,17 @@
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "[picture potion-wears-off] *Grass, gravestones, a dark house on a hill. Beside you Cedric Diggory doubles over, and his hair runs pale and long, and it is Draconia on her knees in robes that swamp her.*\n\n[picture potion-wears-off] *The man with the bundle lifts his wand, and stops.* **Pettigrew:** \"That's... that's Malfoy's girl.\"\n\n[picture her-father] *Nobody dares touch her, and so she sees it all: the cauldron, the man who rises from it, and the masked circle. One of them turns his head, and stands very still, and takes off his mask.*\n\n[picture her-father] **Lucius:** \"Draconia. Come here.\"\n\n[picture her-father] *She looks at him. She looks at you. Your wand and Voldemort's are about to meet.*"
+        "text": "[picture potion-wears-off] *Grass, gravestones, a dark house on a hill. Beside you Cedric Diggory doubles over, and his hair runs pale and long, and it is Draconia on her knees in robes that swamp her.*\n\n[picture potion-wears-off] *The man with the bundle lifts his wand, and stops.* **Pettigrew:** \"That's... that's Malfoy's girl.\"\n\n[picture her-father] *Nobody dares touch her, and so she sees it all: the cauldron, the man who rises from it, and the masked circle. One of them turns his head, and stands very still, and takes off his mask.*\n\n[picture her-father] **Lucius:** \"Draconia. Come here.\"\n\n[picture her-father] *She looks at him. She looks at you. Your wand and Voldemort's are about to meet.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "told_lucius_name"
+              ]
+            },
+            "text": "*He was cleared, she told you. She is not saying it now.*"
+          }
+        ]
       },
       "art": "her-father"
     },
@@ -2380,8 +2695,9 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "sad",
-        "text": "*The crowd cheers, and then stops cheering. Professor Moody gets you inside, and asks a great many eager questions, and you understand who has been helping you all year.*\n\n*Dumbledore breaks down the door. Under Moody's face there is a young man's: Crouch's son.*"
-      }
+        "text": "[picture back-with-cedric] *You hit the grass with one hand on the cup and the other on Cedric's sleeve. The crowd cheers, and then somebody sees that he is not moving, and the cheering stops. His father is shouting his name.*\n\n*Professor Moody gets you inside, and asks a great many eager questions, and you understand who has been helping you all year.*\n\n*Dumbledore breaks down the door. Under Moody's face there is a young man's: Crouch's son.*\n\n*The Minister comes, listens to very little of it, and will not have the name said.*"
+      },
+      "art": "back-with-cedric"
     },
     {
       "id": "return_lived",
@@ -2423,7 +2739,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "thinking",
-        "text": "*The crowd cheers, and then stops, because one of the two of you is not the person who went in. Professor Moody gets you both inside, and asks far too many questions, and Dumbledore breaks down the door.*\n\n*Later, in the hospital wing, Dumbledore asks her who she saw. She sits looking at her hands for a very long time.*",
+        "text": "[picture back-with-her] *The crowd cheers, and then stops, because one of the two of you is not the person who went in. Professor Moody gets you both inside, and asks far too many questions, and Dumbledore breaks down the door.*\n\n*Later, in the hospital wing, Dumbledore asks her who she saw. She sits looking at her hands for a very long time.*",
         "also": [
           {
             "requires": {
@@ -2434,7 +2750,8 @@
             "text": "*\"Outside this room,\" says Dumbledore, \"I think the two of you had better go on disliking each other. Can you manage it?\"* **Draconia:** \"I've had practice.\""
           }
         ]
-      }
+      },
+      "art": "back-with-her"
     },
     {
       "id": "cedric",
@@ -2476,8 +2793,19 @@
       "script": {
         "speaker": "cedric",
         "emotion": "angry",
-        "text": "*Cedric Diggory comes in with a crick in his neck from a broom cupboard.* **Cedric:** \"You knocked me out. You walked out there with my face. That was my task.\"\n\n*She does not defend herself. So someone tells him where the cup went, and what was waiting there, and he sits down on the nearest bed. After a long time he says it to the floor:* \"Then he'd have killed me. Wouldn't he?\" *Nobody says no.* \"You probably saved my life, Malfoy.\""
-      }
+        "text": "[picture cedric-asks] *Cedric Diggory comes in with a crick in his neck from a broom cupboard.* **Cedric:** \"You knocked me out. You walked out there with my face. That was my task.\"\n\n[picture cedric-asks] *She does not defend herself. So someone tells him where the cup went, and what was waiting there, and he sits down on the nearest bed. After a long time he says it to the floor:* \"Then he'd have killed me. Wouldn't he?\" *Nobody says no.* \"You probably saved my life, Malfoy.\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "badge_cedric"
+              ]
+            },
+            "text": "*On his way out he notices the old badge on her bag, with his own name on it, and does not know where to look.*"
+          }
+        ]
+      },
+      "art": "cedric-asks"
     },
     {
       "id": "feast",
@@ -2504,7 +2832,7 @@
           "intent": "Look for her at the Slytherin table.",
           "nextBeat": "end_secret",
           "label": "Look for her at the Slytherin table.",
-          "reply": "*You find her. She has been waiting for you to.*",
+          "reply": "*You find her. She is sneering at something Pansy said, and her goblet is still in her hand, a little off the table.*",
           "requires": {
             "flags": [
               "cover_story"
@@ -2569,7 +2897,7 @@
           "intent": "Look for her at the Slytherin table.",
           "nextBeat": "end_truce",
           "label": "Look for her at the Slytherin table.",
-          "reply": "*You find her. She has been waiting for you to.*",
+          "reply": "*You find her already looking. Neither of you wants to be first to stop.*",
           "requires": {
             "notFlags": [
               "stood_open",
@@ -2588,7 +2916,7 @@
           "intent": "Look for her at the Slytherin table.",
           "nextBeat": "end_truce",
           "label": "Look for her at the Slytherin table.",
-          "reply": "*You find her. She has been waiting for you to.*",
+          "reply": "*You find her already looking. Neither of you wants to be first to stop.*",
           "requires": {
             "flags": [
               "ball_draconia"
@@ -2614,7 +2942,7 @@
           "intent": "Look for her at the Slytherin table.",
           "nextBeat": "end_rivals",
           "label": "Look for her at the Slytherin table.",
-          "reply": "*You find her. She has been waiting for you to.*",
+          "reply": "*You find her looking at her plate. She goes on looking at it.*",
           "requires": {
             "notFlags": [
               "stood_open",
@@ -2629,7 +2957,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_secret",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not look round. From across the hall, very small, comes the tap of a goblet set down on wood.*",
           "requires": {
             "flags": [
               "cover_story"
@@ -2640,7 +2968,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_together",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not need to look round. The whole hall is doing it for you.*",
           "requires": {
             "flags": [
               "stood_open"
@@ -2651,7 +2979,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_together",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not need to look round. The whole hall is doing it for you.*",
           "requires": {
             "notFlags": [
               "stood_open",
@@ -2666,7 +2994,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_together",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not need to look round. The whole hall is doing it for you.*",
           "requires": {
             "flags": [
               "ball_draconia"
@@ -2694,7 +3022,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_truce",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not look round. You can feel somebody looking, all through the speech.*",
           "requires": {
             "notFlags": [
               "stood_open",
@@ -2713,7 +3041,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_truce",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not look round. You can feel somebody looking, all through the speech.*",
           "requires": {
             "flags": [
               "ball_draconia"
@@ -2739,7 +3067,7 @@
           "intent": "Keep your eyes on Dumbledore.",
           "nextBeat": "end_rivals",
           "label": "Keep your eyes on Dumbledore.",
-          "reply": "*You do not look round. You hear the bench, or you don't.*",
+          "reply": "*You do not look round. There is nothing to hear from that table that you would want to.*",
           "requires": {
             "notFlags": [
               "stood_open",
@@ -2762,7 +3090,7 @@
                 "cover_story"
               ]
             },
-            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n[picture the-raised-glass] *Draconia sits among her own house and sneers on cue, very convincingly. Then, when every eye but yours is elsewhere, she lifts her goblet half an inch off the table and sets it down.*"
+            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n[picture the-half-lift] *Draconia sits among her own house and sneers on cue, very convincingly. Then, when every eye but yours is elsewhere, she lifts her goblet half an inch off the table and sets it down.*"
           },
           {
             "requires": {
@@ -2806,6 +3134,26 @@
             },
             "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n[picture the-raised-glass] *When the hall raises its glasses, most of Slytherin does not. Draconia does. She says nothing, and holds it there a long moment after everyone else has put theirs down, looking straight at you.*"
           }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "cedric_died"
+              ]
+            },
+            "text": "*Before anything else Dumbledore asks them to stand for Cedric Diggory. The whole hall rises, and nobody at any table makes a sound.*",
+            "before": true
+          },
+          {
+            "requires": {
+              "flags": [
+                "cedric_lived"
+              ]
+            },
+            "text": "*Cedric Diggory is at the Hufflepuff table, eating as though nothing much had happened, and catching your eye now and then as though it had.*",
+            "before": true
+          }
         ]
       },
       "art": {
@@ -2817,7 +3165,7 @@
                 "cover_story"
               ]
             },
-            "id": "the-raised-glass"
+            "id": "the-half-lift"
           },
           {
             "requires": {
@@ -2919,7 +3267,41 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*She comes to the door on her own and does not quite come in.* **Draconia:** \"It's going to be a long summer at my house.\" *A pause.* \"Owls get read. If you sent sweets and no letter, I would know.\""
+        "text": "*She comes to the door on her own and does not quite come in.* **Draconia:** \"It's going to be a long summer at my house.\" *A pause.* \"Owls get read. If you sent sweets and no letter, I would know.\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "defended_draconia"
+              ]
+            },
+            "text": "*\"You got a detention for me,\" she says to the window frame. \"Don't think I've forgotten.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "she_said_no"
+              ]
+            },
+            "text": "*\"If there is another ball,\" she begins, and does not finish.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "hostage_draconia"
+              ]
+            },
+            "text": "*\"They don't draw lots,\" she says. \"I asked.\" And then she goes.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "lucius_saw"
+              ]
+            },
+            "text": "*Someone at home has seen her standing next to you, and she has all summer to answer for it.*"
+          }
+        ]
       },
       "ending": {
         "id": "truce",
@@ -2976,6 +3358,15 @@
           {
             "requires": {},
             "text": "*\"We'll write,\" says Hermione. \"All of us.\" After a moment, Draconia nods.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "badge_potter"
+              ]
+            },
+            "text": "*The badge with your name on it is still pinned inside her robes, where only you are meant to see it.*",
+            "before": true
           }
         ]
       },
@@ -3003,7 +3394,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*She stops at your door with three Slytherins behind her and says something foul and loud about scars. They roar. As she turns, a twist of paper drops into your lap.*\n\n*It says: He is proud of me. Burn this. Write to Dobby's kitchen, not to the house.*"
+        "text": "*She stops at your door with three Slytherins behind her and says something foul and loud about scars. They roar. As she turns, a twist of paper drops into your lap.*\n\n*It says: He is proud of me. Burn this. Send your owl to my window after midnight, never at breakfast.*"
       },
       "ending": {
         "id": "secret",
