@@ -1105,7 +1105,7 @@
         }
       ],
       "summary": "The first task: Harry summons his broom and takes the golden egg from a dragon. Ron comes to the tent, white, and the quarrel is over.",
-      "direction": "The first task. Harry faces a Hungarian Horntail, summons his Firebolt and takes the golden egg by flying, with a scratched shoulder. Ron, white-faced, comes to say that whoever put Harry's name in is trying to kill him; the quarrel is over, without much being said. Where Draconia was and what she did follows her badge and her trust. Stop for Harry's choice.",
+      "direction": "The first task. Harry faces a Hungarian Horntail, summons his Firebolt and takes the golden egg by flying, with a scratched shoulder. Ron, white-faced, comes to say that whoever put Harry's name in is trying to kill him; the quarrel is over, without much being said. Where Draconia was and what she did follows her badge and her trust. Play the whole task through in this scene, until the egg is taken and Ron has spoken in the tent. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Grin at him. It's over.",
@@ -1662,7 +1662,7 @@
         }
       ],
       "summary": "The golden egg only screams, until it is opened under water: something Harry will miss has been taken.",
-      "direction": "February. The egg screams when opened in air; it sings only under water, that the champions must recover what they would miss most from the bottom of the lake within an hour. Nobody suggests water to him unless Cedric does. If 'told_cedric', Cedric repays him with the hint about the bath. Harry has to learn a way to breathe under water. Do not say or guess who will be taken. Stop for Harry's choice.",
+      "direction": "February. The egg screams when opened in air; it sings only under water, that the champions must recover what they would miss most from the bottom of the lake within an hour. Nobody suggests water to him unless Cedric does. If 'told_cedric', Cedric repays him with the hint about the bath, on a staircase or in a corridor downstairs (he is a Hufflepuff and is never in Gryffindor Tower). Harry has to learn a way to breathe under water. Do not say or guess who will be taken. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Work out the song in the bath.",
@@ -2772,7 +2772,7 @@
         }
       ],
       "summary": "Cedric, who slept through the third task in a locked cupboard, wants to know who took his place.",
-      "direction": "The next morning. Cedric was found stunned in a broom cupboard; he has lost the task and his chance. He is furious with Draconia and has every right. Then he hears where the cup went and what Pettigrew did with his wand up, and understands that he would have been the one standing there, with no father to be afraid of. He admits she probably saved his life. Stop for Harry's choice.",
+      "direction": "The next morning. Cedric was found stunned in a broom cupboard; he has lost the task and his chance. He is furious with Draconia and has every right. Then he hears where the cup went and what Pettigrew did with his wand up, and understands that he would have been the one standing there, with no father to be afraid of. He hears it from Dumbledore or Madam Pomfrey, never from a newspaper: the Ministry denies all of it. He admits she probably saved his life. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Speak up for her anyway.",
