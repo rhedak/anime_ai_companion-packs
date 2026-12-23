@@ -23,3 +23,6 @@ one chat each, first try, with the prompts and references of `sheets.json` (`she
 
 ## New people (23 December 2026, Gemini website)
 Cedric, Cho, Moody and the risen Voldemort, 9:16, one chat each, first try; prompts and style references in `sheets.json`.
+
+The five backgrounds of `scenes.json` (stadium, arena, office, maze, graveyard; 16:9) were drawn the same day on Gemini's website,
+each with one of the webcomic's place paintings as style reference.

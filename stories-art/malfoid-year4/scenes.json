@@ -1,0 +1,42 @@
+[
+ {
+  "name": "bg-stadium",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master_dusk.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: the inside of an enormous outdoor sports stadium at evening during a world championship, seen from high in the stands: towering tiers of seats all round, tall golden goal hoops on poles at both ends, a green field far below, flags and floating golden lights, a purple and orange sky. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ },
+ {
+  "name": "bg-arena",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a rough rocky arena in the mountains of a school's grounds for a dangerous contest: a floor of bare grey boulders and scorched stone, a high wooden palisade and crowded-looking empty timber stands with coloured banners around it, a cold bright winter sky. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ },
+ {
+  "name": "bg-office",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch21_snape_office_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a headmaster's circular study in an old castle: warm candlelight, a large carved desk, walls of old portraits in frames that show only landscapes, spindly silver instruments on small tables, a shallow stone basin with runes glowing silver-blue, tall arched windows, a golden bird perch. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ },
+ {
+  "name": "bg-maze",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch17_pitch_master_dusk.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: inside a giant hedge maze at night: very tall dark green hedges on both sides forming a long path that forks ahead, a thin mist on the ground, a deep blue starry sky above, a faint blue-white glow from around one corner. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ },
+ {
+  "name": "bg-graveyard",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "aspect": "16:9",
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: an old neglected village graveyard at night: crooked weathered headstones without any writing, long grass, a bare yew tree, a small dark church to one side, a great stone cauldron-shaped tomb urn, pale moonlight and drifting mist, eerie but not gory. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ }
+]
