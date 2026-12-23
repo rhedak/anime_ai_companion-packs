@@ -68,3 +68,5 @@ New and redrawn pictures; every prompt and its references are in `scenes.json`.
   did not match their text.
 - Drawn twice: the-top-box (the first had school robes in the summer holidays), both lake variants (the first showed three
   hostages where the text has four).
+- under-the-lake-guest: an edit of under-the-lake for the path where Hermione went to the ball with Harry, so Krum's
+  hostage is a girl from his own school. The first request ran long and the chat was lost; the second was kept.

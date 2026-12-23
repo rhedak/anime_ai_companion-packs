@@ -220,6 +220,14 @@
   "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, one on each side, and teal-green eyes, reference 2 is the black-haired girl. Copy their faces, eye colours, hair and clothes unless said otherwise. Deep in a dim green lake, merpeople with grey-green skin, long dark green hair and spears float around a stone square. A crude giant statue of a merperson stands in the middle. Exactly four people float upright in a row, fast asleep and peaceful with closed eyes, each with a soft rope from one ankle to the tail of the statue: the platinum-haired girl in front and largest, her long pale hair drifting; the black-haired girl; a small silver-blonde child of eight; and one other girl with bushy brown hair. A calm, dreamlike, magical picture, not frightening. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  },
  {
+  "name": "scene-under-the-lake-guest",
+  "refs": [
+   "originals/scene-under-the-lake.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Reference 1 is an illustration from a children's school adventure story. Keep it exactly as it is: the same lake, statue, merpeople, ropes, composition, the platinum-haired girl, the black-haired girl and the small child, all asleep. Change only one thing: replace the girl with bushy brown hair on the right with a different, taller schoolgirl with short straight dark brown hair, floating asleep in a plain black school robe, her face turned away and half hidden by drifting green water weed. Same anime style with bold clean ink and cel shading, no text, no lettering. 4:3."
+ },
+ {
   "name": "scene-under-the-lake-hermione",
   "refs": [
    "originals/sheet-hermione-14.jpg",

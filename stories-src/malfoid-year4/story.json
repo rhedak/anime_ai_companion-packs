@@ -1886,9 +1886,31 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "[picture under-the-lake] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to the tail of a statue, fast asleep.*\n\n[picture under-the-lake] *One of them has long pale hair, lifting and settling in the dark water. You stop swimming for a moment.*"
+        "text": "[picture under-the-lake] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to the tail of a statue, fast asleep.*\n\n[picture under-the-lake] *One of them has long pale hair, lifting and settling in the dark water. You stop swimming for a moment.*",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "ball_hermione"
+              ]
+            },
+            "text": "[picture under-the-lake-guest] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to the tail of a statue, fast asleep.*\n\n[picture under-the-lake-guest] *One of them has long pale hair, lifting and settling in the dark water. You stop swimming for a moment.*"
+          }
+        ]
       },
-      "art": "under-the-lake"
+      "art": {
+        "id": "under-the-lake",
+        "variants": [
+          {
+            "id": "under-the-lake-guest",
+            "requires": {
+              "flags": [
+                "ball_hermione"
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "id": "hostage_hermione",
