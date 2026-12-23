@@ -19,6 +19,7 @@
   { "id": "pettigrew", "sheet": "pettigrew", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "man", "expressions": [] }
  ],
  "backgrounds": {
+    "great-hall-ball": "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png",
   "stadium": "originals/bg-stadium.jpg",
   "arena": "originals/bg-arena.jpg",
   "office": "originals/bg-office.jpg",
@@ -26,5 +27,33 @@
   "graveyard": "originals/bg-graveyard.jpg",
   "woods": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
   "bathroom": "../../../malfoid-webcomic/bible/refs/places/ch23_bathroom_whole_master.png"
- }
+ },
+  "endings": {
+    "rivals": "originals/end-rivals.jpg",
+    "truce": "originals/end-truce.jpg",
+    "together": "originals/end-together.jpg",
+    "secret": "originals/end-secret.jpg",
+    "standin": "originals/end-standin.jpg",
+    "expelled": "../malfoid-year2/originals/end-expelled.jpg"
+  },
+  "scenes": {
+    "badge-potter": "originals/scene-badge-potter.jpg",
+    "badge-stinks": "originals/scene-badge-stinks.jpg",
+    "the-flask": "originals/scene-the-flask.jpg",
+    "ball-with-her": "originals/scene-ball-with-her.jpg",
+    "under-the-lake": "originals/scene-under-the-lake.jpg",
+    "the-potion": "originals/scene-the-potion.jpg",
+    "potion-wears-off": "originals/scene-potion-wears-off.jpg",
+    "her-father": "originals/scene-her-father.jpg",
+    "on-her-feet": "originals/scene-on-her-feet.jpg",
+    "the-raised-glass": "originals/scene-the-raised-glass.jpg",
+    "green-skull": "originals/scene-green-skull.jpg",
+    "her-in-the-woods": "originals/scene-her-in-the-woods.jpg",
+    "the-goblet": "originals/scene-the-goblet.jpg",
+    "the-dragon": "originals/scene-the-dragon.jpg",
+    "ball-with-hermione": "originals/scene-ball-with-hermione.jpg",
+    "the-single-hair": "originals/scene-the-single-hair.jpg",
+    "the-basin": "originals/scene-the-basin.jpg",
+    "the-cup": "originals/scene-the-cup.jpg"
+  }
 }

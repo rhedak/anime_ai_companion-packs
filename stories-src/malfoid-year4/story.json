@@ -260,6 +260,11 @@
       "name": "A graveyard at night",
       "placeholderGradient": "linear-gradient(165deg, #06060a 0%, #1c2028 50%, #4a5a50 100%)",
       "bg": "graveyard"
+    },
+    "great-hall-ball": {
+      "name": "The Great Hall at the ball",
+      "placeholderGradient": "linear-gradient(165deg, #101a30 0%, #3a5578 50%, #dce8f0 100%)",
+      "bg": "great-hall-ball"
     }
   },
   "startBeat": "cup",
@@ -503,8 +508,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n*In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n**Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n*Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
-      }
+        "text": "*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n[picture her-in-the-woods] *In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n[picture her-in-the-woods] **Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n[picture green-skull] *Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
+      },
+      "art": "green-skull"
     },
     {
       "id": "goblet",
@@ -561,7 +567,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Three names come out of the Goblet, and three champions go through the little door. Then the fire turns red again and spits out one more scrap of parchment.*\n\n**Dumbledore:** \"Harry Potter.\"\n\n*Nobody claps. Later, in the dormitory, Ron is lying on his bed with his back half turned.*\n\n**Ron:** \"You could've told me how you did it. That's all.\"\n\n*Hermione finds you next morning with toast wrapped in a napkin. She, at least, has not asked.*",
+        "text": "[picture the-goblet] *Three names come out of the Goblet, and three champions go through the little door. Then the fire turns red again and spits out one more scrap of parchment.*\n\n[picture the-goblet] **Dumbledore:** \"Harry Potter.\"\n\n*Nobody claps. Later, in the dormitory, Ron is lying on his bed with his back half turned.*\n\n**Ron:** \"You could've told me how you did it. That's all.\"\n\n*Hermione finds you next morning with toast wrapped in a napkin. She, at least, has not asked.*",
         "also": [
           {
             "requires": {
@@ -572,7 +578,8 @@
             "text": "*Something will happen at the tournament, she said. You think she is thinking of it too.*"
           }
         ]
-      }
+      },
+      "art": "the-goblet"
     },
     {
       "id": "badges",
@@ -767,7 +774,7 @@
                 "draconia": 5
               }
             },
-            "text": "*The badges come out one Monday. Nearly all of Slytherin has Cedric's.*\n\n*Draconia has one too, only hers says SUPPORT HARRY POTTER, in red and gold, on green robes. Pansy Parkinson has stopped sitting with her. She catches your eye and lifts her chin, daring you to say anything at all.*"
+            "text": "[picture badge-potter] *The badges come out one Monday. Nearly all of Slytherin has Cedric's.*\n\n[picture badge-potter] *Draconia has one too, only hers says SUPPORT HARRY POTTER, in red and gold, on green robes. Pansy Parkinson has stopped sitting with her. She catches your eye and lifts her chin, daring you to say anything at all.*"
           },
           {
             "requires": {
@@ -775,7 +782,35 @@
                 "draconia": 1
               }
             },
-            "text": "*The badges come out one Monday. Press them and SUPPORT CEDRIC DIGGORY turns green and says POTTER STINKS.*\n\n*Draconia is handing them out from a box.* **Draconia:** \"Have one, Potter. Free to champions who cheated.\""
+            "text": "[picture badge-stinks] *The badges come out one Monday. Press them and SUPPORT CEDRIC DIGGORY turns green and says POTTER STINKS.*\n\n[picture badge-stinks] *Draconia is handing them out from a box.* **Draconia:** \"Have one, Potter. Free to champions who cheated.\""
+          }
+        ]
+      },
+      "art": {
+        "id": "",
+        "variants": [
+          {
+            "requires": {
+              "anyFlags": [
+                "y3_draconia_covered",
+                "y3_hogsmeade_helped",
+                "y3_turner_covered",
+                "y3_thanked_draconia",
+                "y3_boggart_harry"
+              ],
+              "minAffection": {
+                "draconia": 5
+              }
+            },
+            "id": "badge-potter"
+          },
+          {
+            "requires": {
+              "maxAffection": {
+                "draconia": 1
+              }
+            },
+            "id": "badge-stinks"
           }
         ]
       }
@@ -965,8 +1000,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "*She is waiting on the stairs below the common room, holding a small flask so tightly that her knuckles are white.*\n\n**Draconia:** \"Polyjuice. I started it the night your name came out.\" *She does not look at you.* \"I need one hair. I drink it, I walk out there, I fly. I'm good, Potter. I'm not going to sit in a stand and watch you be eaten.\""
-      }
+        "text": "[picture the-flask] *She is waiting on the stairs below the common room, holding a small flask so tightly that her knuckles are white.*\n\n[picture the-flask] **Draconia:** \"Polyjuice. I started it the night your name came out.\" *She does not look at you.* \"I need one hair. I drink it, I walk out there, I fly. I'm good, Potter. I'm not going to sit in a stand and watch you be eaten.\""
+      },
+      "art": "the-flask"
     },
     {
       "id": "task_one",
@@ -1015,7 +1051,7 @@
       "script": {
         "speaker": "ron",
         "emotion": "surprised",
-        "text": "*The Horntail is crouched over her eggs, and she is looking at you. You raise your wand and shout for your broom, and for one awful moment nothing happens. Then you hear it coming.*\n\n*It is the best flying you have ever done. When you land with the golden egg your shoulder is torn and you hardly feel it.*\n\n*Ron is in the tent, the colour of porridge.* **Ron:** \"Whoever put your name in that thing, I reckon they're trying to do you in.\" *From Ron, this is an apology.*",
+        "text": "[picture the-dragon] *The Horntail is crouched over her eggs, and she is looking at you. You raise your wand and shout for your broom, and for one awful moment nothing happens. Then you hear it coming.*\n\n[picture the-dragon] *It is the best flying you have ever done. When you land with the golden egg your shoulder is torn and you hardly feel it.*\n\n*Ron is in the tent, the colour of porridge.* **Ron:** \"Whoever put your name in that thing, I reckon they're trying to do you in.\" *From Ron, this is an apology.*",
         "also": [
           {
             "requires": {
@@ -1034,7 +1070,8 @@
             "text": "*On the stairs afterwards she walks past you. \"Show-off,\" she says, in a voice that wobbles.*"
           }
         ]
-      }
+      },
+      "art": "the-dragon"
     },
     {
       "id": "ball_ask",
@@ -1146,12 +1183,13 @@
       "day": 1,
       "when": "25 December 1994",
       "timeOfDay": "Night",
-      "locationId": "great-hall",
+      "locationId": "great-hall-ball",
       "cast": [
         {
           "id": "draconia",
           "slot": "center",
-          "emotion": "shy"
+          "emotion": "shy",
+          "look": "draconia-gown"
         }
       ],
       "summary": "The Yule Ball: Harry opens it with Draconia on his arm, and the whole school stares.",
@@ -1188,25 +1226,28 @@
       "script": {
         "speaker": "draconia",
         "emotion": "shy",
-        "text": "*The doors open and the champions walk in, and you can hear it go round the hall: him, with her.*\n\n*She has her hair up and her chin higher. She dances beautifully.* **Draconia:** \"Left, Potter. Your other left. Stop looking at your feet, they're past saving.\""
-      }
+        "text": "[picture ball-with-her] *The doors open and the champions walk in, and you can hear it go round the hall: him, with her.*\n\n[picture ball-with-her] *She has her hair up and her chin higher. She dances beautifully.* **Draconia:** \"Left, Potter. Your other left. Stop looking at your feet, they're past saving.\""
+      },
+      "art": "ball-with-her"
     },
     {
       "id": "ball_hermione",
       "day": 1,
       "when": "25 December 1994",
       "timeOfDay": "Night",
-      "locationId": "great-hall",
+      "locationId": "great-hall-ball",
       "cast": [
         {
           "id": "hermione",
           "slot": "center",
-          "emotion": "happy"
+          "emotion": "happy",
+          "look": "hermione-gown"
         },
         {
           "id": "draconia",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "neutral",
+          "look": "draconia-gown"
         }
       ],
       "summary": "The Yule Ball: Harry opens it with Hermione. Draconia is there with her own house, and Ron is miserable.",
@@ -1243,15 +1284,16 @@
       "script": {
         "speaker": "hermione",
         "emotion": "happy",
-        "text": "*Hermione comes down the stairs and for a second you do not know who it is.* **Hermione:** \"Don't. If you say anything about my hair, I'm going back up.\"\n\n*Across the hall Draconia is dancing with a boy from her house and looking at nothing over his shoulder.*"
-      }
+        "text": "*Hermione comes down the stairs and for a second you do not know who it is.* **Hermione:** \"Don't. If you say anything about my hair, I'm going back up.\"\n\n[picture ball-with-hermione] *Across the hall Draconia is dancing with a boy from her house and looking at nothing over his shoulder.*"
+      },
+      "art": "ball-with-hermione"
     },
     {
       "id": "ball_parvati",
       "day": 1,
       "when": "25 December 1994",
       "timeOfDay": "Night",
-      "locationId": "great-hall",
+      "locationId": "great-hall-ball",
       "cast": [
         {
           "id": "parvati",
@@ -1261,7 +1303,8 @@
         {
           "id": "draconia",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "neutral",
+          "look": "draconia-gown"
         }
       ],
       "summary": "The Yule Ball: Harry takes Parvati Patil, as in the book, and is poor company.",
@@ -1616,8 +1659,9 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to the tail of a statue, fast asleep.*\n\n*One of them has long pale hair, lifting and settling in the dark water. You stop swimming for a moment.*"
-      }
+        "text": "[picture under-the-lake] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to the tail of a statue, fast asleep.*\n\n[picture under-the-lake] *One of them has long pale hair, lifting and settling in the dark water. You stop swimming for a moment.*"
+      },
+      "art": "under-the-lake"
     },
     {
       "id": "hostage_hermione",
@@ -1939,8 +1983,9 @@
       "script": {
         "speaker": "snape",
         "emotion": "angry",
-        "text": "**Snape:** \"Boomslang skin, Potter. Lacewing flies. I know what they make, and I know who has made it before.\"\n\n*So do you. It takes a month. In the library, Draconia is folding a handkerchief round something very small: a single brown hair. Cedric Diggory has just left the next table.*"
-      }
+        "text": "**Snape:** \"Boomslang skin, Potter. Lacewing flies. I know what they make, and I know who has made it before.\"\n\n[picture the-single-hair] *So do you. It takes a month. In the library, Draconia is folding a handkerchief round something very small: a single brown hair. Cedric Diggory has just left the next table.*"
+      },
+      "art": "the-single-hair"
     },
     {
       "id": "plan",
@@ -2049,8 +2094,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*The flask is on the edge of a basin, smoking faintly.*\n\n**Draconia:** \"Something's going to happen. Father said. You'll walk into a hedge in the dark with it and nobody can see you in there, nobody. Diggory can sleep through it. I'll be him.\" *She lifts her chin.* \"Are you going to run and tell?\""
-      }
+        "text": "[picture the-potion] *The flask is on the edge of a basin, smoking faintly.*\n\n[picture the-potion] **Draconia:** \"Something's going to happen. Father said. You'll walk into a hedge in the dark with it and nobody can see you in there, nobody. Diggory can sleep through it. I'll be him.\" *She lifts her chin.* \"Are you going to run and tell?\""
+      },
+      "art": "the-potion"
     },
     {
       "id": "pensieve",
@@ -2090,8 +2136,9 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "thinking",
-        "text": "*The stone basin is full of something silver. You bend to look, and fall.*\n\n*A dim courtroom. A thin man in chains is giving names to save himself, and one of them is Lucius Malfoy. Later, a boy screams at Mr Crouch from the chair, and calls him Father.*\n\n**Dumbledore:** \"Curiosity is not a sin, Harry. It is time to come out, though.\""
-      }
+        "text": "[picture the-basin] *The stone basin is full of something silver. You bend to look, and fall.*\n\n*A dim courtroom. A thin man in chains is giving names to save himself, and one of them is Lucius Malfoy. Later, a boy screams at Mr Crouch from the chair, and calls him Father.*\n\n**Dumbledore:** \"Curiosity is not a sin, Harry. It is time to come out, though.\""
+      },
+      "art": "the-basin"
     },
     {
       "id": "maze",
@@ -2161,7 +2208,7 @@
       "script": {
         "speaker": "cedric",
         "emotion": "neutral",
-        "text": "*The hedges close behind you. There are things in the mist, and a sphinx, and somewhere a scream that stops. Your way is oddly clear.*\n\n*At last there is the cup on its plinth, shining, and Cedric coming from the other side. Together you beat off a spider the size of a car. Your leg will not hold you properly any more.*\n\n**Cedric:** \"Go on. It's yours. You got me out of that.\"",
+        "text": "*The hedges close behind you. There are things in the mist, and a sphinx, and somewhere a scream that stops. Your way is oddly clear.*\n\n[picture the-cup] *At last there is the cup on its plinth, shining, and Cedric coming from the other side. Together you beat off a spider the size of a car. Your leg will not hold you properly any more.*\n\n[picture the-cup] **Cedric:** \"Go on. It's yours. You got me out of that.\"",
         "also": [
           {
             "requires": {
@@ -2169,7 +2216,7 @@
                 "helped_plot"
               ]
             },
-            "text": "*He stands with his weight on one hip and his chin up. You know exactly who stands like that.*"
+            "text": "[picture the-cup] *He stands with his weight on one hip and his chin up. You know exactly who stands like that.*"
           },
           {
             "requires": {
@@ -2177,10 +2224,11 @@
                 "let_plot"
               ]
             },
-            "text": "*\"Honestly, Potter,\" says Cedric, who has never once called you that.*"
+            "text": "[picture the-cup] *\"Honestly, Potter,\" says Cedric, who has never once called you that.*"
           }
         ]
-      }
+      },
+      "art": "the-cup"
     },
     {
       "id": "graveyard",
@@ -2287,8 +2335,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "*Grass, gravestones, a dark house on a hill. Beside you Cedric Diggory doubles over, and his hair runs pale and long, and it is Draconia on her knees in robes that swamp her.*\n\n*The man with the bundle lifts his wand, and stops.* **Pettigrew:** \"That's... that's Malfoy's girl.\"\n\n*Nobody dares touch her, and so she sees it all: the cauldron, the man who rises from it, and the masked circle. One of them turns his head, and stands very still, and takes off his mask.*\n\n**Lucius:** \"Draconia. Come here.\"\n\n*She looks at him. She looks at you. Your wand and Voldemort's are about to meet.*"
-      }
+        "text": "[picture potion-wears-off] *Grass, gravestones, a dark house on a hill. Beside you Cedric Diggory doubles over, and his hair runs pale and long, and it is Draconia on her knees in robes that swamp her.*\n\n[picture potion-wears-off] *The man with the bundle lifts his wand, and stops.* **Pettigrew:** \"That's... that's Malfoy's girl.\"\n\n[picture her-father] *Nobody dares touch her, and so she sees it all: the cauldron, the man who rises from it, and the masked circle. One of them turns his head, and stands very still, and takes off his mask.*\n\n[picture her-father] **Lucius:** \"Draconia. Come here.\"\n\n[picture her-father] *She looks at him. She looks at you. Your wand and Voldemort's are about to meet.*"
+      },
+      "art": "her-father"
     },
     {
       "id": "return_dead",
@@ -2713,7 +2762,7 @@
                 "cover_story"
               ]
             },
-            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n*Draconia sits among her own house and sneers on cue, very convincingly. Then, when every eye but yours is elsewhere, she lifts her goblet half an inch off the table and sets it down.*"
+            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n[picture the-raised-glass] *Draconia sits among her own house and sneers on cue, very convincingly. Then, when every eye but yours is elsewhere, she lifts her goblet half an inch off the table and sets it down.*"
           },
           {
             "requires": {
@@ -2721,7 +2770,7 @@
                 "stood_open"
               ]
             },
-            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned. Somebody at the Slytherin table laughs.*\n\n*A bench scrapes. Draconia is on her feet.* **Draconia:** \"He's telling the truth. So is Potter. I was there.\""
+            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned. Somebody at the Slytherin table laughs.*\n\n[picture on-her-feet] *A bench scrapes. Draconia is on her feet.* **Draconia:** \"He's telling the truth. So is Potter. I was there.\""
           },
           {
             "requires": {
@@ -2729,7 +2778,7 @@
                 "draconia": 8
               }
             },
-            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned. Somebody at the Slytherin table laughs.*\n\n*A bench scrapes. Draconia is on her feet, white as the tablecloth.* **Draconia:** \"I believe him. Potter doesn't lie about that sort of thing. He hasn't the talent.\""
+            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned. Somebody at the Slytherin table laughs.*\n\n[picture on-her-feet] *A bench scrapes. Draconia is on her feet, white as the tablecloth.* **Draconia:** \"I believe him. Potter doesn't lie about that sort of thing. He hasn't the talent.\""
           },
           {
             "requires": {
@@ -2747,7 +2796,7 @@
                 "draconia": 5
               }
             },
-            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned. Somebody at the Slytherin table laughs.*\n\n*A bench scrapes. Draconia is on her feet.* **Draconia:** \"I believe Harry.\" *It is the first time she has used your name where other people could hear.*"
+            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned. Somebody at the Slytherin table laughs.*\n\n[picture on-her-feet] *A bench scrapes. Draconia is on her feet.* **Draconia:** \"I believe Harry.\" *It is the first time she has used your name where other people could hear.*"
           },
           {
             "requires": {
@@ -2755,7 +2804,62 @@
                 "draconia": 5
               }
             },
-            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n*When the hall raises its glasses, most of Slytherin does not. Draconia does. She says nothing, and holds it there a long moment after everyone else has put theirs down, looking straight at you.*"
+            "text": "*Dumbledore says it without softening it: Lord Voldemort has returned.*\n\n[picture the-raised-glass] *When the hall raises its glasses, most of Slytherin does not. Draconia does. She says nothing, and holds it there a long moment after everyone else has put theirs down, looking straight at you.*"
+          }
+        ]
+      },
+      "art": {
+        "id": "",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "cover_story"
+              ]
+            },
+            "id": "the-raised-glass"
+          },
+          {
+            "requires": {
+              "flags": [
+                "stood_open"
+              ]
+            },
+            "id": "on-her-feet"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 8
+              }
+            },
+            "id": "on-her-feet"
+          },
+          {
+            "requires": {
+              "flags": [
+                "ball_draconia"
+              ],
+              "anyFlags": [
+                "y3_draconia_covered",
+                "y3_hogsmeade_helped",
+                "y3_turner_covered",
+                "y3_thanked_draconia",
+                "y3_boggart_harry"
+              ],
+              "minAffection": {
+                "draconia": 5
+              }
+            },
+            "id": "on-her-feet"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 5
+              }
+            },
+            "id": "the-raised-glass"
           }
         ]
       }
