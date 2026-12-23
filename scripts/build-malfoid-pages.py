@@ -15,6 +15,8 @@ SITE = ROOT / "site"
 OUT = SITE / "malfoid"
 BASE = "https://rhedak.github.io/anime_ai_companion-packs"
 APP = "https://rhedak.github.io/anime_ai_companion"
+COMIC = "https://rhedak.github.io/malfoid-the-girl-who-yearned/"
+INDEX = "https://malfoid-index.com/"
 TITLE = "Malfoid: Interactive Visual Novel"
 PITCH = "What if Malfoy were a girl? An unofficial fan story told over four school years. You are Harry, and you decide how it goes."
 
@@ -52,7 +54,7 @@ def shell(*, depth, title, description, path, image, image_alt, body):
 <footer>
   <p>An unofficial, non-commercial fan story based on Harry Potter. Not affiliated with or endorsed by J.K. Rowling, Warner Bros.
   or Wizarding World. Taken down on request: <a href="mailto:rhedak00@yahoo.de">contact</a>.</p>
-  <p>The pictures were made with image models. Draconia is the heroine of the fan webcomic <i>Malfoid: The Girl who Yearned</i>.</p>
+  <p>The pictures were made with image models. Draconia is the heroine of the fan webcomic <a href="{COMIC}"><i>Malfoid: The Girl who Yearned</i></a>.</p>
 </footer>
 </main>
 <script src="{up}video.js" defer></script>
@@ -107,7 +109,12 @@ you did. Some scenes only appear that way. You can also start fresh at the start
   <li><b>Add your own scenes</b>: in the app's Work mode an agent can extend a copy of a story.
   See <a href="{APP}/story-mode.html">Story mode</a>.</li>
 </ul>
-{trailers(videos, "")}"""
+{trailers(videos, "")}
+<h2>More Malfoid</h2>
+<ul>
+  <li><a href="{COMIC}">Malfoid: The Girl who Yearned</a>, the free webcomic Draconia comes from.</li>
+  <li><a href="{INDEX}">The Malfoid Index</a>, a list of fanfics, comics, art and other works about her by many creators.</li>
+</ul>"""
     return shell(depth=0, title=TITLE, description=PITCH, path="malfoid/", image="malfoid/media/banner.jpg",
                  image_alt="Harry and Draconia dancing at the Yule Ball", body=body)
 
