@@ -30,5 +30,29 @@
   ],
   "aspect": "9:16",
   "prompt": "Reference 1 is a character sheet of a schoolboy at twelve with untidy ginger hair, freckles and dark eyes. Draw the same boy, now lanky and the tallest of his friends, with slightly longer ginger hair, the same freckles and eyes and an easy, lopsided half smile. Keep the same eye colour, hair colour and art style as reference 1: anime with clean ink lines and soft cel shading. Reference 1 shows the child at twelve; draw the same person at fourteen, and the difference in age must be obvious at a glance. Do not copy the body proportions or the face shape of reference 1: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face with a more defined chin and nose, and eyes noticeably smaller in the face. Still a young teenager, not an adult. The same school uniform and open school robe in the same colours, fitted to the new height. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-draconia-gown",
+  "refs": [
+   "originals/sheet-draconia-14.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a fourteen-year-old schoolgirl. Draw the same girl, with the same face, eyes, age, height and proportions, not older, no longer in school uniform but dressed for a winter ball: a pale sea-green gown in soft fabric with a little fine silver embroidery; her very long white-blonde hair and her two thin front braids stay, the back hair gathered with a small silver clasp. The dress is modest and suitable for a school dance for fourteen-year-olds: a high neckline, long or elbow-length sleeves, a full floor-length skirt, simple low shoes. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-hermione-gown",
+  "refs": [
+   "originals/sheet-hermione-14.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a fourteen-year-old schoolgirl. Draw the same girl, with the same face, eyes, age, height and proportions, not older, no longer in school uniform but dressed for a winter ball: a periwinkle-blue gown in flowing fabric; her curly brown hair is smoothed and pinned up in an elegant twist with a few loose curls. The dress is modest and suitable for a school dance for fourteen-year-olds: a high neckline, long or elbow-length sleeves, a full floor-length skirt, simple low shoes. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-parvati-gown",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/parvati-patil-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a young schoolgirl. Draw the same girl, with the same face, eyes, skin and hair colour, no longer in school uniform but dressed for a winter ball: a bright rose-pink gown with a thin gold trim and small gold bracelets; her long black braid is woven with a gold thread. She is drawn here at fourteen, two or three years older than in reference 1, noticeably taller with a longer face, still a young teenager. The dress is modest and suitable for a school dance for fourteen-year-olds: a high neckline, long or elbow-length sleeves, a full floor-length skirt, simple low shoes. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
  }
 ]

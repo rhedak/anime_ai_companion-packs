@@ -15,3 +15,8 @@ Second set (about 09:10, all first try): Harry and Hermione read clearly older, 
 
 `sheet-draconia-14.jpg` is the owner's own draw with Grok Imagine (chosen 23 December 2026 from several; prompt not recorded).
 The gflow sheet of the second set was renamed by the owner to `sheet-draconia-21.jpg`; it is not used.
+
+## Ball clothes (23 December 2026)
+The first gflow draw hit the bot check (not charged), so all three were drawn on Gemini's website (Nano Banana 3, 9:16, 1512x2688),
+one chat each, first try, with the prompts and references of `sheets.json` (`sheet-draconia-gown`, `sheet-hermione-gown`,
+`sheet-parvati-gown`). Gemini's weekly limit was 94% used before the first.
