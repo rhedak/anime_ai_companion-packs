@@ -38,5 +38,100 @@
   ],
   "aspect": "16:9",
   "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: an old neglected village graveyard at night: crooked weathered headstones without any writing, long grass, a bare yew tree, a small dark church to one side, a great stone cauldron-shaped tomb urn, pale moonlight and drifting mist, eerie but not gory. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ },
+ {
+  "name": "scene-badge-potter",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the black-haired boy of fourteen with round glasses. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. In a school corridor full of students who all wear plain round yellow badges, the girl stands very straight with her chin up, wearing a single round red badge with a gold lightning bolt on her green-trimmed robe. Housemates around her glare and turn away. In the foreground the boy has stopped and stares at her badge, surprised. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-badge-stinks",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the black-haired boy of fourteen with round glasses. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. In a school corridor the girl smirks and holds out an open box full of round badges to other students; the badges glow sickly green and yellow and show only a simple crossed-out lightning bolt. The boy walks past in the foreground, jaw tight, not looking at her. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-the-flask",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the black-haired boy of fourteen with round glasses. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. Late at night on a stone staircase lit by one torch, the girl holds out a small glass flask of thick murky potion to the boy with both hands, gripping it so hard her knuckles are white. She looks frightened and brave at once; he stares at the flask. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-ball-with-her",
+  "refs": [
+   "originals/sheet-draconia-gown.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen in a long pale green dress, reference 2 is the black-haired boy of fourteen with round glasses. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. A winter ball in a great hall hung with silver frost. The girl and the boy, who wears plain black formal robes with a white shirt, dance a formal waltz at a polite arm's length in the middle of the floor, her chin high, him glancing down at his feet. A ring of students watches in astonishment. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-under-the-lake",
+  "refs": [
+   "originals/sheet-draconia-14.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids. Copy their faces, hair and clothes. Deep in a dim green lake, a stone statue stands among waving water weed. Beside it the girl floats upright, fast asleep and peaceful with closed eyes, a soft rope loosely tied round her ankle, her long pale hair drifting up around her. Small bubbles and shafts of light from far above. A calm, dreamlike, magical picture, not frightening. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-the-potion",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/ch23_bathroom_whole_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids. Copy their faces, hair and clothes. Reference 2 is the place: copy its style and setting. In a disused old school washroom, a glass flask stands on the rim of a stone basin, smoking faintly with silver-grey vapour. The girl stands behind it with her arms folded and her chin lifted, defiant and a little scared, looking straight at the viewer. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-potion-wears-off",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the black-haired boy of fourteen with round glasses. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. At night in an old misty graveyard with crooked headstones, the girl kneels on the grass in a black school robe with yellow trim that is far too big for her, sleeves hanging over her hands, her long pale hair loose, looking up in shock. The boy stands beside her holding his wand, looking at her in disbelief. Cold moonlight. Eerie but nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-her-father",
+  "refs": [
+   "../malfoid-year2/originals/sheet-lucius-full.jpg",
+   "originals/sheet-draconia-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is her father, a tall man with long white-blond hair, reference 2 is the platinum-haired girl of fourteen with two thin braids. Copy their faces, hair and clothes. Reference 3 is the place: copy its style and setting. At night in an old misty graveyard, a tall man in a black hooded cloak has pushed back his hood and holds a smooth silver mask lowered in his hand, staring in shock at the girl, who is in the foreground seen from the side in a black school robe far too big for her, looking back at him, stricken. Other hooded masked figures stand dimly behind. Cold moonlight, nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-on-her-feet",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids. Copy their faces, hair and clothes. Reference 2 is the place: copy its style and setting. A solemn end-of-year feast in a great hall with long tables. Among seated students in green-trimmed robes, the girl alone stands upright, pale and determined, speaking up. The students around her stare or sneer. Seen from across the hall. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
+ },
+ {
+  "name": "scene-the-raised-glass",
+  "refs": [
+   "originals/sheet-draconia-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids. Copy their faces, hair and clothes. Reference 2 is the place: copy its style and setting. A solemn feast in a great hall. The girl sits among other students in green-trimmed robes who have all put their goblets down; she alone still holds her goblet raised, quiet and steady, looking straight at the viewer. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "aspect": "4:3"
  }
 ]

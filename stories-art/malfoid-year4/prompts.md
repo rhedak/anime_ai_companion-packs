@@ -29,3 +29,14 @@ each with one of the webcomic's place paintings as style reference.
 
 Sprites (step 4) and seven backgrounds were made locally with `fit_sheets.py`, `art.json`, `story_art.py` and, after `cut`,
 `pockets.py`; the face edits are FLUX.2 klein. `thinking` is skipped for Draconia, Ron and Hermione.
+
+## Scenes, first batch (23 December 2026, Gemini website)
+The ten scenes of `scenes.json` (4:3, 2304x1728), one chat each with Nano Banana 3; references and prompts are in that file. No refusals.
+Eight were kept from the first try. Two were drawn twice:
+- `scene-potion-wears-off`: the first draw left her in her own skirt. The second prompt ("Scene, potion wears off" below) spells out the
+  borrowed uniform.
+- `scene-her-father`: the same fault and the same fix.
+
+Scene, potion wears off (the prompt that was used): "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the platinum-haired girl of fourteen with two thin braids, reference 2 is the black-haired boy of fourteen with round glasses. Copy their faces and hair; do not copy her uniform. Reference 3 is the place: copy its style and setting. At night in an old misty graveyard with crooked headstones, the girl has just changed back from a magic disguise: she is still wearing a much bigger older boy's school uniform, which swamps her: a huge black robe with yellow trim pooling on the grass around her, its sleeves hanging far past her hands, a loose yellow and black tie, a baggy grey jumper and long baggy grey trousers bunched up. No skirt, no socks showing. She kneels on the grass, looking up in shock, her long pale hair loose. The boy stands beside her holding his wand, looking at her in disbelief. Cold moonlight. Eerie but nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+
+Scene, her father (the prompt that was used): "Wide 4:3 illustration for a children's school adventure story. Character sheets: reference 1 is the girl's father, a tall man with long white-blond hair, reference 2 is the platinum-haired girl of fourteen with two thin braids. Copy their faces and hair only; do not copy her uniform. Reference 3 is the place: copy its style and setting. At night in an old misty graveyard, the tall man in a black hooded cloak has pushed back his hood and holds a smooth silver mask lowered in his hand, staring in shock at his daughter. She is in the foreground seen from the side, wearing a much bigger older boy's school uniform that swamps her: a huge black robe with yellow trim trailing on the ground, sleeves hanging far past her hands, a loose yellow and black tie and long baggy grey trousers bunched at her feet. No skirt, no socks showing. She looks back at him, stricken. Other hooded masked figures stand dimly behind. Cold moonlight, nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
