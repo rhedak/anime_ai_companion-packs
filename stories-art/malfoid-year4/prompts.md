@@ -54,3 +54,6 @@ screen), and still came out 3:4.
 "I seem to be encountering an error" once and was made by Try again, unchanged. None were redrawn.
 Small things seen: in `the-goblet` every table wears the same colours; in `the-single-hair` the hair is too small to see; the runes
 round the basin are letter-like shapes.
+
+`the-cup` was drawn again: the first (`the-cup-first`) had both in sports clothes, which my prompt asked for. The book has them in robes,
+in the maze and in the graveyard, so the second prompt asks for school robes, matching `potion-wears-off`.
