@@ -9,9 +9,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
 W, H, NIGHT = 1200, 630, (18, 12, 38)
-TOP = 100  # rows cut off above, after scaling to the width: keeps both faces and the badge above the title
+TOP = 190  # rows cut off above, after scaling to the width: keeps the two dancers above the title
 
-art = Image.open(ROOT / "stories-src/malfoid-year4/scenes/badge-potter.webp").convert("RGB")
+art = Image.open(ROOT / "stories-src/malfoid-year4/scenes/ball-with-her.webp").convert("RGB")
 art = art.resize((W, round(art.height * W / art.width)), Image.LANCZOS)
 canvas = art.crop((0, TOP, W, TOP + H))
 
