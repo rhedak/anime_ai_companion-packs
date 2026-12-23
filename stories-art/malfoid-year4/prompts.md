@@ -57,3 +57,14 @@ round the basin are letter-like shapes.
 
 `the-cup` was drawn again: the first (`the-cup-first`) had both in sports clothes, which my prompt asked for. The book has them in robes,
 in the maze and in the graveyard, so the second prompt asks for school robes, matching `potion-wears-off`.
+
+## Review fixes, 23 December 2026 (Gemini, model Auto)
+
+New and redrawn pictures; every prompt and its references are in `scenes.json`.
+- New: the Cho gown sheet, the lake background, and the scenes badge-cedric, the-half-lift, the-ferret, the-top-box, the-pens,
+  after-the-lake, under-the-lake-hermione, under-the-lake-ron, graveyard-cedric, the-gold-thread, back-with-cedric,
+  back-with-her, cedric-asks and ball-with-cho.
+- Redrawn: under-the-lake, ball-with-her, potion-wears-off (third draw), her-in-the-woods and badge-potter, because they
+  did not match their text.
+- Drawn twice: the-top-box (the first had school robes in the summer holidays), both lake variants (the first showed three
+  hostages where the text has four).

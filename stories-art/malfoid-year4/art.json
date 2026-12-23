@@ -15,11 +15,13 @@
   { "id": "hermione", "sheet": "hermione-14", "height": 800, "head": 0.38, "face": [24, 30, 77, 78], "who": "girl", "skip": ["thinking"], "expressions": ["happy", "surprised", "angry", "sad", "thinking"], "curls": 0.075 },
   { "id": "hermione-gown", "sheet": "hermione-gown", "height": 800, "head": 0.38, "face": [24, 30, 77, 78], "who": "girl", "expressions": ["happy"], "curls": 0.075 },
   { "id": "parvati", "sheet": "parvati-gown", "height": 795, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 24, "slivers": true, "restoreHands": true },
+  { "id": "cho-gown", "sheet": "cho-gown", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
   { "id": "cho", "sheet": "cho", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
   { "id": "pettigrew", "sheet": "pettigrew", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "man", "expressions": [] }
  ],
  "backgrounds": {
-    "great-hall-ball": "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png",
+  "lake": "originals/bg-lake.jpg",
+  "great-hall-ball": "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png",
   "stadium": "originals/bg-stadium.jpg",
   "arena": "originals/bg-arena.jpg",
   "office": "originals/bg-office.jpg",
@@ -54,6 +56,20 @@
     "ball-with-hermione": "originals/scene-ball-with-hermione.jpg",
     "the-single-hair": "originals/scene-the-single-hair.jpg",
     "the-basin": "originals/scene-the-basin.jpg",
-    "the-cup": "originals/scene-the-cup.jpg"
+    "the-cup": "originals/scene-the-cup.jpg",
+    "badge-cedric": "originals/scene-badge-cedric.jpg",
+    "the-half-lift": "originals/scene-the-half-lift.jpg",
+    "the-ferret": "originals/scene-the-ferret.jpg",
+    "the-top-box": "originals/scene-the-top-box.jpg",
+    "the-pens": "originals/scene-the-pens.jpg",
+    "after-the-lake": "originals/scene-after-the-lake.jpg",
+    "under-the-lake-hermione": "originals/scene-under-the-lake-hermione.jpg",
+    "under-the-lake-ron": "originals/scene-under-the-lake-ron.jpg",
+    "graveyard-cedric": "originals/scene-graveyard-cedric.jpg",
+    "the-gold-thread": "originals/scene-the-gold-thread.jpg",
+    "back-with-cedric": "originals/scene-back-with-cedric.jpg",
+    "back-with-her": "originals/scene-back-with-her.jpg",
+    "cedric-asks": "originals/scene-cedric-asks.jpg",
+    "ball-with-cho": "originals/scene-ball-with-cho.jpg"
   }
 }

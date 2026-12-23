@@ -6,7 +6,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 672, 1152
-NAMES = ['draconia-14', 'harry-14', 'hermione-14', 'ron-14', 'draconia-gown', 'hermione-gown', 'parvati-gown',
+NAMES = ['draconia-14', 'harry-14', 'hermione-14', 'ron-14', 'draconia-gown', 'hermione-gown', 'parvati-gown', 'cho-gown',
          'cedric', 'cho', 'moody', 'voldemort-risen']
 sources = {n: os.path.join(HERE, 'originals', f'sheet-{n}.jpg') for n in NAMES}
 sources['pettigrew'] = os.path.join(HERE, '../../../malfoid-webcomic/bible/refs/pettigrew-front.png')
