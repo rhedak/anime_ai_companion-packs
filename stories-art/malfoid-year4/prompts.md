@@ -26,3 +26,6 @@ Cedric, Cho, Moody and the risen Voldemort, 9:16, one chat each, first try; prom
 
 The five backgrounds of `scenes.json` (stadium, arena, office, maze, graveyard; 16:9) were drawn the same day on Gemini's website,
 each with one of the webcomic's place paintings as style reference.
+
+Sprites (step 4) and seven backgrounds were made locally with `fit_sheets.py`, `art.json`, `story_art.py` and, after `cut`,
+`pockets.py`; the face edits are FLUX.2 klein. `thinking` is skipped for Draconia, Ron and Hermione.

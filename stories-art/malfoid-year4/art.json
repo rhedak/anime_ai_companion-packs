@@ -1,0 +1,30 @@
+{
+ "story": "../../stories-src/malfoid-year4",
+ "sheets": "sheets",
+ "masks": "masks",
+ "faceEdits": "face-edits",
+ "canvas": [560, 960],
+ "protagonist": { "id": "harry", "sheet": "harry-14", "curls": 0.16 },
+ "characters": [
+  { "id": "voldemort", "sheet": "voldemort-risen", "height": 930, "head": 0.34, "face": [30, 30, 70, 70], "who": "man", "expressions": [], "tolerance": 12, "slivers": true, "handPockets": true, "restoreHands": true },
+  { "id": "cedric", "sheet": "cedric", "height": 905, "head": 0.34, "face": [25, 40, 75, 80], "who": "boy", "expressions": [] },
+  { "id": "moody", "sheet": "moody", "height": 890, "head": 0.34, "face": [30, 40, 70, 80], "who": "man", "expressions": [] },
+  { "id": "ron", "sheet": "ron-14", "height": 850, "head": 0.34, "face": [29, 38, 74, 77], "who": "boy", "skip": ["thinking"], "expressions": ["happy", "surprised", "sad", "angry", "thinking"], "keep": "Keep all the freckles across his nose and both cheeks, clearly visible.", "curls": 0.16 },
+  { "id": "draconia", "sheet": "draconia-14", "height": 805, "head": 0.34, "face": [26, 45, 73, 83], "who": "girl", "skip": ["thinking"], "expressions": ["happy", "surprised", "shy", "angry", "sad", "thinking"], "tolerance": 12, "slivers": false, "handPockets": false, "restoreHands": true },
+  { "id": "draconia-gown", "sheet": "draconia-gown", "height": 805, "head": 0.34, "face": [26, 45, 73, 83], "who": "girl", "expressions": ["happy", "surprised", "shy", "angry", "sad"], "tolerance": 12, "slivers": false, "handPockets": false, "restoreHands": true },
+  { "id": "hermione", "sheet": "hermione-14", "height": 800, "head": 0.38, "face": [24, 30, 77, 78], "who": "girl", "skip": ["thinking"], "expressions": ["happy", "surprised", "angry", "sad", "thinking"], "curls": 0.075 },
+  { "id": "hermione-gown", "sheet": "hermione-gown", "height": 800, "head": 0.38, "face": [24, 30, 77, 78], "who": "girl", "expressions": ["happy"], "curls": 0.075 },
+  { "id": "parvati", "sheet": "parvati-gown", "height": 795, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 24, "slivers": true, "restoreHands": true },
+  { "id": "cho", "sheet": "cho", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
+  { "id": "pettigrew", "sheet": "pettigrew", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "man", "expressions": [] }
+ ],
+ "backgrounds": {
+  "stadium": "originals/bg-stadium.jpg",
+  "arena": "originals/bg-arena.jpg",
+  "office": "originals/bg-office.jpg",
+  "maze": "originals/bg-maze.jpg",
+  "graveyard": "originals/bg-graveyard.jpg",
+  "woods": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
+  "bathroom": "../../../malfoid-webcomic/bible/refs/places/ch23_bathroom_whole_master.png"
+ }
+}
