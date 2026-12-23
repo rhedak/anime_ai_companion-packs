@@ -1,0 +1,44 @@
+{
+  "years": [
+    {
+      "id": "malfoid-year1",
+      "short": "Year One",
+      "book": "Harry Potter and the Philosopher's Stone",
+      "card": "A girl on the next footstool at the robe shop asks if you fly. It is the start of a rivalry, or of something better.",
+      "youtube": "UjJwOStU7dI",
+      "page": {
+        "description": [
+          "You are Harry, newly told that you are a wizard. The first person your own age you meet is Draconia Malfoy, being pinned into school robes: proud, curious, and very sure of what her father says.",
+          "The year follows the events you know: the train, the Hat, the first flying lesson, a troll at Halloween, a mirror at Christmas, and whatever is being guarded behind the door on the third floor. What can change is her. How you answer her decides whether she stays your rival or ends the year as something else.",
+          "There is no romance in Year One. You are both eleven, and what is at stake is friendship."
+        ],
+        "choices": [
+          "What you say to her the first time, when you do not know who she is.",
+          "Whether you take the bait when she picks a fight, or find another way.",
+          "How you treat her when nobody is watching.",
+          "Whom you trust when it is time to go through the trapdoor."
+        ],
+        "open": ["fitting", "offered-hand", "under-the-hat", "remembrall", "three-headed-dog", "halloween-feast", "troll", "match-stands"]
+      }
+    },
+    {
+      "id": "malfoid-year2",
+      "short": "Year Two",
+      "book": "Harry Potter and the Chamber of Secrets",
+      "card": "Someone is opening the Chamber of Secrets, and her father has slipped something into a Weasley's cauldron.",
+      "youtube": "XxM2s0kW8v0"
+    },
+    {
+      "id": "malfoid-year3",
+      "short": "Year Three",
+      "book": "Harry Potter and the Prisoner of Azkaban",
+      "card": "A prisoner is loose, a Time-Turner is in use, and Draconia may help you break the rules or catch you at it."
+    },
+    {
+      "id": "malfoid-year4",
+      "short": "Year Four",
+      "book": "Harry Potter and the Goblet of Fire",
+      "card": "Your name comes out of the Goblet. There are badges, three tasks, and a ball you need a partner for."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ This repository keeps the plain frames a pack is built from. Publishing turns on
 
 ## Licence
 
-[MIT](LICENSE), the same licence as anime_ai_companion. It covers this repository and the original-character packs (Franzi and Risa). **Excluded from that licence:** **`packs-src/miku/`** (Hatsune Miku is Crypton Future Media's character, shown as unofficial fan art for non-commercial use under the Piapro Character License; see that folder's `NOTICE.md`; the app downloads it on request and it is not part of the app's own files) and **`packs-src/draconia-uniform/`, `packs-src/draconia-vest/`, and `packs-src/draconia-gown/`** (Draconia Malfoid is an unofficial, non-commercial fan character loosely inspired by Draco Malfoy, not affiliated with Warner Bros. or Wizarding World; these packs may not be used commercially, and any of them will be taken down on request, contact rhedak00@yahoo.de; see the `NOTICE.md` in each folder). **`stories-src/malfoid-year1/`** is excluded too: an unofficial, non-commercial fan story based on Harry Potter, not affiliated with J.K. Rowling, Warner Bros. or Wizarding World, taken down on request (see its `NOTICE.md`), and so is **`site/play/malfoid-year1/`**, that story's share page and preview picture, on the same terms. The same holds for **`stories-src/malfoid-year2/`** and its share page **`site/play/malfoid-year2/`** (its NOTICE.md), **`stories-src/malfoid-year3/`** with **`site/play/malfoid-year3/`**, and **`stories-src/malfoid-year4/`** with **`site/play/malfoid-year4/`**.
+[MIT](LICENSE), the same licence as anime_ai_companion. It covers this repository and the original-character packs (Franzi and Risa). **Excluded from that licence:** **`packs-src/miku/`** (Hatsune Miku is Crypton Future Media's character, shown as unofficial fan art for non-commercial use under the Piapro Character License; see that folder's `NOTICE.md`; the app downloads it on request and it is not part of the app's own files) and **`packs-src/draconia-uniform/`, `packs-src/draconia-vest/`, and `packs-src/draconia-gown/`** (Draconia Malfoid is an unofficial, non-commercial fan character loosely inspired by Draco Malfoy, not affiliated with Warner Bros. or Wizarding World; these packs may not be used commercially, and any of them will be taken down on request, contact rhedak00@yahoo.de; see the `NOTICE.md` in each folder). **`stories-src/malfoid-year1/`** is excluded too: an unofficial, non-commercial fan story based on Harry Potter, not affiliated with J.K. Rowling, Warner Bros. or Wizarding World, taken down on request (see its `NOTICE.md`), and so is **`site/play/malfoid-year1/`**, that story's share page and preview picture, on the same terms. The same holds for **`stories-src/malfoid-year2/`** and its share page **`site/play/malfoid-year2/`** (its NOTICE.md), **`stories-src/malfoid-year3/`** with **`site/play/malfoid-year3/`**, and **`stories-src/malfoid-year4/`** with **`site/play/malfoid-year4/`**. The story pages under **`site/malfoid/`** are excluded on the same terms (its `NOTICE.md`).
 
 Each pack carries its own `NOTICE.md` and `credit.txt`, and those files are stored in the archive. The notice is the terms that travel with the pictures. `packs-src/miku/`, `packs-src/draconia-uniform/`, `packs-src/draconia-vest/`, and `packs-src/draconia-gown/` follow only the notice in their own folder. For the Franzi and Risa packs the notice includes this caveat about AI-made pictures, quoted from `packs-src/franzi-pajamas/NOTICE.md`:
 
@@ -78,6 +78,12 @@ Raise the version to change a published story: an installed copy is offered the 
 
 `malfoid-year1` (*Malfoid: Year One*) is an unofficial, non-commercial fan story based on *Harry Potter and the Philosopher's Stone*, and is
 excluded from the MIT licence: see its `NOTICE.md`.
+
+## Story pages
+
+`site/malfoid/` (the landing page and a page per year) is written by `python3 scripts/build-malfoid-pages.py` from
+`stories-art/malfoid-pages/pages.json`. Edit those, not the HTML. The gallery shows the loose story files a deploy puts in `site/stories/`;
+run `scripts/stage-demo-stories.sh` first to see them locally. A push does not deploy: run **Publish demo frames** for that.
 
 ## How the app consumes the index
 
