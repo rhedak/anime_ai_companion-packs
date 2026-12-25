@@ -61,15 +61,15 @@
     {
       "id": "malfoid-year4",
       "title": "Malfoid: Year Four",
-      "version": "1",
+      "version": "2",
       "sizes": {
-        "archiveBytes": 17622528,
-        "filesBytes": 17544894
+        "archiveBytes": 17736192,
+        "filesBytes": 17657970
       },
       "hashes": {
-        "sha256": "98f07afed9fd51797e0716e83cfbaae73c9a179d8023ab856a7fda8d403836f2"
+        "sha256": "633e425ecdcc66dedb969a0e853d8f222c1bb903efedad7b82013cb75c90c330"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year4-v1/story-malfoid-year4-v1.tar",
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year4-v2/story-malfoid-year4-v2.tar",
       "files": 100,
       "subtitle": "Harry's fourth year, with Draconia",
       "blurb": "An unofficial fan retelling of Harry's fourth year at Hogwarts in which Draco Malfoy is a girl: Draconia. A tournament, a ball and a graveyard: how Harry has treated her decides whose badge she wears, whether she is the thing he would miss most, and how far she will go for him. Carry over your Year Three, or start fresh. Some paths only open to a game carried over.",
