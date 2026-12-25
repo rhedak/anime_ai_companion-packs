@@ -1,0 +1,9 @@
+{
+  "source": "../originals/sheet-luna-wand.jpg",
+  "out": "../originals/sheet-luna.jpg",
+  "crop": [300, 170, 940, 810],
+  "area": [[425, 318], [495, 308], [598, 372], [668, 425], [672, 475], [636, 488], [574, 462], [428, 382]],
+  "seeds": [7, 11, 23],
+  "edit": "sheet-luna-wand-edit.png",
+  "prompt": "Remove the thin wooden wand that sticks out from behind the girl's ear. Where it was, show the plain white background and her wavy blonde hair continuing naturally. Keep her face, ear, eyes and earrings exactly as they are. Same clean line art and soft cel shading. Nothing else changes."
+}

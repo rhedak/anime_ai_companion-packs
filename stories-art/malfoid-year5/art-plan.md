@@ -20,6 +20,8 @@ older count of "9 held back". Add a sheet to `APPROVED` in `queue.sh` when the o
 `python3 draw.py sheets.json`: `umbridge`, `luna`, `kreacher`, `ginny-14`, `neville-15`, `sirius-home` (washed and in a house
 coat; Year Three's sheet is the man just out of prison). **Stop: the owner approves these six before anything is drawn from them.**
 
+Luna's sheet was drawn with her wand behind her ear; the owner had it taken out on 2026-12-26 (`fixes/sheet-luna-wand.json`, local FLUX, the drawing as it came is `originals/sheet-luna-wand.jpg`). Drawing the sheet again from `sheets.json` brings the wand back.
+
 ## Step 2. What is reused without drawing
 | Who or what | From |
 |---|---|
