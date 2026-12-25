@@ -42,15 +42,15 @@
     {
       "id": "malfoid-year3",
       "title": "Malfoid: Year Three",
-      "version": "4",
+      "version": "5",
       "sizes": {
-        "archiveBytes": 14807552,
-        "filesBytes": 14744104
+        "archiveBytes": 14808064,
+        "filesBytes": 14744550
       },
       "hashes": {
-        "sha256": "ba7866a7e983a3de6532f1979f428ef373d4f5a6dca71882aeaf21cb350fb5d8"
+        "sha256": "1762d68e4f25cf20e0e6a76010caadf4bb75d66f6c572ffd8d7bb9fb5c4497c1"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year3-v4/story-malfoid-year3-v4.tar",
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year3-v5/story-malfoid-year3-v5.tar",
       "files": 82,
       "subtitle": "Harry's third year, with Draconia",
       "blurb": "An unofficial fan retelling of Harry's third year at Hogwarts in which Draco Malfoy is a girl: Draconia. A murderer is loose, dementors guard the school, and how Harry treats Draconia decides whether she helps him sneak into Hogsmeade or catches him, keeps a friend's secret or tells it, and whether she stands with him on the night of a rescue. Carry over your Year Two, or start fresh.",
