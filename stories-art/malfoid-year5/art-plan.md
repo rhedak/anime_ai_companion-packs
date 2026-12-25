@@ -13,14 +13,15 @@ and it was used up on 25 December, so start on the 26th.
   A refusal is reported, not reworded around. **Downloading needs the owner's yes** (ask once per batch).
 
 ## Step 1. Sheets: the new people (6 draws)
-**The owner approved `umbridge` on 25 December 2026.** `queue.sh` therefore also draws `scene-held-in-the-office`, the one
-picture that needs only her sheet: 45 pictures are left for it and 8 wait for the other five sheets. This goes before any
-older count of "9 held back". Add a sheet to `APPROVED` in `queue.sh` when the owner approves it.
+**All six sheets are approved** (`umbridge` on 25 December 2026, the other five on 26 December 2026), so `queue.sh` draws
+every background, scene and ending. This goes before any older note of pictures held back for a sheet.
 
 `python3 draw.py sheets.json`: `umbridge`, `luna`, `kreacher`, `ginny-14`, `neville-15`, `sirius-home` (washed and in a house
-coat; Year Three's sheet is the man just out of prison). **Stop: the owner approves these six before anything is drawn from them.**
+coat; Year Three's sheet is the man just out of prison). The owner approved all six.
 
 Luna's sheet was drawn with her wand behind her ear; the owner had it taken out on 2026-12-26 (`fixes/sheet-luna-wand.json`, local FLUX, the drawing as it came is `originals/sheet-luna-wand.jpg`). Drawing the sheet again from `sheets.json` brings the wand back.
+Kreacher's eyes came out green and were made grey (`fixes/sheet-kreacher-eyes.py`; the drawing as it came is
+`originals/sheet-kreacher-green.jpg`). For the sprites: Neville's sheet has a faint shadow under his feet.
 
 ## Step 2. What is reused without drawing
 | Who or what | From |

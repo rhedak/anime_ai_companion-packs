@@ -6,7 +6,7 @@ set -e
 cd "$(dirname "$0")"
 python3 draw.py sheets.json
 # Sheets the owner has approved, space separated: pictures that use only these are drawn too.
-APPROVED="sheet-umbridge"
+APPROVED="sheet-umbridge sheet-luna sheet-kreacher sheet-ginny-14 sheet-neville-15 sheet-sirius-home"
 # shellcheck disable=SC2046
 python3 draw.py scenes.json $(APPROVED="$APPROVED" python3 -c "
 import json, os
