@@ -514,7 +514,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n[picture her-in-the-woods] *In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n[picture her-in-the-woods] **Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n[picture green-skull] *Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
+        "text": "*Ireland win, although it is Krum who catches the Snitch, and the campsite sings long into the night.*\n\n*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n[picture her-in-the-woods] *In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n[picture her-in-the-woods] **Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n[picture green-skull] *Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
       },
       "art": "green-skull"
     },
@@ -542,7 +542,7 @@
         }
       ],
       "summary": "The new Defence teacher, Moody, turns Draconia into a ferret in the entrance hall.",
-      "direction": "September, the entrance hall. Draconia, showing off for her house, says something nasty about Ron's family and draws her wand as Harry turns away. The new Defence teacher, Alastor Moody, scarred, with a wooden leg and a magical eye that looks every way at once, turns her into a white ferret and bounces her on the flagstones until Professor McGonagall stops him. She is changed back, humiliated and frightened, not injured. Later Moody teaches the forbidden curses and takes a special, friendly interest in Harry. Nobody suspects him. Stop for Harry's choice.",
+      "direction": "September, the entrance hall. Draconia, showing off for her house, says something nasty about Ron's family and draws her wand as Harry turns away. The new Defence teacher, Alastor Moody, scarred, with a wooden leg and a magical eye that looks every way at once, turns her into a white ferret and bounces her on the flagstones until Professor McGonagall stops him. She is changed back, humiliated and frightened, not injured. Later Moody teaches the forbidden curses and takes a special, friendly interest in Harry. Nobody suspects him. Stop for Harry's choice. If Harry and Draconia got on last year (trust 3 or more), she is not insulting Ron: she knocks aside a Slytherin's hex aimed at Harry's back and hexes him as he walks off, and that is what Moody punishes.",
       "branches": [
         {
           "intent": "Tell him to stop.",
@@ -578,7 +578,17 @@
       "script": {
         "speaker": "moody",
         "emotion": "angry",
-        "text": "*Draconia is telling the entrance hall what sort of house Ron lives in. You turn your back on her, and something cracks past your ear.*\n\n[picture the-ferret] *\"Not behind his back!\" The new Defence teacher stumps across the floor, and where she stood there is a small white ferret, going up in the air and down again.*\n\n*That week he shows your class three curses that nobody is allowed to use, and afterwards asks you to tea. You think he is the best teacher you have had in a while.*"
+        "text": "*Draconia is telling the entrance hall what sort of house Ron lives in. You turn your back on her, and something cracks past your ear.*\n\n[picture the-ferret] *\"Not behind his back!\" The new Defence teacher stumps across the floor, and where she stood there is a small white ferret, going up in the air and down again.*",
+        "variants": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "*A sixth-year in a Slytherin scarf raises his wand at your back on the stairs. It goes off and misses: Draconia has knocked his arm up, and as he walks away from her, muttering about traitors, she sends a hex after him.*\n\n[picture the-ferret] *\"Not behind his back!\" The new Defence teacher stumps across the floor, and where she stood there is a small white ferret, going up in the air and down again.*"
+          }
+        ]
       },
       "art": "the-ferret"
     },
@@ -606,12 +616,12 @@
         }
       ],
       "summary": "The Goblet of Fire gives Cedric, Fleur and Krum, and then a fourth name: Harry. Almost nobody believes he did not put it in, and Ron is the worst of it.",
-      "direction": "Halloween. The Goblet of Fire has chosen Cedric Diggory, Fleur Delacour and Viktor Krum, and then throws out Harry's name. He did not put it in; he is too young. The Goblet's choice is a binding magical contract and he has to compete. Ron believes he did it and hid it from him, and is hurt and cold. Hermione believes him. Draconia watches from the Slytherin table; what she makes of it shows in her face and nowhere else. Stop for Harry's choice.",
+      "direction": "Halloween. The Goblet of Fire has chosen Cedric Diggory, Fleur Delacour and Viktor Krum, and then throws out Harry's name. He did not put it in; he is too young. The Goblet's choice is a binding magical contract and he has to compete. Ron believes he did it and hid it from him, and is hurt and cold. Hermione believes him. Draconia watches from the Slytherin table; what she makes of it shows in her face and nowhere else. Stop for Harry's choice. Cho Chang, the Ravenclaw Seeker, a year above Harry and a friend of Cedric, is one of the few who does not look away.",
       "branches": [
         {
-          "intent": "Tell Ron the truth once more.",
+          "intent": "Tell Ron the truth.",
           "nextBeat": "badges",
-          "label": "Tell Ron the truth once more.",
+          "label": "Tell Ron the truth.",
           "reply": "*\"I didn't put it in.\" \"Course not,\" says Ron to the ceiling. \"Night, then.\" It is the longest night you have had at Hogwarts.*"
         },
         {
@@ -637,7 +647,7 @@
           "intent": "Smile back at Cho, the one friendly face.",
           "nextBeat": "badges",
           "label": "Smile back at Cho, the one friendly face.",
-          "reply": "*She is one of the few who does not look away. \"Good luck,\" she says on the stairs, though she is wearing his badge. \"I mean it.\"*",
+          "reply": "*She is one of the few who does not look away. \"Good luck,\" she says on the stairs, a little awkwardly, because she is Cedric's friend too. \"I mean it.\"*",
           "affection": {
             "cho": 1
           }
@@ -646,7 +656,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "[picture the-goblet] *Since October there have been guests: a blue carriage full of students from France, a black ship full of them from the north, and a golden line round the Goblet that nobody under seventeen can cross.*\n\n[picture the-goblet] *Three names come out of the Goblet, and three champions go through the little door. Then the fire turns red again and spits out one more scrap of parchment.*\n\n[picture the-goblet] **Dumbledore:** \"Harry Potter.\"\n\n*Nobody claps. Later, in the dormitory, Ron is lying on his bed with his back half turned.*\n\n**Ron:** \"You could've told me how you did it. That's all.\"\n\n*Hermione finds you next morning with toast wrapped in a napkin. She, at least, has not asked.*",
+        "text": "*In September the new teacher, Moody, showed your class three curses that nobody is allowed to use, and afterwards asked you to tea. You think he is the best teacher you have had in a while.*\n\n[picture the-goblet] *Since October there have been guests: a blue carriage full of students from France, a black ship full of them from the north, and a golden line round the Goblet that nobody under seventeen can cross.*\n\n[picture the-goblet] *Three names come out of the Goblet, and three champions go through the little door. Then the fire turns red again and spits out one more scrap of parchment.*\n\n[picture the-goblet] **Dumbledore:** \"Harry Potter.\"\n\n*Nobody claps. On your way to the little door one face does not turn hostile: Cho Chang, the Ravenclaw Seeker, a year above you.*\n\n*Later, in the dormitory, Ron is lying on his bed with his back half turned.*\n\n**Ron:** \"You could've told me how you did it. That's all.\"\n\n*Hermione finds you next morning with toast wrapped in a napkin. She, at least, has not asked.*",
         "also": [
           {
             "requires": {
@@ -654,7 +664,7 @@
                 "warned"
               ]
             },
-            "text": "*Something will happen at the tournament, she said. You think she is thinking of it too.*"
+            "text": "*You keep hearing Draconia in the wood: something was going to happen at your tournament. You wonder whether she is thinking of it too.*"
           }
         ]
       },
@@ -1521,7 +1531,7 @@
       "script": {
         "speaker": "parvati",
         "emotion": "happy",
-        "text": "*Parvati looks very pretty and very pleased to be a champion's partner, for about a quarter of an hour.*\n\n*Cho goes by with Cedric. Hermione goes by with Viktor Krum, and Ron makes a noise like a kettle. Draconia is by the far wall with her house.*"
+        "text": "*With two days to go and nobody else to ask, you ask Parvati Patil, who says yes at once.*\n\n*Parvati looks very pretty and very pleased to be a champion's partner, for about a quarter of an hour.*\n\n*Cho goes by with Cedric. Hermione goes by with Viktor Krum, and Ron makes a noise like a kettle. Draconia is by the far wall with her house.*"
       }
     },
     {
@@ -2588,7 +2598,7 @@
                 "plot_stopped"
               ]
             },
-            "text": "*At least, you think, she is in a stand with the whole school round her, and not here.*"
+            "text": "*At least, you think, Draconia is in a stand with the whole school round her, and not here.*"
           }
         ]
       },

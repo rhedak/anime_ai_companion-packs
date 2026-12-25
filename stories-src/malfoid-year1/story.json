@@ -205,6 +205,10 @@
       "name": "Number Four, Privet Drive",
       "bg": "privet-drive",
       "placeholderGradient": "linear-gradient(165deg, #5a6a7a 0%, #9aa4ac 45%, #8a9a6a 85%, #3a3a34 100%)"
+    },
+    "dungeon-stairs": {
+      "name": "The top of the dungeon stairs",
+      "placeholderGradient": "linear-gradient(170deg, #1c1a16 0%, #3a3426 45%, #1f3a2c 100%)"
     }
   },
   "startBeat": "malkins",
@@ -297,7 +301,7 @@
             "train_refused"
           ],
           "label": "Refuse her hand and tell her Ron is worth ten of her.",
-          "reply": "*You keep your hands in your pockets and tell her Ron is worth ten of her. Her hand drops. Her cheeks go pink, and she tells you, very coldly, that you'll be sorry you chose like that, and sweeps out with Crabbe and Goyle behind her. Ron grins at you through a mouthful of Chocolate Frog.*"
+          "reply": "*You keep your hands in your pockets and tell her Ron is worth ten of her. Her hand drops. Her cheeks go pink, and she tells you, very coldly, that you'll be sorry you chose like that, and sweeps out with Crabbe and Goyle behind her. Ron grins at you through a mouthful of Chocolate Frog.* **Ron:** \"Worth ten of her. Say that again when my brothers are listening.\""
         },
         {
           "intent": "Refuses her hand but politely, without insulting her, leaving a door open",
@@ -310,7 +314,7 @@
             "train_door_open"
           ],
           "label": "Decline politely: you'd rather make up your own mind, but no hard feelings.",
-          "reply": "*You tell her you'd rather make up your own mind about people, but no hard feelings. She looks at you as if nobody has ever told her no so politely. Then she nods, once, and goes. Ron lets out a breath he seems to have been holding since the door opened.*"
+          "reply": "*You tell her you'd rather make up your own mind about people, but no hard feelings. She looks at you as if nobody has ever told her no so politely. Then she nods, once, and goes. Ron lets out a breath he seems to have been holding since the door opened.* *Then he watches the door slide shut.* **Ron:** \"No hard feelings? With a Malfoy? You'll learn.\""
         },
         {
           "intent": "Shakes her hand, but still stands up for Ron",
@@ -323,7 +327,7 @@
             "train_shook_hand"
           ],
           "label": "Shake her hand, and tell her to leave Ron alone.",
-          "reply": "*You shake her hand and tell her to leave Ron alone. Her grip is cool and firm, and she smiles as if she has won something. She leaves Ron alone, more or less. Ron doesn't say much for the rest of the journey.*"
+          "reply": "*You shake her hand and tell her to leave Ron alone. Her grip is cool and firm, and she smiles as if she has won something. She leaves Ron alone, more or less. Ron doesn't say much for the rest of the journey.* *As the train begins to slow, he looks at your right hand.* **Ron:** \"You can wash that, you know. There's a whole lake coming.\""
         }
       ],
       "script": {
@@ -370,39 +374,7 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*Little boats carry the first-years across a black lake towards a castle full of lit windows. Professor McGonagall, stern in emerald robes, leads you into a hall where candles float beneath a ceiling that looks exactly like the night sky.*\n\n*One by one, names are called and a patched old hat is set on each head. Hermione Granger: Gryffindor. Neville Longbottom: Gryffindor, after a long wait. Draconia Malfoy: the hat has barely brushed her braids before it calls out Slytherin, and she walks to the green table as if she had always known.*\n\n[picture under-the-hat] *Then it is your turn. The brim drops over your eyes, and a small voice hums inside your head, in no hurry at all. There is a lot in you, it muses. It wonders whether Slytherin might be the place to make something of it.*",
-        "also": [
-          {
-            "before": true,
-            "text": "*Goyle reaches for the sweets, Scabbers bites him, and the three of them leave in a hurry.*"
-          },
-          {
-            "requires": {
-              "flags": [
-                "train_refused"
-              ]
-            },
-            "before": true,
-            "text": "*Ron is pink with delight until the train begins to slow.*\n\n**Ron:** \"Worth ten of her. Say that again when my brothers are listening.\""
-          },
-          {
-            "requires": {
-              "flags": [
-                "train_door_open"
-              ]
-            },
-            "before": true,
-            "text": "*Ron watches the door slide shut.*\n\n**Ron:** \"No hard feelings? With a Malfoy? You'll learn.\""
-          },
-          {
-            "requires": {
-              "flags": [
-                "train_shook_hand"
-              ]
-            },
-            "before": true,
-            "text": "*Ron is quiet until the train begins to slow. Then he looks at your right hand.*\n\n**Ron:** \"You can wash that, you know. There's a whole lake coming.\""
-          }
-        ]
+        "also": []
       },
       "art": "under-the-hat"
     },
@@ -475,8 +447,8 @@
       "id": "seeker",
       "day": 1,
       "when": "September 1991",
-      "timeOfDay": "Evening",
-      "locationId": "great-hall",
+      "timeOfDay": "Afternoon",
+      "locationId": "lawn",
       "cast": [
         {
           "id": "draconia",
@@ -548,8 +520,8 @@
       "id": "grounded",
       "day": 1,
       "when": "September 1991",
-      "timeOfDay": "Evening",
-      "locationId": "great-hall",
+      "timeOfDay": "Afternoon",
+      "locationId": "lawn",
       "cast": [
         {
           "id": "draconia",
@@ -642,7 +614,7 @@
             "hexed_early"
           ],
           "label": "At breakfast, hex her for setting you up.",
-          "reply": "*At breakfast you walk straight up to the Slytherin table and hex her. Her porridge spoon flies across the hall, Pansy shrieks, and Professor McGonagall is there before it lands. Ten minutes later you are standing in her office.*"
+          "reply": "*At breakfast you walk straight up to the Slytherin table and hex her. Her porridge spoon flies across the hall, Pansy shrieks, and Professor McGonagall is there before it lands. Ten minutes later you are standing in her office.* *She does not raise her voice. Raise your wand against another student again, she says, and you will be on the train home.*"
         }
       ],
       "script": {
@@ -689,7 +661,7 @@
             "hexed_early"
           ],
           "label": "As she turns to go, hex her for the whole evening.",
-          "reply": "*As she turns to go, you hex her for the whole evening. She stumbles against the banister, and when she looks back her face is hurt, and then very cold. Somebody tells. In the morning, Professor McGonagall sends for you.*"
+          "reply": "*As she turns to go, you hex her for the whole evening. She stumbles against the banister, and when she looks back her face is hurt, and then very cold. Somebody tells. In the morning, Professor McGonagall sends for you.* *She does not raise her voice. Raise your wand against another student again, she says, and you will be on the train home.*"
         }
       ],
       "script": {
@@ -735,7 +707,7 @@
             "troll_teacher"
           ],
           "label": "Find a prefect and tell them.",
-          "reply": "*You find Percy and tell him. He goes very white, straightens his badge, and marches off to find a teacher. Then you and Ron are swept upstairs with everyone else, thinking about Hermione the whole way.*"
+          "reply": "*You find Percy and tell him. He goes very white, straightens his badge, and marches off to find a teacher. Then you and Ron are swept upstairs with everyone else, thinking about Hermione the whole way.* *Professor McGonagall finds Hermione and the troll before anything worse than a smashed sink happens. The next morning Hermione stops by your table, a little stiffly, to say she knows who sent help. Ron says sorry, more or less. It is not quite friendship, but it is the start of it.*"
         }
       ],
       "script": {
@@ -753,15 +725,6 @@
           }
         ],
         "also": [
-          {
-            "requires": {
-              "flags": [
-                "hexed_early"
-              ]
-            },
-            "before": true,
-            "text": "*Professor McGonagall had you in her office the morning you hexed Draconia Malfoy. She did not raise her voice. Raise your wand against another student again, she said, and you will be on the train home.*"
-          },
           {
             "requires": {
               "flags": [
@@ -795,6 +758,15 @@
             },
             "before": true,
             "text": "*Twice you have caught Draconia looking along the third-floor corridor. When she sees that you see her, she sniffs and walks off.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "skipped_duel"
+              ]
+            },
+            "text": "*Neville, who has taken to getting lost after his toad, swears there is an enormous dog with three heads behind the locked door on the third floor. Nobody believes him but you.*",
+            "before": true
           }
         ]
       },
@@ -894,17 +866,7 @@
             "text": "[picture broom-bucking] *November, cold and bright: Gryffindor against Slytherin, your first match, and you can barely eat. Halfway through, your Nimbus suddenly bucks and rolls as if it wants you off. Across the pitch Hermione sees Snape staring at you, lips moving, and runs to set his robes alight. The broom calms. You dive, almost swallow the Snitch, and Gryffindor win.*\n\n*Afterwards, over rock cakes at Hagrid's hut, the three of you argue about Snape. Hagrid won't hear a word against him, tells you to forget the three-headed dog (its name, it turns out, is Fluffy), and in the middle of it lets a name slip: Nicolas Flamel. Then he looks as if he would like to bite off his own tongue.*"
           }
         ],
-        "also": [
-          {
-            "requires": {
-              "flags": [
-                "troll_teacher"
-              ]
-            },
-            "before": true,
-            "text": "*Percy hurried the Gryffindors upstairs, and Professor McGonagall found Hermione and the troll before anything worse than a smashed sink happened. The next morning Hermione stopped by your table, a little stiffly, to say she knew who had sent help. Ron said sorry, more or less. It is not quite friendship, but it is the start of it.*"
-          }
-        ]
+        "also": []
       },
       "art": {
         "id": "match-stands",
@@ -980,7 +942,7 @@
                 "draconia": 2
               }
             },
-            "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n[picture mirror-alone] *Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n[picture mirror-family] *Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"\n\n*On your way back you pass the Owlery. Hedwig is restless: nobody has given her a single letter to carry all Christmas.*"
+            "text": "*Before the holidays Draconia made a remark in Potions about people who had no home to go to, and left for the Manor with her trunk. Hermione has gone home too, so it is you and Ron in an almost empty tower.*\n\n*On Christmas morning there is a lumpy hand-knitted jumper from Mrs Weasley, and a parcel of silvery cloth with no name on it, only a note: it belonged to your father. When you put it on, you vanish.*\n\n[picture mirror-alone] *Under the Cloak you find, in a dusty classroom, a tall mirror. In it you are not alone: your mother and father stand behind you, smiling and waving. You come back the next night, and the night after that.*\n\n[picture mirror-family] *Tonight someone is sitting on a desk behind you. Professor Dumbledore.*\n\n**Dumbledore:** \"So you have found it, as others have before you. It shows nothing but what the one in front of it longs for most. It tells no truths and helps no one, and people have sat before it until there was nothing left of them. Tomorrow it goes somewhere new, Harry. I would ask you not to go looking for it.\"\n\n*On your way back you pass the Owlery. Your owl, Hedwig, is restless: nobody has given her a single letter to carry all Christmas.*"
           }
         ],
         "also": [
@@ -991,7 +953,7 @@
               ]
             },
             "before": true,
-            "text": "*Before she left for the holidays, Hermione made you promise to go on looking for Flamel, and then made Ron promise to make you.*"
+            "text": "*Before she went home, Hermione made you promise to go on looking for Flamel, and then made Ron promise to make you.*"
           }
         ]
       },
@@ -1025,7 +987,7 @@
             "neville_helped"
           ],
           "label": "Help Neville up and ignore her.",
-          "reply": "*You get Neville up, take his arm, and help him hop off towards the common room without giving Draconia so much as a glance. Hermione undoes the jinx in a moment. Behind you, Pansy has stopped laughing.*"
+          "reply": "*You get Neville up, take his arm, and help him hop off towards the common room without giving Draconia so much as a glance. Hermione undoes the jinx in a moment. Behind you, Pansy has stopped laughing.* *Neville thanks you twice, and looks at you as if you had done something large.*"
         },
         {
           "intent": "Challenges her about it, without attacking her",
@@ -1037,7 +999,7 @@
             "called_her_out"
           ],
           "label": "Ask her if that was her idea of a fair fight.",
-          "reply": "*You ask her if that was her idea of a fair fight. Pansy laughs louder. Draconia doesn't. She goes pink, says it was only a joke, and walks away before anyone can see her face.*"
+          "reply": "*You ask her if that was her idea of a fair fight. Pansy laughs louder. Draconia doesn't. She goes pink, opens her mouth with something ready, and then looks at Neville, who has fallen over.*\n\n**Draconia:** \"He didn't even draw his wand.\" *She says it crossly, as if that were his fault. The counter-jinx follows, very fast.* \"My hand slipped.\" *Then she walks away before anyone can see her face.*"
         },
         {
           "intent": "Attacks her back with a spell",
@@ -1054,7 +1016,7 @@
             ]
           },
           "label": "Pay her back with a jinx of your own.",
-          "reply": "*You jinx her right back. Her own legs snap together and she topples into Pansy with a shriek. Neville stares at you as if you had grown a second head, and somewhere behind you a prefect starts shouting for a teacher.*"
+          "reply": "*You jinx her right back. Her own legs snap together and she topples into Pansy with a shriek. Neville stares at you as if you had grown a second head, and somewhere behind you a prefect starts shouting for a teacher.* *When she gets up her face has nothing in it at all. She will not forget that.*"
         },
         {
           "intent": "Attacks her back with a spell",
@@ -1161,36 +1123,8 @@
       "script": {
         "speaker": "hagrid",
         "emotion": "happy",
-        "text": "*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*In February Professor Snape, of all people, insists on refereeing Gryffindor's match against Hufflepuff. Not long after, from the edge of the forest, you hear him corner Professor Quirrell and ask where his loyalties lie.*\n\n[picture dragon-egg] *Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n[picture dragon-egg] **Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n[picture dragon-hatched] *Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron's brother Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*",
-        "also": [
-          {
-            "requires": {
-              "flags": [
-                "neville_helped"
-              ]
-            },
-            "before": true,
-            "text": "*Hermione takes the jinx off. Neville thanks you twice, and looks at you as if you had done something large.*"
-          },
-          {
-            "requires": {
-              "flags": [
-                "called_her_out"
-              ]
-            },
-            "before": true,
-            "text": "*She opens her mouth with something ready. Then she looks at Neville, who has fallen over.*\n\n**Draconia:** \"He didn't even draw his wand.\" *She says it crossly, as if that were his fault. The counter-jinx follows, very fast.* \"My hand slipped.\""
-          },
-          {
-            "requires": {
-              "flags": [
-                "jinxed_back"
-              ]
-            },
-            "before": true,
-            "text": "*Your jinx takes her at the ankles and she lands on her knees on the flagstones, in front of everyone. When she gets up her face has nothing in it at all. She will not forget that.*"
-          }
-        ]
+        "text": "*A Chocolate Frog card finally tells you who Nicolas Flamel is: the maker of the Philosopher's Stone, which turns metal into gold and makes a drink that keeps you alive. That is what the dog is guarding, and you are sure Snape wants it.*\n\n*In February Professor Snape, of all people, insists on refereeing Gryffindor's match against Hufflepuff. Not long after, from the edge of the forest, you hear him corner Professor Quirrell and ask where his loyalties lie.*\n\n[picture dragon-egg] *Spring comes with exams on the horizon, and Hagrid with a secret: he won a dragon's egg from a hooded stranger in a pub. One afternoon it hatches on his table. Norbert, a Norwegian Ridgeback, sneezes sparks and bites Ron's hand.*\n\n[picture dragon-egg] **Hagrid:** \"Will yeh look at him? He's smilin' at me, he is!\"\n\n[picture dragon-hatched] *Something moves at the window: platinum hair, a pale startled face, gone in a flash. Draconia has seen everything.*\n\n*Ron writes to his brother Charlie, who works with dragons, and Charlie writes back. His friends can collect the dragon from the top of the tallest tower at midnight on Saturday.*",
+        "also": []
       },
       "art": "dragon-hatched"
     },
@@ -1265,7 +1199,7 @@
             "asked_flying"
           ],
           "label": "Ask her what the castle looks like from the air at night.",
-          "reply": "*You ask her what the castle looks like from the air at night. For a while she doesn't answer. Then she tells you: the windows like a hundred candles, the lake as black as ink, the wind so cold up there you can't feel your face. Her breathing slows while she talks.*"
+          "reply": "*You ask her what the castle looks like from the air at night. She is quiet for so long that you think she will not answer.*\n\n**Draconia:** \"Black. All of it, except the windows. You can't see where the lake stops.\" *She is talking faster now: the windows like a hundred candles, the wind so cold up there that you can't feel your face.* \"If you go up high enough on a clear night...\" *She remembers who you are.* \"You'd probably fall off.\""
         },
         {
           "intent": "Says little and watches the way",
@@ -1283,7 +1217,7 @@
             "mocked_forest"
           ],
           "label": "Ask if she wants her father to come and hold her hand.",
-          "reply": "*You ask if she wants her father to come and hold her hand. She stops. You see her face in the lantern light for a moment, and then she walks on ahead with Fang, faster than before, and says nothing more at all.*"
+          "reply": "*You ask if she wants her father to come and hold her hand. She stops. You see her face in the lantern light for a moment.*\n\n**Draconia:** \"My father would have this forest cut down by morning.\" *Then she walks on ahead with Fang, faster than before, and it is the last thing she says to you for some time.*"
         }
       ],
       "script": {
@@ -1334,7 +1268,7 @@
             }
           },
           "label": "Stand your ground, and tell Draconia to run for Hagrid.",
-          "reply": "*You step in front of her without thinking, and when you tell her to run for Hagrid your voice comes out steadier than you feel.*"
+          "reply": "*You step in front of her without thinking, and you do not take your eyes off the thing across the clearing.*"
         },
         {
           "intent": "Stands his ground, stays with Draconia, or tells her to run for Hagrid",
@@ -1345,7 +1279,7 @@
             }
           },
           "label": "Stand your ground, and tell Draconia to run for Hagrid.",
-          "reply": "*You step in front of her without thinking, and when you tell her to run for Hagrid your voice comes out steadier than you feel.*"
+          "reply": "*You step in front of her without thinking, and you do not take your eyes off the thing across the clearing.*"
         },
         {
           "intent": "Runs back the way they came",
@@ -1354,7 +1288,7 @@
           "setFlags": [
             "ran_back"
           ],
-          "reply": "*You turn and run, branches tearing at your robes, but your scar is burning so badly you can hardly see where you are going.*"
+          "reply": "*You turn to run, and your scar bursts into such pain that you can hardly see where you are going.*"
         },
         {
           "intent": "Goes after the hooded figure alone, deeper into the forest",
@@ -1367,26 +1301,7 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "[picture unicorn] *Deeper in, the unicorn lies dead in a clearing, white as moonlight. A hooded figure crawls out of the shadows, bends over it, and drinks. Then it raises its head towards you, and your scar blazes with pain.*",
-        "also": [
-          {
-            "requires": {
-              "flags": [
-                "asked_flying"
-              ]
-            },
-            "before": true,
-            "text": "*She is quiet for so long that you think she will not answer.*\n\n**Draconia:** \"Black. All of it, except the windows. You can't see where the lake stops.\" *She is talking faster now.* \"If you go up high enough on a clear night...\" *She remembers who you are.* \"You'd probably fall off.\""
-          },
-          {
-            "requires": {
-              "flags": [
-                "mocked_forest"
-              ]
-            },
-            "before": true,
-            "text": "**Draconia:** \"My father would have this forest cut down by morning.\" *It is the last thing she says to you for some time, and she walks further off than she needs to.*"
-          }
-        ]
+        "also": []
       },
       "art": "unicorn"
     },
@@ -1522,7 +1437,7 @@
       "day": 1,
       "when": "June 1992",
       "timeOfDay": "Evening",
-      "locationId": "great-hall",
+      "locationId": "dungeon-stairs",
       "cast": [
         {
           "id": "ron",
@@ -1560,7 +1475,7 @@
             }
           },
           "label": "Tell her the truth, all of it.",
-          "reply": "*You tell her everything: the dog, the Stone, Snape, the hooded thing in the Forest. She listens without interrupting once. Then she says, very calmly, that you had better not be wrong about Snape, and that she will be outside the portrait hole at eleven.*"
+          "reply": "*You tell her everything: the dog, the Stone, Snape, the hooded thing in the Forest. She listens without interrupting once, which you have never seen her do.*\n\n**Draconia:** \"Father would have me home by Friday.\" *She counts something off on her fingers, and stops.* \"What time?\" *Eleven, you tell her. She says, very calmly, that you had better not be wrong about Snape, and that she will be outside the portrait hole.*"
         },
         {
           "intent": "Tells her the whole truth about the Stone and asks for her help",
@@ -1617,7 +1532,7 @@
             }
           },
           "label": "Tell her you need the best flyer in the year.",
-          "reply": "*You tell her you need the best flyer in the year. She opens her mouth to say something cutting, and shuts it again. Then, very coolly, she says she will be outside the portrait hole at eleven, since somebody has to keep you alive.*"
+          "reply": "*You tell her you need the best flyer in the year. She opens her mouth to say something cutting, and shuts it again.*\n\n**Draconia:** \"The best flyer in the year.\" *She lets the words sit.* \"You admit it, then. In front of Weasley.\" *Ron makes a noise. You nod.* \"What time?\" *Eleven. Very coolly, she says she will be outside the portrait hole, since somebody has to keep you alive.*"
         },
         {
           "intent": "Praises her flying and says they need her for it",
@@ -1663,7 +1578,7 @@
             "dared_her"
           ],
           "label": "Dare her. Unless she's frightened.",
-          "reply": "*You dare her, unless she's frightened. Her eyes go cold. She tells you she doesn't take dares from Gryffindors who want to get themselves expelled, and sweeps off down the stairs. Ron looks delighted.*"
+          "reply": "*You dare her, unless she's frightened. Her eyes go cold.*\n\n**Draconia:** \"Frightened? I'm not the one with something to prove, Potter.\" *She tells you she doesn't take dares from Gryffindors who want to get themselves expelled, and sweeps off down the stairs. Ron looks delighted.*"
         }
       ],
       "script": {
@@ -1709,15 +1624,6 @@
           {
             "requires": {
               "flags": [
-                "dared_her"
-              ]
-            },
-            "before": true,
-            "text": "**Draconia:** \"Frightened? I'm not the one with something to prove, Potter.\" *She goes down the stairs and does not look back.*"
-          },
-          {
-            "requires": {
-              "flags": [
                 "draconia_refused",
                 "draconia_warned"
               ],
@@ -1726,20 +1632,7 @@
               ]
             },
             "before": true,
-            "text": "**Draconia:** \"I was out of bed for you people once, and you saw how that ended.\" *She picks up her books.* \"I am not going to be sent home for a rock.\""
-          },
-          {
-            "requires": {
-              "flags": [
-                "draconia_refused"
-              ],
-              "notFlags": [
-                "dared_her",
-                "draconia_warned"
-              ]
-            },
-            "before": true,
-            "text": "**Draconia:** \"No.\" *She thinks about it a moment longer than she means to.* \"If you're caught, I never heard any of this.\""
+            "text": "*Draconia was out of bed for you once, and you saw how that ended. You cannot really blame her.*"
           }
         ]
       },
@@ -1782,26 +1675,7 @@
         "speaker": "draconia",
         "emotion": "neutral",
         "text": "*Back in the tower you find the Cloak folded on your bed, with an unsigned note: just in case.*\n\n*Draconia is waiting outside the portrait hole, cloaked, arms folded. Ron mutters about trusting a Slytherin; she tells him exactly what she thinks of his manners.*\n\n*Neville has followed you out through the portrait hole, fists raised. Before Hermione can draw her wand, Draconia speaks to him in her coolest voice: this is about whatever was in the Forest, and he can trust them. Neville looks at her for a long moment, and steps aside.*\n\n*On the third floor the door stands open. The flute sends the dog to sleep. Through the trapdoor you land in Devil's Snare, and Hermione's bluebell flames free you.*\n\n[picture flying-keys-two] *Then a room full of winged keys. Draconia is in the air before you are, laughing in spite of herself. Between the two of you, the old silver key with the crumpled wing doesn't stand a chance.*",
-        "also": [
-          {
-            "requires": {
-              "flags": [
-                "told_truth"
-              ]
-            },
-            "before": true,
-            "text": "*She listens without interrupting, which you have never seen her do.*\n\n**Draconia:** \"Father would have me home by Friday.\" *She counts something off on her fingers, and stops.* \"What time?\""
-          },
-          {
-            "requires": {
-              "flags": [
-                "praised_flying"
-              ]
-            },
-            "before": true,
-            "text": "**Draconia:** \"The best flyer in the year.\" *She lets the words sit.* \"You admit it, then. In front of Weasley.\" *Ron makes a noise. You nod.* \"What time?\""
-          }
-        ]
+        "also": []
       },
       "art": "flying-keys-two"
     },
@@ -1859,7 +1733,7 @@
         }
       ],
       "summary": "A giant chessboard: Ron and Draconia, who learned chess from her father's tutors, argue their way across it; Ron still lets himself be taken so Harry can checkmate. Snape's puzzle of seven bottles lets only one through the black fire. Draconia goes back with Hermione to get Ron to the hospital wing and owl Dumbledore, and Harry goes on alone.",
-      "direction": "Stone pieces taller than they are. Ron takes the black knight, Harry a bishop, Hermione a castle and Draconia the other castle; she and Ron argue every move in furious whispers and are, annoyingly, both right. When Ron sees the move that wins he walks into it on purpose; Draconia tries to stop him, and the white queen smashes him to the floor; Harry checkmates. A troll lies already knocked out in the next room. Then purple flames behind and black flames ahead, seven bottles and a riddle. Hermione solves it: only enough for one through the black fire. Draconia offers to go, then says, too fast, that of course it should be Harry, and that he had better come back. She and Hermione drink the one that takes them back for Ron and an owl to Dumbledore. Let Harry react before he drinks.",
+      "direction": "Stone pieces taller than they are. Ron takes the black knight, Harry a bishop, Hermione a castle and Draconia the other castle; she and Ron argue every move in furious whispers and are, annoyingly, both right. When Ron sees the move that wins he walks into it on purpose; Draconia tries to stop him, and the white queen smashes him to the floor; Harry checkmates. A troll lies already knocked out in the next room. Then purple flames behind and black flames ahead, seven bottles and a riddle. Hermione solves it: only enough for one through the black fire. Draconia offers to go, then says, too fast, that of course it should be Harry, and that he had better come back. There is only enough of the bottle that leads back for one: Draconia takes it and goes back for Ron and an owl to Dumbledore, and Hermione waits. Let Harry react before he drinks.",
       "branches": [
         {
           "intent": "Drinks the potion and goes on through the black fire",
@@ -1871,7 +1745,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "thinking",
-        "text": "[picture chess-four] *A chessboard as big as a hall. Ron takes a knight's place, you a bishop's, Hermione and Draconia the two castles. Draconia, who has had chess tutors since she was six, argues every move with Ron in furious whispers, and the annoying thing is that they are usually both right.*\n\n*Near the end Ron goes pale. He has seen how to win, and it means letting the white queen take him. Draconia grabs at his sleeve and misses. The queen strikes him down, and you checkmate the king.*\n\n*Then seven bottles, black flames and a riddle. Hermione solves it: there is only enough for one to go on.*\n\n**Draconia:** \"I'll go.\" *A pause.* \"No. Of course it has to be you. You had better come back, Potter, or I shall never hear the end of it from Weasley.\""
+        "text": "[picture chess-four] *A chessboard as big as a hall. Ron takes a knight's place, you a bishop's, Hermione and Draconia the two castles. Draconia, who has had chess tutors since she was six, argues every move with Ron in furious whispers, and the annoying thing is that they are usually both right.*\n\n*Near the end Ron goes pale. He has seen how to win, and it means letting the white queen take him. Draconia grabs at his sleeve and misses. The queen strikes him down, and you checkmate the king.*\n\n*Then seven bottles, black flames and a riddle. Hermione solves it: there is only enough for one to go on.*\n\n**Draconia:** \"I'll go.\" *A pause.* \"No. Of course it has to be you. You had better come back, Potter, or I shall never hear the end of it from Weasley.\"\n\n**Hermione:** \"The round bottle takes one of us back.\"\n\n*Draconia already has it in her hand.* **Draconia:** \"Somebody has to fetch help for Weasley. Granger can wait here; she's better at it.\""
       },
       "art": "chess-four"
     },
