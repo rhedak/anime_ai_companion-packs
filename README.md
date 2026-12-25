@@ -92,8 +92,9 @@ python3 -m unittest scripts/test_clean_edges.py
 
 - It does not trim. On white, a pixel at the edge gets the colour of the outline next to it, at the opacity that looks the same on paper as
   before; on magenta only the colour is corrected, and the shape stays. The top of the script says how, and what it leaves alone.
-- It works on the finished files, so the masks and sheets are not needed. Run it after `compose`, once: every write of a lossy file costs a
-  little quality (`--quality`, 95).
+- It works on the finished files, so the masks and sheets are not needed. Run it after `compose`, once: cleaning a picture again takes
+  more off it (white hair suffers first), which is why `--write` needs a path. One run repeats its passes until nothing more comes off.
+- A lossy file loses a little quality when written (`--quality`; 90 for activity frames, 95 otherwise).
 - Look at the sheet before `--write`. A pale patch it is not sure about stays, so white hair keeps a few specks of paper.
 - A pack or story that is already published needs a higher version afterwards.
 

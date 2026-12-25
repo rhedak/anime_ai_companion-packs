@@ -1,4 +1,4 @@
-"""python3 -m unittest scripts/test_clean_edges.py   (drawn figures, so nothing here depends on the pictures in the repository)"""
+"""python3 -m unittest scripts/test_clean_edges.py   (drawn figures, except RealSprites, which reads pictures in the repository)"""
 import importlib.util
 import subprocess
 import sys
@@ -96,6 +96,13 @@ class White(unittest.TestCase):
         q = ce.clean_white(p)
         self.assertTrue((q[345:425, 102:126, 3] == 255).all())
 
+    def test_further_passes_touch_only_bare_paper(self):
+        done = ce.repeat(ce.clean_white, self.before, ce.bare_paper)
+        kept = ~ce.bare_paper(self.after)
+        self.assertTrue((done[kept] == self.after[kept]).all())
+        again = np.where(ce.bare_paper(done)[..., None], ce.clean_white(done), done)
+        self.assertFalse((ce.changed(done, again) > 24).any())
+
     def test_hole_in_pale_skin_is_closed(self):
         p = self.before.copy()
         p[60:62, 130:132] = 0
@@ -119,7 +126,7 @@ class RealSprites(unittest.TestCase):
             with self.subTest(name):
                 p = ce.load(path)
                 here = slice(y - r, y + r), slice(x - r, x + r)
-                was, now = p[here], ce.clean_white(p)[here]
+                was, now = p[here], ce.repeat(ce.clean_white, p, ce.bare_paper)[here]
                 light = (was[..., 3] >= ce.SOLID) & (was[..., :3].min(axis=2) > 120) & (was[..., :3].min(axis=2) < 250)
                 inner = light & (ce.ndi.distance_transform_edt(p[..., 3] > ce.CLEAR)[here] > 2.5)
                 self.assertLessEqual(int((inner & (now[..., 3] < 128)).sum()), 3)
@@ -175,6 +182,25 @@ class Files(unittest.TestCase):
             differ = (a != b).any(axis=2)
             differ[60:64, 120:150] = False
             self.assertFalse(differ.any())
+
+    def test_write_needs_a_path(self):
+        r = subprocess.run([sys.executable, SCRIPT, "--write"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 2)
+        self.assertIn("--write needs", r.stderr)
+
+    def test_out_keeps_the_folders_and_never_overwrites(self):
+        base = badly_cut(*draw(person, ce.WHITE))
+        with tempfile.TemporaryDirectory() as t:
+            t = Path(t)
+            for folder in ("in/x", "in/y"):
+                (t / folder).mkdir(parents=True)
+                ce.save(base, t / folder / "neutral.webp", True, 95)
+            run = lambda *a: subprocess.run([sys.executable, SCRIPT, *a, "--key", "white"], capture_output=True)
+            self.assertEqual(run(t / "in", "--out", t / "out").returncode, 0)
+            self.assertEqual(sorted(p.relative_to(t / "out").as_posix() for p in (t / "out").rglob("*.webp")),
+                             ["x/neutral.webp", "y/neutral.webp"])
+            self.assertEqual(run(t / "in/x", t / "in/y", "--out", t / "clash").returncode, 1)
+            self.assertFalse((t / "clash").exists())
 
 
 if __name__ == "__main__":

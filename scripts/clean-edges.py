@@ -3,7 +3,7 @@
 
     python3 scripts/clean-edges.py                               look only: what would change, for every sprite that needs it
     python3 scripts/clean-edges.py --sheet review.png            the same, and a before/after picture of the most changed spots
-    python3 scripts/clean-edges.py stories-src/malfoid-year3 --write        clean these files in place
+    python3 scripts/clean-edges.py stories-src/malfoid-year3 --write        clean these files in place (--write needs a path)
     python3 scripts/clean-edges.py packs-src/risa-tennis --out /tmp/cleaned  write the cleaned files somewhere else
 
 Give it files or folders; with none it takes stories-src/ and packs-src/. It picks the background from the path (see `key_for`);
@@ -17,6 +17,9 @@ How it stays off the drawing
   paper, so anything pale and thick, or pale among other pale things, is left as it is: a doubtful pixel stays.
   Magenta. The shape of those cut-outs is right and only the colour is stained, sometimes far into the hair. The stain is taken out of
   the colour and the opacity is kept, except where a pixel is mostly background.
+  Passes. A further pass still finds paper the one before left, so a picture gets passes until one changes nothing that can be seen,
+  all in memory, and is written once. On white, a further pass may only touch what still looks like bare paper (PAPER): a full one would
+  go on to eat into white hair and fingertips, and never come to an end. So do not clean a picture in a second run.
 """
 import argparse
 import re
@@ -29,6 +32,8 @@ from scipy import ndimage as ndi
 
 ROOT = Path(__file__).resolve().parent.parent
 WHITE, MAGENTA = (255, 255, 255), (255, 0, 255)
+PASSES = 12      # a stop in case the passes do not end (white sprites need up to 5, magenta ones 2)
+PAPER = 18       # on white, after the first pass, only pixels this close to the paper (colour distance) may change
 REACH = 3        # how deep into the outline a white fringe can go, in pixels
 CLEAR = 8        # opacity (of 255) up to which a pixel counts as background
 SOLID = 242      # opacity from which it counts as figure
@@ -342,6 +347,25 @@ def is_lossless(path):
     return head[8:16] == b"WEBPVP8L"
 
 
+def repeat(clean, rgba, may_change=None):
+    """`clean` applied until a pass changes nothing that can be seen. `may_change(picture)` limits where the passes after the first act."""
+    rgba = clean(rgba)
+    for _ in range(PASSES - 1):
+        after = clean(rgba)
+        if may_change:
+            after = np.where(may_change(rgba)[..., None], after, rgba)
+        if not (changed(rgba, after) > 24).any():
+            break
+        rgba = after
+    return rgba
+
+
+def bare_paper(rgba):
+    """Where the picture on white is all but white."""
+    a = rgba[..., 3:] / 255
+    return np.linalg.norm((rgba[..., :3] - np.array(WHITE, float)) * a, axis=2) < PAPER
+
+
 def base_of(path):
     """neutral.webp for neutral-blink.webp and neutral-talk2.webp: the picture they share everything but the face with."""
     m = re.fullmatch(r"(?!activity-)(.+)-(?:blink|talk\d+)", path.stem)
@@ -367,7 +391,10 @@ class Cleaner:
         return self.hair[group]
 
     def one(self, path, rgba):
-        return clean_white(rgba) if self.key_of(path) == "white" else clean_magenta(rgba, self.hair_of(path), "swimming" not in path.stem)
+        if self.key_of(path) == "white":
+            return repeat(clean_white, rgba, bare_paper)
+        hair, specks = self.hair_of(path), "swimming" not in path.stem
+        return repeat(lambda p: clean_magenta(p, hair, specks), rgba)
 
     def __call__(self, path):
         """The picture before and after. A blink or talk picture takes every pixel it shares with its base from the cleaned base, so the
@@ -417,30 +444,37 @@ def review(spots, out, size=90, scale=4, columns=6):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("paths", nargs="*", type=Path, help="files or folders (default: stories-src and packs-src)")
+    ap.add_argument("paths", nargs="*", type=Path, help="files or folders (default: stories-src and packs-src, to look only)")
     ap.add_argument("--key", choices=("auto", "white", "magenta"), default="auto", help="the background they were cut from")
     where = ap.add_mutually_exclusive_group()
     where.add_argument("--write", action="store_true", help="replace the files")
     where.add_argument("--out", type=Path, help="write the cleaned files into this folder, with the same folders inside")
     ap.add_argument("--sheet", type=Path, help="a before/after picture of the most changed spots")
-    ap.add_argument("--quality", type=int, default=95, help="for files that are lossy already (default 95)")
+    ap.add_argument("--quality", type=int, help="for files that are lossy already (default: 90 for activity frames, 95 otherwise)")
     args = ap.parse_args()
+    if args.write and not args.paths:
+        ap.error("--write needs the files or folders to clean: cleaning a picture again takes more off it")
 
-    files = []
+    files, inside = [], {}  # inside: each file's place under --out
     for p in args.paths or [ROOT / "stories-src", ROOT / "packs-src"]:
         if not p.exists():
             sys.exit(f"no such file or folder: {p}")
-        files += sorted(p.rglob("*.webp")) if p.is_dir() else [p]
+        for f in sorted(p.rglob("*.webp")) if p.is_dir() else [p]:
+            full = f.resolve()
+            files.append(full)
+            inside[full] = full.relative_to(ROOT) if full.is_relative_to(ROOT) else f.relative_to(p) if p.is_dir() else Path(f.name)
     clean = Cleaner(args.key)
-    files = [f.resolve() for f in files if clean.key_of(f)]
+    files = [f for f in dict.fromkeys(files) if clean.key_of(f)]
     files.sort(key=lambda f: (f.parent, (base_of(f) or f).stem, f.stem))
     if not files:
         sys.exit("nothing to clean here (give --key white or --key magenta for files outside stories-src and packs-src)")
+    if args.out and len({inside[f] for f in files}) < len(files):
+        sys.exit("two of these files would get the same place under --out: clean their folders one at a time")
 
     spots, total, done = [], {}, []
     for f, previous in zip(files, [None, *files]):
         if previous and previous.parent != f.parent:
-            flush(done, args.quality)  # only when a folder is finished: its pictures are read against each other
+            flush(done)  # only when a folder is finished: its pictures are read against each other
         before, after = clean(f)
         diff = changed(before, after)
         n = int((diff > 24).sum())
@@ -456,10 +490,11 @@ def main():
             continue
         target = f
         if args.out:
-            target = args.out / (f.relative_to(ROOT) if f.is_relative_to(ROOT) else f.name)
+            target = args.out / inside[f]
             target.parent.mkdir(parents=True, exist_ok=True)
-        done.append((after, target, is_lossless(f)))
-    flush(done, args.quality)
+        quality = args.quality or (90 if f.stem.startswith("activity-") else 95)
+        done.append((after, target, is_lossless(f), quality))
+    flush(done)
     for (folder, key), (n, px) in total.items():
         name = folder.relative_to(ROOT) if folder.is_relative_to(ROOT) else folder
         print(f"{str(name):58s} {key:8s} {n:4d} pictures  {px / n:7.0f} pixels changed in each")
@@ -470,9 +505,9 @@ def main():
         print("nothing written (--write replaces the files, --out <folder> writes them elsewhere)")
 
 
-def flush(done, quality):
+def flush(done):
     for picture in done:
-        save(*picture, quality)
+        save(*picture)
     done.clear()
 
 
