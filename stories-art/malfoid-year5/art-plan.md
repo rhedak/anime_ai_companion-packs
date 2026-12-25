@@ -34,7 +34,22 @@ more scenes if the allowance allows. Kreacher, Neville and the second batch can 
 ## Step 4. Cut the sprites (no draws, local)
 Copy Year Four's `fit_sheets.py` and `art.json`; `story_art.py`: `mask`, `cut`, `check`, `heads`, face boxes, `faces` (local
 FLUX), `paste`, `compose`. New sprites: `umbridge`, `bellatrix`, `luna`, `ginny`, `neville`, `kreacher`, `sirius` (replaces the
-copied Year Three one). `neutral` only, except Umbridge (`happy`, `angry`) and Sirius (`happy`, `sad`, `angry`).
+copied Year Three one). `neutral` only, except Umbridge (`happy`, `angry`), Sirius (`happy`, `sad`, `angry`) and Cho (below).
+
+**Cho's expressions:** she is already in the story, but with `neutral` only, which is a smile, so she smiles through the
+quarrel in `the_sneak`. Draw `happy`, `sad`, `angry`, `shy` and `surprised` (no `thinking`: it tends to read as sad). In the
+copied `art.json`, give `cho` those five in `expressions`; her sheet and face box (`[25, 40, 75, 80]`, head 0.34) are Year
+Four's and stay. Local FLUX, no gflow draws; look at all five in `expressions.png`.
+
+| Expression | For |
+|---|---|
+| `happy` | `valentine` (cast so already) |
+| `sad` | `the_sneak` (cast so already); what the brain picks when she talks about Cedric |
+| `angry` | the quarrel, when the brain has her answer back; her walking out on Valentine's Day |
+| `shy`, `surprised` | what the brain picks in its own scenes |
+
+`mistletoe` gets no cast: she is only there if Cedric died, and a cast shows on every route. Year Four casts her `happy`
+too and has only `neutral`; her `happy.webp` could go there the next time Year Four is published.
 
 **Draconia's prefect badge:** no new sheet. A small local script pastes the same little silver badge onto each of her copied
 sprites, so her face and figure stay exactly Year Four's. The Squad's badge is too small to tell apart at that size.
