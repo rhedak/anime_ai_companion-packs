@@ -4,15 +4,15 @@
     {
       "id": "malfoid-year1",
       "title": "Malfoid: Year One",
-      "version": "3",
+      "version": "4",
       "sizes": {
-        "archiveBytes": 18348032,
-        "filesBytes": 18273367
+        "archiveBytes": 18415104,
+        "filesBytes": 18341565
       },
       "hashes": {
-        "sha256": "2030ecb346827a326c3afa6df3d0399a956eb9f5c879bec56ddcf546eb72ed8a"
+        "sha256": "bf4c92a4000a22cb4edf14cc1580b43db6dce7cabaca775e334c39caa9e69e94"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year1-v3/story-malfoid-year1-v3.tar",
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year1-v4/story-malfoid-year1-v4.tar",
       "files": 94,
       "subtitle": "Harry's first year, with Draconia",
       "blurb": "An unofficial fan retelling of Harry's first year at Hogwarts in which Draco Malfoy is a girl: Draconia. Play Harry through the key moments of the year, and decide whether the girl from the robe shop stays your rival.",
