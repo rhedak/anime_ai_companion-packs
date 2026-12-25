@@ -255,6 +255,15 @@
    "name": "The Room of Requirement",
    "placeholderGradient": "linear-gradient(165deg, #181024 0%, #3c2c54 50%, #b89a70 100%)"
   },
+  "three-broomsticks": {
+   "name": "The Three Broomsticks",
+   "placeholderGradient": "linear-gradient(165deg, #2a1608 0%, #6a3c1c 50%, #c89050 100%)",
+   "bg": "three-broomsticks"
+  },
+  "tea-shop": {
+   "name": "Madam Puddifoot's tea shop",
+   "placeholderGradient": "linear-gradient(165deg, #4a1c30 0%, #a85a78 50%, #f0c8d0 100%)"
+  },
   "pitch": {
    "name": "The Quidditch pitch",
    "placeholderGradient": "linear-gradient(165deg, #10243a 0%, #2f6a4a 50%, #c8d0d8 100%)",
@@ -264,11 +273,6 @@
    "name": "A castle corridor",
    "placeholderGradient": "linear-gradient(165deg, #14100c 0%, #3a2c20 50%, #8a6a40 100%)",
    "bg": "corridor"
-  },
-  "library": {
-   "name": "The library",
-   "placeholderGradient": "linear-gradient(165deg, #1e1410 0%, #4a3622 50%, #a8844e 100%)",
-   "bg": "library"
   },
   "umbridge-office": {
    "name": "Umbridge's office",
@@ -1143,7 +1147,7 @@
    "branches": [
     {
      "intent": "Fetch her under the Cloak to meet him.",
-     "nextBeat": "hogs_head",
+     "nextBeat": "the_idea",
      "label": "Fetch her under the Cloak to meet him.",
      "reply": "*She comes in her dressing gown, furious about the Cloak, and stops dead at the face in the flames. \"You have my mother's eyebrows,\" says Sirius. They are very stiff with each other for five minutes. By two o'clock she is laughing about a great-aunt, and he is telling her that people do get burned off that wall and go on living.*",
      "affection": {
@@ -1163,7 +1167,7 @@
     },
     {
      "intent": "Keep this one for the three of you.",
-     "nextBeat": "hogs_head",
+     "nextBeat": "the_idea",
      "label": "Keep this one for the three of you.",
      "reply": "*Sirius talks about your father for an hour, and about how good a secret army would be, though nobody has thought of one yet.*",
      "affection": {
@@ -1172,7 +1176,7 @@
     },
     {
      "intent": "Ask him about her father instead.",
-     "nextBeat": "hogs_head",
+     "nextBeat": "the_idea",
      "label": "Ask him about her father instead.",
      "reply": "*\"Lucius? Charming at dinner. Would sell you by the pound.\" Sirius's face in the coals is serious. \"If the girl's not like him, she'll find out what it costs.\"*",
      "requires": {
@@ -1207,6 +1211,87 @@
    }
   },
   {
+   "id": "the_idea",
+   "day": 1,
+   "when": "October 1995",
+   "timeOfDay": "Evening",
+   "locationId": "common-room",
+   "cast": [
+    {
+     "id": "hermione",
+     "slot": "center",
+     "emotion": "neutral"
+    },
+    {
+     "id": "ron",
+     "slot": "right",
+     "emotion": "neutral"
+    }
+   ],
+   "summary": "Hermione proposes that Harry teach them defence himself, and they argue about who can be trusted.",
+   "direction": "The Gryffindor common room, late, Harry's hand still sore. Hermione proposes a secret class with Harry as its teacher, because Umbridge never will teach them. Harry is doubtful; Ron is for it at once. Hermione has a list of who to ask and means to put a jinx on the sign-up parchment so that a traitor is sorry and shows it. With trust 4 or more and no 'hurt_her' or 'keep_act' she brings up Draconia before Harry can: her father serves Voldemort and one word at home would finish them; she is not hostile, she wants a reason. Stop for Harry's answer.",
+   "branches": [
+    {
+     "intent": "Agree, if it stays secret.",
+     "nextBeat": "hogs_head",
+     "label": "Agree, if it stays secret.",
+     "reply": "*\"It will,\" says Hermione, and there is something in the way she says it. \"I'm going to put a jinx on the list. Anyone who tells will be sorry, and everybody will know who it was.\"*",
+     "affection": {
+      "hermione": 1
+     }
+    },
+    {
+     "intent": "Say you want Draconia to be let in.",
+     "nextBeat": "hogs_head",
+     "label": "Say you want Draconia to be let in.",
+     "reply": "*Hermione looks at you for a long time. \"Then she signs like everyone else,\" she says at last, \"and if she talks, she'll wear it on her face.\" Ron says something about snakes, and gets a cushion for it.*",
+     "affection": {
+      "ron": -1
+     },
+     "setFlags": [
+      "vouched"
+     ],
+     "requires": {
+      "notFlags": [
+       "hurt_her",
+       "keep_act"
+      ],
+      "minAffection": {
+       "draconia": 4
+      }
+     }
+    },
+    {
+     "intent": "Say you're the last person who should teach anyone.",
+     "nextBeat": "hogs_head",
+     "label": "Say you're the last person who should teach anyone.",
+     "reply": "*\"Harry, you've done things none of us have,\" she says, and counts them on her fingers until you tell her to stop. She has plainly practised. She will put a jinx on the list, she adds, as if it were settled.*",
+     "affection": {
+      "hermione": 1
+     }
+    }
+   ],
+   "script": {
+    "speaker": "hermione",
+    "emotion": "neutral",
+    "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If she won't teach us, we teach ourselves. Properly. And we need someone who has actually had to do it.\"\n\n*She is looking at you. So is Ron, with enormous enjoyment.*",
+    "variants": [
+     {
+      "requires": {
+       "notFlags": [
+        "hurt_her",
+        "keep_act"
+       ],
+       "minAffection": {
+        "draconia": 4
+       }
+      },
+      "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If she won't teach us, we teach ourselves. You do.\" *She does not stop for breath.* \"And before you ask about Malfoy: I know you want to. Her father was in that graveyard, Harry. One letter home. Give me one good reason.\""
+     }
+    ]
+   }
+  },
+  {
    "id": "hogs_head",
    "day": 1,
    "when": "October 1995",
@@ -1220,7 +1305,7 @@
     }
    ],
    "summary": "Hermione's secret army is founded in a dirty pub in Hogsmeade. Draconia is standing across the street.",
-   "direction": "The first Hogsmeade weekend. In the Hog's Head, a grubby pub, a crowd of students agrees to learn defence from Harry in secret; Hermione has them sign a list. Draconia has followed, and stands across the street. What is open depends on her trust: Harry may ask her in ('da', trust 4), or ask her to keep her prefect's place beside Umbridge and protect them from inside ('spy', trust 5 and a history from last year), or turn her away. With 'keep_act' her name on a list would expose her: only the secret way is open. With 'hurt_her' she will not come whatever he says. Without an open invitation she ends the year hunting them ('squad'). Stop for Harry's choice.",
+   "direction": "The first Hogsmeade weekend. In the Hog's Head, a grubby pub, a crowd of students agrees to learn defence from Harry in secret; Hermione has them sign a list. Draconia has followed, and stands across the street. What is open depends on her trust: Harry may ask her in ('da', trust 4), or ask her to keep her prefect's place beside Umbridge and protect them from inside ('spy', trust 5 and a history from last year), or turn her away. With 'keep_act' her name on a list would expose her: only the secret way is open. With 'hurt_her' she will not come whatever he says. Without an open invitation she ends the year hunting them ('squad'). Stop for Harry's choice. Hermione has jinxed the parchment (nobody is told how).",
    "branches": [
     {
      "intent": "Go out and ask her to come in and sign.",
@@ -1391,6 +1476,16 @@
       },
       "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n*Through the filthy window you can see pale hair on the other side of the street. She appears to be counting who goes in, and she has not forgotten what you said to her.*"
      }
+    ],
+    "also": [
+     {
+      "requires": {
+       "flags": [
+        "vouched"
+       ]
+      },
+      "text": "*\"You vouched,\" says Hermione, without looking up from the list, so that only you can hear.*"
+     }
     ]
    }
   },
@@ -1408,7 +1503,7 @@
     }
    ],
    "summary": "The Army learns in the Room of Requirement. Where Draconia stands decides what she is doing while they do.",
-   "direction": "November. Umbridge has banned every club; the Room of Requirement gives the Army a place full of cushions and practice dummies. With 'da' she comes to the lessons, is coldly received, is very good, and cannot yet make her Patronus come to more than mist. With 'spy' she never comes in: she walks Umbridge and the other badges to the wrong floors, and finds Harry afterwards on the stairs. With 'squad' she is hunting them: she catches Harry alone near the seventh floor after a lesson, wand lit, and does not yet know where the room is. Stop for what Harry does.",
+   "direction": "November. Umbridge has banned every club; the Room of Requirement gives the Army a place full of cushions and practice dummies. With 'da' she comes to the lessons, is coldly received, is very good, and cannot yet make her Patronus come to more than mist. With 'spy' she never comes in: she walks Umbridge and the other badges to the wrong floors, and finds Harry afterwards on the stairs. With 'squad' she is hunting them: she catches Harry alone near the seventh floor after a lesson, wand lit, and does not yet know where the room is. Stop for what Harry does. Cho is among the learners; Hermione runs the list and the meeting times.",
    "branches": [
     {
      "intent": "Stand with her while she tries again.",
@@ -1509,6 +1604,34 @@
        ]
       },
       "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. One is missing on purpose.*\n\n*She is waiting on the stairs afterwards, looking bored.*\n\n**Draconia:** \"I've had Umbridge and two badges searching the dungeons for an hour. You're welcome. Try making less noise.\""
+     }
+    ],
+    "also": [
+     {
+      "requires": {
+       "flags": [
+        "y4_cedric_died"
+       ]
+      },
+      "text": "*Cho is at the first lesson and every one after, and drops her wand twice when you correct her grip.*",
+      "before": true
+     },
+     {
+      "requires": {
+       "flags": [
+        "y4_cedric_lived"
+       ]
+      },
+      "text": "*Cho never misses a lesson, and takes notes for Cedric, who has his exams and sends questions.*",
+      "before": true
+     },
+     {
+      "requires": {
+       "flags": [
+        "da"
+       ]
+      },
+      "text": "*In the end it is Hermione who pairs with her, briskly, and tells her she is dropping her wrist.*"
      }
     ]
    }
@@ -1683,6 +1806,23 @@
    "branches": [
     {
      "intent": "Ask her more about the elf.",
+     "nextBeat": "valentine",
+     "label": "Ask her more about the elf.",
+     "reply": "*\"What about it? Old. Bat ears. Muttered about ungrateful masters.\" She frowns at you. \"Why?\" You don't know why. Something about it sits wrong, and then the bell goes.*",
+     "affection": {
+      "draconia": 1
+     },
+     "setFlags": [
+      "kreacher_noted"
+     ],
+     "requires": {
+      "flags": [
+       "kissed_cho"
+      ]
+     }
+    },
+    {
+     "intent": "Ask her more about the elf.",
      "nextBeat": "interview",
      "label": "Ask her more about the elf.",
      "reply": "*\"What about it? Old. Bat ears. Muttered about ungrateful masters.\" She frowns at you. \"Why?\" You don't know why. Something about it sits wrong, and then the bell goes.*",
@@ -1691,7 +1831,26 @@
      },
      "setFlags": [
       "kreacher_noted"
-     ]
+     ],
+     "requires": {
+      "notFlags": [
+       "kissed_cho"
+      ]
+     }
+    },
+    {
+     "intent": "Ask if she's all right.",
+     "nextBeat": "valentine",
+     "label": "Ask if she's all right.",
+     "reply": "*\"No,\" says Draconia, and seems surprised by it. \"Don't be nice about it, I'll be sick.\"*",
+     "affection": {
+      "draconia": 1
+     },
+     "requires": {
+      "flags": [
+       "kissed_cho"
+      ]
+     }
     },
     {
      "intent": "Ask if she's all right.",
@@ -1700,13 +1859,34 @@
      "reply": "*\"No,\" says Draconia, and seems surprised by it. \"Don't be nice about it, I'll be sick.\"*",
      "affection": {
       "draconia": 1
+     },
+     "requires": {
+      "notFlags": [
+       "kissed_cho"
+      ]
+     }
+    },
+    {
+     "intent": "Let it go: you've got bigger things.",
+     "nextBeat": "valentine",
+     "label": "Let it go: you've got bigger things.",
+     "reply": "*You are thinking about Occlumency and about your scar. She sees you not listening, and folds the paper very small.*",
+     "requires": {
+      "flags": [
+       "kissed_cho"
+      ]
      }
     },
     {
      "intent": "Let it go: you've got bigger things.",
      "nextBeat": "interview",
      "label": "Let it go: you've got bigger things.",
-     "reply": "*You are thinking about Occlumency and about your scar. She sees you not listening, and folds the paper very small.*"
+     "reply": "*You are thinking about Occlumency and about your scar. She sees you not listening, and folds the paper very small.*",
+     "requires": {
+      "notFlags": [
+       "kissed_cho"
+      ]
+     }
     }
    ],
    "script": {
@@ -1729,25 +1909,92 @@
    }
   },
   {
-   "id": "interview",
+   "id": "valentine",
    "day": 1,
-   "when": "February 1996",
+   "when": "14 February 1996",
    "timeOfDay": "Morning",
-   "locationId": "library",
+   "locationId": "tea-shop",
    "cast": [
     {
-     "id": "draconia",
+     "id": "cho",
      "slot": "center",
-     "emotion": "neutral"
+     "emotion": "happy"
+    }
+   ],
+   "summary": "Valentine's Day with Cho, and Harry has promised to meet Hermione at noon.",
+   "direction": "Saint Valentine's Day in Hogsmeade, a fussy pink tea shop full of couples. Cho is nervous and talkative, and soon talks about Cedric (he is dead: be gentle). Harry has promised Hermione he will meet her at the Three Broomsticks at noon, to meet someone she will not name. When he mentions it Cho's face changes: she thinks Hermione is more to him than a friend. With 'da' or 'spy', Draconia goes by outside the steamed window and sees them, and does not stop. Stop for what Harry does.",
+   "branches": [
+    {
+     "intent": "Explain about Hermione, and ask Cho to come.",
+     "nextBeat": "interview",
+     "label": "Explain about Hermione, and ask Cho to come.",
+     "reply": "*You make a mess of it and then you get it right: she is your friend, it matters, come and see. Cho looks at you, and then she picks up her scarf. \"You could have started with that,\" she says, and takes your arm.*",
+     "affection": {
+      "cho": 1
+     },
+     "setFlags": [
+      "cho_close"
+     ]
     },
     {
+     "intent": "Just say you've got to go and meet Hermione.",
+     "nextBeat": "interview",
+     "label": "Just say you've got to go and meet Hermione.",
+     "reply": "*\"Hermione,\" says Cho. \"On today.\" She puts down her cup so hard that it rings, and goes out into the rain without her umbrella.*",
+     "affection": {
+      "hermione": 1,
+      "cho": -1
+     },
+     "setFlags": [
+      "cho_cross"
+     ]
+    },
+    {
+     "intent": "Stay, and let Hermione wait.",
+     "nextBeat": "interview",
+     "label": "Stay, and let Hermione wait.",
+     "reply": "*You stay until Cho is laughing again. You turn up at the Three Broomsticks forty minutes late, and Hermione says nothing about it at tremendous length.*",
+     "affection": {
+      "hermione": -1,
+      "cho": 1
+     },
+     "setFlags": [
+      "cho_close"
+     ]
+    }
+   ],
+   "script": {
+    "speaker": "cho",
+    "emotion": "neutral",
+    "text": "*The tea shop is very small, very pink and full of people holding hands. Cho has chosen it. Confetti keeps landing in your cup.*\n\n**Cho:** \"Cedric never took me here,\" *she says, and then,* \"sorry. I keep doing that.\"\n\n*The clock over the counter says nearly twelve. Hermione said twelve at the Three Broomsticks, someone for you to meet, and she said it twice.*",
+    "also": [
+     {
+      "requires": {
+       "anyFlags": [
+        "da",
+        "spy"
+       ]
+      },
+      "text": "*Somebody goes by the steamed window in a green scarf, slows, sees the two of you, and walks on very fast.*"
+     }
+    ]
+   }
+  },
+  {
+   "id": "interview",
+   "day": 1,
+   "when": "14 February 1996",
+   "timeOfDay": "Noon",
+   "locationId": "three-broomsticks",
+   "cast": [
+    {
      "id": "hermione",
-     "slot": "right",
+     "slot": "center",
      "emotion": "neutral"
     }
    ],
    "summary": "Harry's account of the graveyard is to be printed in the Quibbler, with the names of the Death Eaters he saw. Lucius is one.",
-   "direction": "February. Hermione has arranged for Harry to tell the whole story of June to Luna's father's magazine, the Quibbler, with the names of the Death Eaters he saw, and Lucius Malfoy is among them. It comes out next week. Stop for what Harry does about Draconia.",
+   "direction": "A table at the back of the Three Broomsticks in Hogsmeade on Saint Valentine's Day. Hermione has arranged for Harry to tell the whole story of June to Luna's father's magazine, the Quibbler, with the names of the Death Eaters he saw, and Lucius Malfoy is among them. It comes out next week. Stop for what Harry does about Draconia.",
    "branches": [
     {
      "intent": "Warn her before it's printed.",
@@ -1834,7 +2081,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Hermione has a plan, a reporter with no choice and a magazine that usually prints articles about invisible animals. You will tell all of it. Including who was there.*\n\n**Hermione:** \"Every name, Harry. That means hers. Her father's, I mean.\""
+    "text": "*At the back of the Three Broomsticks Hermione has a table, a reporter with no choice and a magazine that usually prints articles about invisible animals. You will tell all of it. Including who was there.*\n\n**Hermione:** \"Every name, Harry. That means hers. Her father's, I mean.\""
    }
   },
   {
@@ -1921,7 +2168,7 @@
    "branches": [
     {
      "intent": "Go back for her.",
-     "nextBeat": "vision",
+     "nextBeat": "the_sneak",
      "label": "Go back for her.",
      "reply": "*You turn round in a corridor full of the people hunting you, take her by the arm and pull. \"Are you mad?\" she says, running. \"Are you completely mad?\"*",
      "affection": {
@@ -1935,7 +2182,7 @@
     },
     {
      "intent": "Run, and don't look back.",
-     "nextBeat": "vision",
+     "nextBeat": "the_sneak",
      "label": "Run, and don't look back.",
      "reply": "*You run. You hear her tell Crabbe to take his hands off her. She has a week of detentions and will not say what was done in them.*",
      "requires": {
@@ -1946,7 +2193,7 @@
     },
     {
      "intent": "Trust her to miss you.",
-     "nextBeat": "vision",
+     "nextBeat": "the_sneak",
      "label": "Trust her to miss you.",
      "reply": "*You run straight at her. At the last instant she steps the wrong way and shoots a very fine jinx into a suit of armour. \"He went left!\" she screams, as you go right.*",
      "affection": {
@@ -1960,7 +2207,7 @@
     },
     {
      "intent": "Stop and make her choose.",
-     "nextBeat": "vision",
+     "nextBeat": "the_sneak",
      "label": "Stop and make her choose.",
      "reply": "*You stop dead in front of her wand. \"Don't you dare do this to me,\" she breathes, and then stuns the wall beside your head and shrieks that you got past.*",
      "affection": {
@@ -1974,7 +2221,7 @@
     },
     {
      "intent": "Let her catch you, so the others get away.",
-     "nextBeat": "vision",
+     "nextBeat": "the_sneak",
      "label": "Let her catch you, so the others get away.",
      "reply": "*You walk down to her with your hands open. She knows what you are doing. She takes her time about marching you to the office, by the long way, while the others get clear.*",
      "affection": {
@@ -1988,7 +2235,7 @@
     },
     {
      "intent": "Run for the other stairs.",
-     "nextBeat": "vision",
+     "nextBeat": "the_sneak",
      "label": "Run for the other stairs.",
      "reply": "*Her jinx takes your feet on the fourth step. She stands over you, breathing hard, and does not look pleased at all.*",
      "requires": {
@@ -2018,6 +2265,118 @@
        ]
       },
       "text": "*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, and Umbridge's voice somewhere behind her. Her eyes say something. You have about one second to work out what.*"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the_sneak",
+   "day": 1,
+   "when": "April 1996",
+   "timeOfDay": "Morning",
+   "locationId": "corridor",
+   "cast": [
+    {
+     "id": "cho",
+     "slot": "center",
+     "emotion": "sad"
+    },
+    {
+     "id": "hermione",
+     "slot": "right",
+     "emotion": "angry"
+    }
+   ],
+   "summary": "The informer was Cho's friend Marietta, and Hermione's jinx has written it across her face. Cho takes her side.",
+   "direction": "A few days after the raid. Dumbledore is gone and Umbridge sits in his chair. The one who told was Marietta, Cho's friend, whose mother works at the Ministry: the jinx on the parchment has spelled it out in spots across her face and they will not come off. Cho stops Harry and Hermione in a corridor: Marietta was frightened for her mother, and what was done to her is cruel. Hermione will not apologise. With 'kissed_cho', Cho asks Harry to take her side as someone who is something to him; how warm she is depends on 'cho_close' or 'cho_cross'. Nobody describes the spots in detail. Stop for whose side Harry takes.",
+   "branches": [
+    {
+     "intent": "Stand with Hermione.",
+     "nextBeat": "vision",
+     "label": "Stand with Hermione.",
+     "reply": "*\"She sold twenty-eight people,\" you say. Cho looks at you as if she had not met you before. Hermione does not say thank you, and walks closer to you than usual all the way to class.*",
+     "affection": {
+      "hermione": 1,
+      "cho": -1
+     },
+     "setFlags": [
+      "sided_hermione"
+     ]
+    },
+    {
+     "intent": "Say the jinx went too far.",
+     "nextBeat": "vision",
+     "label": "Say the jinx went too far.",
+     "reply": "*Hermione goes pink, then white. \"She'd have had us all expelled,\" she says, and leaves. Cho watches her go, and does not look as pleased as you expected.*",
+     "affection": {
+      "hermione": -1,
+      "cho": 1
+     },
+     "setFlags": [
+      "sided_cho"
+     ]
+    },
+    {
+     "intent": "Say you can see both, and that you're tired.",
+     "nextBeat": "vision",
+     "label": "Say you can see both, and that you're tired.",
+     "reply": "*\"That's not an answer,\" they say, nearly together, and are so annoyed to have agreed that the argument ends there.*"
+    }
+   ],
+   "script": {
+    "speaker": "cho",
+    "emotion": "neutral",
+    "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n*Cho stops you outside the Charms room, with her friend behind her.*\n\n**Cho:** \"Marietta's mother works at the Ministry. She was frightened. And Hermione's done that to her face, and it won't come off.\"\n\n**Hermione:** \"It isn't meant to.\"",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "cho_cross"
+       ]
+      },
+      "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n*Cho has not spoken to you since February. She stops you now, outside the Charms room, with her friend behind her.*\n\n**Cho:** \"Marietta's mother works at the Ministry. She was frightened. Look what your Hermione has done to her.\"\n\n**Hermione:** \"It isn't meant to come off.\""
+     },
+     {
+      "requires": {
+       "flags": [
+        "kissed_cho"
+       ]
+      },
+      "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n*Cho catches your sleeve outside the Charms room, with her friend behind her, and lowers her voice.*\n\n**Cho:** \"Marietta's mother works at the Ministry. She was frightened. You of all people could tell Hermione to take it off. For me?\"\n\n**Hermione:** *from your other side* \"It doesn't come off.\""
+     }
+    ],
+    "also": [
+     {
+      "requires": {
+       "flags": [
+        "da"
+       ]
+      },
+      "text": "*For a day half the Army said it must have been Draconia. Then somebody saw Marietta's face, and nobody has apologised.*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "spy"
+       ]
+      },
+      "text": "*Draconia goes by with her badge and a bored face. \"Spots,\" she says to nobody. \"I'd have told you it was her, if anyone had asked me.\"*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "squad"
+       ]
+      },
+      "text": "*Draconia goes by with her squad and her badge. \"Lovely friends you have, Granger,\" she says, and does not sound entirely sure whom she means.*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "y4_cedric_lived"
+       ]
+      },
+      "text": "*Cedric waits a little way off, a seventh-year with exams of his own, and gives you a look that says he is sorry and has to take her side.*"
      }
     ]
    }
@@ -2633,7 +2992,7 @@
     }
    ],
    "summary": "The train home. Lucius is in Azkaban and Sirius is gone.",
-   "direction": "The last day of June, the train home. Everyone now believes Harry. Lucius is in Azkaban. With 'at_ministry' Draconia has not spoken since that night; how things stand follows Harry's answer to her ('forgiven', or 'blamed' or 'silent_after'). Harry is grieving; keep it quiet. Stop for whether he looks for her.",
+   "direction": "The last day of June, the train home. Everyone now believes Harry. Lucius is in Azkaban. With 'at_ministry' Draconia has not spoken since that night; how things stand follows Harry's answer to her ('forgiven', or 'blamed' or 'silent_after'). Harry is grieving; keep it quiet. Stop for whether he looks for her. Hermione stays close and does not make him talk.",
    "branches": [
     {
      "intent": "Look for her before King's Cross.",
@@ -2732,7 +3091,29 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Everyone who called you a liar all year would like to be your friend. You do not want to talk to any of them.*\n\n*Ron is very gentle and very bad at it. Outside, the country goes by in full summer, which seems rude.*"
+    "text": "*Everyone who called you a liar all year would like to be your friend. You do not want to talk to any of them.*\n\n*Ron is very gentle and very bad at it. Outside, the country goes by in full summer, which seems rude.*\n\n*Hermione sits beside you with a book open at the same page for a hundred miles. \"You don't have to talk,\" she said at the start, and has stuck to it.*",
+    "also": [
+     {
+      "requires": {
+       "flags": [
+        "kissed_cho"
+       ],
+       "notFlags": [
+        "sided_hermione"
+       ]
+      },
+      "text": "*Cho stops at the door, seems about to say something, and only lifts her hand.*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "kissed_cho",
+        "sided_hermione"
+       ]
+      },
+      "text": "*Cho goes past the door with her friend, and does not look in.*"
+     }
+    ]
    }
   },
   {
@@ -2843,6 +3224,14 @@
        ]
       },
       "text": "*Under the table, where Ron can be trusted not to see, her little finger hooks round yours.*"
+     },
+     {
+      "requires": {
+       "notFlags": [
+        "hurt_her"
+       ]
+      },
+      "text": "*Hermione says nothing at all. She comes in, shoves a trunk along with her foot and sits down on Draconia's other side.*"
      }
     ]
    },

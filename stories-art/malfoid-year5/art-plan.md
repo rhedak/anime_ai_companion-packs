@@ -1,7 +1,7 @@
 # Year Five art: step by step (25 December 2026, nothing drawn yet)
 
-Maker: **gflow** (`nano3`), with **Gemini web** as the fallback. 50 draws (6 sheets, 8 backgrounds, 29 scenes, 7 endings),
-about 60 with redraws. The daily allowance is unknown and shared with the webcomic (it came after 75 pictures on 22 December),
+Maker: **gflow** (`nano3`), with **Gemini web** as the fallback. 54 draws (6 sheets, 9 backgrounds, 32 scenes, 7 endings),
+about 65 with redraws. The daily allowance is unknown and shared with the webcomic (it came after 75 pictures on 22 December),
 and it was used up on 25 December, so start on the 26th.
 
 ## Standing rules
@@ -27,8 +27,8 @@ coat; Year Three's sheet is the man just out of prison). **Stop: the owner appro
 | `classroom`, `pitch` and seven other backgrounds | already in the story |
 | `expelled` ending | Year Two's `end-expelled.jpg` |
 
-## Step 3. Backgrounds, scenes and endings (44 draws)
-`python3 draw.py scenes.json` draws them in this order: the 8 backgrounds, 16 scenes of what she does, the 7 endings, then 13
+## Step 3. Backgrounds, scenes and endings (48 draws)
+`python3 draw.py scenes.json` draws them in this order: the 9 backgrounds, 19 scenes (what she does, then Hermione and Cho), the 7 endings, then 13
 more scenes if the allowance allows. Kreacher, Neville and the second batch can wait for another day.
 
 ## Step 4. Cut the sprites (no draws, local)
@@ -42,7 +42,7 @@ sprites, so her face and figure stay exactly Year Four's. The Squad's badge is t
 ## Step 5. Into the story
 1. `art` on each beat, with `art.variants` as below, and `[picture …]` marks on the script paragraphs.
 2. `bg` for `grimmauld`, `courtroom`, `ministry-corridor`, `common-room`, `hogsmeade`, `requirement`, `umbridge-office`,
-   `prophecy-hall` and `veil-room`.
+   `prophecy-hall`, `veil-room` and `tea-shop`.
 3. Casts, now that the sprites exist: Umbridge (`umbridge`, `office`), Luna (`thestrals`, `ride`), Ginny (`office`), Neville
    (`ride`), Bellatrix (`veil`, `veil_without`).
 4. NOTICE and credit updated; `prompts.md` with every prompt, reference and refusal.
@@ -61,15 +61,18 @@ sprites, so her face and figure stay exactly Year Four's. The Squad's badge is t
 | thestrals | `the-empty-shafts` | otherwise |
 | umbridge | `across-the-library-table` | always |
 | fire | `face-in-the-fire` | always |
+| the_idea | `the-plan` | always |
 | hogs_head | `across-the-street` | always |
 | lessons | `the-silver-mist` | `da` |
 | lessons | `on-the-stairs` | `spy` |
 | lessons | `wand-in-your-face` | otherwise |
 | mistletoe | `under-the-mistletoe` | `y4_cedric_died`, else none |
 | breakout | `the-newspaper` | always |
+| valentine | `in-the-tea-shop` | always |
 | evening | `turning-the-badge` | always |
 | raid | `against-the-wall` | `da` |
 | raid | `foot-of-the-stairs` | otherwise |
+| the_sneak | `sides` | always |
 | office | `held-in-the-office` | `da` |
 | office | `holding-ginny` | otherwise |
 | ride | `she-comes-down-the-lawn` | trust 7 or more, `knows_sirius`, `da` or `spy` |

@@ -40,6 +40,14 @@
   "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a large secret practice room in an old castle: warm torchlight, a polished wooden floor, piles of big silk floor cushions, plain wooden practice dummies, shelves of books and strange brass detectors along the walls, tall mirrors, no windows. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
  },
  {
+  "name": "bg-tea-shop",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/leaky_cauldron_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a tiny, fussy village tea shop on a wet February day: small round tables with lace cloths set close together, everything pink and frilled, bows and paper hearts hanging from the ceiling, a counter with cakes, a steamed-up front window. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering."
+ },
+ {
   "name": "bg-umbridge-office",
   "refs": [
    "../../../malfoid-webcomic/bible/refs/places/ch21_snape_office_master.png"
@@ -220,6 +228,38 @@
   ],
   "aspect": "4:3",
   "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. In the grey light before dawn she sits alone on a stone spiral stair with a plain blanket slipping off her shoulders, hands in her lap round her wand, face tired and very still, looking up towards the viewer. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-the-plan",
+  "refs": [
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_common_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the girl with curly brown hair, reference 2 is the tall ginger-haired boy, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. Late at night in the empty common room the girl leans forward in her armchair, talking fast and earnestly, counting on her fingers; the ginger boy grins at the black-haired boy, who looks doubtful and has one hand wrapped in a cloth. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-in-the-tea-shop",
+  "refs": [
+   "../malfoid-year4/sheets/cho-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-tea-shop.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired girl of sixteen, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. At a tiny round table in the pink tea shop the two sit opposite each other with teacups, confetti in the boy’s hair; she talks with a brave, uncertain smile, he glances anxiously at a clock on the wall. They are not touching. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-sides",
+  "refs": [
+   "../malfoid-year4/sheets/cho-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch19_corridor_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired girl of sixteen, reference 2 is the girl with curly brown hair, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. In a castle corridor the black-haired girl faces the curly-haired girl angrily, shielding behind her a friend who has a scarf pulled up over her nose and looks at the floor; the curly-haired girl stands with arms folded, unmoved; the boy stands between them, tired. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  },
  {
   "name": "end-forgiven",

@@ -114,3 +114,14 @@ Umbridge's office, the Hall of Prophecy, the veil room, the atrium. Eight ending
 - With the cover story, the summer letter asks its question whatever the trust is. The left-ear sign (`sign`) exists only
   if Harry asks her to keep the act and names it; after a burnt letter she plays her part without it.
 - A fresh game can reach the Ministry, but only by taking the kind choice almost every time.
+
+## Hermione and Cho (25 December 2026, asked for after playing)
+
+They had too little to do. Added, for 41 beats:
+- `the_idea` (after `fire`): Hermione proposes the army and jinxes the list; with trust 4 she asks why Draconia should be
+  trusted, and Harry can vouch for her (`vouched`).
+- `valentine` (after `breakout`, only with `kissed_cho`): a tea-shop date that he has to leave for Hermione. `interview` now
+  happens at the Three Broomsticks at noon that day.
+- `the_sneak` (after `raid`): Cho's friend Marietta told, Hermione's jinx shows it, and Harry takes a side (`sided_hermione`,
+  `sided_cho`).
+- Lines for them at the lessons, on the train and in the army ending.
