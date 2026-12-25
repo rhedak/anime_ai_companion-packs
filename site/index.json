@@ -268,18 +268,18 @@
     {
       "id": "risa-tennis",
       "name": "Risa (tennis)",
-      "version": "1",
+      "version": "2",
       "frameCount": 109,
       "sizes": {
         "width": 940,
         "height": 1070,
-        "archiveBytes": 11787264,
-        "framesBytes": 20808742
+        "archiveBytes": 12466176,
+        "framesBytes": 21425724
       },
       "hashes": {
-        "sha256": "4c90e890440f101fbc9942fe84661b7d7d1b8f8d9644a330c02d2c013bee89eb"
+        "sha256": "6e959637723273087614ca915ae58edcee6d52638af650d8f4dc537d449bd44a"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/risa-tennis-v1/risa-tennis-v1.tar",
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/risa-tennis-v2/risa-tennis-v2.tar",
       "description": "An original character, Risa, a 21-year-old adult woman, in a tennis outfit: a white short-sleeved polo with navy trim and a short white pleated skirt, with long straight dark red hair with bangs, green eyes and a gold hair clip, with a tennis activity. The pictures were made with AI.",
       "thumbnail": "thumbs/risa-tennis.webp",
       "credit": "Risa (tennis): an original character, pictures made with AI (ChatGPT for the neutral picture, Grok Imagine for the rest and for the tennis loop).",
