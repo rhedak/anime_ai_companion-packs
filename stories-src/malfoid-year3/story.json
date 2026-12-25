@@ -679,7 +679,7 @@
         }
       ],
       "summary": "Hermione is taking every subject at once, and the timetable cannot be done. Draconia, who shares two lessons with her, has seen her leave one classroom and come out of the next at the same minute, and she has seen the golden hourglass on a chain.",
-      "direction": "October. Hermione has signed up for every subject there is, which is impossible, and has a small golden hourglass on a chain under her robe that McGonagall gave her, the Time-Turner, which lets her go back a few hours and sit two lessons at once. She is forbidden to tell anyone. Draconia, who shares Arithmancy and Defence with her, has noticed her walk out of one lesson and into another at the same minute, and she corners Harry and Hermione in the library. She says what she saw and what she thinks it is; she is not sure she is going to do anything about it. The outcome is picked by Harry's choice and her trust. If she is asked kindly (trust 3) she keeps the secret and means it ('turner_covered'). If Hermione handles it herself, with trust 2 or more, she says nothing for now ('turner_known') and Harry has until the end of the year to be sure of her. If Harry threatens her, or bluffs and she is not convinced, she tells McGonagall ('turner_told'): the next morning Hermione has no hourglass and a shorter timetable, McGonagall is stern and kind, and Hermione is quiet for days. Never make Hermione the villain. Stop for Harry's choice.",
+      "direction": "October. Hermione has signed up for every subject there is, which is impossible, and has a small golden hourglass on a chain under her robe that McGonagall gave her, the Time-Turner, which lets her go back a few hours and sit two lessons at once. She is forbidden to tell anyone. Draconia, who shares Arithmancy and Defence with her, has noticed her walk out of one lesson and into another at the same minute, and she corners Harry and Hermione in the library. She says what she saw and what she thinks it is; she is not sure she is going to do anything about it. The outcome is picked by Harry's choice and her trust. If she is asked kindly (trust 3) she keeps the secret and means it ('turner_covered'). If Hermione handles it herself, with trust 2 or more, she says nothing for now ('turner_known') and Harry has until the end of the year to be sure of her. If Harry threatens her, or bluffs and she is not convinced, she tells McGonagall ('turner_told'): the next morning Hermione has no hourglass and a shorter timetable, McGonagall is stern and kind, and Hermione is quiet for days. Never make Hermione the villain. Stop for Harry's choice. Harry already knows what the hourglass is: Hermione showed him last week, under oath.",
       "branches": [
         {
           "intent": "Tell her the truth and ask her to keep it quiet.",
@@ -750,7 +750,7 @@
           "intent": "Tell Hermione to stop using it for a while, and say nothing.",
           "nextBeat": "boggart",
           "label": "Tell Hermione to stop using it for a while, and say nothing.",
-          "reply": "*You tell Draconia she is imagining things, and you tell Hermione, that evening, to lock the hourglass in her trunk and give up some of her lessons until the exams. She does it, white-faced, and for weeks she is tired and cross and behind. Draconia watches her carefully in the corridors. After a while there is nothing to see.*",
+          "reply": "*You say nothing to Draconia at all. That evening you tell Hermione to lock the hourglass in her trunk and give up some of her lessons until the exams. She does it, white-faced, and for weeks she is tired and cross and behind. Draconia watches her carefully in the corridors. After a while there is nothing to see.*",
           "affection": {
             "hermione": -1
           },
@@ -774,7 +774,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "thinking",
-        "text": "*Hermione has signed up for every lesson Hogwarts has, which cannot be done, and somehow she does it. You haven't asked how. She has dark circles under her eyes and she is never late.*\n\n*Draconia finds the two of you in the library, in the corner behind the Charms shelves, and sits down across from Hermione as if she had been invited.*\n\n[picture golden-hourglass] **Draconia:** \"You came out of Arithmancy this morning at ten. You came out of Defence at ten, too. Ten past, if I'm generous.\" *She taps one finger on the table.* \"And you have a chain round your neck with something gold on the end. I do read, Granger. I know exactly what that is.\"\n\n[picture golden-hourglass] *Hermione goes the colour of the tablecloth.*"
+        "text": "*Hermione has signed up for every lesson Hogwarts has, which cannot be done, and somehow she does it. Last week you asked how once too often, and she showed you, under oath: a little gold hourglass that turns back time. She has dark circles under her eyes and she is never late.*\n\n*Draconia finds the two of you in the library, in the corner behind the Charms shelves, and sits down across from Hermione as if she had been invited.*\n\n[picture golden-hourglass] **Draconia:** \"You came out of Arithmancy this morning at ten. You came out of Defence at ten, too. Ten past, if I'm generous.\" *She taps one finger on the table.* \"And you have a chain round your neck with something gold on the end. I do read, Granger. I know exactly what that is.\"\n\n[picture golden-hourglass] *Hermione turns the colour of old parchment.*"
       },
       "art": "golden-hourglass"
     },
@@ -1449,7 +1449,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "happy",
-        "text": "[picture the-silver-mist] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, two words. For a week you get nothing, and then a thin silver mist.*\n\n[picture the-silver-mist] **Lupin:** \"That is already more than most grown wizards manage. The full shape may come, or it may not. You'll know it when it matters.\"\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three tall hooded shapes are drifting towards you.*",
+        "text": "[picture the-silver-mist] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, two words. For a week you get nothing, and then a thin silver mist.*\n\n[picture the-silver-mist] **Lupin:** \"That is already more than most grown wizards manage. The full shape may come, or it may not. You'll know it when it matters.\"\n\n*Professor McGonagall gives you the Firebolt back in time for it, without a curse on it anywhere.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three tall hooded shapes are drifting towards you.*",
         "variants": [
           {
             "requires": {
@@ -1457,7 +1457,7 @@
                 "draconia": 3
               }
             },
-            "text": "[picture the-silver-mist] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, two words. For a week you get nothing, and then a thin silver mist.*\n\n[picture the-silver-mist] **Lupin:** \"That is already more than most grown wizards manage. The full shape may come, or it may not. You'll know it when it matters.\"\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three hooded figures wait by the stands. But somebody is arguing with them in a furious whisper.*"
+            "text": "[picture the-silver-mist] *Professor Lupin teaches you in an empty classroom in the evenings. A good memory, a clear voice, two words. For a week you get nothing, and then a thin silver mist.*\n\n[picture the-silver-mist] **Lupin:** \"That is already more than most grown wizards manage. The full shape may come, or it may not. You'll know it when it matters.\"\n\n*Professor McGonagall gives you the Firebolt back in time for it, without a curse on it anywhere.*\n\n*The last match of the season is against Ravenclaw. At the edge of the pitch three hooded figures wait by the stands. But somebody is arguing with them in a furious whisper.*"
           }
         ]
       },
@@ -1675,7 +1675,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "neutral",
-        "text": "*The last evening of term is hot and gold. You, Ron and Hermione are going down to Hagrid's under the Cloak, and you have nearly reached the lawn when a voice says your name.*\n\n[picture the-lawn] *Draconia is standing by the old willow with her hands behind her back. She does not look as though she is there by accident.*\n\n[picture the-lawn] **Draconia:** \"Professor Snape asked me to keep an eye out for you, Potter. Quite a few of us were asked.\" *She looks at the empty air your voice came from.* \"I haven't decided what I'm supposed to do if I see you.\"\n\n*Behind her, down the slope, you can just see Hagrid's lit window.*",
+        "text": "*The last evening of term is hot and gold. You, Ron and Hermione are going down to Hagrid's under the Cloak, and you have nearly reached the lawn when a voice says your name.*\n\n[picture the-lawn] *Draconia is standing by the old willow with her hands behind her back. She does not look as though she is there by accident.*\n\n[picture the-lawn] **Draconia:** \"Professor Snape asked me to keep an eye out for you, Potter. Quite a few of us were asked.\" *She looks at the empty air where your footsteps have stopped.* \"I haven't decided what I'm supposed to do if I see you.\"\n\n*Behind her, down the slope, you can just see Hagrid's lit window.*",
         "also": [
           {
             "requires": {
@@ -1844,9 +1844,9 @@
           }
         },
         {
-          "intent": "Ask Hermione for the Time-Turner.",
+          "intent": "Look at Hermione. There has to be a way.",
           "nextBeat": "bad_turner",
-          "label": "Ask Hermione for the Time-Turner.",
+          "label": "Look at Hermione. There has to be a way.",
           "reply": "*Hermione's hand goes to her neck, and finds nothing there. \"They took it,\" she says. \"Professor McGonagall took it. Harry, they took it.\"*",
           "requires": {
             "flags": [
@@ -1858,7 +1858,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "happy",
-        "text": "*Dumbledore comes in as the clocks strike eleven. The minister will not listen, he says. Black is in the room at the top of the tower, and the dementors will come at midnight.*\n\n**Dumbledore:** \"Three turns, I should think. It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" *He goes out, and the key turns in the lock.*\n\n[picture three-turns] *Hermione's hand has gone to the chain at her neck.*\n\n[picture three-turns] **Hermione:** \"It's how I've been getting to lessons. I wasn't allowed to tell. Harry, we can go back, but nobody must see us. Nobody. Not even us.\"",
+        "text": "*Dumbledore comes back as the clocks strike eleven. The minister will not listen, he says. Black is in the room at the top of the tower, and the dementors will come at midnight.*\n\n**Dumbledore:** \"Three turns, I should think. It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" *He goes out, and the key turns in the lock.*\n\n[picture three-turns] *Hermione's hand has gone to the chain at her neck.*\n\n[picture three-turns] **Hermione:** \"Three turns. Harry, we can go back, but nobody must see us. Nobody. Not even us.\"",
         "variants": [
           {
             "requires": {
@@ -1866,7 +1866,7 @@
                 "turner_told"
               ]
             },
-            "text": "*Dumbledore comes in as the clocks strike eleven. The minister will not listen, he says. Black is in the room at the top of the tower, and the dementors will come at midnight.*\n\n**Dumbledore:** \"Three turns, I should think. It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" *He goes out, and the key turns in the lock.*\n\n*Hermione's hand starts towards her neck, out of habit, and stops.*"
+            "text": "*Dumbledore comes back as the clocks strike eleven. The minister will not listen, he says. Black is in the room at the top of the tower, and the dementors will come at midnight.*\n\n**Dumbledore:** \"Three turns, I should think. It would be a pity to lose an innocent life, would it not? Perhaps more than one.\" *He goes out, and the key turns in the lock.*\n\n*Hermione's hand starts towards her neck, out of habit, and stops.*"
           }
         ]
       },
@@ -1926,7 +1926,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "thinking",
-        "text": "[picture two-of-them] *The world runs backward, and when it stops the sun is low over the lawn. You slip out of a side door and across the grounds to the trees at the edge of the forest. You can see Hagrid's hut, the pumpkin patch behind it, and a hippogriff tied to a post.*\n\n[picture two-of-them] *And down the hill, tiny and clear, Harry and Ron and Hermione are going to see Hagrid under the Cloak. You, three hours ago. It is the strangest thing you have ever seen.*\n\n[picture two-of-them] **Hermione:** *whispering* \"A locked room at the top of a tower. How does anybody get to a window that high?\" *You both look at Buckbeak.*",
+        "text": "[picture two-of-them] *The world runs backward, and when it stops the sun is low over the lawn. You slip out of a side door and across the grounds to the trees at the edge of the forest. You can see Hagrid's hut, the pumpkin patch behind it, and a hippogriff tied to a post.*\n\n[picture two-of-them] *And up by the castle doors, tiny and clear, Harry and Ron and Hermione look round, and swing the Cloak over themselves to go down to Hagrid's. You, three hours ago. It is the strangest thing you have ever seen.*\n\n[picture two-of-them] **Hermione:** *whispering* \"A locked room at the top of a tower. How does anybody get to a window that high?\" *You both look at Buckbeak.*",
         "also": [
           {
             "requires": {
@@ -1934,7 +1934,7 @@
                 "draconia_covered"
               ]
             },
-            "text": "*High on the lawn above you, a slim figure in a Slytherin scarf has stopped dead. She is looking at the two of you, and then down the hill at the two of you, and then at the two of you again. She puts a hand over her mouth, and, very deliberately, turns around and walks the other way.*"
+            "text": "*High on the lawn above you, a slim figure in a Slytherin scarf has stopped dead. She is looking at the two of you, and then at the castle doors, where the two of you were a moment ago, and then at the two of you again. She puts a hand over her mouth, and, very deliberately, turns around and walks the other way.*"
           },
           {
             "requires": {
@@ -2187,7 +2187,7 @@
                 "map_lost"
               ]
             },
-            "text": "**Lupin:** \"Look after that,\" *with a nod at the pocket where the map is, as if he had never seen it before.*"
+            "text": "**Lupin:** \"Whatever that is in your pocket,\" *he says, with the ghost of a grin,* \"look after it. Somebody went to a lot of trouble.\""
           },
           {
             "requires": {},
@@ -2199,7 +2199,7 @@
                 "y2_saved"
               ]
             },
-            "text": "*At the Slytherin table Draconia sits very straight, with her mother's hand on her arm, and eats almost nothing. Her father is not there.*"
+            "text": "*At the Slytherin table Draconia sits very straight, reading a letter in her mother's handwriting over and over, and eats almost nothing.*"
           },
           {
             "requires": {

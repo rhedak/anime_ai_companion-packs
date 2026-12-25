@@ -490,7 +490,7 @@
               ]
             },
             "before": true,
-            "text": "*You have not seen Draconia since June, when she shared your compartment all the way to London. You wonder which Draconia you will get today.*"
+            "text": "*You have just watched her through a cabinet door, but you have not spoken to her since June, when she shared your compartment all the way to London. You wonder which Draconia you will get today.*"
           },
           {
             "requires": {
@@ -846,15 +846,6 @@
           {
             "requires": {
               "flags": [
-                "harry_saw_diary"
-              ]
-            },
-            "before": true,
-            "text": "*\"It's my father's,\" Draconia whispered under the Gryffindor table. \"He put it in her cauldron, and I want to know why.\" You told her to give it to a teacher. She took it anyway.*"
-          },
-          {
-            "requires": {
-              "flags": [
                 "flying_car"
               ]
             },
@@ -1074,8 +1065,9 @@
       "script": {
         "speaker": "draconia",
         "emotion": "angry",
-        "text": "*That night in the hospital wing Dobby the house-elf sat on your bed and owned up: he sealed the barrier and sent the Bludger after you, to make you go home before something terrible happens at Hogwarts. Then they carried in Colin Creevey, petrified, his camera still raised.*\n\n*Hermione has started brewing a forbidden potion in the out-of-order girls' bathroom, so that the three of you can question the one person she is sure about.*\n\n[picture duelling-stage] *Then Lockhart opens a duelling club in the Great Hall, with Snape as his assistant. Snape knocks him flat in the first minute. Smiling thinly, he pairs you with Draconia.*\n\n[picture duelling-stage] **Draconia:** \"Scared, Potter?\"",
-        "also": [
+        "text": "*On the night of the match, in the hospital wing, Dobby the house-elf had sat on your bed and owned up: he had sealed the barrier and sent the Bludger after you, to make you go home before something terrible happens at Hogwarts. Then they had carried in Colin Creevey, petrified, his camera still raised.*\n\n*Hermione has started brewing a forbidden potion in the out-of-order girls' bathroom, so that the three of you can question the one person she is sure about.*\n\n[picture duelling-stage] *Then Lockhart opens a duelling club in the Great Hall, with Snape as his assistant. Snape knocks him flat in the first minute. Smiling thinly, he pairs you with Draconia.*\n\n[picture duelling-stage] **Draconia:** \"Scared, Potter?\"",
+        "also": [],
+        "variants": [
           {
             "requires": {
               "flags": [
@@ -1085,8 +1077,7 @@
                 "draconia": 3
               }
             },
-            "before": true,
-            "text": "*Later that night Draconia came to the hospital-wing door in her dressing gown and asked you in a whisper whether you had seen who brought Colin in. She looked as if she were afraid of the answer.*"
+            "text": "*On the night of the match, in the hospital wing, Dobby the house-elf had sat on your bed and owned up: he had sealed the barrier and sent the Bludger after you, to make you go home before something terrible happens at Hogwarts. Then they had carried in Colin Creevey, petrified, his camera still raised.*\n\n*Later still, Draconia had come to the hospital-wing door in her dressing gown and asked you in a whisper whether you had seen who brought Colin in. She looked as if she were afraid of the answer.*\n\n*Hermione has started brewing a forbidden potion in the out-of-order girls' bathroom, so that the three of you can question the one person she is sure about.*\n\n[picture duelling-stage] *Then Lockhart opens a duelling club in the Great Hall, with Snape as his assistant. Snape knocks him flat in the first minute. Smiling thinly, he pairs you with Draconia.*\n\n[picture duelling-stage] **Draconia:** \"Scared, Potter?\""
           }
         ]
       },
@@ -1319,7 +1310,7 @@
         }
       ],
       "summary": "Harry writes in the diary and it writes back: Tom Riddle, sixteen, fifty years ago. He shows Harry a memory in which he catches Hagrid with a monster, and Hagrid is expelled for opening the Chamber. Weeks later the diary is stolen.",
-      "direction": "Harry writes in the diary; the ink vanishes and an answer appears in another hand: Tom Riddle, who offers to show him the night the Chamber was last opened. Harry falls into the page: Hogwarts fifty years ago, a girl dead, the school about to close; Riddle, polite and handsome and a model student, catches thirteen-year-old Hagrid with a huge hairy creature in a box, and Hagrid is expelled. Riddle is charming and helpful in his writing; never let it show yet that he is anything else. Harry wakes on his bed with Ron shaking him. Weeks later the diary is gone: in Ginny's route someone turned out Harry's dormitory, which only a Gryffindor could enter; in Draconia's route someone went through his bag in the Quidditch changing room while he showered, and the Slytherins had the pitch next. If Harry goes to Draconia in her route, she says she threw that book away because it frightened her and does not know how it could be gone again; she is terrified and denies everything else. If Harry goes to Hagrid, Hagrid is upset and says he never opened anything, and will not say more. Stop for Harry's reply. In her route Harry can also tell McGonagall something is wrong with Draconia ('told_teacher'; nothing is found yet) or stay close to her ('stood_by').",
+      "direction": "Harry writes in the diary; the ink vanishes and an answer appears in another hand: Tom Riddle, who offers to show him the night the Chamber was last opened. Harry falls into the page: Hogwarts fifty years ago, a girl dead, the school about to close; Riddle, polite and handsome and a model student, catches thirteen-year-old Hagrid with a huge hairy creature in a box, and Hagrid is expelled. Riddle is charming and helpful in his writing; never let it show yet that he is anything else. Harry wakes on his bed with Ron shaking him. Weeks later the diary is gone: in Ginny's route someone turned out Harry's dormitory, which only a Gryffindor could enter; in Draconia's route someone went through his bag in the Quidditch changing room while he showered, and the Slytherins had the pitch next. If Harry goes to Draconia in her route, she says she threw that book away because it frightened her and does not know how it could be gone again; she is terrified and denies everything else. If Harry goes to Hagrid, Hagrid is upset and says he never opened anything, and will not say more. Stop for Harry's reply. In her route Harry can also tell McGonagall something is wrong with Draconia ('told_teacher'; nothing is found yet) or stay close to her ('stood_by'). In Draconia's route Harry remembers that at Christmas she spoke of something she writes in at night that writes back.",
       "branches": [
         {
           "intent": "Tells Ron and Hermione, and they agree not to ask Hagrid yet",
@@ -1399,6 +1390,30 @@
               ]
             },
             "text": "*That night you dip your quill and write in the diary. The ink sinks into the page and vanishes. Then, slowly, words come back in a hand that isn't yours. Tom Riddle. He would like to show you something.*\n\n[picture the-memory] *The page pulls you in. You stand in Hogwarts fifty years ago: a girl is dead, the school may close, and a polite, handsome sixteen-year-old called Riddle catches a huge, clumsy, much younger Hagrid with something hairy and many-legged in a box. Hagrid is expelled for opening the Chamber.*\n\n*You come back on your own bed with Ron shaking you by the shoulder.*\n\n*Three weeks later the diary is gone: someone went through your bag in the changing room while you were showering after practice. The Slytherin team had the pitch next.*"
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "draconia_took_diary",
+                "draconia_ally"
+              ]
+            },
+            "text": "*Something she writes in at night, that writes back. She told you so at Christmas, and here it is in your hands.*",
+            "before": true
+          },
+          {
+            "requires": {
+              "flags": [
+                "draconia_took_diary"
+              ],
+              "notFlags": [
+                "draconia_ally"
+              ]
+            },
+            "text": "*Something she writes in at night, that writes back. She told Goyle that at Christmas, not knowing it was you, and here it is in your hands.*",
+            "before": true
           }
         ]
       },
@@ -1510,7 +1525,7 @@
           "intent": "Runs for it",
           "nextBeat": "taken",
           "label": "Run!",
-          "reply": "*You run. Branches whip your face, Ron is yelling, Fang is ahead of you howling, and the clicking of a thousand legs follows you until the trees thin out and the lights of the castle show through them.*"
+          "reply": "*Somehow all of you get out of that hollow, with the clicking of a thousand legs behind you, and nobody stops until the trees thin out and the lights of the castle show through them.*"
         },
         {
           "intent": "Stays to ask Aragog what the monster is",
@@ -1538,7 +1553,7 @@
                 "flying_car"
               ]
             },
-            "text": "*There is no car to come for you. You seize Fang's collar, Ron fires sparks over his shoulder, and you run until your lungs burn and the clicking falls away behind you at the edge of the trees.*"
+            "text": "*There is no car to come for you. Ron has hold of your sleeve, Fang is howling, and there is perhaps one gap left between the legs behind you.*"
           }
         ]
       },
@@ -1742,7 +1757,7 @@
         }
       ],
       "summary": "Fawkes carries them up out of the pipe. Dumbledore is back. Lucius Malfoy storms in with Dobby at his heels, and Harry has a sock and the ruined diary.",
-      "direction": "Fawkes carries everyone up the pipe: Ron, the girl, Lockhart (who now remembers nothing and finds it all marvellous), Harry, and Draconia if 'draconia_joined'. McGonagall's office, then Dumbledore, back because the governors changed their minds. Ginny's route: Mr and Mrs Weasley; Ginny sobs that she never meant it. Draconia's route: Draconia wrapped in a blanket, shaking, saying she did not know. The girl will not be punished: older and cleverer wizards have been led astray by Voldemort; she goes to the hospital wing. Dumbledore tells Harry the Hat put him in Gryffindor because he asked, and only a true Gryffindor could have drawn the sword. With 'draconia_joined', Dumbledore says she went into her own house's Chamber to bring back a Gryffindor girl, and (with 'draconia_stabbed_diary') that it was her hand that finished the diary. Lucius Malfoy bursts in with Dobby. Dumbledore says the governors called him back on hearing someone had threatened to curse their families; then he holds up the ruined diary. Ginny's route: he wonders mildly how it reached a first-year's cauldron; Lucius says nothing. Draconia's route: Lucius has not been told; Dumbledore says gently that this was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her; Lucius looks at it for a long time, says nothing at all, and leaves (leave open whether he goes to the hospital wing). Harry still holds the diary and has a sock. Stop for Harry's choice: his plan is to stuff the sock into the diary and hand it back, so that Lucius throws it to Dobby and frees him. If he does ('dobby_free'), Dobby catches the sock, is free, and when Lucius goes for Harry, Dobby throws him back with a snap of his fingers; never quote the book's lines. If 'told_teacher' or 'stood_by' is set, Harry's watching over her that spring was what he could do about the diary; do not pretend he saved her from it.",
+      "direction": "Fawkes carries everyone up the pipe: Ron, the girl, Lockhart (who now remembers nothing and finds it all marvellous), Harry, and Draconia if 'draconia_joined'. Dumbledore's office, where he is back because the governors changed their minds. Ginny's route: Mr and Mrs Weasley; Ginny sobs that she never meant it. Draconia's route: Draconia wrapped in a blanket, shaking, saying she did not know. The girl will not be punished: older and cleverer wizards have been led astray by Voldemort; she goes to the hospital wing. Dumbledore tells Harry the Hat put him in Gryffindor because he asked, and only a true Gryffindor could have drawn the sword. With 'draconia_joined', Dumbledore says she went into her own house's Chamber to bring back a Gryffindor girl, and (with 'draconia_stabbed_diary') that it was her hand that finished the diary. Lucius Malfoy bursts in with Dobby. Dumbledore says the governors called him back on hearing someone had threatened to curse their families; then he holds up the ruined diary. Ginny's route: he wonders mildly how it reached a first-year's cauldron; Lucius says nothing. Draconia's route: Lucius has not been told; Dumbledore says gently that this was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her; Lucius looks at it for a long time, says nothing at all, and leaves (leave open whether he goes to the hospital wing). Harry still holds the diary and has a sock. Stop for Harry's choice: his plan is to stuff the sock into the diary and hand it back, so that Lucius throws it to Dobby and frees him. If he does ('dobby_free'), Dobby catches the sock, is free, and when Lucius goes for Harry, Dobby throws him back with a snap of his fingers; never quote the book's lines. If 'told_teacher' or 'stood_by' is set, Harry's watching over her that spring was what he could do about the diary; do not pretend he saved her from it.",
       "branches": [
         {
           "intent": "Puts his sock in the diary and hands it to Lucius Malfoy, so that Dobby is freed",
@@ -1751,7 +1766,7 @@
             "dobby_free"
           ],
           "label": "Put your sock in the diary, and give it back to him.",
-          "reply": "*You push your sock into the ruined diary, run after him down the corridor and hold it out. Mr Malfoy rips the sock off without looking at it and flings it aside, straight at the elf.*"
+          "reply": "*You push your sock into the ruined diary, run after him down the corridor and hold it out. Mr Malfoy rips the sock off without looking at it and flings it aside, straight at the elf.* *Dobby catches it and holds it as if it were made of gold. When his old master goes for you, the elf puts him down the stairs with a snap of his fingers.*"
         },
         {
           "intent": "Lets Lucius Malfoy go",
@@ -1763,7 +1778,7 @@
       "script": {
         "speaker": "dumbledore",
         "emotion": "neutral",
-        "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron.*\n\n[picture the-sock] *Mr Malfoy says nothing at all, and sweeps out. The diary is still in your hand. So is your sock.*",
+        "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In Dumbledore's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron.*\n\n[picture the-sock] *Mr Malfoy says nothing at all, and sweeps out. The diary is still in your hand. So is your sock.*",
         "variants": [
           {
             "requires": {
@@ -1771,7 +1786,7 @@
                 "draconia_took_diary"
               ]
             },
-            "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In McGonagall's office Draconia sits wrapped in a blanket and will not stop shaking. She keeps saying she didn't know, she didn't know. Dumbledore is back: the governors have changed their minds. He says she will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*He hasn't been told. Dumbledore tells him, very gently, that this diary was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her.*\n\n[picture the-sock] *Lucius Malfoy looks at the diary with the hole through it for a long time. For once he has nothing to say. He leaves. The diary is still in your hand. So is your sock.*"
+            "text": "*Fawkes carries you all up out of the pipe: Ron, the girl you came for, and Lockhart, who now cannot remember his own name and thinks everything marvellous.*\n\n*In Dumbledore's office Draconia sits wrapped in a blanket and will not stop shaking. She keeps saying she didn't know, she didn't know. Dumbledore is back: the governors have changed their minds. He says she will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*He hasn't been told. Dumbledore tells him, very gently, that this diary was the heir's weapon all year, that it was found with his daughter, and that it very nearly killed her.*\n\n[picture the-sock] *Lucius Malfoy looks at the diary with the hole through it for a long time. For once he has nothing to say. He leaves. The diary is still in your hand. So is your sock.*"
           },
           {
             "requires": {
@@ -1779,7 +1794,7 @@
                 "draconia_stabbed_diary"
               ]
             },
-            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.* *It was her hand, he adds, that put an end to the diary.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n[picture the-sock] *He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
+            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In Dumbledore's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.* *It was her hand, he adds, that put an end to the diary.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n[picture the-sock] *He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
           },
           {
             "requires": {
@@ -1787,7 +1802,7 @@
                 "draconia_joined"
               ]
             },
-            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In McGonagall's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n[picture the-sock] *He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
+            "text": "*Fawkes carries you all up out of the pipe: Ron, Ginny, Lockhart, who now cannot remember his own name and thinks everything marvellous, and Draconia last of all, filthy and silent, refusing every hand.*\n\n*In Dumbledore's office Mrs Weasley sweeps Ginny into her arms, and Ginny sobs that she never meant any of it. Dumbledore is back: the governors have changed their minds. He says Ginny will not be punished; older and cleverer wizards than her have been fooled by Lord Voldemort.*\n\n*Then he turns to Draconia. She went into her own house's Chamber to bring back a Gryffindor girl, he says. He does not think her father will understand it, but he does.*\n\n*Then the door bangs open on Lucius Malfoy, with Dobby cowering at his heels.*\n\n*Dumbledore tells him, very mildly, that the governors called him back once they heard someone had threatened to curse their families. Then he holds up a thin black diary with a hole burned through it, and says he wonders how it ever got into a first-year's cauldron. Mr Malfoy looks from it to his daughter.*\n\n[picture the-sock] *He says nothing at all, and sweeps out without her. The diary is still in your hand. So is your sock.*"
           }
         ]
       },
@@ -1873,15 +1888,6 @@
           {
             "requires": {
               "flags": [
-                "dobby_free"
-              ]
-            },
-            "before": true,
-            "text": "*Dobby caught the sock and held it as if it were made of gold. When his old master went for you, the elf put him down the stairs with a snap of his fingers.*"
-          },
-          {
-            "requires": {
-              "flags": [
                 "draconia_took_diary"
               ]
             },
@@ -1910,6 +1916,16 @@
               }
             },
             "text": "*\"Next year,\" says Hermione, \"we are going to have a perfectly ordinary term.\" She looks at you. \"We could try.\"*"
+          }
+        ],
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "y1_together"
+              ]
+            },
+            "text": "*The Mandrakes are ready. In the small hours of the end-of-year feast everyone who was petrified walks into the Great Hall, and Hermione runs straight at you and Ron. At half past three Hagrid comes back from Azkaban and hugs you both until your ribs creak.*\n\n*Exams are cancelled, as a treat. Lockhart is leaving to try to find his memory. Gryffindor win the House Cup, and this year nobody has to share it.*"
           }
         ]
       }
@@ -2044,11 +2060,25 @@
               "flags": [
                 "draconia_took_diary"
               ],
+              "notFlags": [
+                "harry_saw_diary"
+              ],
               "minAffection": {
                 "draconia": 3
               }
             },
             "text": "**Draconia:** \"You kept watch for me, that day.\" *Her chin comes up.* \"Don't you dare decide that makes it your fault. It was my hand.\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "harry_saw_diary"
+              ],
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "**Draconia:** \"You saw me take it.\" *Her chin comes up.* \"Don't you dare decide that makes it your fault. It was my hand.\""
           },
           {
             "requires": {
@@ -2077,11 +2107,25 @@
               "flags": [
                 "draconia_took_diary"
               ],
+              "notFlags": [
+                "harry_saw_diary"
+              ],
               "maxAffection": {
                 "draconia": 2
               }
             },
             "text": "*You think of the day in the Great Hall when you turned your back and watched the doors for her. You will not do that again without asking what you are keeping watch for.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "harry_saw_diary"
+              ],
+              "maxAffection": {
+                "draconia": 2
+              }
+            },
+            "text": "*You think of the day in the Great Hall when you crouched beside her and let her walk out with it. You will not do that again without asking what she is holding.*"
           },
           {
             "requires": {
