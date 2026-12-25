@@ -841,7 +841,7 @@
    "id": "hearing_out",
    "day": 1,
    "when": "12 August 1995",
-   "timeOfDay": "Morning",
+   "timeOfDay": "Noon",
    "locationId": "ministry-corridor",
    "cast": [
     {
@@ -986,7 +986,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Ron has a badge. Hermione has a badge. You have a compartment to find on your own.*\n\n*Draconia is leaning in the corridor, her own badge very bright on her robes.*\n\n**Draconia:** \"Sweet dog on the platform, Potter. Big. Black. My father thought so too.\" *She smiles.* \"I'd keep it indoors.\"",
+    "text": "*Sirius came to King's Cross as a great black dog, in spite of everybody, and barked the train out of the station.*\n\n*Ron has a badge. Hermione has a badge. You have a compartment to find on your own.*\n\n*Draconia is leaning in the corridor, her own badge very bright on her robes.*\n\n**Draconia:** \"Sweet dog on the platform, Potter. Big. Black. My father thought so too.\" *She smiles.* \"I'd keep it indoors.\"",
     "variants": [
      {
       "requires": {
@@ -994,7 +994,7 @@
         "draconia": 4
        }
       },
-      "text": "*Ron has a badge. Hermione has a badge. You have a compartment to find on your own.*\n\n*Draconia catches your sleeve where the carriages join, her own badge very bright, and checks both ways.*\n\n**Draconia:** \"My father recognised the dog. Don't ask me how, I don't know how. Never bring it to the platform again.\""
+      "text": "*Sirius came to King's Cross as a great black dog, in spite of everybody, and barked the train out of the station.*\n\n*Ron has a badge. Hermione has a badge. You have a compartment to find on your own.*\n\n*Draconia catches your sleeve where the carriages join, her own badge very bright, and checks both ways.*\n\n**Draconia:** \"My father recognised the dog. Don't ask me how, I don't know how. Never bring it to the platform again.\""
      }
     ]
    }
@@ -1189,7 +1189,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*His note said one o'clock. By a quarter to, Ron is yawning on the hearth rug and you are holding your father's Cloak and thinking about the dungeon stairs.*\n\n**Ron:** \"You're thinking about something daft. I can tell. You've got the face.\"",
+    "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug and you are holding your father's Cloak and thinking about the dungeon stairs.*\n\n**Ron:** \"You're thinking about something daft. I can tell. You've got the face.\"",
     "variants": [
      {
       "requires": {
@@ -1197,7 +1197,7 @@
         "draconia": 2
        }
       },
-      "text": "*His note said one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\""
+      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\""
      },
      {
       "requires": {
@@ -1205,7 +1205,7 @@
         "hurt_her"
        ]
       },
-      "text": "*His note said one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n*Sirius has a relation in the dungeons below. She is not speaking to you.*"
+      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n*Sirius has a relation in the dungeons below. She is not speaking to you.*"
      }
     ]
    }
@@ -1274,7 +1274,7 @@
    "script": {
     "speaker": "hermione",
     "emotion": "neutral",
-    "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If she won't teach us, we teach ourselves. Properly. And we need someone who has actually had to do it.\"\n\n*She is looking at you. So is Ron, with enormous enjoyment.*",
+    "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If Umbridge won't teach us, we teach ourselves. Properly. And we need someone who has actually had to do it.\"\n\n*She is looking at you. So is Ron, with enormous enjoyment.*",
     "variants": [
      {
       "requires": {
@@ -1286,7 +1286,7 @@
         "draconia": 4
        }
       },
-      "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If she won't teach us, we teach ourselves. You do.\" *She does not stop for breath.* \"And before you ask about Malfoy: I know you want to. Her father was in that graveyard, Harry. One letter home. Give me one good reason.\""
+      "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If Umbridge won't teach us, we teach ourselves. You do.\" *She does not stop for breath.* \"And before you ask about Malfoy: I know you want to. Her father was in that graveyard, Harry. One letter home. Give me one good reason.\""
      }
     ]
    }
@@ -1740,7 +1740,7 @@
         "y4_cedric_died"
        ]
       },
-      "text": "*The last lesson before Christmas. People go off in twos and threes. Cho does not. She stands looking at the picture of nothing on the wall, and then at you.*\n\n**Cho:** \"I keep thinking he'd have been good at this.\" *Her eyes are wet. There is mistletoe over her head.*"
+      "text": "*The last lesson before Christmas. People go off in twos and threes. Cho does not. She stays by the cushions, looking at nothing at all, and then at you.*\n\n**Cho:** \"I keep thinking he'd have been good at this.\" *Her eyes are wet. There is mistletoe over her head.*"
      }
     ]
    }
@@ -1802,7 +1802,7 @@
     }
    ],
    "summary": "Bellatrix Lestrange is among those broken out of Azkaban. Draconia, her niece, mentions something she saw at Christmas.",
-   "direction": "January. The newspaper shows ten Death Eaters escaped from Azkaban, among them Bellatrix Lestrange, Draconia's aunt. Draconia finds Harry, pale: her mother has been getting letters. Almost in passing, to say how strange home has become, she mentions that at Christmas a filthy old house-elf was in her mother's sitting room calling her 'Miss Cissy'. Neither of them knows it was Kreacher; never say so. With 'squad' she says it as a sneer about the sort of creature that turns up now. Stop for whether Harry asks more.",
+   "direction": "January. The newspaper shows ten Death Eaters escaped from Azkaban, among them Bellatrix Lestrange, Draconia's aunt. Draconia finds Harry, pale: her mother has been getting letters. Almost in passing, to say how strange home has become, she mentions that at Christmas a filthy old house-elf was in her mother's sitting room calling her 'Miss Cissy'. Neither of them knows it was Kreacher; never say so. With 'squad' she says it as a sneer about the sort of creature that turns up now. Stop for whether Harry asks more. Since January Snape has been giving Harry Occlumency lessons, which go badly.",
    "branches": [
     {
      "intent": "Ask her more about the elf.",
@@ -1892,7 +1892,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n**Draconia:** \"My aunt.\" *She says it without moving her mouth much.* \"Mother has been in a state since Christmas. We even had some filthy old elf in the sitting room, grovelling, calling her Miss Cissy. We don't have an elf any more, thanks to you.\"",
+    "text": "*Since term started Snape has been giving you lessons in Occlumency, the shutting of your mind against somebody else's. You are very bad at it.*\n\n*Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n**Draconia:** \"My aunt.\" *She says it without moving her mouth much.* \"Mother has been in a state since Christmas. We even had some filthy old elf in the sitting room, grovelling, calling her Miss Cissy. We don't have an elf any more, thanks to you.\"",
     "variants": [
      {
       "requires": {
@@ -1903,7 +1903,7 @@
         "draconia": 3
        }
       },
-      "text": "*Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n*Draconia stops beside your place.* \n\n**Draconia:** \"My aunt. Frightened, Potter? All sorts are turning up again. At Christmas we had some filthy old elf in the sitting room, grovelling, calling Mother Miss Cissy. Even they know who's winning.\""
+      "text": "*Since term started Snape has been giving you lessons in Occlumency, the shutting of your mind against somebody else's. You are very bad at it.*\n\n*Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n*Draconia stops beside your place.* \n\n**Draconia:** \"My aunt. Frightened, Potter? All sorts are turning up again. At Christmas we had some filthy old elf in the sitting room, grovelling, calling Mother Miss Cissy. Even they know who's winning.\""
      }
     ]
    }
@@ -2087,7 +2087,7 @@
   {
    "id": "evening",
    "day": 1,
-   "when": "April 1996",
+   "when": "March 1996",
    "timeOfDay": "Night",
    "locationId": "requirement",
    "cast": [
@@ -2098,7 +2098,7 @@
     }
    ],
    "summary": "After a lesson, the two of them are the last ones there, or meet on the stairs.",
-   "direction": "Late April, after a lesson. With 'spy' she slips into the Room of Requirement only once the others have gone. She is tired: the letters from home are bad. With trust 7 or more this is the moment a first kiss can happen, if Harry chooses it: shy, short, and awkward for both. Never start it for him. With 'kissed_cho' she mentions it first, briefly. With less trust they talk. Stop for Harry's choice.",
+   "direction": "Late March, after a lesson. With 'spy' she slips into the Room of Requirement only once the others have gone. She is tired: the letters from home are bad. With trust 7 or more this is the moment a first kiss can happen, if Harry chooses it: shy, short, and awkward for both. Never start it for him. With 'kissed_cho' she mentions it first, briefly. With less trust they talk. Stop for Harry's choice.",
    "branches": [
     {
      "intent": "Kiss her.",
@@ -2248,7 +2248,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, at the bottom of the flight. Behind you someone small is still coming.*",
+    "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, at the bottom of the flight. Behind you someone small is still coming.*",
     "variants": [
      {
       "requires": {
@@ -2256,7 +2256,7 @@
         "da"
        ]
       },
-      "text": "*\"She knows!\" Everyone runs. You take the stairs three at a time, and hear behind you a scuffle and a voice you know.*\n\n*Two Slytherins have Draconia against the wall. \"Traitor,\" says one. She is kicking.*"
+      "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, and hear behind you a scuffle and a voice you know.*\n\n*Two Slytherins have Draconia against the wall. \"Traitor,\" says one. She is kicking.*"
      },
      {
       "requires": {
@@ -2264,7 +2264,7 @@
         "spy"
        ]
       },
-      "text": "*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, and Umbridge's voice somewhere behind her. Her eyes say something. You have about one second to work out what.*"
+      "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, and Umbridge's voice somewhere behind her. Her eyes say something. You have about one second to work out what.*"
      }
     ]
    }
@@ -2875,7 +2875,7 @@
      "intent": "It wasn't your wand that did it.",
      "nextBeat": "train",
      "label": "It wasn't your wand that did it.",
-     "reply": "*\"She did it,\" you say. \"Not you.\" You have to say it again, and you find that you need to hear it too. She puts her face in her hands, and you stay until it is light.*",
+     "reply": "*\"She did it,\" you say. \"Not you.\" You have to say it again, and you find that you need to hear it too. She puts her face in her hands, and you stay with her a long while.*",
      "affection": {
       "draconia": 1
      },
@@ -2908,7 +2908,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*By dawn the Minister has seen Voldemort with his own eyes, and Lucius Malfoy is under arrest. Dumbledore has told you what the glass ball said.*\n\n*She is on the stairs outside his office, where someone has put a blanket round her and she has let it slide off.*\n\n**Draconia:** \"I had her. I had my wand up. He said my name and I looked.\" *Her voice is perfectly steady.* \"Tell me it wouldn't have made any difference. Or don't. Don't lie to me.\"",
+    "text": "*By dawn the Minister has seen Voldemort with his own eyes, and Lucius Malfoy is under arrest. Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*Draconia is on the stairs outside Dumbledore's office, where someone has put a blanket round her and she has let it slide off.*\n\n**Draconia:** \"I had her. I had my wand up. He said my name and I looked.\" *Her voice is perfectly steady.* \"Tell me it wouldn't have made any difference. Or don't. Don't lie to me.\"",
     "also": [
      {
       "requires": {
@@ -2959,7 +2959,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*She is waiting at a corner you have to pass.*\n\n**Draconia:** \"Azkaban.\" *She has no colour at all.* \"You couldn't just stay at school.\"",
+    "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*She is waiting at a corner you have to pass.*\n\n**Draconia:** \"Azkaban.\" *She has no colour at all.* \"You couldn't just stay at school.\"",
     "variants": [
      {
       "requires": {
@@ -2968,7 +2968,7 @@
         "spy"
        ]
       },
-      "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*She finds you by the lake, with the paper crushed in one hand.*\n\n**Draconia:** \"Is it true? About Sirius?\" *She has read the other part already.* \"Father and Sirius. In one night.\""
+      "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*She finds you by the lake, with the paper crushed in one hand.*\n\n**Draconia:** \"Is it true? About Sirius?\" *She has read the other part already.* \"Father and Sirius. In one night.\""
      }
     ]
    }
