@@ -79,6 +79,24 @@ Raise the version to change a published story: an installed copy is offered the 
 `malfoid-year1` (*Malfoid: Year One*) is an unofficial, non-commercial fan story based on *Harry Potter and the Philosopher's Stone*, and is
 excluded from the MIT licence: see its `NOTICE.md`.
 
+## Cleaning the edges of sprites
+
+`scripts/clean-edges.py` takes what is left of the white or magenta background out of finished sprites. It needs numpy, scipy and Pillow.
+
+```bash
+python3 scripts/clean-edges.py --sheet review.png                  # look only: what would change, and a before/after picture
+python3 scripts/clean-edges.py stories-src/malfoid-year3 --write   # clean these files in place
+python3 scripts/clean-edges.py packs-src/risa-tennis --out /tmp/x  # or write them somewhere else
+python3 -m unittest scripts/test_clean_edges.py
+```
+
+- It does not trim. On white, a pixel at the edge gets the colour of the outline next to it, at the opacity that looks the same on paper as
+  before; on magenta only the colour is corrected, and the shape stays. The top of the script says how, and what it leaves alone.
+- It works on the finished files, so the masks and sheets are not needed. Run it after `compose`, once: every write of a lossy file costs a
+  little quality (`--quality`, 95).
+- Look at the sheet before `--write`. A pale patch it is not sure about stays, so white hair keeps a few specks of paper.
+- A pack or story that is already published needs a higher version afterwards.
+
 ## Story pages
 
 `site/malfoid/` (the landing page and a page per year) is written by `python3 scripts/build-malfoid-pages.py` from
