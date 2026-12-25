@@ -13,6 +13,10 @@ and it was used up on 25 December, so start on the 26th.
   A refusal is reported, not reworded around. **Downloading needs the owner's yes** (ask once per batch).
 
 ## Step 1. Sheets: the new people (6 draws)
+**The owner approved `umbridge` on 25 December 2026.** `queue.sh` therefore also draws `scene-held-in-the-office`, the one
+picture that needs only her sheet: 45 pictures are left for it and 8 wait for the other five sheets. This goes before any
+older count of "9 held back". Add a sheet to `APPROVED` in `queue.sh` when the owner approves it.
+
 `python3 draw.py sheets.json`: `umbridge`, `luna`, `kreacher`, `ginny-14`, `neville-15`, `sirius-home` (washed and in a house
 coat; Year Three's sheet is the man just out of prison). **Stop: the owner approves these six before anything is drawn from them.**
 
