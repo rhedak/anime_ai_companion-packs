@@ -1,0 +1,18 @@
+{
+ "story": "../../stories-src/malfoid-year5",
+ "sheets": "sheets",
+ "masks": "masks",
+ "faceEdits": "face-edits",
+ "canvas": [560, 960],
+ "protagonist": { "id": "harry", "sheet": "harry-14", "curls": 0.16 },
+ "characters": [
+  { "id": "sirius", "sheet": "sirius-home", "height": 900, "head": 0.3, "face": [27, 34, 73, 80], "who": "man", "expressions": ["happy", "sad", "angry"], "restoreHands": true },
+  { "id": "bellatrix", "sheet": "bellatrix", "height": 870, "head": 0.34, "face": [25, 40, 75, 80], "who": "woman", "expressions": [], "curls": 0.16 },
+  { "id": "neville", "sheet": "neville-15", "height": 830, "head": 0.34, "face": [25, 40, 75, 80], "who": "boy", "expressions": [], "curls": 0.16 },
+  { "id": "cho", "sheet": "cho", "height": 790, "head": 0.34, "face": [21, 30, 79, 86], "who": "girl", "expressions": ["happy", "sad", "angry", "shy", "surprised"], "tolerance": 12, "slivers": false, "restoreHands": true },
+  { "id": "luna", "sheet": "luna", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
+  { "id": "ginny", "sheet": "ginny-14", "height": 775, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "curls": 0.16 },
+  { "id": "umbridge", "sheet": "umbridge", "height": 750, "head": 0.34, "face": [27, 33, 73, 74], "who": "woman", "expressions": ["happy", "angry"] },
+  { "id": "kreacher", "sheet": "kreacher", "height": 500, "head": 0.5, "face": [20, 22, 80, 92], "who": "house-elf", "expressions": [] }
+ ]
+}

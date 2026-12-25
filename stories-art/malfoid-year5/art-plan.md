@@ -39,6 +39,11 @@ Kreacher's eyes came out green and were made grey (`fixes/sheet-kreacher-eyes.py
 more scenes if the allowance allows. Kreacher, Neville and the second batch can wait for another day.
 
 ## Step 4. Cut the sprites (no draws, local)
+**Done on 26 December 2026** (`art.json`, `fit_sheets.py`, `pockets.py`, `badge.py`). Cho's face box had to grow to
+`[21, 30, 79, 86]` so no ghost of the old eyebrows stays. Stage casts are in `story.json` for Luna (`thestrals`, `ride`),
+Umbridge (`umbridge`, `office`) and Bellatrix (`veil`, `veil_without`). Ginny, Neville and Kreacher have sprites but no
+scripted cast: the stage has three places and theirs were taken. Still to do in step 5: the backgrounds and pictures.
+
 Copy Year Four's `fit_sheets.py` and `art.json`; `story_art.py`: `mask`, `cut`, `check`, `heads`, face boxes, `faces` (local
 FLUX), `paste`, `compose`. New sprites: `umbridge`, `bellatrix`, `luna`, `ginny`, `neville`, `kreacher`, `sirius` (replaces the
 copied Year Three one). `neutral` only, except Umbridge (`happy`, `angry`), Sirius (`happy`, `sad`, `angry`) and Cho (below).

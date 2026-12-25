@@ -1005,7 +1005,13 @@
    "when": "1 September 1995",
    "timeOfDay": "Night",
    "locationId": "forest",
-   "cast": [],
+   "cast": [
+    {
+     "id": "luna",
+     "slot": "center",
+     "emotion": "neutral"
+    }
+   ],
    "summary": "At Hogsmeade station the carriages that pulled themselves before are pulled by something. A Ravenclaw girl, Luna, sees it too.",
    "direction": "Night at Hogsmeade station. If 'y4_cedric_died', Harry can see what pulls the school carriages: black, winged, skeletal horses, gentle. Ron and Hermione cannot see them, and neither can Draconia, climbing into the next carriage. A fourth-year called Luna Lovegood says she can, and that he is not mad. If 'y4_cedric_lived', nobody died in June: Harry sees only empty shafts, and Luna talks about the horses nobody else can see. Then the feast: a new Defence teacher from the Ministry, Umbridge, in pink, interrupts Dumbledore with a speech. Stop before the first lesson.",
    "branches": [
@@ -1025,7 +1031,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The carriages are waiting. They have always pulled themselves, and they still do, as far as you can see.*\n\n**Luna:** \"They're lovely, the ones pulling,\" *says a girl with a wand behind her ear, to the empty shafts.* \"Most people can't see them. You have to have watched someone go.\"\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*",
+    "text": "*The carriages are waiting. They have always pulled themselves, and they still do, as far as you can see.*\n\n**Luna:** \"They're lovely, the ones pulling,\" *says a girl with radishes hanging from her ears, to the empty shafts.* \"Most people can't see them. You have to have watched someone go.\"\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*",
     "variants": [
      {
       "requires": {
@@ -1033,7 +1039,7 @@
         "y4_cedric_died"
        ]
       },
-      "text": "*The carriages are waiting, and this year something is pulling them: black horses, all bone and wing. Ron looks straight through them.*\n\n**Luna:** \"You're not imagining it,\" *says a girl with a wand behind her ear.* \"I can see them too. You have to have watched someone go.\"\n\n*In the next carriage Draconia is complaining that there is straw on the seat. She has not looked at the horses once. She can't.*\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
+      "text": "*The carriages are waiting, and this year something is pulling them: black horses, all bone and wing. Ron looks straight through them.*\n\n**Luna:** \"You're not imagining it,\" *says a girl with radishes hanging from her ears.* \"I can see them too. You have to have watched someone go.\"\n\n*In the next carriage Draconia is complaining that there is straw on the seat. She has not looked at the horses once. She can't.*\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
      }
     ],
     "also": [
@@ -1059,6 +1065,11 @@
      "id": "draconia",
      "slot": "center",
      "emotion": "neutral"
+    },
+    {
+     "id": "umbridge",
+     "slot": "left",
+     "emotion": "happy"
     }
    ],
    "summary": "Umbridge's Defence lessons teach nothing to do with wands. Harry says Voldemort is back, and serves detentions that mark his hand.",
@@ -2432,6 +2443,11 @@
      "id": "hermione",
      "slot": "right",
      "emotion": "sad"
+    },
+    {
+     "id": "umbridge",
+     "slot": "left",
+     "emotion": "happy"
     }
    ],
    "summary": "Umbridge catches Harry at her fire, with her Squad holding his friends. Where Draconia stands decides what she does in that room.",
@@ -2549,6 +2565,11 @@
     {
      "id": "hermione",
      "slot": "right",
+     "emotion": "neutral"
+    },
+    {
+     "id": "luna",
+     "slot": "left",
      "emotion": "neutral"
     }
    ],
@@ -2791,6 +2812,11 @@
      "id": "sirius",
      "slot": "right",
      "emotion": "neutral"
+    },
+    {
+     "id": "bellatrix",
+     "slot": "left",
+     "emotion": "neutral"
     }
    ],
    "summary": "The Order arrives. Sirius duels Bellatrix before the arch. Draconia has a clear line and cannot lift her wand. Sirius falls through the veil.",
@@ -2825,6 +2851,11 @@
     {
      "id": "sirius",
      "slot": "center",
+     "emotion": "neutral"
+    },
+    {
+     "id": "bellatrix",
+     "slot": "left",
      "emotion": "neutral"
     }
    ],
