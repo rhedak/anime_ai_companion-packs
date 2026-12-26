@@ -18,7 +18,7 @@ APP = "https://rhedak.github.io/anime_ai_companion"
 COMIC = "https://rhedak.github.io/malfoid-the-girl-who-yearned/"
 INDEX = "https://malfoid-index.com/"
 TITLE = "Malfoid: Interactive Visual Novel"
-PITCH = "What if Malfoy were a girl? An unofficial fan story told over four school years. You are Harry, and you decide how it goes."
+PITCH = "What if Malfoy were a girl? An unofficial fan story told over five school years. You are Harry, and you decide how it goes."
 
 
 def play(story):
@@ -97,7 +97,7 @@ def landing(years, videos):
   <p class="actions"><a class="button" href="{play(years[0]['id'])}">Start with Year One</a></p>
   <p class="note">Free, in your browser, by picking choices. Nothing to install.</p>
 </header>
-<h2>The four years</h2>
+<h2>The five years</h2>
 <div class="cards">{"".join(cards)}</div>
 <h2>One story, carried forward</h2>
 <p>Reach an ending and your save can go into the next year, in the same browser: what she remembers, how much she trusts you, and what

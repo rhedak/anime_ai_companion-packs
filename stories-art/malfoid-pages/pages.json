@@ -114,6 +114,42 @@
           "endings/standin"
         ]
       }
+    },
+    {
+      "id": "malfoid-year5",
+      "short": "Year Five",
+      "book": "Harry Potter and the Order of the Phoenix",
+      "card": "Nobody believes you, a new teacher will not let anyone cast a spell, and an army is being raised in secret. Where will she stand?",
+      "page": {
+        "description": [
+          "All summer the newspaper has called you a liar. Then there are Dementors near Privet Drive, a summons to a hearing at the Ministry, and a house in London with Draconia's name on its family tree.",
+          "At school there is a new Defence teacher who will not let anyone practise, and detentions that leave marks. Hermione has a plan. Whether Draconia joins it, stands against it or finds some other way depends on what has happened between you, and on what you do now.",
+          "Some paths only open to a game carried over from Year Four. You can also start fresh."
+        ],
+        "choices": [
+          "How you answer a letter that arrives in the middle of the night.",
+          "How you treat her when her family makes it hardest.",
+          "What you ask of her when she waits across the street from a grubby pub.",
+          "Whether she comes with you on the night it counts."
+        ],
+        "open": [
+          "the-silver-stag",
+          "the-tapestry",
+          "the-letter",
+          "across-the-library-table",
+          "face-in-the-fire",
+          "the-plan",
+          "across-the-street"
+        ],
+        "carried": [
+          "scenes/the-empty-shafts",
+          "scenes/she-stands",
+          "scenes/by-the-wall",
+          "scenes/she-accuses-sign",
+          "scenes/on-the-stairs",
+          "endings/mask"
+        ]
+      }
     }
   ],
   "trailers": [
