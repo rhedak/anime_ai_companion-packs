@@ -293,6 +293,7 @@ async function record() {
       } catch (err) {
         console.log(name, "take", take, "thrown away:", err.message);
         await rec.stop().catch(() => {});
+        rmSync(clipOf(name), { force: true }); // a thrown-away take must not get into a cut
         if (take >= takes) throw err;
         watch.send({ type: "story-stop" });
         await sleep(3000);
