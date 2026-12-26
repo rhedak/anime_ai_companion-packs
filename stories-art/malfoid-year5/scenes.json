@@ -79,7 +79,7 @@
    "originals/bg-courtroom.jpg"
   ],
   "aspect": "4:3",
-  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the crowded courtroom she has stood up from the bench beside her seated father and is speaking out clearly, pale and very straight, her hands clenched. He sits motionless, staring up at her in disbelief. Rows of robed judges in plum-coloured robes turn to look. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Seen from below, from the floor in the middle of a crowded courtroom: on a raised wooden bench she has just stood up beside her seated father and is speaking out clearly, pale and very straight, her hands clenched. He sits motionless, staring up at her in disbelief. She is the only child in the whole room and nobody else wears a school uniform: every other person on the benches is a grown adult witch or wizard, most of them old judges in plum-coloured robes. No chair stands in the middle of the floor. The judges turn to look at her. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  },
  {
   "name": "scene-she-accuses",
@@ -89,7 +89,7 @@
    "originals/bg-courtroom.jpg"
   ],
   "aspect": "4:3",
-  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the crowded courtroom she stands beside her seated father and speaks scornfully, chin high, one hand pointing down towards the floor of the court. Her father looks pleased. Rows of robed judges in plum-coloured robes listen. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Seen from below, from the floor in the middle of a crowded courtroom: on a raised wooden bench she stands beside her seated father and speaks scornfully, chin high, pointing down straight at the viewer. Her father looks pleased. She is the only child in the whole room and nobody else wears a school uniform: every other person on the benches is a grown adult witch or wizard, most of them old judges in plum-coloured robes. No chair stands in the middle of the floor. The judges listen. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  },
  {
   "name": "scene-she-accuses-sign",
@@ -119,17 +119,16 @@
    "originals/bg-hogsmeade.jpg"
   ],
   "aspect": "4:3",
-  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Seen from inside a dim, grubby pub through its dirty window: across the grey street the girl stands alone in a green-and-silver school scarf and winter cloak, hesitating, looking at the window. A few blurred students’ shoulders in the near foreground. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Seen from inside a dim, grubby pub, looking out through its dirty window: across the grey street the girl stands alone in a green-and-silver school scarf and winter cloak, hesitating, looking at the window. On the inside sill in front of the glass stand a few pewter mugs, small brown bottles and a candle stub. No people inside the pub: she is the only person in the picture. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  },
  {
   "name": "scene-the-silver-mist",
   "refs": [
    "../malfoid-year4/sheets/draconia-14-front.png",
-   "../malfoid-year4/sheets/harry-14-front.png",
    "originals/bg-requirement.jpg"
   ],
   "aspect": "4:3",
-  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the practice room she holds her wand out, frowning with concentration, and a wisp of silver mist rising from its tip has just begun to take the shape of two animal ears. The boy stands a step behind her, watching and smiling. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. In the practice room she stands by herself, holding her wand out, frowning with frustration. Only a thin, faint, shapeless wisp of silver vapour curls from the tip of her wand and is already fading away: it has no shape at all, no animal, no head, no ears, no eyes. Far behind her, small in the picture, a few other pupils in black school robes practise in pairs, and none of them stands near her. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  },
  {
   "name": "scene-on-the-stairs",

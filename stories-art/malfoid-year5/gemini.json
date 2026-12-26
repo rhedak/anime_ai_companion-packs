@@ -566,5 +566,51 @@
   ],
   "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the man with shoulder-length dark hair, a short beard and a wine-red coat, reference 2 is the woman with long black curly hair in a black dress. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. By the old stone arch the man falls gently backwards into the black veil, arms open, a surprised half laugh still on his face, a flash of light fading, the woman facing him with her wand out. No blood, no injury; a quiet, sad moment. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
   "result": "Kept: he reads more as stumbling back through the arch than falling, and she looks startled."
+ },
+ {
+  "name": "scene-the-silver-mist",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/bg-requirement.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. In the practice room she stands by herself, holding her wand out, frowning with frustration. Only a thin, faint, shapeless wisp of silver vapour curls from the tip of her wand and is already fading away: it has no shape at all, no animal, no head, no ears, no eyes. Far behind her, small in the picture, a few other pupils in black school robes practise in pairs, and none of them stands near her. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept (redraw after the second playtest): a shapeless wisp, no animal; she stands alone, the others small behind her."
+ },
+ {
+  "name": "scene-she-stands",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "originals/bg-courtroom.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Seen from below, from the floor in the middle of a crowded courtroom: on a raised wooden bench she has just stood up beside her seated father and is speaking out clearly, pale and very straight, her hands clenched. He sits motionless, staring up at her in disbelief. She is the only child in the whole room and nobody else wears a school uniform: every other person on the benches is a grown adult witch or wizard, most of them old judges in plum-coloured robes. No chair stands in the middle of the floor. The judges turn to look at her. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept (redraw after the second playtest): every onlooker is an adult, no chair; seen from the floor."
+ },
+ {
+  "name": "scene-she-accuses",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "originals/bg-courtroom.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Seen from below, from the floor in the middle of a crowded courtroom: on a raised wooden bench she stands beside her seated father and speaks scornfully, chin high, pointing down straight at the viewer. Her father looks pleased. She is the only child in the whole room and nobody else wears a school uniform: every other person on the benches is a grown adult witch or wizard, most of them old judges in plum-coloured robes. No chair stands in the middle of the floor. The judges listen. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept (redraw after the second playtest): every onlooker is an adult; she points at the viewer from behind a rail."
+ },
+ {
+  "name": "scene-across-the-street",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/bg-hogsmeade.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Seen from inside a dim, grubby pub, looking out through its dirty window: across the grey street the girl stands alone in a green-and-silver school scarf and winter cloak, hesitating, looking at the window. On the inside sill in front of the glass stand a few pewter mugs, small brown bottles and a candle stub. No people inside the pub: she is the only person in the picture. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept (redraw after the second playtest): nobody inside the pub."
  }
 ]

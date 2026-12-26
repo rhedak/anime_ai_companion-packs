@@ -26,7 +26,7 @@ gflow 0.122.0, Nano Banana 3 (`nano3`), with `draw.py`; the prompts and referenc
 
 gflow had reached its limit and Flow in Chrome shares that allowance, so the rest went to the signed-in Gemini website (model picker on Auto, one request at a time), the webcomic's fallback order. Gemini stayed under 90% of its limits: 53% of the 5-hour window and 36% of the week at the end.
 
-Every send is in `gemini.json` in order, with its prompt, references and result, the redraws included. References are the ones in `scenes.json`, uploaded as JPEG copies. 4:3 came out 2304x1728 and 3:4 came out 1728x2304. 40 pictures kept from 47 draws. The 16:9 veil room came out 2688x1512.
+Every send is in `gemini.json` in order, with its prompt, references and result, the redraws included. References are the ones in `scenes.json`, uploaded as JPEG copies. 4:3 came out 2304x1728 and 3:4 came out 1728x2304. 40 pictures kept from 51 draws, four of them replaced after the second playtest. The 16:9 veil room came out 2688x1512.
 
 Anything other than a plain keep:
 
@@ -53,3 +53,14 @@ Anything other than a plain keep:
 `grey_eyes.py` made Luna's irises grey in `scene-the-empty-shafts`, `scene-the-black-horses` and `scene-at-the-forest-edge` (the downloads are in git, commit b486b0a or earlier), and took Draconia's most of the way to grey in `scene-through-the-veil`, whose download is not in git.
 
 Nothing is left to draw.
+
+## Four redraws after the second playtest, the same evening
+
+gflow refused one try at about 19:05 JST (exit 47, not charged), so these went to the Gemini website. Gemini's limits read 67% of the 5-hour window and 42% of the week afterwards. The earlier versions are in git (commit 22e7f3d).
+
+| Picture | What was wrong | Result |
+|---|---|---|
+| `scene-the-silver-mist` | A fox head already came from her wand, and the boy stood by her before the choice to stand with her. | Kept: a shapeless wisp, she stands alone. |
+| `scene-she-stands` | Pupils in uniform at a summer hearing. | Kept: adults only. |
+| `scene-she-accuses` | Pupils in uniform, and an empty chained chair where the accused should be. | Kept: adults only, no chair, she points at the viewer. |
+| `scene-across-the-street` | Two figures with their heads cut off inside the pub. | Kept: nobody inside. |

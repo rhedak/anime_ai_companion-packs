@@ -525,7 +525,27 @@
      "requires": {
       "notFlags": [
        "y4_cover_story"
-      ]
+      ],
+      "minAffection": {
+       "draconia": 2
+      }
+     }
+    },
+    {
+     "intent": "Write back, and say it's good to hear from her, even like this.",
+     "nextBeat": "summons",
+     "label": "Write back, and say it's good to hear from her, even like this.",
+     "reply": "*You write more than you meant to and cross most of it out. What goes in the end is short and not at all rude, which ought to puzzle her. You send it before you can change your mind.*",
+     "affection": {
+      "draconia": 1
+     },
+     "requires": {
+      "notFlags": [
+       "y4_cover_story"
+      ],
+      "maxAffection": {
+       "draconia": 1
+      }
      }
     },
     {
@@ -626,7 +646,7 @@
         "draconia": 1
        }
       },
-      "text": "[picture the-letter] *A tapping at the window, long after midnight. A very fine owl drops an envelope on your face. Inside is a cutting from the newspaper, the one that calls you a show-off who makes things up.*\n\n[picture the-letter] *Under it, in small upright handwriting:* \"See you on the twelfth, Potter. Try to have a story ready.\""
+      "text": "[picture the-letter] *A tapping at the window, long after midnight. A very fine owl drops an envelope on your face. Inside is a cutting from the newspaper, the one that calls you a show-off who makes things up.*\n\n[picture the-letter] *Under it, in small upright handwriting:* \"See you on the twelfth, Potter. Try to have a story ready.\"\n\n[picture the-letter] *There is no name, and there is no need of one. You have had four years of that handwriting: Draconia Malfoy.*"
      },
      {
       "requires": {
@@ -1175,7 +1195,7 @@
         "draconia": 4
        }
       },
-      "text": "*Umbridge's class is to read chapter one. You say what is out there, and earn a week of evenings and a quill that writes on the back of your own hand. Then a cool voice from across the room asks what, exactly, they are meant to do if the book is wrong.*\n\n[picture across-the-library-table] *On the fourth day Draconia sits down across the library table. She keeps her right hand in her lap.*\n\n[picture across-the-library-table] **Draconia:** \"Show me yours first.\""
+      "text": "*Umbridge's class is to read chapter one. You say what is out there, and earn a week of evenings and a quill that writes on the back of your own hand. Then a cool voice from across the room asks what, exactly, they are meant to do if the book is wrong.*\n\n[picture across-the-library-table] *On the fourth day Draconia sits down across the library table. She has her right sleeve pulled well down.*\n\n[picture across-the-library-table] **Draconia:** \"Show me yours first.\""
      }
     ]
    }
@@ -1246,7 +1266,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug and you are holding your father's Cloak and thinking about the dungeon stairs.*\n\n[picture face-in-the-fire] **Ron:** \"You're thinking about something daft. I can tell. You've got the face.\"",
+    "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug and you are holding your father's Cloak and thinking about the dungeon stairs.*\n\n**Ron:** \"You're thinking about something daft. I can tell. You've got the face.\"\n\n[picture face-in-the-fire] *One o'clock. The coals shift, and there is Sirius's head among them.*",
     "variants": [
      {
       "requires": {
@@ -1254,7 +1274,7 @@
         "draconia": 2
        }
       },
-      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n[picture face-in-the-fire] **Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\""
+      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n[picture face-in-the-fire] *One o'clock. The coals shift, and there is Sirius's head among them.*"
      },
      {
       "requires": {
@@ -1262,7 +1282,7 @@
         "hurt_her"
        ]
       },
-      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n[picture face-in-the-fire] **Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n[picture face-in-the-fire] *Sirius has a relation in the dungeons below. She is not speaking to you.*"
+      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n*Sirius has a relation in the dungeons below. She is not speaking to you.*\n\n[picture face-in-the-fire] *One o'clock. The coals shift, and there is Sirius's head among them.*"
      }
     ]
    }
@@ -1783,7 +1803,7 @@
    "locationId": "requirement",
    "cast": [],
    "summary": "The Army's last lesson before Christmas. There is mistletoe, and somebody stays behind.",
-   "direction": "The last lesson before Christmas in the Room of Requirement. The others drift out. With 'y4_cedric_died', Cho Chang stays behind, sad about Cedric, under a sprig of mistletoe, and waits for Harry to do something. With 'y4_cedric_lived' she has gone off with Cedric and Harry is left tidying. Draconia is not in the room for this; with 'da' or 'spy' something afterwards shows that she noticed who stayed. Stop for Harry's choice.",
+   "direction": "The last lesson before Christmas in the Room of Requirement. The others drift out. With 'y4_cedric_died', Cho Chang stays behind, sad about Cedric, under a sprig of mistletoe, and waits for Harry to do something. With 'y4_cedric_lived' she has gone off with Cedric and Harry is left tidying; with 'da' as well he then finds a sprig of the mistletoe pushed through the strap of his bag, with no note. Draconia is not in the room for this; with 'da' or 'spy' something afterwards shows that she noticed who stayed. Stop for Harry's choice.",
    "branches": [
     {
      "intent": "Kiss Cho.",
@@ -1806,7 +1826,23 @@
      "intent": "Say goodnight and go to bed.",
      "nextBeat": "snake",
      "label": "Say goodnight and go to bed.",
-     "reply": "*You say goodnight, walk under the mistletoe very quickly, and go upstairs to tell Ron that nothing happened.*"
+     "reply": "*You say goodnight, walk under the mistletoe very quickly, and go upstairs to tell Ron that nothing happened.*",
+     "requires": {
+      "flags": [
+       "y4_cedric_died"
+      ]
+     }
+    },
+    {
+     "intent": "Put out the lamps and go to bed.",
+     "nextBeat": "snake",
+     "label": "Put out the lamps and go to bed.",
+     "reply": "*You walk under the mistletoe very quickly, and go upstairs to tell Ron that nothing happened. He asks why you would mention it, then.*",
+     "requires": {
+      "notFlags": [
+       "y4_cedric_died"
+      ]
+     }
     }
    ],
    "art": {
@@ -1825,7 +1861,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The last lesson before Christmas. People go off in twos and threes, and you stay to put the cushions away.*\n\n*There is mistletoe over the door. It was not there an hour ago.*",
+    "text": "*The last lesson before Christmas. People go off in twos and threes, Cho to find Cedric, and you stay to put the cushions away.*\n\n*There is mistletoe over the door. It was not there an hour ago, and it has picked a poor evening: the only person left to walk under it is you.*",
     "variants": [
      {
       "requires": {
@@ -1834,6 +1870,17 @@
        ]
       },
       "text": "[picture under-the-mistletoe] *The last lesson before Christmas. People go off in twos and threes. Cho does not. She stays by the cushions, looking at nothing at all, and then at you.*\n\n[picture under-the-mistletoe] **Cho:** \"I keep thinking he'd have been good at this.\" *Her eyes are wet. There is mistletoe over her head.*"
+     }
+    ],
+    "also": [
+     {
+      "requires": {
+       "flags": [
+        "y4_cedric_lived",
+        "da"
+       ]
+      },
+      "text": "*When you pick up your bag there is a sprig of the same mistletoe pushed through the strap, rather crushed, and no note. You only know one person who would leave before anybody could thank her.*"
      }
     ]
    }
@@ -2095,7 +2142,7 @@
      "intent": "Warn her before it's printed.",
      "nextBeat": "evening",
      "label": "Warn her before it's printed.",
-     "reply": "*She hears you to the end. \"You're telling me so that I can be ready,\" she says. You are. \"Nobody does that in my family.\" She goes to write to her mother.*",
+     "reply": "*You catch her on the walk back up to the castle. She hears you to the end. \"You're telling me so that I can be ready,\" she says. You are. \"Nobody does that in my family.\" She goes to write to her mother.*",
      "affection": {
       "draconia": 1
      },
@@ -2110,7 +2157,7 @@
      "intent": "Let her read it with everyone else.",
      "nextBeat": "evening",
      "label": "Let her read it with everyone else.",
-     "reply": "*She reads it at breakfast, all of it, to the last page, and puts it face down under her plate.*",
+     "reply": "*A week later she reads it at breakfast, all of it, to the last page, and puts it face down under her plate.*",
      "requires": {
       "anyFlags": [
        "da",
@@ -2122,7 +2169,7 @@
      "intent": "Ask what she thinks of her father now.",
      "nextBeat": "evening",
      "label": "Ask what she thinks of her father now.",
-     "reply": "*\"I think he's my father,\" she says. \"I think that's the trouble, don't you? Don't ever ask me that again.\"*",
+     "reply": "*You ask her that evening on the library stairs. \"I think he's my father,\" she says. \"I think that's the trouble, don't you? Don't ever ask me that again.\"*",
      "affection": {
       "draconia": -1
      },
@@ -2137,7 +2184,7 @@
      "intent": "Warn her before it's printed.",
      "nextBeat": "raid",
      "label": "Warn her before it's printed.",
-     "reply": "*She listens, arms folded, badge on. \"Why would you tell me that?\" You don't answer. She does not report it to Umbridge, though she has all week to.*",
+     "reply": "*You catch her alone on the walk back up to the castle. She listens, arms folded, badge on. \"Why would you tell me that?\" You don't answer. She does not report it to Umbridge, though she has all week to.*",
      "affection": {
       "draconia": 1
      },
@@ -2151,7 +2198,7 @@
      "intent": "Let her read it with everyone else.",
      "nextBeat": "raid",
      "label": "Let her read it with everyone else.",
-     "reply": "*She reads it at breakfast, stands up, walks to the staff table and reports you to Umbridge for something you never did, in a voice that shakes.*",
+     "reply": "*A week later she reads it at breakfast, stands up, walks to the staff table and reports you to Umbridge for something you never did, in a voice that shakes.*",
      "requires": {
       "flags": [
        "squad"
@@ -2162,7 +2209,7 @@
      "intent": "Ask what she thinks of her father now.",
      "nextBeat": "raid",
      "label": "Ask what she thinks of her father now.",
-     "reply": "*\"Say one more word about him,\" says Draconia, and her wand is out, and McGonagall is mercifully passing.*",
+     "reply": "*You ask her that evening in the entrance hall. \"Say one more word about him,\" says Draconia, and her wand is out, and McGonagall is mercifully passing.*",
      "affection": {
       "draconia": -1
      },
@@ -2232,16 +2279,32 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "[picture turning-the-badge] *The others have gone. She is sitting on the floor among the cushions with her knees up, turning her badge over and over.*\n\n[picture turning-the-badge] **Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\"",
-    "also": [
+    "text": "[picture turning-the-badge] *The others have gone. She is sitting on a bench among the cushions, turning her badge over and over.*\n\n[picture turning-the-badge] **Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\"",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "spy",
+        "kissed_cho"
+       ]
+      },
+      "text": "[picture turning-the-badge] *The others have gone, and you are stacking the last of the cushions, when the door opens and she slips in, looking back over her shoulder. She sits down on a bench and begins turning her badge over and over.*\n\n[picture turning-the-badge] *\"So. Chang,\" she says, to the badge. \"Damp, was it?\"*\n\n[picture turning-the-badge] **Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\""
+     },
+     {
+      "requires": {
+       "flags": [
+        "spy"
+       ]
+      },
+      "text": "[picture turning-the-badge] *The others have gone, and you are stacking the last of the cushions, when the door opens and she slips in, looking back over her shoulder. She sits down on a bench and begins turning her badge over and over.*\n\n[picture turning-the-badge] **Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\""
+     },
      {
       "requires": {
        "flags": [
         "kissed_cho"
        ]
       },
-      "text": "[picture turning-the-badge] *\"So. Chang,\" she says, to the badge. \"Damp, was it?\"*",
-      "before": true
+      "text": "[picture turning-the-badge] *The others have gone. She is sitting on a bench among the cushions, turning her badge over and over.*\n\n[picture turning-the-badge] *\"So. Chang,\" she says, to the badge. \"Damp, was it?\"*\n\n[picture turning-the-badge] **Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\""
      }
     ]
    }
@@ -2564,10 +2627,10 @@
      }
     },
     {
-     "intent": "Tell her someone is going to die.",
+     "intent": "Tell Draconia someone is going to die.",
      "nextBeat": "ride",
-     "label": "Tell her someone is going to die.",
-     "reply": "*\"Please,\" you say to her, in front of all of them. Her mouth goes tight. When Umbridge has been led off to the forest, Ginny gets free more easily than she ought to.*",
+     "label": "Tell Draconia someone is going to die.",
+     "reply": "*\"Please,\" you say to Draconia, in front of all of them. Her mouth goes tight. When Umbridge has been led off to the forest, Ginny gets free more easily than she ought to.*",
      "requires": {
       "flags": [
        "squad"
@@ -2586,9 +2649,9 @@
      }
     },
     {
-     "intent": "Tell her it's time to choose.",
+     "intent": "Tell Draconia it's time to choose.",
      "nextBeat": "ride",
-     "label": "Tell her it's time to choose.",
+     "label": "Tell Draconia it's time to choose.",
      "reply": "*\"Now,\" you say. She looks at the badge, then at Umbridge's back, lets go of Ginny, and hexes Crabbe in the face. There is no taking that one back.*",
      "affection": {
       "draconia": 1
@@ -2603,10 +2666,10 @@
      }
     },
     {
-     "intent": "Catch her eye across the desk.",
+     "intent": "Catch Draconia's eye across the desk.",
      "nextBeat": "ride",
-     "label": "Catch her eye across the desk.",
-     "reply": "*She sees you, and stamps very hard on Crabbe's foot exactly as Hermione bursts into tears about a weapon in the forest.*",
+     "label": "Catch Draconia's eye across the desk.",
+     "reply": "*She sees you, and stamps very hard on Crabbe's foot exactly as Hermione bursts into tears about a weapon in the forest. She is out of his grip before he has finished yelling.*",
      "requires": {
       "flags": [
        "da"
@@ -2617,7 +2680,7 @@
      "intent": "Tell Umbridge anything, to buy time.",
      "nextBeat": "ride",
      "label": "Tell Umbridge anything, to buy time.",
-     "reply": "*You talk nonsense about Dumbledore until Hermione is ready with something better: a weapon, in the forest, which only she can show.*",
+     "reply": "*You talk nonsense about Dumbledore until Hermione is ready with something better: a weapon, in the forest, which only she can show. As Umbridge marches you out you hear Crabbe howl behind you: Draconia has waited for him to look the other way.*",
      "requires": {
       "flags": [
        "da"
@@ -2813,6 +2876,52 @@
        }
       },
       "text": "[picture she-comes-down-the-lawn] *Then there are running feet, and pale hair coming down the lawn.*\n\n[picture she-comes-down-the-lawn] **Draconia:** \"It's Sirius, isn't it? He's the only one in my whole family who ever told me the truth.\" *She looks at the empty air in front of you.* \"Whatever those are, I'm getting on one.\""
+     },
+     {
+      "requires": {
+       "flags": [
+        "cover_broken"
+       ],
+       "notFlags": [
+        "knows_sirius"
+       ]
+      },
+      "text": "*\"Malfoy stayed,\" says Ginny. \"She said somebody had to sit on Crabbe, and there's no going back to them now.\"*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "cover_broken",
+        "knows_sirius"
+       ],
+       "maxAffection": {
+        "draconia": 6
+       }
+      },
+      "text": "*\"Malfoy stayed,\" says Ginny. \"She said somebody had to sit on Crabbe, and there's no going back to them now.\"*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "da"
+       ],
+       "notFlags": [
+        "knows_sirius"
+       ]
+      },
+      "text": "*\"Malfoy went the other way,\" says Ginny. \"She said somebody had to keep Crabbe busy.\"*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "da",
+        "knows_sirius"
+       ],
+       "maxAffection": {
+        "draconia": 6
+       }
+      },
+      "text": "*\"Malfoy went the other way,\" says Ginny. \"She said somebody had to keep Crabbe busy.\"*"
      }
     ]
    }
@@ -3021,7 +3130,7 @@
    "id": "after",
    "day": 1,
    "when": "June 1996",
-   "timeOfDay": "Night",
+   "timeOfDay": "Morning",
    "locationId": "office",
    "cast": [
     {
@@ -3093,7 +3202,7 @@
    "id": "after_without",
    "day": 1,
    "when": "June 1996",
-   "timeOfDay": "Night",
+   "timeOfDay": "Morning",
    "locationId": "corridor",
    "cast": [
     {
@@ -3136,7 +3245,7 @@
         "spy"
        ]
       },
-      "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*She finds you by the lake, with the paper crushed in one hand.*\n\n**Draconia:** \"Is it true? About Sirius?\" *She has read the other part already.* \"Father and Sirius. In one night.\""
+      "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*She finds you in an empty corridor, with the paper crushed in one hand.*\n\n**Draconia:** \"Is it true? About Sirius?\" *She has read the other part already.* \"Father and Sirius. In one night.\""
      }
     ]
    }
@@ -3324,7 +3433,7 @@
    "id": "end_blame",
    "day": 1,
    "when": "June 1996",
-   "timeOfDay": "Afternoon",
+   "timeOfDay": "Evening",
    "locationId": "train",
    "cast": [
     {
@@ -3347,7 +3456,7 @@
         "blamed"
        ]
       },
-      "text": "*She does not ask you in. She speaks to the window.*\n\n**Draconia:** \"You were right. I've thought about it.\" *Her voice is quite calm.* \"I won't stop to look at anyone again. Not for anything.\"\n\n*You would like to take it back. She has already shut the door.*"
+      "text": "*She does not ask you in. She speaks to the window.*\n\n**Draconia:** \"You were right. I've thought about it.\" *Her voice is quite calm.* \"I won't stop to look at anyone again. Not for anything.\"\n\n*You would like to take it back. She has already turned back to the window.*"
      }
     ]
    },
