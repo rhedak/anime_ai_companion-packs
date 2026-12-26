@@ -554,5 +554,17 @@
   ],
   "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the man with shoulder-length dark hair, a short beard and a wine-red coat, reference 3 is the woman with long black curly hair in a black dress. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. By the old stone arch the man falls gently backwards into the black veil, arms open, a surprised half laugh still on his face, a flash of light fading. The black-haired woman faces him with her back to the girl. The girl stands a few steps behind the woman with her wand in her hand, lowered, her head turned away to one side, looking at someone off the picture. No blood, no injury; a quiet, sad moment. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
   "result": "Kept; eyes muted towards her sheet afterwards (grey_eyes.py)."
+ },
+ {
+  "name": "scene-through-the-veil-without-her",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "originals/sheet-sirius-home.jpg",
+   "../../../malfoid-webcomic/bible/refs/bellatrix-front.png",
+   "originals/bg-veil-room.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the man with shoulder-length dark hair, a short beard and a wine-red coat, reference 2 is the woman with long black curly hair in a black dress. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. By the old stone arch the man falls gently backwards into the black veil, arms open, a surprised half laugh still on his face, a flash of light fading, the woman facing him with her wand out. No blood, no injury; a quiet, sad moment. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept: he reads more as stumbling back through the arch than falling, and she looks startled."
  }
 ]
