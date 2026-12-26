@@ -1,0 +1,535 @@
+[
+ {
+  "name": "scene-she-stands",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "originals/bg-courtroom.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the crowded courtroom she has stood up from the bench beside her seated father and is speaking out clearly, pale and very straight, her hands clenched. He sits motionless, staring up at her in disbelief. Rows of robed judges in plum-coloured robes turn to look. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-she-accuses",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "originals/bg-courtroom.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the crowded courtroom she stands beside her seated father and speaks scornfully, chin high, one hand pointing down towards the floor of the court. Her father looks pleased. Rows of robed judges in plum-coloured robes listen. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-she-accuses-sign",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "originals/bg-courtroom.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the crowded courtroom she stands beside her seated father and speaks scornfully, chin high, while two fingers of her left hand touch her left ear as if tidying her hair, a secret signal. Her father does not notice. Rows of robed judges in plum-coloured robes listen. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-by-the-wall",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "../../../malfoid-webcomic/bible/refs/fudge-front.png",
+   "originals/bg-ministry-corridor.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair, reference 3 is a stout man in a dark pinstriped suit holding a lime-green bowler hat. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. In the underground corridor the girl waits by the wall a few steps apart, pretending to examine the stonework and glancing sideways towards the viewer, while her father and the stout man talk quietly together further back. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-across-the-street",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/bg-hogsmeade.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Seen from inside a dim, grubby pub through its dirty window: across the grey street the girl stands alone in a green-and-silver school scarf and winter cloak, hesitating, looking at the window. A few blurred students’ shoulders in the near foreground. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-the-silver-mist",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-requirement.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the practice room she holds her wand out, frowning with concentration, and a wisp of silver mist rising from its tip has just begun to take the shape of two animal ears. The boy stands a step behind her, watching and smiling. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-on-the-stairs",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_tower_stair_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At night on a castle staircase she leans against the banister with folded arms, looking bored and pleased with herself, seen from a few steps below. She is alone. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-wand-in-your-face",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch19_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At night in a dark castle corridor she points her lit wand straight towards the viewer, the light hard on her face, her mouth set, a little unsure. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-foot-of-the-stairs",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_stair_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At the bottom of a flight of castle stairs she stands with her wand raised towards the viewer, who looks down from the top, her eyes wide and urgent as if trying to say something without speaking. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-against-the-wall",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch19_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. In a castle corridor two large heavy boys in school robes with green trim hold her by the arms against the wall while she kicks and shouts at them. A school scuffle, nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept: the boys hold her in the middle of the corridor, not against the wall."
+ },
+ {
+  "name": "scene-holding-ginny",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/sheet-ginny-14.jpg",
+   "originals/sheet-umbridge.jpg",
+   "originals/bg-umbridge-office.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the red-haired girl of fourteen, reference 3 is the short woman in a pink cardigan. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. In the pink office the platinum-haired girl holds the red-haired girl by the sleeve, her face unreadable, glancing sideways towards the viewer. The woman in pink stands by her desk with her back half turned, holding her wand. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-held-in-the-office",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/sheet-umbridge.jpg",
+   "originals/bg-umbridge-office.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the short woman in a pink cardigan. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the pink office a large boy in school robes holds the platinum-haired girl with her arm behind her back; she glares, defiant. The woman in pink stands by her desk holding her wand and smiling sweetly. Nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-she-comes-down-the-lawn",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. At dusk at the edge of a dark forest she has come running down the lawn, out of breath, her hair flying, and stops in front of the boy, looking past him at the empty air. Behind him stand tall black skeletal winged horses that she does not see. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-her-father-holds-out-his-hand",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-prophecy-hall.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the girl’s father, a tall man with long white-blond hair, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. Between the dark shelves of glowing spheres the girl stands frozen beside the boy, her wand raised but slack, eyes wide. Facing them her father, in a black cloak, holds a smooth silver mask lowered in one hand and holds out the other hand to her, palm up, calm and commanding. The boy holds a small glowing glass sphere. Dim hooded figures behind. Nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-on-the-office-stairs",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_tower_stair_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. In the grey light before dawn she sits alone on a stone spiral stair with a plain blanket slipping off her shoulders, hands in her lap round her wand, face tired and very still, looking up towards the viewer. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-the-plan",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_common_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the girl with curly brown hair, reference 2 is the tall ginger-haired boy, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. Late at night in the empty common room the girl leans forward in her armchair, talking fast and earnestly, counting on her fingers; the ginger boy grins at the black-haired boy, who looks doubtful and has one hand wrapped in a cloth. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-in-the-tea-shop",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/cho-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-tea-shop.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired girl of sixteen, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. At a tiny round table in the pink tea shop the two sit opposite each other with teacups, confetti in the boy’s hair; she talks with a brave, uncertain smile, he glances anxiously at a clock on the wall. They are not touching. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-sides",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/cho-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch19_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired girl of sixteen, reference 2 is the girl with curly brown hair, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. In a castle corridor the black-haired girl faces the curly-haired girl angrily, shielding behind her a friend who has a scarf pulled up over her nose and looks at the floor; the curly-haired girl stands with arms folded, unmoved; the boy stands between them, tired. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Redrawn: two of them held hands."
+ },
+ {
+  "name": "scene-sides",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/cho-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch19_corridor_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired girl of sixteen, reference 2 is the girl with curly brown hair, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. In a castle corridor the black-haired girl faces the curly-haired girl angrily, shielding behind her a friend who has a scarf pulled up over her nose and looks at the floor; the curly-haired girl stands with arms folded, unmoved; the boy stands between them, tired, a wide step apart from all three, one hand on the back of his neck and the other in his pocket. Nobody holds hands. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-forgiven",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_window_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In a train compartment in summer sunlight, green countryside going by outside the window, the girl sits by the window turning her wand in her fingers, serious and determined; the boy sits opposite her, a small space between them, watching her with concern. They are not touching. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-blame",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_door_closed_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Seen from the dim train corridor through a narrow gap beside a half-drawn blind: the girl sits alone by the compartment window, turned away, her reflection in the glass cold and calm. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-army",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_window_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the tall ginger-haired boy, reference 3 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. In a train compartment, green countryside going by outside the window, the girl sits by the window looking a little lost, taking a chocolate that the ginger-haired boy holds out to her without looking at him; the black-haired boy sits opposite, trying not to smile. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-mask",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_door_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Seen from inside a train compartment: in the open doorway the girl stands with a haughty sneer for others in the corridor behind her, while with her hand low and hidden she lets a small silver badge drop into the boy’s lap. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-rivals",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/compartment_door_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Seen from inside a train compartment: the girl stands in the open doorway between two large boys in school robes, her face white and set, looking down at the seated boy with cold, quiet anger. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-truce",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/train_corridor_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At the far end of a train corridor in golden afternoon light the girl stands alone, without any badge, her forearms on the window rail, looking out at the fields; the black-haired shoulder of a boy at the near edge of the picture. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Redrawn: the boy's hood was lined in green."
+ },
+ {
+  "name": "end-truce",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/train_corridor_master.png"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At the far end of a train corridor in golden afternoon light the girl stands alone, without any badge, her forearms on the window rail, looking out at the fields; at the near edge of the picture, seen from behind, the shoulder of a black-haired boy whose school robe hood is lined in dark red, not green. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "end-prophecy",
+  "aspect": "3:4",
+  "size": "1728x2304",
+  "refs": [
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-prophecy-hall.jpg"
+  ],
+  "prompt": "Tall 3:4 illustration for a children’s school adventure story. Character sheets: reference 1 is a tall man with long white-blond hair, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Between the dark shelves the man holds up a small glowing glass sphere and smiles faintly at it as he turns away into the shadows; the boy stands alone in the foreground with his empty hand still held out. Broken glass dust on the floor, nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-the-silver-stag",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/privet_drive_night_wall_low.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At dusk in a dark alley the boy holds out his wand and a great shining silver stag charges from it, driving back two tall hooded shadowy shapes. A heavy frightened boy crouches behind him. No injury. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Redrawn: school robes on a summer evening."
+ },
+ {
+  "name": "scene-the-silver-stag",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/privet_drive_night_wall_low.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy his face, eye colour and hair; it is the summer holidays, so he wears a faded T-shirt and jeans with trainers, not a school uniform or robe. Reference 2 is the place: copy its style and setting. At dusk in a dark alley the boy holds out his wand and a great shining silver stag charges from it, driving back two tall hooded shadowy shapes. A heavy frightened boy crouches behind him. No injury. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-the-tapestry",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "originals/sheet-sirius-home.jpg",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-grimmauld.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the man with shoulder-length dark hair, a short beard and a wine-red coat, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours and hair, and the man’s clothes; it is the summer holidays, so the boy wears a faded T-shirt and jeans, not a school uniform or robe. Reference 3 is the place: copy its style and setting. In front of the embroidered family tree the man touches one bright golden thread with his finger and looks sideways at the boy, who leans in to read it. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept: the lettering on the family tree ribbons is nonsense."
+ },
+ {
+  "name": "scene-the-letter",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-grimmauld.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At night in a dim bedroom of the same old house the boy in pyjamas sits on the bed reading a letter by candlelight while a fine eagle owl waits on the window sill. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-the-empty-shafts",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/sheet-luna.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/hogsmeade_station_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the dreamy girl with long dirty-blonde hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. At night at a village station a row of old black carriages waits with nothing at all between their empty shafts. The girl gently strokes the empty air in front of one; the boy watches her, puzzled. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Redrawn: the girl's eyes were blue and the boy wore an ear stud."
+ },
+ {
+  "name": "scene-the-empty-shafts",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/sheet-luna.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/hogsmeade_station_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the dreamy girl with long dirty-blonde hair and pale silver-grey eyes, not blue. Copy their faces, eye colours, hair and clothes unless said otherwise. Only the girl wears earrings. Reference 3 is the place: copy its style and setting. At night at a village station a row of old black carriages waits with nothing at all between their empty shafts. The girl gently strokes the empty air in front of one; the boy watches her, puzzled. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept; eyes greyed afterwards (grey_eyes.py)."
+ },
+ {
+  "name": "scene-the-black-horses",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/sheet-luna.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/hogsmeade_station_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the dreamy girl with long dirty-blonde hair and pale silver-grey eyes, not blue. Copy their faces, eye colours, hair and clothes unless said otherwise. Only the girl wears earrings. Reference 3 is the place: copy its style and setting. At night at a village station a row of old black carriages waits, each drawn by a tall, thin, black skeletal horse with leathery folded wings and pale eyes, gentle rather than frightening. The girl strokes the nose of one; the boy stares. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Redrawn: the horse was harnessed to a railway car on rails."
+ },
+ {
+  "name": "scene-the-black-horses",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/sheet-luna.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/hogsmeade_station_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the dreamy girl with long dirty-blonde hair and pale grey eyes with no blue in them. Copy their faces, eye colours, hair and clothes unless said otherwise. Only the girl wears earrings. Reference 3 is the place: copy its style and setting. At night, on a cobbled road beside a village station, a row of old black horse-drawn road coaches waits (road coaches, not railway carriages: no rails or train track under them or near them), each drawn by a tall, thin, black skeletal horse with leathery folded wings and pale eyes, gentle rather than frightening. The girl strokes the nose of one; the boy stares. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Redrawn: the boy looked about eleven and his eyes were dark blue."
+ },
+ {
+  "name": "scene-the-black-horses",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/sheet-luna.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/hogsmeade_station_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the dreamy girl with long dirty-blonde hair and pale grey eyes with no blue in them. Copy their faces, eye colours, hair and clothes unless said otherwise. The boy is a lanky teenager, a little taller than the girl, not a small child, and his eyes are bright green. Only the girl wears earrings. Reference 3 is the place: copy its style and setting. At night, on a cobbled road beside a village station, a row of old black horse-drawn road coaches waits (road coaches, not railway carriages: no rails or train track under them or near them), each drawn by a tall, thin, black skeletal horse with leathery folded wings and pale eyes, gentle rather than frightening. The girl strokes the nose of one; the boy stares. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept; eyes greyed afterwards (grey_eyes.py)."
+ },
+ {
+  "name": "scene-across-the-library-table",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch22_library_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the library she sits down across the table from the boy, pretending to want the same book, and looks sharply at the back of his hand, which he is half hiding under his sleeve. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-face-in-the-fire",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "originals/sheet-sirius-home.jpg",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_common_master.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the man with shoulder-length dark hair, a short beard and a wine-red coat, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 3 is the tall ginger-haired boy. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. Late at night in the common room the man’s head, made of embers and small flames, looks out of the fireplace and speaks; the two boys in dressing gowns kneel and sit on the hearth rug before it. Warm and friendly, not frightening. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-under-the-mistletoe",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/cho-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-requirement.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired girl of sixteen, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. In the emptied practice room hung with Christmas holly the girl stands under a sprig of mistletoe near the door, eyes wet and a small sad smile; the boy stands a polite step away with a cushion still in his hands. They are not touching. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept: she stands a little to one side of the mistletoe and her eyes are not visibly wet."
+ },
+ {
+  "name": "scene-the-newspaper",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_slytherin_table_head_breakfast.png"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. At breakfast she stands beside the viewer’s place holding a folded newspaper whose front page shows a grid of small photographs of wild-haired prisoners, her face pale and her mouth tight. A small silver badge is pinned on her robe. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-turning-the-badge",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/bg-requirement.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Late in the empty practice room she sits on the floor among the cushions with her knees drawn up, turning a small silver badge over in her fingers, looking tired and troubled. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Not kept: the pose showed too much bare leg for a pupil. Deleted."
+ },
+ {
+  "name": "scene-turning-the-badge",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/bg-requirement.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 2 is the place: copy its style and setting. Late in the empty practice room she sits alone on a wooden bench, seen from the front, her long black school robe wrapped closed around her and falling to her ankles, turning a small silver badge over in her fingers, looking tired and troubled. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "scene-at-the-forest-edge",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "originals/sheet-luna.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the tall ginger-haired boy, reference 3 is the girl with curly brown hair, reference 4 is the girl with long dirty-blonde hair and pale grey eyes with no blue in them. Copy their faces, eye colours, hair and clothes unless said otherwise. All four are teenagers of about fifteen. Only the girl of reference 4 wears earrings. Reference 5 is the place: copy its style and setting. At dusk at the edge of a dark forest the four stand with tall black skeletal winged horses; the dreamy girl strokes one, while the ginger boy and the curly-haired girl feel about in the air for something they cannot see. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept; eyes greyed afterwards (grey_eyes.py)."
+ },
+ {
+  "name": "scene-the-glass-ball",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year2/sheets/lucius-full-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-prophecy-hall.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is a tall man with long white-blond hair, reference 2 is the black-haired boy of fifteen with round glasses and bright green eyes. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 3 is the place: copy its style and setting. Between the dark shelves the man in a black cloak, a silver mask lowered in one hand, holds out the other hand politely; the boy faces him clutching a small glowing glass sphere to his chest. Dim hooded figures behind. Nobody is hurt. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept."
+ },
+ {
+  "name": "bg-veil-room",
+  "aspect": "16:9",
+  "size": null,
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/first_year_chamber_master.png"
+  ],
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a large sunken stone chamber with stone steps like an amphitheatre descending on all sides to a raised stone dais, on which stands a single ancient crumbling stone archway hung with a tattered black veil that stirs although there is no wind. Dim cold light. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering.",
+  "result": "Declined: \"I'm having a hard time fulfilling your request\". Not reworded."
+ }
+]

@@ -22,6 +22,33 @@ gflow 0.122.0, Nano Banana 3 (`nano3`), with `draw.py`; the prompts and referenc
 | `bg-umbridge-office` | `scenes.json` | 16:9 | `../../../malfoid-webcomic/bible/refs/places/ch21_snape_office_master.png` | Nothing wrong seen. |
 | `bg-prophecy-hall` | `scenes.json` | 16:9 | `../../../malfoid-webcomic/bible/refs/places/ch28_restricted_inside_night.png` | Nothing wrong seen. |
 
-## Still to draw (40, all from `scenes.json`)
+## Gemini, the same day
 
-`bg-veil-room`, `scene-she-stands`, `scene-she-accuses`, `scene-she-accuses-sign`, `scene-by-the-wall`, `scene-across-the-street`, `scene-the-silver-mist`, `scene-on-the-stairs`, `scene-wand-in-your-face`, `scene-foot-of-the-stairs`, `scene-against-the-wall`, `scene-holding-ginny`, `scene-held-in-the-office`, `scene-she-comes-down-the-lawn`, `scene-her-father-holds-out-his-hand`, `scene-through-the-veil`, `scene-on-the-office-stairs`, `scene-the-plan`, `scene-in-the-tea-shop`, `scene-sides`, `end-forgiven`, `end-blame`, `end-army`, `end-mask`, `end-rivals`, `end-truce`, `end-prophecy`, `scene-the-silver-stag`, `scene-the-tapestry`, `scene-the-letter`, `scene-the-empty-shafts`, `scene-the-black-horses`, `scene-across-the-library-table`, `scene-face-in-the-fire`, `scene-under-the-mistletoe`, `scene-the-newspaper`, `scene-turning-the-badge`, `scene-at-the-forest-edge`, `scene-the-glass-ball`, `scene-through-the-veil-without-her`.
+gflow had reached its limit and Flow in Chrome shares that allowance, so the rest went to the signed-in Gemini website (model picker on Auto, one request at a time), the webcomic's fallback order. Gemini stayed under 90% of its limits: 53% of the 5-hour window and 36% of the week at the end.
+
+Every send is in `gemini.json` in order, with its prompt, references and result, the redraws included. References are the ones in `scenes.json`, uploaded as JPEG copies. 4:3 came out 2304x1728 and 3:4 came out 1728x2304. 37 pictures kept from 44 draws.
+
+Anything other than a plain keep:
+
+| Picture | Result |
+|---|---|
+| `scene-against-the-wall` | Kept: the boys hold her in the middle of the corridor, not against the wall. |
+| `scene-sides` | Redrawn: two of them held hands. |
+| `end-truce` | Redrawn: the boy's hood was lined in green. |
+| `scene-the-silver-stag` | Redrawn: school robes on a summer evening. |
+| `scene-the-tapestry` | Kept: the lettering on the family tree ribbons is nonsense. |
+| `scene-the-empty-shafts` | Redrawn: the girl's eyes were blue and the boy wore an ear stud. |
+| `scene-the-empty-shafts` | Kept; eyes greyed afterwards (grey_eyes.py). |
+| `scene-the-black-horses` | Redrawn: the horse was harnessed to a railway car on rails. |
+| `scene-the-black-horses` | Redrawn: the boy looked about eleven and his eyes were dark blue. |
+| `scene-the-black-horses` | Kept; eyes greyed afterwards (grey_eyes.py). |
+| `scene-under-the-mistletoe` | Kept: she stands a little to one side of the mistletoe and her eyes are not visibly wet. |
+| `scene-turning-the-badge` | Not kept: the pose showed too much bare leg for a pupil. Deleted. |
+| `scene-at-the-forest-edge` | Kept; eyes greyed afterwards (grey_eyes.py). |
+| `bg-veil-room` | Declined: "I'm having a hard time fulfilling your request". Not reworded. |
+
+`grey_eyes.py` made Luna's irises grey in `scene-the-empty-shafts`, `scene-the-black-horses` and `scene-at-the-forest-edge` (the downloads are in git, commit b486b0a or earlier).
+
+## Still to draw (3)
+
+`bg-veil-room` (declined by Gemini; try it on gflow after its reset), then `scene-through-the-veil` and `scene-through-the-veil-without-her`, which use it as a reference.
