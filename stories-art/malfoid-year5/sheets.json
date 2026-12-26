@@ -1,0 +1,50 @@
+[
+ {
+  "name": "sheet-umbridge",
+  "refs": [
+   "../malfoid-year3/sheets/lupin-adult-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a short, stout woman of about fifty with a broad, soft face, a wide thin-lipped mouth, small pale bulging eyes and short mousy-brown curls with a little black velvet bow on top; she wears a fluffy pale pink cardigan over a pink tweed dress, pink shoes with low heels and several large rings, and holds her hands folded in front of her with a sweet, false smile. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-luna",
+  "refs": [
+   "../malfoid-year4/sheets/hermione-14-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a dreamy fourteen-year-old schoolgirl with long, straggly, waist-length dirty-blonde hair, large pale silvery-grey eyes and a calm, faraway look, small orange radish-shaped earrings, a short necklace of bottle corks and a thin wand tucked behind one ear. She wears a white shirt, grey V-neck jumper, knee-length grey pleated skirt, white knee socks, black shoes and an open black school robe with a deep blue lining and blue-and-bronze tie and trim. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-kreacher",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/dobby-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a different person: copy only its art style, line weight, colouring and the way the figure is drawn and placed. Draw a different, new character in that exact style: a very old, small house servant creature of the same kind as the one in reference 1 but clearly another individual: stooped, with sagging wrinkled skin, huge drooping bat-like ears with tufts of white hair, a large snout-like nose, watery eyes and a sour, muttering expression, wearing only a grubby old cloth wrapped round his middle like a towel. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-ginny-14",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/ginny-weasley-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a young girl with long red hair, freckles and brown eyes. Draw the same girl, with the same hair, freckles and eyes and a bold, confident closed-mouth smile. She is drawn here at fourteen, several years older than in reference 1, and the difference must be obvious at a glance: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face, smaller eyes. Still a young teenager, not an adult. She now wears a white shirt, grey V-neck jumper, knee-length grey pleated skirt, white knee socks, black shoes and an open black school robe with a scarlet lining and red-and-gold tie and trim. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-neville-15",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/neville-longbottom-gryffindor-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a round-faced boy of eleven with short brown hair and brown eyes. Draw the same boy at fifteen, with the same hair and eyes and a shy but determined expression. The difference in age must be obvious at a glance: a clearly smaller head for the body, about seven heads tall, much longer legs, a longer face, still a little round in the cheeks and broad in build. Still a young teenager, not an adult. The same school uniform and open school robe in the same colours, fitted to the new height. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ },
+ {
+  "name": "sheet-sirius-home",
+  "refs": [
+   "../malfoid-year3/sheets/sirius-adult-front.png"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 is a character sheet of a gaunt, ragged man with long dark hair. Draw the same man, with the same face, dark hair and grey eyes, two years later and recovering at home: washed, his shoulder-length hair combed, a short neat beard, a little less thin, a handsome tired face with a wry half smile. He wears a long worn dark wine-red velvet coat over a white open-collared shirt and dark waistcoat, dark trousers and boots. No bare feet, no rags, no dirt. Same art style as reference 1: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, standing facing the viewer with arms relaxed at the sides and both hands visible, no text, no other people."
+ }
+]
