@@ -218,15 +218,18 @@
   },
   "grimmauld": {
    "name": "Number twelve, Grimmauld Place",
-   "placeholderGradient": "linear-gradient(165deg, #0c100c 0%, #242a20 50%, #6a5a3a 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #0c100c 0%, #242a20 50%, #6a5a3a 100%)",
+   "bg": "grimmauld"
   },
   "courtroom": {
    "name": "Courtroom Ten",
-   "placeholderGradient": "linear-gradient(165deg, #08080c 0%, #1c1c28 50%, #5a5a6a 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #08080c 0%, #1c1c28 50%, #5a5a6a 100%)",
+   "bg": "courtroom"
   },
   "ministry-corridor": {
    "name": "The corridor outside the courtroom",
-   "placeholderGradient": "linear-gradient(165deg, #0a0a10 0%, #262634 50%, #7a6a50 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #0a0a10 0%, #262634 50%, #7a6a50 100%)",
+   "bg": "ministry-corridor"
   },
   "train": {
    "name": "The Hogwarts Express",
@@ -245,15 +248,18 @@
   },
   "common-room": {
    "name": "The Gryffindor common room",
-   "placeholderGradient": "linear-gradient(165deg, #1a0a0a 0%, #4a1a18 50%, #a0603a 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #1a0a0a 0%, #4a1a18 50%, #a0603a 100%)",
+   "bg": "common-room"
   },
   "hogsmeade": {
    "name": "Hogsmeade, outside the Hog's Head",
-   "placeholderGradient": "linear-gradient(165deg, #1a2028 0%, #46505e 50%, #a8a090 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #1a2028 0%, #46505e 50%, #a8a090 100%)",
+   "bg": "hogsmeade"
   },
   "requirement": {
    "name": "The Room of Requirement",
-   "placeholderGradient": "linear-gradient(165deg, #181024 0%, #3c2c54 50%, #b89a70 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #181024 0%, #3c2c54 50%, #b89a70 100%)",
+   "bg": "requirement"
   },
   "three-broomsticks": {
    "name": "The Three Broomsticks",
@@ -262,7 +268,8 @@
   },
   "tea-shop": {
    "name": "Madam Puddifoot's tea shop",
-   "placeholderGradient": "linear-gradient(165deg, #4a1c30 0%, #a85a78 50%, #f0c8d0 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #4a1c30 0%, #a85a78 50%, #f0c8d0 100%)",
+   "bg": "tea-shop"
   },
   "pitch": {
    "name": "The Quidditch pitch",
@@ -276,7 +283,8 @@
   },
   "umbridge-office": {
    "name": "Umbridge's office",
-   "placeholderGradient": "linear-gradient(165deg, #3a1424 0%, #8a3a5a 50%, #e0a8b8 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #3a1424 0%, #8a3a5a 50%, #e0a8b8 100%)",
+   "bg": "umbridge-office"
   },
   "forest": {
    "name": "The edge of the forest",
@@ -285,11 +293,13 @@
   },
   "prophecy-hall": {
    "name": "The Hall of Prophecy",
-   "placeholderGradient": "linear-gradient(165deg, #03050c 0%, #101a34 50%, #4a6a9a 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #03050c 0%, #101a34 50%, #4a6a9a 100%)",
+   "bg": "prophecy-hall"
   },
   "veil-room": {
    "name": "The death chamber",
-   "placeholderGradient": "linear-gradient(165deg, #050506 0%, #1a1a20 50%, #4a4a54 100%)"
+   "placeholderGradient": "linear-gradient(165deg, #050506 0%, #1a1a20 50%, #4a4a54 100%)",
+   "bg": "veil-room"
   },
   "office": {
    "name": "The headmaster's office",
@@ -430,10 +440,11 @@
      "reply": "*Nobody at Privet Drive is listening. Four nights later, at last, somebody comes: a guard on brooms, to take you to a house that is not on any map.*"
     }
    ],
+   "art": "the-silver-stag",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*All summer the newspaper has called you a liar, and nobody has told you anything. Then, on a hot evening in an alley near Privet Drive, every light goes out and your breath turns white.*\n\n*Two dementors. You get the silver stag up just in time.*\n\n*By nightfall there is a letter from the Ministry: underage magic in front of a Muggle. There will be a hearing on the twelfth.*"
+    "text": "*All summer the newspaper has called you a liar, and nobody has told you anything. Then, on a hot evening in an alley near Privet Drive, every light goes out and your breath turns white.*\n\n[picture the-silver-stag] *Two dementors. You get the silver stag up just in time.*\n\n*By nightfall there is a letter from the Ministry: underage magic in front of a Muggle. There will be a hearing on the twelfth.*"
    }
   },
   {
@@ -474,10 +485,11 @@
      "reply": "*He waits, then shrugs and goes back to complaining about the house, which lasts until supper.*"
     }
    ],
+   "art": "the-tapestry",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The house at Grimmauld Place smells of mould and old quarrels. Sirius takes you into a long room where a family tree covers one wall, every name sewn in gold, some burned away.*\n\n**Sirius:** \"That hole's me.\" *His finger moves along.* \"Cousin Narcissa. Married a Malfoy. And there's her girl.\"\n\n*Draconia, says the thread, very bright and new. You had not thought of her as anyone's cousin.*",
+    "text": "[picture the-tapestry] *The house at Grimmauld Place smells of mould and old quarrels. Sirius takes you into a long room where a family tree covers one wall, every name sewn in gold, some burned away.*\n\n[picture the-tapestry] **Sirius:** \"That hole's me.\" *His finger moves along.* \"Cousin Narcissa. Married a Malfoy. And there's her girl.\"\n\n[picture the-tapestry] *Draconia, says the thread, very bright and new. You had not thought of her as anyone's cousin.*",
     "also": [
      {
       "requires": {
@@ -487,7 +499,7 @@
         "y4_cedric_lived"
        ]
       },
-      "text": "*\"I hear things,\" Sirius adds. \"Dumbledore says that girl saw a lot in June.\"*"
+      "text": "[picture the-tapestry] *\"I hear things,\" Sirius adds. \"Dumbledore says that girl saw a lot in June.\"*"
      }
     ]
    }
@@ -594,10 +606,11 @@
      }
     }
    ],
+   "art": "the-letter",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*A tapping at the window, long after midnight. A very fine owl, and a letter in small upright handwriting with no name at the bottom.*\n\n**Draconia:** *the letter says* \"Father has business at the Ministry on the twelfth and I am to go with him. I hear you have business there too. I expect you have been sulking all summer. You might write and say you are not.\"",
+    "text": "[picture the-letter] *A tapping at the window, long after midnight. A very fine owl, and a letter in small upright handwriting with no name at the bottom.*\n\n[picture the-letter] **Draconia:** *the letter says* \"Father has business at the Ministry on the twelfth and I am to go with him. I hear you have business there too. I expect you have been sulking all summer. You might write and say you are not.\"",
     "variants": [
      {
       "requires": {
@@ -605,7 +618,7 @@
         "y4_cover_story"
        ]
       },
-      "text": "*A tapping at the window, long after midnight. Her owl, as agreed: never at breakfast.*\n\n**Draconia:** *the letter says* \"He is still proud of me. He is taking me to your hearing so that I can enjoy it. I can sit there and say something foul about you, and he will buy me something afterwards. Or I can stand up and tell them what I saw, and go home to whatever that costs.\"\n\n\"Which do you want? Do not be noble. Just tell me.\""
+      "text": "[picture the-letter] *A tapping at the window, long after midnight. Her owl, as agreed: never at breakfast.*\n\n[picture the-letter] **Draconia:** *the letter says* \"He is still proud of me. He is taking me to your hearing so that I can enjoy it. I can sit there and say something foul about you, and he will buy me something afterwards. Or I can stand up and tell them what I saw, and go home to whatever that costs.\"\n\n[picture the-letter] \"Which do you want? Do not be noble. Just tell me.\""
      },
      {
       "requires": {
@@ -613,7 +626,7 @@
         "draconia": 1
        }
       },
-      "text": "*A tapping at the window, long after midnight. A very fine owl drops an envelope on your face. Inside is a cutting from the newspaper, the one that calls you a show-off who makes things up.*\n\n*Under it, in small upright handwriting:* \"See you on the twelfth, Potter. Try to have a story ready.\""
+      "text": "[picture the-letter] *A tapping at the window, long after midnight. A very fine owl drops an envelope on your face. Inside is a cutting from the newspaper, the one that calls you a show-off who makes things up.*\n\n[picture the-letter] *Under it, in small upright handwriting:* \"See you on the twelfth, Potter. Try to have a story ready.\""
      },
      {
       "requires": {
@@ -623,7 +636,7 @@
         "y4_together"
        ]
       },
-      "text": "*A tapping at the window, long after midnight. The handwriting is hers, smaller than usual.*\n\n**Draconia:** *the letter says* \"Father has told everyone that you did something to my head in June. It is very convenient. I am not allowed an owl; this one is not ours. He is bringing me to your hearing to show them all what a whole family we are.\"\n\n\"I have not decided whether to be bewitched.\""
+      "text": "[picture the-letter] *A tapping at the window, long after midnight. The handwriting is hers, smaller than usual.*\n\n[picture the-letter] **Draconia:** *the letter says* \"Father has told everyone that you did something to my head in June. It is very convenient. I am not allowed an owl; this one is not ours. He is bringing me to your hearing to show them all what a whole family we are.\"\n\n[picture the-letter] \"I have not decided whether to be bewitched.\""
      }
     ]
    }
@@ -755,10 +768,11 @@
      }
     }
    ],
+   "art": "she-stands",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The Minister is in a great hurry to find you guilty. Dumbledore is in no hurry at all, and brings a neighbour of yours who saw the dementors.*\n\n*Then there is a scrape of wood above you. Draconia is standing.*\n\n**Draconia:** \"I've been at school with him for four years. He's insufferable. He is also not stupid enough to do that in front of a Muggle for fun.\"\n\n*Fudge tells her to sit down. She finishes her sentence, and then one more. Beside her, Lucius Malfoy is perfectly still, and has forgotten to arrange his face.*\n\n*Cleared of all charges.*"
+    "text": "*The Minister is in a great hurry to find you guilty. Dumbledore is in no hurry at all, and brings a neighbour of yours who saw the dementors.*\n\n[picture she-stands] *Then there is a scrape of wood above you. Draconia is standing.*\n\n[picture she-stands] **Draconia:** \"I've been at school with him for four years. He's insufferable. He is also not stupid enough to do that in front of a Muggle for fun.\"\n\n[picture she-stands] *Fudge tells her to sit down. She finishes her sentence, and then one more. Beside her, Lucius Malfoy is perfectly still, and has forgotten to arrange his face.*\n\n*Cleared of all charges.*"
    }
   },
   {
@@ -818,10 +832,26 @@
      ]
     }
    ],
+   "art": {
+    "id": "she-accuses",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "sign"
+       ],
+       "minAffection": {
+        "draconia": 5
+       }
+      },
+      "id": "she-accuses-sign"
+     }
+    ]
+   },
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The Minister is in a great hurry to find you guilty. Dumbledore is in no hurry at all, and brings a neighbour of yours who saw the dementors.*\n\n*A scrape of wood above you. Draconia is standing.*\n\n**Draconia:** \"He's always done this. Anything to be looked at. Ask anyone at school.\"\n\n*It does not save the Minister's case. Cleared of all charges. On the stairs the Malfoys sweep by, close enough to touch.*",
+    "text": "*The Minister is in a great hurry to find you guilty. Dumbledore is in no hurry at all, and brings a neighbour of yours who saw the dementors.*\n\n[picture she-accuses] *A scrape of wood above you. Draconia is standing.*\n\n[picture she-accuses] **Draconia:** \"He's always done this. Anything to be looked at. Ask anyone at school.\"\n\n*It does not save the Minister's case. Cleared of all charges. On the stairs the Malfoys sweep by, close enough to touch.*",
     "also": [
      {
       "requires": {
@@ -832,7 +862,7 @@
         "draconia": 5
        }
       },
-      "text": "*She said it beautifully. Halfway through, without looking at you, she touched her left ear.*"
+      "text": "[picture she-accuses-sign] *She said it beautifully. Halfway through, without looking at you, she touched her left ear.*"
      }
     ]
    }
@@ -886,10 +916,11 @@
      ]
     }
    ],
+   "art": "by-the-wall",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*It is over in a quarter of an hour: cleared of all charges. In the corridor the Minister is deep in talk with Lucius Malfoy, and a little way off, examining a crack in the wall with enormous interest, is Draconia.*\n\n**Draconia:** \"So you're not expelled. How disappointing for everyone.\" *She has not moved from the crack.* \"Father only needs a few minutes.\"",
+    "text": "[picture by-the-wall] *It is over in a quarter of an hour: cleared of all charges. In the corridor the Minister is deep in talk with Lucius Malfoy, and a little way off, examining a crack in the wall with enormous interest, is Draconia.*\n\n[picture by-the-wall] **Draconia:** \"So you're not expelled. How disappointing for everyone.\" *She has not moved from the crack.* \"Father only needs a few minutes.\"",
     "also": [
      {
       "requires": {
@@ -897,7 +928,7 @@
         "y4_cover_story"
        ]
       },
-      "text": "*\"I have to look as though you disgust me,\" she adds under her breath. \"It isn't difficult, with that hair.\"*"
+      "text": "[picture by-the-wall] *\"I have to look as though you disgust me,\" she adds under her breath. \"It isn't difficult, with that hair.\"*"
      },
      {
       "requires": {
@@ -910,7 +941,7 @@
         "y4_together"
        ]
       },
-      "text": "*\"Apparently you did something to my head,\" she says. \"Father's telling everyone. I haven't said otherwise. Yet.\"*"
+      "text": "[picture by-the-wall] *\"Apparently you did something to my head,\" she says. \"Father's telling everyone. I haven't said otherwise. Yet.\"*"
      }
     ]
    }
@@ -1028,10 +1059,8 @@
      "reply": "*You have been called mad enough this summer. You get in and do not mention it.*"
     }
    ],
-   "script": {
-    "speaker": "narrator",
-    "emotion": "neutral",
-    "text": "*The carriages are waiting. They have always pulled themselves, and they still do, as far as you can see.*\n\n**Luna:** \"They're lovely, the ones pulling,\" *says a girl with radishes hanging from her ears, to the empty shafts.* \"Most people can't see them. You have to have watched someone go.\"\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*",
+   "art": {
+    "id": "the-empty-shafts",
     "variants": [
      {
       "requires": {
@@ -1039,7 +1068,22 @@
         "y4_cedric_died"
        ]
       },
-      "text": "*The carriages are waiting, and this year something is pulling them: black horses, all bone and wing. Ron looks straight through them.*\n\n**Luna:** \"You're not imagining it,\" *says a girl with radishes hanging from her ears.* \"I can see them too. You have to have watched someone go.\"\n\n*In the next carriage Draconia is complaining that there is straw on the seat. She has not looked at the horses once. She can't.*\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
+      "id": "the-black-horses"
+     }
+    ]
+   },
+   "script": {
+    "speaker": "narrator",
+    "emotion": "neutral",
+    "text": "[picture the-empty-shafts] *The carriages are waiting. They have always pulled themselves, and they still do, as far as you can see.*\n\n[picture the-empty-shafts] **Luna:** \"They're lovely, the ones pulling,\" *says a girl with radishes hanging from her ears, to the empty shafts.* \"Most people can't see them. You have to have watched someone go.\"\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "y4_cedric_died"
+       ]
+      },
+      "text": "[picture the-black-horses] *The carriages are waiting, and this year something is pulling them: black horses, all bone and wing. Ron looks straight through them.*\n\n[picture the-black-horses] **Luna:** \"You're not imagining it,\" *says a girl with radishes hanging from her ears.* \"I can see them too. You have to have watched someone go.\"\n\n*In the next carriage Draconia is complaining that there is straw on the seat. She has not looked at the horses once. She can't.*\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
      }
     ],
     "also": [
@@ -1119,10 +1163,11 @@
      }
     }
    ],
+   "art": "across-the-library-table",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Umbridge's class is to read chapter one. Wands will not be needed, now or later, because there is nothing out there. You say what is out there. It earns you a week of evenings with her, and a quill that writes the lesson on to the back of your own hand.*\n\n*On the fourth day Draconia sits down across the library table and pretends to need the same book.*\n\n**Draconia:** \"You're holding that quill like a girl. What's wrong with your hand?\"",
+    "text": "*Umbridge's class is to read chapter one. Wands will not be needed, now or later, because there is nothing out there. You say what is out there. It earns you a week of evenings with her, and a quill that writes the lesson on to the back of your own hand.*\n\n[picture across-the-library-table] *On the fourth day Draconia sits down across the library table and pretends to need the same book.*\n\n[picture across-the-library-table] **Draconia:** \"You're holding that quill like a girl. What's wrong with your hand?\"",
     "variants": [
      {
       "requires": {
@@ -1130,7 +1175,7 @@
         "draconia": 4
        }
       },
-      "text": "*Umbridge's class is to read chapter one. You say what is out there, and earn a week of evenings and a quill that writes on the back of your own hand. Then a cool voice from across the room asks what, exactly, they are meant to do if the book is wrong.*\n\n*On the fourth day Draconia sits down across the library table. She keeps her right hand in her lap.*\n\n**Draconia:** \"Show me yours first.\""
+      "text": "*Umbridge's class is to read chapter one. You say what is out there, and earn a week of evenings and a quill that writes on the back of your own hand. Then a cool voice from across the room asks what, exactly, they are meant to do if the book is wrong.*\n\n[picture across-the-library-table] *On the fourth day Draconia sits down across the library table. She keeps her right hand in her lap.*\n\n[picture across-the-library-table] **Draconia:** \"Show me yours first.\""
      }
     ]
    }
@@ -1197,10 +1242,11 @@
      }
     }
    ],
+   "art": "face-in-the-fire",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug and you are holding your father's Cloak and thinking about the dungeon stairs.*\n\n**Ron:** \"You're thinking about something daft. I can tell. You've got the face.\"",
+    "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug and you are holding your father's Cloak and thinking about the dungeon stairs.*\n\n[picture face-in-the-fire] **Ron:** \"You're thinking about something daft. I can tell. You've got the face.\"",
     "variants": [
      {
       "requires": {
@@ -1208,7 +1254,7 @@
         "draconia": 2
        }
       },
-      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\""
+      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n[picture face-in-the-fire] **Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\""
      },
      {
       "requires": {
@@ -1216,7 +1262,7 @@
         "hurt_her"
        ]
       },
-      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n**Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n*Sirius has a relation in the dungeons below. She is not speaking to you.*"
+      "text": "*Hedwig brought a scrap of parchment at breakfast, in Sirius's hand: common room fire, one o'clock. By a quarter to, Ron is yawning on the hearth rug, and you are wondering what a man shut up in that house will want to hear.*\n\n[picture face-in-the-fire] **Ron:** \"If he asks, Umbridge is a joy and we're all very happy.\"\n\n[picture face-in-the-fire] *Sirius has a relation in the dungeons below. She is not speaking to you.*"
      }
     ]
    }
@@ -1282,10 +1328,11 @@
      }
     }
    ],
+   "art": "the-plan",
    "script": {
     "speaker": "hermione",
     "emotion": "neutral",
-    "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If Umbridge won't teach us, we teach ourselves. Properly. And we need someone who has actually had to do it.\"\n\n*She is looking at you. So is Ron, with enormous enjoyment.*",
+    "text": "[picture the-plan] *Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n[picture the-plan] **Hermione:** \"If Umbridge won't teach us, we teach ourselves. Properly. And we need someone who has actually had to do it.\"\n\n[picture the-plan] *She is looking at you. So is Ron, with enormous enjoyment.*",
     "variants": [
      {
       "requires": {
@@ -1297,7 +1344,7 @@
         "draconia": 4
        }
       },
-      "text": "*Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n**Hermione:** \"If Umbridge won't teach us, we teach ourselves. You do.\" *She does not stop for breath.* \"And before you ask about Malfoy: I know you want to. Her father was in that graveyard, Harry. One letter home. Give me one good reason.\""
+      "text": "[picture the-plan] *Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n[picture the-plan] **Hermione:** \"If Umbridge won't teach us, we teach ourselves. You do.\" *She does not stop for breath.* \"And before you ask about Malfoy: I know you want to. Her father was in that graveyard, Harry. One letter home. Give me one good reason.\""
      }
     ]
    }
@@ -1466,10 +1513,11 @@
      }
     }
    ],
+   "art": "across-the-street",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n*Through the filthy window you can see a green scarf on the other side of the street, and pale hair. She has been standing there since before the butterbeer came.*",
+    "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n[picture across-the-street] *Through the filthy window you can see a green scarf on the other side of the street, and pale hair. She has been standing there since before the butterbeer came.*",
     "variants": [
      {
       "requires": {
@@ -1477,7 +1525,7 @@
         "draconia": 3
        }
       },
-      "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n*Through the filthy window you can see pale hair on the other side of the street. She appears to be counting who goes in.*"
+      "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n[picture across-the-street] *Through the filthy window you can see pale hair on the other side of the street. She appears to be counting who goes in.*"
      },
      {
       "requires": {
@@ -1485,7 +1533,7 @@
         "hurt_her"
        ]
       },
-      "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n*Through the filthy window you can see pale hair on the other side of the street. She appears to be counting who goes in, and she has not forgotten what you said to her.*"
+      "text": "*Twenty-odd people in a pub that smells of goats, and every one of them looking at you. Hermione has a sheet of parchment for names.*\n\n[picture across-the-street] *Through the filthy window you can see pale hair on the other side of the street. She appears to be counting who goes in, and she has not forgotten what you said to her.*"
      }
     ],
     "also": [
@@ -1595,10 +1643,8 @@
      }
     }
    ],
-   "script": {
-    "speaker": "narrator",
-    "emotion": "neutral",
-    "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. You are a good teacher. That surprises you most of all.*\n\n*On the way back down, a wand lights in your face.*\n\n**Draconia:** \"Out late, Potter. Again.\" *The badge is very bright.* \"Seventh floor. I'll find it, you know.\"",
+   "art": {
+    "id": "wand-in-your-face",
     "variants": [
      {
       "requires": {
@@ -1606,7 +1652,7 @@
         "da"
        ]
       },
-      "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. One of them is Draconia, at the far end, where nobody will pair with her.*\n\n*She can knock anyone here off their feet. The one thing that will not come is the Patronus.*\n\n**Draconia:** \"It's a stupid spell. A happy memory. Which one is everyone else using?\""
+      "id": "the-silver-mist"
      },
      {
       "requires": {
@@ -1614,7 +1660,30 @@
         "spy"
        ]
       },
-      "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. One is missing on purpose.*\n\n*She is waiting on the stairs afterwards, looking bored.*\n\n**Draconia:** \"I've had Umbridge and two badges searching the dungeons for an hour. You're welcome. Try making less noise.\""
+      "id": "on-the-stairs"
+     }
+    ]
+   },
+   "script": {
+    "speaker": "narrator",
+    "emotion": "neutral",
+    "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. You are a good teacher. That surprises you most of all.*\n\n[picture wand-in-your-face] *On the way back down, a wand lights in your face.*\n\n[picture wand-in-your-face] **Draconia:** \"Out late, Potter. Again.\" *The badge is very bright.* \"Seventh floor. I'll find it, you know.\"",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "da"
+       ]
+      },
+      "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. One of them is Draconia, at the far end, where nobody will pair with her.*\n\n[picture the-silver-mist] *She can knock anyone here off their feet. The one thing that will not come is the Patronus.*\n\n[picture the-silver-mist] **Draconia:** \"It's a stupid spell. A happy memory. Which one is everyone else using?\""
+     },
+     {
+      "requires": {
+       "flags": [
+        "spy"
+       ]
+      },
+      "text": "*The Room of Requirement has cushions, mirrors and books, and twenty people who can very nearly disarm each other. One is missing on purpose.*\n\n[picture on-the-stairs] *She is waiting on the stairs afterwards, looking bored.*\n\n[picture on-the-stairs] **Draconia:** \"I've had Umbridge and two badges searching the dungeons for an hour. You're welcome. Try making less noise.\""
      }
     ],
     "also": [
@@ -1740,6 +1809,19 @@
      "reply": "*You say goodnight, walk under the mistletoe very quickly, and go upstairs to tell Ron that nothing happened.*"
     }
    ],
+   "art": {
+    "id": "",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "y4_cedric_died"
+       ]
+      },
+      "id": "under-the-mistletoe"
+     }
+    ]
+   },
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
@@ -1751,7 +1833,7 @@
         "y4_cedric_died"
        ]
       },
-      "text": "*The last lesson before Christmas. People go off in twos and threes. Cho does not. She stays by the cushions, looking at nothing at all, and then at you.*\n\n**Cho:** \"I keep thinking he'd have been good at this.\" *Her eyes are wet. There is mistletoe over her head.*"
+      "text": "[picture under-the-mistletoe] *The last lesson before Christmas. People go off in twos and threes. Cho does not. She stays by the cushions, looking at nothing at all, and then at you.*\n\n[picture under-the-mistletoe] **Cho:** \"I keep thinking he'd have been good at this.\" *Her eyes are wet. There is mistletoe over her head.*"
      }
     ]
    }
@@ -1900,10 +1982,11 @@
      }
     }
    ],
+   "art": "the-newspaper",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Since term started Snape has been giving you lessons in Occlumency, the shutting of your mind against somebody else's. You are very bad at it.*\n\n*Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n**Draconia:** \"My aunt.\" *She says it without moving her mouth much.* \"Mother has been in a state since Christmas. We even had some filthy old elf in the sitting room, grovelling, calling her Miss Cissy. We don't have an elf any more, thanks to you.\"",
+    "text": "*Since term started Snape has been giving you lessons in Occlumency, the shutting of your mind against somebody else's. You are very bad at it.*\n\n[picture the-newspaper] *Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n[picture the-newspaper] **Draconia:** \"My aunt.\" *She says it without moving her mouth much.* \"Mother has been in a state since Christmas. We even had some filthy old elf in the sitting room, grovelling, calling her Miss Cissy. We don't have an elf any more, thanks to you.\"",
     "variants": [
      {
       "requires": {
@@ -1914,7 +1997,7 @@
         "draconia": 3
        }
       },
-      "text": "*Since term started Snape has been giving you lessons in Occlumency, the shutting of your mind against somebody else's. You are very bad at it.*\n\n*Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n*Draconia stops beside your place.* \n\n**Draconia:** \"My aunt. Frightened, Potter? All sorts are turning up again. At Christmas we had some filthy old elf in the sitting room, grovelling, calling Mother Miss Cissy. Even they know who's winning.\""
+      "text": "*Since term started Snape has been giving you lessons in Occlumency, the shutting of your mind against somebody else's. You are very bad at it.*\n\n[picture the-newspaper] *Ten faces on the front page. One of them has heavy eyelids and a smile, and you have seen that chin before, across the hall.*\n\n[picture the-newspaper] *Draconia stops beside your place.* \n\n[picture the-newspaper] **Draconia:** \"My aunt. Frightened, Potter? All sorts are turning up again. At Christmas we had some filthy old elf in the sitting room, grovelling, calling Mother Miss Cissy. Even they know who's winning.\""
      }
     ]
    }
@@ -1974,10 +2057,11 @@
      ]
     }
    ],
+   "art": "in-the-tea-shop",
    "script": {
     "speaker": "cho",
     "emotion": "neutral",
-    "text": "*The tea shop is very small, very pink and full of people holding hands. Cho has chosen it. Confetti keeps landing in your cup.*\n\n**Cho:** \"Cedric never took me here,\" *she says, and then,* \"sorry. I keep doing that.\"\n\n*The clock over the counter says nearly twelve. Hermione said twelve at the Three Broomsticks, someone for you to meet, and she said it twice.*",
+    "text": "[picture in-the-tea-shop] *The tea shop is very small, very pink and full of people holding hands. Cho has chosen it. Confetti keeps landing in your cup.*\n\n[picture in-the-tea-shop] **Cho:** \"Cedric never took me here,\" *she says, and then,* \"sorry. I keep doing that.\"\n\n[picture in-the-tea-shop] *The clock over the counter says nearly twelve. Hermione said twelve at the Three Broomsticks, someone for you to meet, and she said it twice.*",
     "also": [
      {
       "requires": {
@@ -1986,7 +2070,7 @@
         "spy"
        ]
       },
-      "text": "*Somebody goes by the steamed window in a green scarf, slows, sees the two of you, and walks on very fast.*"
+      "text": "[picture in-the-tea-shop] *Somebody goes by the steamed window in a green scarf, slows, sees the two of you, and walks on very fast.*"
      }
     ]
    }
@@ -2144,10 +2228,11 @@
      "reply": "*\"Goodnight, then,\" she says to the badge. When you look back from the door she has not moved.*"
     }
    ],
+   "art": "turning-the-badge",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The others have gone. She is sitting on the floor among the cushions with her knees up, turning her badge over and over.*\n\n**Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\"",
+    "text": "[picture turning-the-badge] *The others have gone. She is sitting on the floor among the cushions with her knees up, turning her badge over and over.*\n\n[picture turning-the-badge] **Draconia:** \"Father writes every week now. He never used to.\" *She does not look up.* \"Don't go yet.\"",
     "also": [
      {
       "requires": {
@@ -2155,7 +2240,7 @@
         "kissed_cho"
        ]
       },
-      "text": "*\"So. Chang,\" she says, to the badge. \"Damp, was it?\"*",
+      "text": "[picture turning-the-badge] *\"So. Chang,\" she says, to the badge. \"Damp, was it?\"*",
       "before": true
      }
     ]
@@ -2256,10 +2341,8 @@
      }
     }
    ],
-   "script": {
-    "speaker": "narrator",
-    "emotion": "neutral",
-    "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, at the bottom of the flight. Behind you someone small is still coming.*",
+   "art": {
+    "id": "foot-of-the-stairs",
     "variants": [
      {
       "requires": {
@@ -2267,7 +2350,22 @@
         "da"
        ]
       },
-      "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, and hear behind you a scuffle and a voice you know.*\n\n*Two Slytherins have Draconia against the wall. \"Traitor,\" says one. She is kicking.*"
+      "id": "against-the-wall"
+     }
+    ]
+   },
+   "script": {
+    "speaker": "narrator",
+    "emotion": "neutral",
+    "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n[picture foot-of-the-stairs] *Draconia, wand up, badge on, at the bottom of the flight. Behind you someone small is still coming.*",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "da"
+       ]
+      },
+      "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, and hear behind you a scuffle and a voice you know.*\n\n[picture against-the-wall] *Two Slytherins have Draconia against the wall. \"Traitor,\" says one. She is kicking.*"
      },
      {
       "requires": {
@@ -2275,7 +2373,7 @@
         "spy"
        ]
       },
-      "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n*Draconia, wand up, badge on, and Umbridge's voice somewhere behind her. Her eyes say something. You have about one second to work out what.*"
+      "text": "*It is April, and the Army is halfway through a lesson, when the door of the Room bangs open.*\n\n*\"She knows!\" Everyone runs. You take the stairs three at a time, round a corner, and stop.*\n\n[picture foot-of-the-stairs] *Draconia, wand up, badge on, and Umbridge's voice somewhere behind her. Her eyes say something. You have about one second to work out what.*"
      }
     ]
    }
@@ -2334,10 +2432,11 @@
      "reply": "*\"That's not an answer,\" they say, nearly together, and are so annoyed to have agreed that the argument ends there.*"
     }
    ],
+   "art": "sides",
    "script": {
     "speaker": "cho",
     "emotion": "neutral",
-    "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n*Cho stops you outside the Charms room, with her friend behind her.*\n\n**Cho:** \"Marietta's mother works at the Ministry. She was frightened. And Hermione's done that to her face, and it won't come off.\"\n\n**Hermione:** \"It isn't meant to.\"",
+    "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n[picture sides] *Cho stops you outside the Charms room, with her friend behind her.*\n\n[picture sides] **Cho:** \"Marietta's mother works at the Ministry. She was frightened. And Hermione's done that to her face, and it won't come off.\"\n\n[picture sides] **Hermione:** \"It isn't meant to.\"",
     "variants": [
      {
       "requires": {
@@ -2345,7 +2444,7 @@
         "cho_cross"
        ]
       },
-      "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n*Cho has not spoken to you since February. She stops you now, outside the Charms room, with her friend behind her.*\n\n**Cho:** \"Marietta's mother works at the Ministry. She was frightened. Look what your Hermione has done to her.\"\n\n**Hermione:** \"It isn't meant to come off.\""
+      "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n[picture sides] *Cho has not spoken to you since February. She stops you now, outside the Charms room, with her friend behind her.*\n\n[picture sides] **Cho:** \"Marietta's mother works at the Ministry. She was frightened. Look what your Hermione has done to her.\"\n\n[picture sides] **Hermione:** \"It isn't meant to come off.\""
      },
      {
       "requires": {
@@ -2353,7 +2452,7 @@
         "kissed_cho"
        ]
       },
-      "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n*Cho catches your sleeve outside the Charms room, with her friend behind her, and lowers her voice.*\n\n**Cho:** \"Marietta's mother works at the Ministry. She was frightened. You of all people could tell Hermione to take it off. For me?\"\n\n**Hermione:** *from your other side* \"It doesn't come off.\""
+      "text": "*The informer is not hard to find. She has not taken her scarf down from her nose in three days.*\n\n[picture sides] *Cho catches your sleeve outside the Charms room, with her friend behind her, and lowers her voice.*\n\n[picture sides] **Cho:** \"Marietta's mother works at the Ministry. She was frightened. You of all people could tell Hermione to take it off. For me?\"\n\n[picture sides] **Hermione:** *from your other side* \"It doesn't come off.\""
      }
     ],
     "also": [
@@ -2526,10 +2625,23 @@
      }
     }
    ],
+   "art": {
+    "id": "holding-ginny",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "da"
+       ]
+      },
+      "id": "held-in-the-office"
+     }
+    ]
+   },
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*A fist in your hair drags you out of the fire. The office is full. Your friends are all there, each with a badge holding them, and Ginny is held by Draconia.*\n\n**Umbridge:** *a little cough* \"There are things the Minister need never know about.\" *She raises her wand.*",
+    "text": "[picture holding-ginny] *A fist in your hair drags you out of the fire. The office is full. Your friends are all there, each with a badge holding them, and Ginny is held by Draconia.*\n\n[picture holding-ginny] **Umbridge:** *a little cough* \"There are things the Minister need never know about.\" *She raises her wand.*",
     "variants": [
      {
       "requires": {
@@ -2537,7 +2649,7 @@
         "spy"
        ]
       },
-      "text": "*A fist in your hair drags you out of the fire. The office is full. Your friends are all there, each with a badge holding them, and Ginny is held by Draconia, by about two fingers.*\n\n**Umbridge:** *a little cough* \"There are things the Minister need never know about.\" *She raises her wand.*\n\n*Draconia looks at you over Ginny's head, waiting.*"
+      "text": "[picture holding-ginny] *A fist in your hair drags you out of the fire. The office is full. Your friends are all there, each with a badge holding them, and Ginny is held by Draconia, by about two fingers.*\n\n[picture holding-ginny] **Umbridge:** *a little cough* \"There are things the Minister need never know about.\" *She raises her wand.*\n\n[picture holding-ginny] *Draconia looks at you over Ginny's head, waiting.*"
      },
      {
       "requires": {
@@ -2545,7 +2657,7 @@
         "da"
        ]
       },
-      "text": "*A fist in your hair drags you out of the fire. The office is full. Your friends are all there, each with a badge holding them. Crabbe has Draconia's arm up her back.*\n\n**Umbridge:** *a little cough* \"There are things the Minister need never know about.\" *She raises her wand.*"
+      "text": "[picture held-in-the-office] *A fist in your hair drags you out of the fire. The office is full. Your friends are all there, each with a badge holding them. Crabbe has Draconia's arm up her back.*\n\n[picture held-in-the-office] **Umbridge:** *a little cough* \"There are things the Minister need never know about.\" *She raises her wand.*"
      }
     ]
    }
@@ -2662,10 +2774,30 @@
      }
     }
    ],
+   "art": {
+    "id": "at-the-forest-edge",
+    "variants": [
+     {
+      "requires": {
+       "flags": [
+        "knows_sirius"
+       ],
+       "anyFlags": [
+        "da",
+        "spy"
+       ],
+       "minAffection": {
+        "draconia": 7
+       }
+      },
+      "id": "she-comes-down-the-lawn"
+     }
+    ]
+   },
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The centaurs have taken Umbridge. Ron, Ginny, Neville and Luna come stumbling through the trees. Six of you, and creatures to carry you that most of you cannot see.*\n\n**Luna:** \"They know the way. You only have to say.\"",
+    "text": "[picture at-the-forest-edge] *The centaurs have taken Umbridge. Ron, Ginny, Neville and Luna come stumbling through the trees. Six of you, and creatures to carry you that most of you cannot see.*\n\n[picture at-the-forest-edge] **Luna:** \"They know the way. You only have to say.\"",
     "also": [
      {
       "requires": {
@@ -2680,7 +2812,7 @@
         "draconia": 7
        }
       },
-      "text": "*Then there are running feet, and pale hair coming down the lawn.*\n\n**Draconia:** \"It's Sirius, isn't it? He's the only one in my whole family who ever told me the truth.\" *She looks at the empty air in front of you.* \"Whatever those are, I'm getting on one.\""
+      "text": "[picture she-comes-down-the-lawn] *Then there are running feet, and pale hair coming down the lawn.*\n\n[picture she-comes-down-the-lawn] **Draconia:** \"It's Sirius, isn't it? He's the only one in my whole family who ever told me the truth.\" *She looks at the empty air in front of you.* \"Whatever those are, I'm getting on one.\""
      }
     ]
    }
@@ -2740,10 +2872,11 @@
      }
     }
    ],
+   "art": "her-father-holds-out-his-hand",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Row ninety-seven. No Sirius. Only dust, and a small glass ball with your own name under it, warm in your hand.*\n\n*Then the voice, slow and exact, from behind you.*\n\n**Lucius:** \"Very good, Potter. Now turn round.\" *The mask comes down. His eyes move, and stop.* \"Draconia.\" *He holds out his hand.* \"Bring it to me.\"\n\n*She has her wand up. It does not move. Nothing about her moves.*",
+    "text": "*Row ninety-seven. No Sirius. Only dust, and a small glass ball with your own name under it, warm in your hand.*\n\n*Then the voice, slow and exact, from behind you.*\n\n[picture her-father-holds-out-his-hand] **Lucius:** \"Very good, Potter. Now turn round.\" *The mask comes down. His eyes move, and stop.* \"Draconia.\" *He holds out his hand.* \"Bring it to me.\"\n\n[picture her-father-holds-out-his-hand] *She has her wand up. It does not move. Nothing about her moves.*",
     "also": [
      {
       "requires": {
@@ -2751,7 +2884,7 @@
         "sign"
        ]
       },
-      "text": "*She touched her left ear for him once, in a courtroom. This time she does not even know she has a hand.*"
+      "text": "[picture her-father-holds-out-his-hand] *She touched her left ear for him once, in a courtroom. This time she does not even know she has a hand.*"
      }
     ]
    }
@@ -2790,10 +2923,11 @@
      "reply": "*You think of your friends' faces and hold it out. Lucius takes it from your hand almost gently.*"
     }
    ],
+   "art": "the-glass-ball",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Row ninety-seven. No Sirius. Only dust, and a small glass ball with your own name under it, warm in your hand.*\n\n**Lucius:** \"Very good, Potter. Now turn round, and give it to me.\" *The mask comes down.* \"We can discuss what you have been doing to my daughter another time.\""
+    "text": "*Row ninety-seven. No Sirius. Only dust, and a small glass ball with your own name under it, warm in your hand.*\n\n[picture the-glass-ball] **Lucius:** \"Very good, Potter. Now turn round, and give it to me.\" *The mask comes down.* \"We can discuss what you have been doing to my daughter another time.\""
    }
   },
   {
@@ -2835,10 +2969,11 @@
      "reply": "*You are up the steps and after her before anyone can hold you, past a girl standing with her wand still in her hand.*"
     }
    ],
+   "art": "through-the-veil",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The Order comes down the steps in a rush of light. Sirius is on the dais, duelling his cousin, and laughing at her.*\n\n*Draconia is three steps behind Bellatrix. Nobody is looking at her. It is the easiest shot anyone will have all night. Her father, on the floor, says her name, and she turns her head to him.*\n\n*A flash. Sirius's laugh has not finished when he falls back through the veil. It stirs, and hangs still.*"
+    "text": "*The Order comes down the steps in a rush of light. Sirius is on the dais, duelling his cousin, and laughing at her.*\n\n*Draconia is three steps behind Bellatrix. Nobody is looking at her. It is the easiest shot anyone will have all night. Her father, on the floor, says her name, and she turns her head to him.*\n\n[picture through-the-veil] *A flash. Sirius's laugh has not finished when he falls back through the veil. It stirs, and hangs still.*"
    }
   },
   {
@@ -2875,10 +3010,11 @@
      "reply": "*You are up the steps and after her before anyone can hold you.*"
     }
    ],
+   "art": "through-the-veil-without-her",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The Order comes down the steps in a rush of light. Sirius is on the dais, duelling his cousin, and laughing at her.*\n\n*A flash. His laugh has not finished when he falls back through the veil. It stirs, and hangs still.*"
+    "text": "*The Order comes down the steps in a rush of light. Sirius is on the dais, duelling his cousin, and laughing at her.*\n\n[picture through-the-veil-without-her] *A flash. His laugh has not finished when he falls back through the veil. It stirs, and hangs still.*"
    }
   },
   {
@@ -2936,10 +3072,11 @@
      ]
     }
    ],
+   "art": "on-the-office-stairs",
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*By dawn the Minister has seen Voldemort with his own eyes, and Lucius Malfoy is under arrest. Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*Draconia is on the stairs outside Dumbledore's office, where someone has put a blanket round her and she has let it slide off.*\n\n**Draconia:** \"I had her. I had my wand up. He said my name and I looked.\" *Her voice is perfectly steady.* \"Tell me it wouldn't have made any difference. Or don't. Don't lie to me.\"",
+    "text": "*By dawn the Minister has seen Voldemort with his own eyes, and Lucius Malfoy is under arrest. Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n[picture on-the-office-stairs] *Draconia is on the stairs outside Dumbledore's office, where someone has put a blanket round her and she has let it slide off.*\n\n[picture on-the-office-stairs] **Draconia:** \"I had her. I had my wand up. He said my name and I looked.\" *Her voice is perfectly steady.* \"Tell me it wouldn't have made any difference. Or don't. Don't lie to me.\"",
     "also": [
      {
       "requires": {
@@ -2947,7 +3084,7 @@
         "kreacher_noted"
        ]
       },
-      "text": "*\"That elf,\" she says. \"In Mother's room. It was his, wasn't it? I told you. I sat there and told you.\"*"
+      "text": "[picture on-the-office-stairs] *\"That elf,\" she says. \"In Mother's room. It was his, wasn't it? I told you. I sat there and told you.\"*"
      }
     ]
    }

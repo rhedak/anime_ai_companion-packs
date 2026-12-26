@@ -67,6 +67,11 @@ too and has only `neutral`; her `happy.webp` could go there the next time Year F
 sprites, so her face and figure stay exactly Year Four's. The Squad's badge is too small to tell apart at that size.
 
 ## Step 5. Into the story
+**Done on 26 December 2026** (items 1 to 5), except that `scene-through-the-veil-without-her` is named in `story.json`
+and `art.json` and not yet drawn. When it is: `story_art.py art.json places through-the-veil-without-her`. Both walkers
+gave the same result before and after the wiring; seen in the demo at desktop and phone size. `at-the-forest-edge` shows
+four of the six (Ginny and Neville are missing from the picture).
+
 1. `art` on each beat, with `art.variants` as below, and `[picture …]` marks on the script paragraphs.
 2. `bg` for `grimmauld`, `courtroom`, `ministry-corridor`, `common-room`, `hogsmeade`, `requirement`, `umbridge-office`,
    `prophecy-hall`, `veil-room` and `tea-shop`.

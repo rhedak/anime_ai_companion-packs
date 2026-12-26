@@ -12,9 +12,9 @@ the books or the films; the brain that plays it is told not to quote them either
 
 *Harry Potter*, its characters and related names are trademarks of **Warner Bros. Entertainment Inc. / Wizarding
 World**, and the books are © J.K. Rowling. This scenario is **not affiliated with, endorsed or sponsored by**
-Warner Bros., Wizarding World Digital or J.K. Rowling. This year has no new pictures yet: its sprites and
-backgrounds are those of earlier years, made with image models (Google Flow, Gemini, Grok Imagine and FLUX.2 klein)
-from the webcomic's character sheets and room paintings.
+Warner Bros., Wizarding World Digital or J.K. Rowling. Its pictures were made with image models (Google Flow,
+Gemini, Grok Imagine and FLUX.2 klein) from character sheets and room paintings of the webcomic and of this
+story; some of the sprites and backgrounds are those of earlier years.
 
 ## Terms
 
