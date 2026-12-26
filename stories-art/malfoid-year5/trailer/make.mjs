@@ -468,7 +468,7 @@ async function record() {
       await rec.start(P + "07-brain");
       await caption("Or connect your own AI agent", TOP);
       await run(`document.getElementById('story-input').focus()`);
-      for (const ch of "Not sulking. Brooding. And yes, I want to see you on the twelfth.") {
+      for (const ch of "Don't be bewitched. Send one word back, so I know it's still you.") {
         rec.cue("key");
         await browser.call("Input.insertText", { text: ch });
         await sleep(34);
