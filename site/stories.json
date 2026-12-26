@@ -76,6 +76,25 @@
       "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Goblet of Fire. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
       "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Google Flow, Gemini, Grok Imagine and FLUX.2 klein; all made with image models.",
       "aiMade": true
+    },
+    {
+      "id": "malfoid-year5",
+      "title": "Malfoid: Year Five",
+      "version": "1",
+      "sizes": {
+        "archiveBytes": 18460160,
+        "filesBytes": 18377975
+      },
+      "hashes": {
+        "sha256": "0d390fc34ae908f9bbb5ca8e82fa988cb5fa4e4ef87585d11c9a95a32388cc3a"
+      },
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year5-v1/story-malfoid-year5-v1.tar",
+      "files": 107,
+      "subtitle": "Harry's fifth year, with Draconia",
+      "blurb": "An unofficial fan retelling of Harry's fifth year at Hogwarts in which Draco Malfoy is a girl: Draconia. A hearing, a secret army and a night at the Ministry: how Harry has treated her decides whether she stands up for him, which side she takes and whether she follows him into the dark. Carry over your Year Four, or start fresh. Some paths only open to a game carried over.",
+      "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Order of the Phoenix. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
+      "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Google Flow, Gemini, Grok Imagine and FLUX.2 klein; all made with image models.",
+      "aiMade": true
     }
   ]
 }
