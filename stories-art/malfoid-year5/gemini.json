@@ -531,5 +531,28 @@
   ],
   "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a large sunken stone chamber with stone steps like an amphitheatre descending on all sides to a raised stone dais, on which stands a single ancient crumbling stone archway hung with a tattered black veil that stirs although there is no wind. Dim cold light. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering.",
   "result": "Declined: \"I'm having a hard time fulfilling your request\". Not reworded."
+ },
+ {
+  "name": "bg-veil-room",
+  "aspect": "16:9",
+  "size": "2688x1512",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/first_year_chamber_master.png"
+  ],
+  "prompt": "Reference 1 is a background painting: copy only its art style, line work, colouring and level of detail, not its place or layout. Paint a different place in that style: a large sunken stone chamber with stone steps like an amphitheatre descending on all sides to a raised stone dais, on which stands a single ancient crumbling stone archway hung with a tattered black veil that stirs although there is no wind. Dim cold light. Wide view at eye level, the middle of the picture open so that characters can stand in front of it, nothing important at the far left or right edges. No people, no animals, no text, no lettering.",
+  "result": "Kept. The same prompt and reference as the declined send, sent again later the same day."
+ },
+ {
+  "name": "scene-through-the-veil",
+  "aspect": "4:3",
+  "size": "2304x1728",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "originals/sheet-sirius-home.jpg",
+   "../../../malfoid-webcomic/bible/refs/bellatrix-front.png",
+   "originals/bg-veil-room.jpg"
+  ],
+  "prompt": "Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the platinum-haired schoolgirl of fifteen with two thin braids, reference 2 is the man with shoulder-length dark hair, a short beard and a wine-red coat, reference 3 is the woman with long black curly hair in a black dress. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 4 is the place: copy its style and setting. By the old stone arch the man falls gently backwards into the black veil, arms open, a surprised half laugh still on his face, a flash of light fading. The black-haired woman faces him with her back to the girl. The girl stands a few steps behind the woman with her wand in her hand, lowered, her head turned away to one side, looking at someone off the picture. No blood, no injury; a quiet, sad moment. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.",
+  "result": "Kept; eyes muted towards her sheet afterwards (grey_eyes.py)."
  }
 ]

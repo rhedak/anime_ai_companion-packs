@@ -26,7 +26,7 @@ gflow 0.122.0, Nano Banana 3 (`nano3`), with `draw.py`; the prompts and referenc
 
 gflow had reached its limit and Flow in Chrome shares that allowance, so the rest went to the signed-in Gemini website (model picker on Auto, one request at a time), the webcomic's fallback order. Gemini stayed under 90% of its limits: 53% of the 5-hour window and 36% of the week at the end.
 
-Every send is in `gemini.json` in order, with its prompt, references and result, the redraws included. References are the ones in `scenes.json`, uploaded as JPEG copies. 4:3 came out 2304x1728 and 3:4 came out 1728x2304. 37 pictures kept from 44 draws.
+Every send is in `gemini.json` in order, with its prompt, references and result, the redraws included. References are the ones in `scenes.json`, uploaded as JPEG copies. 4:3 came out 2304x1728 and 3:4 came out 1728x2304. 39 pictures kept from 46 draws. The 16:9 veil room came out 2688x1512.
 
 Anything other than a plain keep:
 
@@ -46,9 +46,11 @@ Anything other than a plain keep:
 | `scene-turning-the-badge` | Not kept: the pose showed too much bare leg for a pupil. Deleted. |
 | `scene-at-the-forest-edge` | Kept; eyes greyed afterwards (grey_eyes.py). |
 | `bg-veil-room` | Declined: "I'm having a hard time fulfilling your request". Not reworded. |
+| `bg-veil-room` | Kept: the same prompt and reference again, a few hours later. |
+| `scene-through-the-veil` | Kept; her eyes came out bright blue and were muted afterwards (grey_eyes.py). |
 
-`grey_eyes.py` made Luna's irises grey in `scene-the-empty-shafts`, `scene-the-black-horses` and `scene-at-the-forest-edge` (the downloads are in git, commit b486b0a or earlier).
+`grey_eyes.py` made Luna's irises grey in `scene-the-empty-shafts`, `scene-the-black-horses` and `scene-at-the-forest-edge` (the downloads are in git, commit b486b0a or earlier), and took Draconia's most of the way to grey in `scene-through-the-veil`, whose download is not in git.
 
-## Still to draw (3)
+## Still to draw (1)
 
-`bg-veil-room` (declined by Gemini; try it on gflow after its reset), then `scene-through-the-veil` and `scene-through-the-veil-without-her`, which use it as a reference.
+`scene-through-the-veil-without-her`.
