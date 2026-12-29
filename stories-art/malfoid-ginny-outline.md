@@ -1,6 +1,6 @@
 # Ginny in Years Three to Five: outline (30 December 2026)
 
-Status: **outline, waiting for the owner's yes**. Nothing in any `story.json` has changed for it.
+Status (30 December 2026): **story written** for Years Three to Six, not published. **Pictures still to draw** (below).
 Year Six is published after this work.
 
 ## The problem
@@ -83,18 +83,27 @@ Flags to carry: `ball_ginny` from Year Four into Year Five (`y4_ball_ginny`), an
 
 ## Story to-do
 
-1. [ ] **Walker first** (app repository): `walk-story.ts` and `walk-demo.mjs` should remember a state only by the flags
+1. [x] **Walker first** (app repository): `walk-story.ts` and `walk-demo.mjs` should remember a state only by the flags
    that a later condition reads. Without this the new affection value multiplies the states, and Year Six is already
    close to the limit of a JavaScript set (16.7 million).
-2. [ ] Year Three: cast entry, two new beats, lines; `script`, `label`, `reply`, `direction` for each.
-3. [ ] Year Four: carry-over, fresh value, `only_weasley`, ball choice, `ball_ginny`, lines, picture variants.
-4. [ ] Year Five: carry-over and flag, `possessed`, lines, casts.
-5. [ ] Year Six: the four changes above.
-6. [ ] NOTICE and blurbs: nothing to change, check anyway.
-7. [ ] Both walkers on Years Three to Six, each from the year before.
+2. [x] Year Three: cast entry, two new beats, lines; `script`, `label`, `reply`, `direction` for each.
+3. [x] Year Four: carry-over, fresh value, `only_weasley`, ball choice, `ball_ginny`, lines, picture variants.
+4. [x] Year Five: carry-over and flag, `possessed`, lines, casts.
+5. [x] Year Six: the four changes above.
+6. [x] NOTICE and blurbs: nothing to change, check anyway.
+7. [x] Both walkers on Years Three to Six, each from the year before.
 8. [ ] Demo: one route per year that takes every new scene, at phone and desktop size.
 9. [ ] A blind read of Years Three to Six for contradictions about Ginny, if the owner wants one.
 10. [ ] Publish, each with the owner's yes: Year Three version 7, Four 5, Five 3, then Six 1. Update the story pages.
+
+## As written (where it differs from the tables above)
+
+- The Year Four hostage follows the existing rules, so a Ginny partner can also get Hermione.
+- Year Five already carries every Year Four flag, so `ball_ginny` needed no list entry.
+- `the_sneak` got no line; the Michael Corner and Dean tease is on the `train`.
+- The ball has no picture variant yet: add `art` and `[picture …]` marks to `ball_ginny` when `ball-with-ginny` exists.
+- Year Four happy came with her Year Five face edits; `surprised` and `shy` are still to do.
+- **Do not publish Year Four before the gown sheet:** at the ball she is in school uniform.
 
 ## Drawing to-do
 
@@ -102,10 +111,10 @@ No names from the books in any prompt. One draw at a time, 30 s apart. Look at e
 
 ### No new drawing needed
 
-- [ ] Year Three sprite: copy Year Two's `sprites/ginny/` (12 is close to 11, and she is small beside the
+- [x] Year Three sprite: copy Year Two's `sprites/ginny/` (12 is close to 11, and she is small beside the
   thirteen-year-olds).
-- [ ] Year Four school sprite: build from Year Five's `ginny-14` sheet at height 750 (14 is 775).
-- [ ] Year Five `happy`, `sad`: copy Year Six's (same sheet).
+- [x] Year Four school sprite: build from Year Five's `ginny-14` sheet at height 750 (14 is 775).
+- [x] Year Five `happy`, `sad`: copy Year Six's (same sheet).
 
 ### Character sheet (gflow, owner approves before anything uses it)
 

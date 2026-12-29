@@ -11,7 +11,7 @@
   "This is an unofficial, non-commercial fan retelling of the fifth Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently. Her name is Draconia: nobody, however unkind, ever calls her Draco.",
   "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
   "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
-  "Harry, Draconia, Ron and Hermione are fifteen. Romance may grow slowly, as in the books and as fits their age: shyness, jealousy, a held hand, and at most one shy first kiss, only when the player chooses it. Nothing more physical than that, and it never takes over a scene.",
+  "Harry, Draconia, Ron and Hermione are fifteen, and Ginny is fourteen; with Ginny there is only friendship this year. Romance may grow slowly, as in the books and as fits their age: shyness, jealousy, a held hand, and at most one shy first kiss, only when the player chooses it. Nothing more physical than that, and it never takes over a scene.",
   "Draconia looks as she does in the webcomic: long straight platinum-blonde hair with a thin braid down each side, teal-green eyes, a pale pointed face. She is a Slytherin prefect this year. She is proud and snobbish and can be cutting, but never sadistic, and she never admits to a kindness.",
   "Draconia's greatest fear is being left alone, by her family and, if she trusts him, by Harry. Never mock it.",
   "Which side she is on is a flag. 'da': she is in Dumbledore's Army. 'spy': she wears the Inquisitorial Squad's badge and secretly protects the Army; never let her be found out unless 'cover_broken' is set. 'squad': she is against Harry this year and hunts the Army, though at higher trust without cruelty. 'keep_act': in public she must seem his enemy.",
@@ -323,7 +323,8 @@
   "affection": [
    "draconia",
    "ron",
-   "hermione"
+   "hermione",
+   "ginny"
   ],
   "cap": 4,
   "fresh": {
@@ -406,6 +407,14 @@
      ]
     },
     "text": "Harry took her to the Yule Ball."
+   },
+   {
+    "requires": {
+     "flags": [
+      "y4_ball_ginny"
+     ]
+    },
+    "text": "Harry took Ginny to the Yule Ball last winter. She remembers it, and pretends to remember mostly Ron's face."
    }
   ]
  },
@@ -458,6 +467,11 @@
      "id": "sirius",
      "slot": "center",
      "emotion": "neutral"
+    },
+    {
+     "id": "ginny",
+     "slot": "left",
+     "emotion": "neutral"
     }
    ],
    "summary": "At Grimmauld Place Sirius shows Harry the Black family tree. Draconia's name is on it, under her mother Narcissa, Sirius's cousin.",
@@ -500,6 +514,10 @@
        ]
       },
       "text": "[picture the-tapestry] *\"I hear things,\" Sirius adds. \"Dumbledore says that girl saw a lot in June.\"*"
+     },
+     {
+      "requires": {},
+      "text": "*Behind you Ginny, shaking doxies out of a curtain, has stopped to listen, and starts again very loudly when you turn round.*"
      }
     ]
    }
@@ -1047,6 +1065,12 @@
       },
       "text": "*Sirius came to King's Cross as a great black dog, in spite of everybody, and barked the train out of the station.*\n\n*Ron has a badge. Hermione has a badge. You have a compartment to find on your own.*\n\n*Draconia catches your sleeve where the carriages join, her own badge very bright, and checks both ways.*\n\n**Draconia:** \"My father recognised the dog. Don't ask me how, I don't know how. Never bring it to the platform again.\""
      }
+    ],
+    "also": [
+     {
+      "requires": {},
+      "text": "*Ginny leans out of a doorway further down. \"In here,\" she says. \"Unless you were planning to stand in the corridor until Scotland.\"*"
+     }
     ]
    }
   },
@@ -1366,6 +1390,12 @@
       },
       "text": "[picture the-plan] *Hermione waits until the common room is empty, and then she waits a little longer, which is how you know it is bad.*\n\n[picture the-plan] **Hermione:** \"If Umbridge won't teach us, we teach ourselves. You do.\" *She does not stop for breath.* \"And before you ask about Malfoy: I know you want to. Her father was in that graveyard, Harry. One letter home. Give me one good reason.\""
      }
+    ],
+    "also": [
+     {
+      "requires": {},
+      "text": "*Ginny, who was supposed to have gone to bed, says from the stairs that it is about time.*"
+     }
     ]
    }
   },
@@ -1564,6 +1594,10 @@
        ]
       },
       "text": "*\"You vouched,\" says Hermione, without looking up from the list, so that only you can hear.*"
+     },
+     {
+      "requires": {},
+      "text": "*It is Ginny who names it. \"Call it Dumbledore's Army,\" she says. \"That's what the Ministry's afraid of, isn't it? Let's be it.\"*"
      }
     ]
    }
@@ -1732,6 +1766,10 @@
        ]
       },
       "text": "*In the end it is Hermione who pairs with her, briskly, and tells her she is dropping her wrist.*"
+     },
+     {
+      "requires": {},
+      "text": "*On your way past, Ginny's Reductor curse takes a training dummy to pieces. She looks round to make sure you saw.*"
      }
     ]
    }
@@ -1881,6 +1919,15 @@
        ]
       },
       "text": "*When you pick up your bag there is a sprig of the same mistletoe pushed through the strap, rather crushed, and no note. You only know one person who would leave before anybody could thank her.*"
+     },
+     {
+      "requires": {
+       "flags": [
+        "banned"
+       ]
+      },
+      "text": "*With you banned, Ginny has taken your place as Seeker. She is annoyingly good, and careful not to say so.*",
+      "before": true
      }
     ]
    }
@@ -1908,7 +1955,7 @@
    "branches": [
     {
      "intent": "Shut yourself away upstairs.",
-     "nextBeat": "breakout",
+     "nextBeat": "possessed",
      "label": "Shut yourself away upstairs.",
      "reply": "*You last most of a day. Then Hermione walks in without knocking, with snow in her hair, and tells you exactly what she thinks of that idea.*",
      "affection": {
@@ -1917,7 +1964,7 @@
     },
     {
      "intent": "Tell Sirius you're afraid it's in you.",
-     "nextBeat": "breakout",
+     "nextBeat": "possessed",
      "label": "Tell Sirius you're afraid it's in you.",
      "reply": "*Sirius sits down on the stairs beside you and does not laugh. He says you are not what gets into your head, and that he ought to know, after twelve years.*"
     }
@@ -1926,6 +1973,53 @@
     "speaker": "narrator",
     "emotion": "neutral",
     "text": "*You are long and low and moving over a stone floor, and you bite. When you wake you are still shouting that it's Mr Weasley.*\n\n*He lives. Christmas is at Grimmauld Place, and Sirius sings badly on the stairs. Kreacher is nowhere to be seen for two days, which everyone counts as a present.*\n\n*You cannot stop thinking that you were the snake.*"
+   }
+  },
+  {
+   "id": "possessed",
+   "day": 1,
+   "when": "December 1995",
+   "timeOfDay": "Evening",
+   "locationId": "grimmauld",
+   "cast": [
+    {
+     "id": "ginny",
+     "slot": "center",
+     "emotion": "angry"
+    }
+   ],
+   "summary": "Harry has decided he is Voldemort's weapon. Ginny reminds him that someone in the house really has been possessed.",
+   "direction": "Grimmauld Place at Christmas. Harry has been avoiding everyone, sure that something is inside him. Ginny finds him and is angry: she is the one person there who has really had Voldemort in her head, and he has not thought to ask her. She asks him the plain questions: whether there are hours he cannot account for. There are not. Stop for Harry's choice.",
+   "branches": [
+    {
+     "intent": "Say you're sorry, and ask what it was like.",
+     "nextBeat": "breakout",
+     "label": "Say you're sorry, and ask what it was like.",
+     "reply": "*She is quiet for so long that you think she will not say. Then she sits down and tells you about the gaps, and the paint on her hands. You have lost nothing like that. She makes you say it twice.*",
+     "affection": {
+      "ginny": 1
+     }
+    },
+    {
+     "intent": "Tell her she's right.",
+     "nextBeat": "breakout",
+     "label": "Tell her she's right.",
+     "reply": "*\"I usually am,\" says Ginny. Some of the anger goes out of her shoulders. \"Come down to supper.\"*"
+    },
+    {
+     "intent": "Say it isn't the same.",
+     "nextBeat": "breakout",
+     "label": "Say it isn't the same.",
+     "reply": "*\"No,\" she says. \"Nobody came to get you.\" She leaves the door open behind her.*",
+     "affection": {
+      "ginny": -1
+     }
+    }
+   ],
+   "script": {
+    "speaker": "ginny",
+    "emotion": "angry",
+    "text": "*Ginny does not knock. She shuts the door behind her and stands against it.*\n\n**Ginny:** \"You think he's in you. You've been creeping round this house for two days, and you never thought of asking the one person here who's had him in her head?\"\n\n*You had not. You had actually forgotten, and she watches you realise it.*\n\n**Ginny:** \"Have you lost any time? Woken up somewhere and not known how you got there?\""
    }
   },
   {
@@ -2624,6 +2718,9 @@
       "flags": [
        "squad"
       ]
+     },
+     "affection": {
+      "ginny": 1
      }
     },
     {
@@ -3014,6 +3111,11 @@
      "id": "ron",
      "slot": "right",
      "emotion": "surprised"
+    },
+    {
+     "id": "ginny",
+     "slot": "left",
+     "emotion": "neutral"
     }
    ],
    "summary": "Among the shelves of the Hall of Prophecy there is no Sirius, only Lucius Malfoy asking for a glass ball.",
@@ -3036,7 +3138,13 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*Row ninety-seven. No Sirius. Only dust, and a small glass ball with your own name under it, warm in your hand.*\n\n[picture the-glass-ball] **Lucius:** \"Very good, Potter. Now turn round, and give it to me.\" *The mask comes down.* \"We can discuss what you have been doing to my daughter another time.\""
+    "text": "*Row ninety-seven. No Sirius. Only dust, and a small glass ball with your own name under it, warm in your hand.*\n\n[picture the-glass-ball] **Lucius:** \"Very good, Potter. Now turn round, and give it to me.\" *The mask comes down.* \"We can discuss what you have been doing to my daughter another time.\"",
+    "also": [
+     {
+      "requires": {},
+      "text": "*Beside you Ginny has her wand up already. \"Which shelves?\" she says, out of the side of her mouth.*"
+     }
+    ]
    }
   },
   {
@@ -3101,6 +3209,11 @@
      "id": "bellatrix",
      "slot": "left",
      "emotion": "neutral"
+    },
+    {
+     "id": "ginny",
+     "slot": "right",
+     "emotion": "neutral"
     }
    ],
    "summary": "The Order arrives. Sirius duels Bellatrix before the arch and falls through the veil.",
@@ -3123,7 +3236,13 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "*The Order comes down the steps in a rush of light. Sirius is on the dais, duelling his cousin, and laughing at her.*\n\n[picture through-the-veil-without-her] *A flash. His laugh has not finished when he falls back through the veil. It stirs, and hangs still.*"
+    "text": "*The Order comes down the steps in a rush of light. Sirius is on the dais, duelling his cousin, and laughing at her.*\n\n[picture through-the-veil-without-her] *A flash. His laugh has not finished when he falls back through the veil. It stirs, and hangs still.*",
+    "also": [
+     {
+      "requires": {},
+      "text": "*Ginny is on the stone step below you, unable to stand on one ankle, and still firing.*"
+     }
+    ]
    }
   },
   {
@@ -3194,6 +3313,10 @@
        ]
       },
       "text": "[picture on-the-office-stairs] *\"That elf,\" she says. \"In Mother's room. It was his, wasn't it? I told you. I sat there and told you.\"*"
+     },
+     {
+      "requires": {},
+      "text": "*In the hospital wing Ginny's ankle is mended in a minute. She asks if you are all right, hears what you say, and does not believe it.*"
      }
     ]
    }
@@ -3246,6 +3369,12 @@
        ]
       },
       "text": "*The newspaper has it all: the Dark Lord seen, the Minister sorry, the names of the arrested. Lucius Malfoy's is first.*\n\n*Dumbledore has told you what the glass ball said.*\n\n*A child born as July ended, to parents who had three times stood against him, would have the power to finish Voldemort, and he would mark that child as his equal. It ends with the two of you: one must die at the other's hand.*\n\n*She finds you in an empty corridor, with the paper crushed in one hand.*\n\n**Draconia:** \"Is it true? About Sirius?\" *She has read the other part already.* \"Father and Sirius. In one night.\""
+     }
+    ],
+    "also": [
+     {
+      "requires": {},
+      "text": "*In the hospital wing Ginny's ankle is mended in a minute. She asks if you are all right, hears what you say, and does not believe it.*"
      }
     ]
    }
@@ -3389,6 +3518,14 @@
        ]
       },
       "text": "*Cho goes past the door with her friend, and does not look in.*"
+     },
+     {
+      "requires": {
+       "minAffection": {
+        "ginny": 3
+       }
+      },
+      "text": "*Across the compartment Ginny announces that she has been going out with Michael Corner and is thinking of Dean Thomas next, chiefly to see Ron's face. Then she looks to see yours.*"
      }
     ]
    }

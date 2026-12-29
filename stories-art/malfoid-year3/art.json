@@ -42,8 +42,9 @@
    "who": "man",
    "expressions": [],
    "restoreHands": true
-  }
- ],
+  },
+    {"id": "ginny", "sheet": "ginny-eleven-gryffindor", "height": 720, "head": 0.34, "face": [25, 52, 78, 92], "who": "girl", "expressions": ["surprised", "happy", "angry", "shy", "sad"], "curls": 0.16}
+  ],
  "backgrounds": {
   "diagon-alley": "../../../malfoid-webcomic/bible/refs/places/diagon_alley_master.png",
   "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",

@@ -11,7 +11,7 @@
     "This is an unofficial, non-commercial fan retelling of the fourth Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently. Her name is Draconia: nobody, however unkind, ever calls her Draco.",
     "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
     "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
-    "Harry, Draconia, Ron and Hermione are fourteen. Romance may grow, slowly, as in the books and as fits their age: shyness, a blush, a dance, jealousy, a held hand, at most a kiss on the cheek. Nothing more physical than that, and it never takes over a scene.",
+    "Harry, Draconia, Ron and Hermione are fourteen, and Ginny is thirteen; with Ginny there is only friendship and, at the ball, a shy dance. Romance may grow, slowly, as in the books and as fits their age: shyness, a blush, a dance, jealousy, a held hand, at most a kiss on the cheek. Nothing more physical than that, and it never takes over a scene.",
     "Draconia looks as she does in the webcomic: long straight platinum-blonde hair with a thin braid down each side, teal-green eyes, a pale pointed face. She is proud and snobbish and can be cutting like her book counterpart, but never sadistic, and she never admits to a kindness.",
     "Draconia's greatest fear is being left alone, by her family and, if she trusts him, by Harry. Never mock it.",
     "How Harry treats Draconia decides which badge she wears, whether she offers to take his place in the first task, whether she is what he would miss most in the second, whether she takes Cedric's place in the third, and whether she stands with him at the last feast. Cedric dies as in the book unless she has taken his place.",
@@ -178,6 +178,16 @@
       "personality": "Cold, vain, patient and certain.",
       "voice": "High, soft and clear.",
       "speechPitch": 0.75
+    },
+    {
+      "id": "ginny",
+      "name": "Ginny Weasley",
+      "pack": "",
+      "role": "third-year in Gryffindor; Ron's little sister",
+      "age": 13,
+      "personality": "Quick, funny and nobody's fool. She has stopped being shy of Harry, mostly, and can sit beside him without saying anything about the Goblet, or about herself.",
+      "voice": "Quick and dry, and quiet when something matters.",
+      "speechPitch": 1.3
     }
   ],
   "locations": {
@@ -282,14 +292,18 @@
     "affection": [
       "draconia",
       "ron",
-      "hermione"
+      "hermione",
+      "ginny"
     ],
     "cap": 4,
     "fresh": {
       "label": "Start fresh (the book's Year Four)",
       "ending": "rivals",
       "endingTitle": "The Same Platform",
-      "flags": []
+      "flags": [],
+      "affection": {
+        "ginny": 1
+      }
     },
     "recap": [
       {
@@ -423,7 +437,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "[picture the-top-box] *The stadium is bigger than anything you have ever seen, and louder. Mr Weasley has got the best seats in it, high in the top box.*\n\n*The Malfoys have the seats just behind. Lucius Malfoy says something pleasant and poisonous about what Mr Weasley must have sold to get his. Beside him, Draconia is sitting very upright in green, pretending that she has not seen you.*",
+        "text": "[picture the-top-box] *The stadium is bigger than anything you have ever seen, and louder. Mr Weasley has got the best seats in it, high in the top box. Ginny has the seat next to yours, and is trying out every knob on your new field glasses.*\n\n*The Malfoys have the seats just behind. Lucius Malfoy says something pleasant and poisonous about what Mr Weasley must have sold to get his. Beside him, Draconia is sitting very upright in green, pretending that she has not seen you.*",
         "also": [
           {
             "requires": {
@@ -514,7 +528,7 @@
       "script": {
         "speaker": "draconia",
         "emotion": "sad",
-        "text": "*Ireland win, although it is Krum who catches the Snitch, and the campsite sings long into the night.*\n\n*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n[picture her-in-the-woods] *In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n[picture her-in-the-woods] **Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n[picture green-skull] *Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
+        "text": "*Ireland win, although it is Krum who catches the Snitch, and the campsite sings long into the night.*\n\n*The singing stops being singing. Figures in hoods are marching between the tents with masks over their faces, and people are running.*\n\n*Mr Weasley shouts to the twins to take Ginny into the trees and not let go of her. She goes, looking back.*\n\n[picture her-in-the-woods] *In the dark under the trees you nearly walk into Draconia. She has no cloak and she is not sneering. She is shaking.*\n\n[picture her-in-the-woods] **Draconia:** \"Go on. Get further in. They won't like the look of you.\" *She swallows.* \"Father said something was going to happen this year. At your stupid tournament. He said I was to keep well out of the way of it.\" *She looks as if she wants the words back.*\n\n[picture green-skull] *Then the sky turns green. A skull hangs over the forest, with a snake coming out of its mouth.*"
       },
       "art": "green-skull"
     },
@@ -620,13 +634,13 @@
       "branches": [
         {
           "intent": "Tell Ron the truth.",
-          "nextBeat": "badges",
+          "nextBeat": "only_weasley",
           "label": "Tell Ron the truth.",
           "reply": "*\"I didn't put it in.\" \"Course not,\" says Ron to the ceiling. \"Night, then.\" It is the longest night you have had at Hogwarts.*"
         },
         {
           "intent": "Let him stew, and stick with Hermione.",
-          "nextBeat": "badges",
+          "nextBeat": "only_weasley",
           "label": "Let him stew, and stick with Hermione.",
           "reply": "*You walk round the lake with Hermione while she makes a list of people who might want you dead. It is oddly comforting. Ron watches you go.*",
           "affection": {
@@ -636,7 +650,7 @@
         },
         {
           "intent": "Look across at Draconia.",
-          "nextBeat": "badges",
+          "nextBeat": "only_weasley",
           "label": "Look across at Draconia.",
           "reply": "*She is already looking. For once there is nothing clever in it, only a frown, as if she is doing a sum and does not like the answer. Then Pansy says something and it is gone.*",
           "affection": {
@@ -645,7 +659,7 @@
         },
         {
           "intent": "Smile back at Cho, the one friendly face.",
-          "nextBeat": "badges",
+          "nextBeat": "only_weasley",
           "label": "Smile back at Cho, the one friendly face.",
           "reply": "*She is one of the few who does not look away. \"Good luck,\" she says on the stairs, a little awkwardly, because she is Cedric's friend too. \"I mean it.\"*",
           "affection": {
@@ -669,6 +683,53 @@
         ]
       },
       "art": "the-goblet"
+    },
+    {
+      "id": "only_weasley",
+      "day": 1,
+      "when": "November 1994",
+      "timeOfDay": "Evening",
+      "locationId": "dormitory",
+      "cast": [
+        {
+          "id": "ginny",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "While Ron is not speaking to Harry, Ginny keeps him company in the common room without a word about the Goblet.",
+      "direction": "November in the Gryffindor common room. The room is cold towards Harry and Ron has gone up to bed early without looking at him. Ginny sits down on the rug by Harry's chair with her homework and says nothing about the Goblet. She is Ron's sister and knows he is being stupid, but will not say so unless asked. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Talk about anything else with her.",
+          "nextBeat": "badges",
+          "label": "Talk about anything else with her.",
+          "reply": "*You talk about Mooncalves, then Quidditch, then which of her brothers is worst. She does all their voices. You notice, going up, that you have not thought about dragons or Ron for an hour.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Ask her what Ron is saying.",
+          "nextBeat": "badges",
+          "label": "Ask her what Ron is saying.",
+          "reply": "*She thinks about it. \"That you might have told him.\" She dips her quill. \"He's a prat. He's also been miserable for nine days, if that's any use.\" It is, a little.*",
+          "affection": {
+            "ron": 1
+          }
+        },
+        {
+          "intent": "Say you would rather be on your own.",
+          "nextBeat": "badges",
+          "label": "Say you would rather be on your own.",
+          "reply": "*\"All right,\" says Ginny, and picks up her things without any fuss. The chair by the fire seems a good deal colder afterwards.*"
+        }
+      ],
+      "script": {
+        "speaker": "ginny",
+        "emotion": "neutral",
+        "text": "*The common room has not forgiven you for being a champion, or for cheating, or for whatever it thinks you did. Ron goes up to bed without looking round.*\n\n*Ginny sits down on the rug beside your chair and opens her homework. For a whole quarter of an hour she says nothing about the Goblet at all. It is the best quarter of an hour of the week.*\n\n**Ginny:** \"How do you spell Mooncalf?\""
+      }
     },
     {
       "id": "badges",
@@ -1222,7 +1283,7 @@
         }
       ],
       "summary": "There is to be a Yule Ball, champions open it, and Harry has to ask someone before someone else does.",
-      "direction": "December. The champions open the Yule Ball and Harry needs a partner. Krum has been hovering in the library and will ask Hermione soon. Harry may ask one of three: Draconia, Hermione or Cho Chang. Draconia says yes at trust 6 or more, and otherwise no (proudly, and not without minding). Hermione says yes if Harry has been a good friend to her (hermione 3 or more), and otherwise has 'already been asked'. Cho says yes only if Harry has made time for her this year (cho 2 or more); otherwise she is kind and says no, she is going with Cedric. A refused Harry ends up taking Parvati Patil. Stop for Harry's choice.",
+      "direction": "December. The champions open the Yule Ball and Harry needs a partner. Krum has been hovering in the library and will ask Hermione soon. Harry may ask one of four: Draconia, Hermione, Cho Chang or Ginny Weasley (a third-year may come only if an older student asks her). Ginny says yes if Harry has made time for her (ginny 2 or more); otherwise she has just promised Neville Longbottom. Draconia says yes at trust 6 or more, and otherwise no (proudly, and not without minding). Hermione says yes if Harry has been a good friend to her (hermione 3 or more), and otherwise has 'already been asked'. Cho says yes only if Harry has made time for her this year (cho 2 or more); otherwise she is kind and says no, she is going with Cedric. A refused Harry ends up taking Parvati Patil. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Ask Draconia.",
@@ -1311,12 +1372,43 @@
           "setFlags": [
             "ball_cho"
           ]
+        },
+        {
+          "intent": "Ask Ginny.",
+          "nextBeat": "ball_ginny",
+          "label": "Ask Ginny.",
+          "reply": "*She shuts the book. For a moment she is eleven again and you can see her wondering whether to put her elbow in something. \"Yes,\" she says. \"I'd like that.\" Then: \"Ron's going to be unbearable.\"*",
+          "affection": {
+            "ginny": 1
+          },
+          "setFlags": [
+            "ball_ginny"
+          ],
+          "requires": {
+            "minAffection": {
+              "ginny": 2
+            }
+          }
+        },
+        {
+          "intent": "Ask Ginny.",
+          "nextBeat": "ball_parvati",
+          "label": "Ask Ginny.",
+          "reply": "*She goes pink, and then she looks properly sorry. \"Neville asked me an hour ago,\" she says. \"I said yes. I can't un-say it, he'd wilt.\"*",
+          "setFlags": [
+            "she_said_neville"
+          ],
+          "requires": {
+            "maxAffection": {
+              "ginny": 1
+            }
+          }
         }
       ],
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Champions open the ball. Professor McGonagall has been very clear: you will have a partner, Potter.*\n\n*Viktor Krum has started reading in the library, two shelves from Hermione, and has not turned a page. Cho Chang smiles at you by the door. Draconia is at the far table behind a wall of books.*\n\n*You have the nerve to ask one person, once.*"
+        "text": "*Champions open the ball. Professor McGonagall has been very clear: you will have a partner, Potter.*\n\n*Viktor Krum has started reading in the library, two shelves from Hermione, and has not turned a page. Cho Chang smiles at you by the door. Ginny is at the next table, reading a Charms book very carefully. Draconia is at the far table behind a wall of books.*\n\n*You have the nerve to ask one person, once.*"
       }
     },
     {
@@ -1482,6 +1574,63 @@
       "art": "ball-with-cho"
     },
     {
+      "id": "ball_ginny",
+      "day": 1,
+      "when": "25 December 1994",
+      "timeOfDay": "Night",
+      "locationId": "great-hall-ball",
+      "cast": [
+        {
+          "id": "ginny",
+          "slot": "center",
+          "emotion": "happy",
+          "look": "ginny-gown"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "neutral",
+          "look": "draconia-gown"
+        }
+      ],
+      "summary": "The Yule Ball: Harry opens it with Ginny. Ron does not know where to look, and Draconia makes a point of not looking.",
+      "direction": "Christmas night. Harry opens the ball with Ginny, thirteen, in a cream and gold gown. She knows the steps and counts them under her breath, and is cross when he notices. Ron does not know where to look. Draconia is there with her own house, watches once, and then very deliberately does not. Keep it shy and young: dancing at arm's length, no kiss. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Dance until the music stops.",
+          "nextBeat": "skeeter",
+          "label": "Dance until the music stops.",
+          "reply": "*By the last dance she has given up counting. She does not seem to have noticed, and you do not tell her.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Get her a drink and sit out.",
+          "nextBeat": "skeeter",
+          "label": "Get her a drink and sit out.",
+          "reply": "*You sit on the edge of the platform with your shoes off and she tells you the truth about her brothers, one at a time, until midnight.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Look for Draconia across the hall.",
+          "nextBeat": "skeeter",
+          "label": "Look for Draconia across the hall.",
+          "reply": "*You find her. Her eyes come to yours over somebody's shoulder, and stay a moment too long. Ginny follows the look, and says nothing, and counts the next steps very exactly.*",
+          "affection": {
+            "draconia": 1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "ginny",
+        "emotion": "happy",
+        "text": "*The doors open and the champions walk in, and you have Ginny Weasley on your arm in cream and gold. Ron's mouth opens and stays open.*\n\n**Ginny:** \"One, two, three,\" *under her breath,* \"one, two... If you laugh, Harry Potter, I will tread on you.\"\n\n*Across the hall, Draconia looks once, for rather a long time. After that she does not look at all.*"
+      }
+    },
+    {
       "id": "ball_parvati",
       "day": 1,
       "when": "25 December 1994",
@@ -1531,7 +1680,17 @@
       "script": {
         "speaker": "parvati",
         "emotion": "happy",
-        "text": "*With two days to go and nobody else to ask, you ask Parvati Patil, who says yes at once.*\n\n*Parvati looks very pretty and very pleased to be a champion's partner, for about a quarter of an hour.*\n\n*Cho goes by with Cedric. Hermione goes by with Viktor Krum, and Ron makes a noise like a kettle. Draconia is by the far wall with her house.*"
+        "text": "*With two days to go and nobody else to ask, you ask Parvati Patil, who says yes at once.*\n\n*Parvati looks very pretty and very pleased to be a champion's partner, for about a quarter of an hour.*\n\n*Cho goes by with Cedric. Hermione goes by with Viktor Krum, and Ron makes a noise like a kettle. Draconia is by the far wall with her house.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "she_said_neville"
+              ]
+            },
+            "text": "*Ginny goes by with Neville, who is apologising to her feet.*"
+          }
+        ]
       }
     },
     {
@@ -1553,7 +1712,7 @@
         }
       ],
       "summary": "Rita Skeeter's newspaper says cruel things about Hagrid, and about whoever Harry danced with.",
-      "direction": "January. Rita Skeeter, a reporter, prints that Hagrid is half-giant and dangerous, and gossips about whoever Harry danced with at the ball. Hagrid hides in his hut. Draconia is in the piece too if she was Harry's partner, and her father has seen it; otherwise some Slytherins are waving the paper about. Harry can defend someone or keep his head down. Stop for Harry's choice.",
+      "direction": "January. Rita Skeeter, a reporter, prints that Hagrid is half-giant and dangerous, and gossips about whoever Harry danced with at the ball. Hagrid hides in his hut. Draconia is in the piece too if she was Harry's partner, and her father has seen it; otherwise some Slytherins are waving the paper about. Harry can defend someone or keep his head down. Stop for Harry's choice. If Harry's partner was Ginny, there is a smaller sneer about her age.",
       "branches": [
         {
           "intent": "Defend her in front of everyone.",
@@ -1598,6 +1757,20 @@
           },
           "affection": {
             "cho": 1
+          }
+        },
+        {
+          "intent": "Sit with Ginny while they stare.",
+          "nextBeat": "egg",
+          "label": "Sit with Ginny while they stare.",
+          "reply": "*You move your plate next to hers. \"I don't need minding,\" she says, and moves the marmalade so that you can reach it.*",
+          "affection": {
+            "ginny": 1
+          },
+          "requires": {
+            "flags": [
+              "ball_ginny"
+            ]
           }
         },
         {
@@ -1654,6 +1827,14 @@
               ]
             },
             "text": "*Under a photograph of the two of you it asks what Cedric Diggory thinks. Cho puts the paper face down and leaves her breakfast.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "ball_ginny"
+              ]
+            },
+            "text": "*There is a smaller paragraph about champions who take little girls of thirteen to dances. Ginny reads it, and sets the paper very neatly on fire.*"
           }
         ]
       }
@@ -1900,8 +2081,9 @@
         "variants": [
           {
             "requires": {
-              "flags": [
-                "ball_hermione"
+              "anyFlags": [
+                "ball_hermione",
+                "ball_ginny"
               ]
             },
             "text": "[picture under-the-lake-guest] *Down and down, past the weed, to a stone square full of merpeople. Four figures are tied to the tail of a statue, fast asleep.*\n\n[picture under-the-lake-guest] *One of them has long pale hair, lifting and settling in the dark water. You stop swimming for a moment.*"
@@ -1914,8 +2096,9 @@
           {
             "id": "under-the-lake-guest",
             "requires": {
-              "flags": [
-                "ball_hermione"
+              "anyFlags": [
+                "ball_hermione",
+                "ball_ginny"
               ]
             }
           }
@@ -3332,6 +3515,14 @@
               ]
             },
             "text": "*Someone at home has seen her standing next to you, and she has all summer to answer for it.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "ball_ginny"
+              ]
+            },
+            "text": "*Ginny passes the door, sees who is standing in it, and keeps walking. A few steps on she looks back.*"
           }
         ]
       },
@@ -3399,6 +3590,14 @@
             },
             "text": "*The badge with your name on it is still pinned inside her robes, where only you are meant to see it.*",
             "before": true
+          },
+          {
+            "requires": {
+              "flags": [
+                "ball_ginny"
+              ]
+            },
+            "text": "*Ginny comes in, takes in the whole bench, and sits down firmly on your other side.*"
           }
         ]
       },

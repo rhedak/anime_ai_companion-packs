@@ -348,7 +348,8 @@
       "kissed_cho",
       "sided_hermione",
       "sided_cho",
-      "y4_cedric_lived"
+      "y4_cedric_lived",
+      "y4_ball_ginny"
     ],
     "affection": [
       "draconia",
@@ -438,6 +439,14 @@
           ]
         },
         "text": "Cedric Diggory survived fourth year because Draconia took his place in the maze; he has now left school and helps the Order of the Phoenix."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_y4_ball_ginny"
+          ]
+        },
+        "text": "Harry took Ginny to the Yule Ball two years ago, and neither of them has forgotten it."
       }
     ]
   },
@@ -588,6 +597,14 @@
               ]
             },
             "text": "*At dusk Cedric Diggory drops through the back gate with an Order message for Mr Weasley, older and broader in a dark travelling cloak. Before he leaves he catches your elbow: \"If you see Draconia at school, watch out for her. Word is her house isn't safe for anyone in it.\"*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "y5_y4_ball_ginny"
+              ]
+            },
+            "text": "*There is a photograph on the dresser from the Yule Ball: you looking terrified, and Ginny in cream and gold, counting. She turns it to face the wall as she goes past, and a minute later turns it back.*"
           }
         ]
       }
@@ -1467,7 +1484,23 @@
           "intent": "Ask Ginny to come with you.",
           "nextBeat": "party",
           "label": "Ask Ginny to come with you.",
-          "reply": "*Ginny looks at you a moment longer than she needs to. \"All right,\" she says. \"But I'm not fighting fourth-years for you.\"*\n\n*Ginny has spent the evening steering you away from anyone who wants to show you off.*"
+          "reply": "*Ginny looks at you a moment longer than she needs to. \"All right,\" she says. \"But I'm not fighting fourth-years for you.\"*\n\n*Ginny has spent the evening steering you away from anyone who wants to show you off.*",
+          "requires": {
+            "notFlags": [
+              "y5_y4_ball_ginny"
+            ]
+          }
+        },
+        {
+          "intent": "Ask Ginny to come with you.",
+          "nextBeat": "party",
+          "label": "Ask Ginny to come with you.",
+          "reply": "*Ginny looks at you a moment longer than she needs to. \"Are you going to tread on me less, this time?\" You say you have had two years to practise. \"Then yes.\"*",
+          "requires": {
+            "flags": [
+              "y5_y4_ball_ginny"
+            ]
+          }
         },
         {
           "intent": "Ask Hermione, as friends.",
@@ -2100,7 +2133,7 @@
         }
       ],
       "summary": "After the Quidditch Cup (or Snape's detentions if Harry cast Sectumsempra), Harry has one quiet spring evening before the storm breaks—deciding where his heart stands.",
-      "direction": "Warm May evening at Hogwarts, Gryffindor celebrating the Quidditch Cup (if 'cut_her', Harry missed the match in Snape's detention and walks in afterwards). A brief, golden breath of normal youth before the Cave. Harry can share a moment with Ginny (canon kiss), Cho (only if Cedric did not survive fourth year), Hermione (quiet bond), or keep his heart waiting for Draconia. If Harry kisses Ginny or Cho, Draconia hears of it or sees it, and it hurts her; she says nothing and stops looking at him. Stop for Harry's choice.",
+      "direction": "Warm May evening at Hogwarts, Gryffindor celebrating the Quidditch Cup (if 'cut_her', Harry missed the match in Snape's detention and walks in afterwards). A brief, golden breath of normal youth before the Cave. Harry can share a moment with Ginny (canon kiss), Cho (only if Cedric did not survive fourth year), Hermione (quiet bond), or keep his heart waiting for Draconia. If Harry kisses Ginny or Cho, Draconia hears of it or sees it, and it hurts her; she says nothing and stops looking at him. Stop for Harry's choice. Ginny comes to Harry only if he has made time for her (ginny 2 or more); otherwise she is celebrating with Dean Thomas.",
       "branches": [
         {
           "intent": "Kiss Ginny in the middle of the roaring common room.",
@@ -2113,7 +2146,12 @@
           },
           "setFlags": [
             "dating_ginny"
-          ]
+          ],
+          "requires": {
+            "minAffection": {
+              "ginny": 2
+            }
+          }
         },
         {
           "intent": "Slip out onto the courtyard steps and hold Cho's hand.",
@@ -2175,11 +2213,30 @@
             "requires": {
               "flags": [
                 "cut_her"
+              ],
+              "maxAffection": {
+                "ginny": 1
+              }
+            },
+            "text": "*You spent the final Quidditch match copying old misdeeds in Snape's dungeon while Ginny caught the Snitch in your place. When you climb through the portrait hole, the common room is already roaring in celebration, and Ginny, held up on Dean Thomas's shoulder, waves the Snitch at you from across the room."
+          },
+          {
+            "requires": {
+              "flags": [
+                "cut_her"
               ]
             },
             "speaker": "narrator",
             "emotion": "sad",
             "text": "*You spent the final Quidditch match copying old misdeeds in Snape's dungeon while Ginny caught the Snitch in your place. When you climb through the portrait hole, the common room is already roaring in celebration, and Ginny runs straight over to grab your hands—though you still cannot scrub the memory of red water on bathroom tiles out of your head.*"
+          },
+          {
+            "requires": {
+              "maxAffection": {
+                "ginny": 1
+              }
+            },
+            "text": "*May arrives warm and golden, smelling of cut grass and lake water. Gryffindor has won the Quidditch Cup, Butterbeer foam hits the common-room ceiling, and somewhere across the crowd Ginny throws her arms round Dean Thomas, hair bright as fire.*\n\n*Near the hearth, Hermione smiles warmly over a goblet; out on the landing earlier, Cho stopped to wish you luck. For one last evening, Hogwarts feels like a school instead of a fortress.*"
           }
         ],
         "also": [

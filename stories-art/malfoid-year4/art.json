@@ -17,8 +17,9 @@
   { "id": "parvati", "sheet": "parvati-gown", "height": 795, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 24, "slivers": true, "restoreHands": true },
   { "id": "cho-gown", "sheet": "cho-gown", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
   { "id": "cho", "sheet": "cho", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
-  { "id": "pettigrew", "sheet": "pettigrew", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "man", "expressions": [] }
- ],
+  { "id": "pettigrew", "sheet": "pettigrew", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "man", "expressions": [] },
+    {"id": "ginny", "sheet": "ginny-14", "height": 750, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": ["sad", "happy"], "curls": 0.16}
+  ],
  "backgrounds": {
   "lake": "originals/bg-lake.jpg",
   "great-hall-ball": "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png",
