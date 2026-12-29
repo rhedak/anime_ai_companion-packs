@@ -157,7 +157,10 @@
     "hunt": "originals/end-hunt.jpg",
     "hidden": "originals/end-hidden.jpg",
     "fled": "originals/end-fled.jpg",
-    "rivals": "originals/end-rivals.jpg"
+    "rivals": "originals/end-rivals.jpg",
+    "stolen-book": "originals/end-stolen-book.jpg",
+    "collapse": "originals/end-collapse.jpg",
+    "cave": "originals/end-cave.jpg"
   },
   "scenes": {}
 }
