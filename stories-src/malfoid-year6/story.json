@@ -234,6 +234,7 @@
     },
     "potions-dungeon": {
       "name": "The Potions dungeon",
+      "bg": "potions-dungeon",
       "placeholderGradient": "linear-gradient(165deg, #0d1614 0%, #1f3a30 50%, #5e8a66 100%)"
     },
     "requirement": {
@@ -519,7 +520,7 @@
         {
           "id": "ginny",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "happy"
         }
       ],
       "summary": "At the Burrow after recruiting Slughorn: Harry gets his exam results, the Quidditch captain's badge, and hears dark rumours about Malfoy Manor.",
@@ -576,6 +577,11 @@
       "timeOfDay": "Afternoon",
       "locationId": "malkins",
       "cast": [
+        {
+          "id": "narcissa",
+          "slot": "left",
+          "emotion": "sad"
+        },
         {
           "id": "draconia",
           "slot": "center",
@@ -862,7 +868,7 @@
         {
           "id": "snape",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "angry"
         },
         {
           "id": "hermione",
@@ -1239,7 +1245,7 @@
         {
           "id": "ginny",
           "slot": "left",
-          "emotion": "neutral"
+          "emotion": "happy"
         },
         {
           "id": "cho",
@@ -1399,7 +1405,7 @@
         {
           "id": "luna",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "happy"
         }
       ],
       "summary": "At Slughorn's Christmas party, Snape catches Draconia outside in the corridor—and Harry overhears Snape mention the Unbreakable Vow he swore to her mother.",
@@ -1448,7 +1454,7 @@
         {
           "id": "neville",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "sad"
         }
       ],
       "summary": "Back after Christmas, the weight of the year catches up. If Harry is leading the D.A. on top of Occlumency or midnight Map vigils, Hermione warns him he is about to collapse.",
@@ -1609,7 +1615,7 @@
         {
           "id": "dumbledore",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "sad"
         }
       ],
       "summary": "Harry tells Dumbledore about Draconia's plot and Snape's Vow. Dumbledore shows Slughorn's tampered Horcrux memory—and tells Harry he must let Draconia proceed, or her parents will be murdered as hostages.",
@@ -1664,7 +1670,7 @@
         {
           "id": "ginny",
           "slot": "right",
-          "emotion": "neutral"
+          "emotion": "sad"
         }
       ],
       "summary": "On his birthday, Ron drinks poisoned oak-matured mead in Slughorn's office; Harry saves his life with a bezoar from the Half-Blood Prince's book.",
@@ -1935,7 +1941,7 @@
         {
           "id": "ginny",
           "slot": "left",
-          "emotion": "neutral"
+          "emotion": "happy"
         },
         {
           "id": "hermione",
@@ -2059,7 +2065,7 @@
         {
           "id": "dumbledore",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "sad"
         }
       ],
       "summary": "Dumbledore takes Harry to a black sea cave to claim a Horcrux locket. As Dumbledore drinks the emerald potion of despair, Inferi rise from the lake.",
@@ -2171,7 +2177,7 @@
         {
           "id": "snape",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "angry"
         },
         {
           "id": "draconia",
@@ -2231,7 +2237,7 @@
         {
           "id": "snape",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "angry"
         }
       ],
       "summary": "Across the burning grounds, Harry chases Snape alone while Draconia stays inside the castle with the Order, and learns Snape is the Half-Blood Prince.",
@@ -2669,7 +2675,7 @@
         {
           "id": "dumbledore",
           "slot": "center",
-          "emotion": "neutral"
+          "emotion": "sad"
         }
       ],
       "summary": "Bad ending: Harry loses his nerve in the sea cave and stops forcing Dumbledore to drink; the Inferi rise and drag them into the black lake.",

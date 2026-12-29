@@ -1,0 +1,139 @@
+{
+  "story": "../../stories-src/malfoid-year6",
+  "sheets": "sheets",
+  "masks": "masks",
+  "faceEdits": "face-edits",
+  "canvas": [
+    560,
+    960
+  ],
+  "protagonist": {
+    "id": "harry",
+    "sheet": "harry-14",
+    "curls": 0.16
+  },
+  "characters": [
+    {
+      "id": "narcissa",
+      "sheet": "narcissa",
+      "height": 870,
+      "head": 0.34,
+      "face": [
+        28,
+        36,
+        72,
+        74
+      ],
+      "who": "woman",
+      "expressions": [
+        "sad"
+      ],
+      "tolerance": 12,
+      "slivers": false,
+      "restoreHands": true
+    },
+    {
+      "id": "neville",
+      "sheet": "neville-15",
+      "height": 830,
+      "head": 0.34,
+      "face": [
+        25,
+        40,
+        75,
+        80
+      ],
+      "who": "boy",
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "curls": 0.16
+    },
+    {
+      "id": "ginny",
+      "sheet": "ginny-14",
+      "height": 775,
+      "head": 0.34,
+      "face": [
+        25,
+        40,
+        75,
+        80
+      ],
+      "who": "girl",
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "curls": 0.16
+    },
+    {
+      "id": "snape",
+      "sheet": "snape",
+      "height": 900,
+      "head": 0.34,
+      "face": [
+        33,
+        30,
+        67,
+        68
+      ],
+      "who": "man",
+      "expressions": [
+        "angry"
+      ],
+      "tolerance": 12
+    },
+    {
+      "id": "dumbledore",
+      "sheet": "dumbledore-1991",
+      "height": 910,
+      "head": 0.34,
+      "face": [
+        30,
+        29,
+        70,
+        64
+      ],
+      "who": "old man",
+      "glasses": true,
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "tolerance": 12,
+      "handPockets": false
+    },
+    {
+      "id": "luna",
+      "sheet": "luna",
+      "height": 780,
+      "head": 0.34,
+      "face": [
+        26,
+        44,
+        74,
+        84
+      ],
+      "who": "girl",
+      "expressions": [
+        "happy"
+      ],
+      "tolerance": 12,
+      "slivers": false,
+      "restoreHands": true
+    }
+  ],
+  "backgrounds": {
+    "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_night_front_of_4.png",
+    "potions-dungeon": "../../../malfoid-webcomic/bible/refs/places/ch17_potions_master.png",
+    "burrow": "originals/bg-burrow.jpg",
+    "cave": "originals/bg-cave.jpg",
+    "grounds-night": "originals/bg-grounds-night.jpg"
+  },
+  "endings": {
+    "expelled": "../malfoid-year2/originals/end-expelled.jpg"
+  },
+  "scenes": {}
+}
