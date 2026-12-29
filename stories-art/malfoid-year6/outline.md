@@ -42,7 +42,7 @@ Flags carried: `da`, `spy`, `squad`, `at_ministry`, `forgiven`, `blamed`, `first
 Fresh start: ending `rivals` (*"Her Father's Daughter"*), flags `["squad"]`, Trust `0`.
 **Year Five bond** (required for `end_hunt`): any of `y5_forgiven`, `y5_army`, `y5_mask`, `y5_first_kiss`, `y5_da`, `y5_spy`.
 
-## Beats (36 beats: 28 playable + 4 main endings + 4 bad endings)
+## Beats (37 beats: 29 playable + 4 main endings + 4 bad endings)
 
 | # | Beat | When | Location | What happens | Key branches / flags |
 |---|---|---|---|---|---|
@@ -60,6 +60,7 @@ Fresh start: ending `rivals` (*"Her Father's Daughter"*), flags `["squad"]`, Tru
 | 11b | `theft` | November 1996 | `corridor` | (`kept_book`) Draconia stages a commotion in the dungeon corridor to steal the Prince's book from Harry's bag. | Grab her wrist and wrench the bag back (`stopped_theft`, -1 draconia) · Let her run and try to follow her to the seventh floor → **`bad_stolen_book`** |
 | 12 | `da_session` | November 1996 | `requirement` | (`lead_da` only; `neville_da` skips to `map_watch`) Leading a late D.A. session: extra bonding with Ginny, Cho, or Hermione. | Spar with Ginny (`close_ginny`, +1 ginny) · Walk Cho back (`close_cho`, +1 cho) · Plan defences with Hermione (`close_hermione`, +1 hermione) · Keep it strictly drills |
 | 13 | `map_watch` | December 1996 | `common-room` | Harry is obsessed with the Marauder's Map on every path: Draconia keeps vanishing into the seventh-floor wall (Room of Requirement). | Keep vigil every night (`night_vigil`, +1 draconia if warm) · Share the watch with Ron and Hermione (+1 ron, +1 hermione) |
+| 13b | `invitation` | December 1996 | `corridor` | Who Harry asks to Slughorn's party. | Ginny · Hermione · Luna · Cho (not when Cedric lived) → `party_*` |
 | 14 | `party` | December 1996 | `corridor` | Slughorn's Christmas party. Harry brings Ginny, Cho, Hermione, or Luna, then overhears Snape catch Draconia outside and mention the **Unbreakable Vow**. | Listen to every word · Step out and show yourself (-1 draconia) |
 | 15 | `burnout` | January 1997 | `library` | Winter exhaustion check. If `lead_da` + `occlumency` (or `lead_da` + `night_vigil`), Hermione warns Harry he's about to drop. | Drop one load / hand DA to Neville / cut Map vigils (safe) · **Refuse to drop anything and push through** → **`bad_collapse`** |
 | 16 | `tell_dumbledore` | January 1997 | `office` | Harry tells Dumbledore about Borgin and Burkes, the Room of Requirement, and Snape's Vow. Dumbledore shows Slughorn's tampered Horcrux memory and tells Harry the terrible truth: **let Draconia proceed, or Voldemort kills her parents as hostages.** | Promise to let her proceed and get Slughorn's memory (`heard_hostages`, +1 draconia) · Argue that someone will get killed (`argued_dumbledore`) |

@@ -54,3 +54,8 @@ No names from the books are used in any prompt.
 - `originals/scene-liquid-luck.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
 - `originals/scene-emerald-basin.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
 - `originals/scene-half-blood-prince.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+
+## 30 December 2026: two route pictures (gflow, nano3, 4:3)
+
+- `originals/scene-express-boot.jpg`: the train on low trust. Prompt and references in `scenes.json`. Accepted on first draw (blue seats, unlike `express-cloak`; a game shows only one of the two).
+- `originals/scene-through-the-gates.jpg`: the chase when she leaves with him. Prompt and references in `scenes.json`. Accepted on first draw.

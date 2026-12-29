@@ -313,5 +313,26 @@
   ],
   "aspect": "3:4",
   "prompt": "Tall 3:4 portrait illustration for a school adventure story bad ending. Reference 1 is the black underground sea cave and glowing emerald pedestal basin. No clear faces: only a shattered crystal goblet lying on the wet black island rock beside the half-full glowing emerald basin while a wooden rowboat drifts empty on the rippling pitch-black lake beneath pale ghostly ripples. Eerie cold green glow and deep black water. Clean anime ink lines and cel shading, no panel borders, no text."
- }
+ },
+  {
+    "name": "scene-express-boot",
+    "refs": [
+      "../malfoid-year4/sheets/draconia-14-front.png",
+      "../malfoid-year4/sheets/harry-14-front.png",
+      "../../../malfoid-webcomic/bible/refs/places/train_interior_master.png"
+    ],
+    "aspect": "4:3",
+    "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids in black-and-green school robes (sixteen); reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the red steam train compartment at dusk. Inside the compartment at twilight, the boy lies stiff and motionless on the floor, unable to move under a freezing spell, while the girl stands over him holding her wand, looking down with cold, proud anger, and pulls a silvery invisibility cloak over him. No blood, no contact between them. Dim amber compartment lamp, dark fields outside the window. Clean anime ink lines and cel shading, no panel borders, no text."
+  },
+  {
+    "name": "scene-through-the-gates",
+    "refs": [
+      "../../../malfoid-webcomic/bible/refs/snape-front.png",
+      "../malfoid-year4/sheets/draconia-14-front.png",
+      "../malfoid-year4/sheets/harry-14-front.png",
+      "originals/bg-grounds-night.jpg"
+    ],
+    "aspect": "4:3",
+    "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the tall dark-haired professor in billowing black robes; reference 2 is the platinum-haired girl with two thin side braids in black-and-green school robes (sixteen); reference 3 is the dark-haired boy with round glasses (sixteen). Reference 4 is the dark grounds with the burning stone cottage. At tall wrought-iron gates at night, the professor leads the girl away by her sleeve; she looks back over her shoulder, wide-eyed and lost, her face lit by firelight. Far behind on the wet grass the boy runs after them with his wand raised. Clean anime ink lines and cel shading, no panel borders, no text."
+  }
 ]

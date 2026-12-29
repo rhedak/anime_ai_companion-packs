@@ -496,13 +496,27 @@
         "also": [
           {
             "requires": {
-              "anyFlags": [
-                "y5_forgiven",
-                "y5_army",
+              "flags": [
+                "y5_forgiven"
+              ]
+            },
+            "text": "*Not a single owl has come from Wiltshire since June. She said on the train that there were visitors at home, and the silence sits heavier than the fog.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "y5_army"
+              ]
+            },
+            "text": "*Not a single owl has come from Wiltshire since June. She said on the train that her house wanted her to join her father, and the silence sits heavier than the fog.*"
+          },
+          {
+            "requires": {
+              "flags": [
                 "y5_mask"
               ]
             },
-            "text": "*Not a single owl has come from Wiltshire since June. After her last words on the train about visitors at home, the silence sits heavier than the fog.*"
+            "text": "*Not a single owl has come from Wiltshire since June. Her silver badge is still in your trunk, and the silence sits heavier than the fog.*"
           }
         ]
       },
@@ -636,13 +650,11 @@
         "variants": [
           {
             "requires": {
-              "anyFlags": [
-                "y5_forgiven",
-                "y5_army",
-                "y5_mask",
-                "y5_first_kiss",
-                "y5_da",
-                "y5_spy"
+              "minAffection": {
+                "draconia": 3
+              },
+              "notFlags": [
+                "y5_blame"
               ]
             },
             "speaker": "draconia",
@@ -740,7 +752,7 @@
           "intent": "Swear under your breath that you'll uncover every piece of her plot.",
           "nextBeat": "potions",
           "label": "Swear under your breath that you'll uncover every piece of her plot.",
-          "reply": "*Your jaw aches all the way up to the castle gates. Whatever she is building in the dark, you are going to find it first.*",
+          "reply": "*You are still sore when the carriages reach the castle gates. Whatever she is building in the dark, you are going to find it first.*",
           "affection": {
             "draconia": -1
           }
@@ -763,7 +775,19 @@
           }
         ]
       },
-      "art": "express-cloak"
+      "art": {
+        "id": "express-boot",
+        "variants": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "id": "express-cloak"
+          }
+        ]
+      }
     },
     {
       "id": "potions",
@@ -925,7 +949,7 @@
           "intent": "Keep up Occlumency with Snape, and talk quietly with Cho afterwards.",
           "nextBeat": "prince_book",
           "label": "Keep up Occlumency, and talk quietly with Cho afterwards.",
-          "reply": "*Cho waits by the window bench near the Ravenclaw stairs. \"You seem calmer this year, Harry,\" she says gently, her fingers brushing yours on the stone ledge. \"It suits you.\"*",
+          "reply": "*Cho waits by the window bench near the Ravenclaw stairs. \"You seem calmer this year, Harry,\" she says gently, \"It suits you.\"*",
           "affection": {
             "cho": 1
           },
@@ -1367,7 +1391,7 @@
       "branches": [
         {
           "intent": "Keep midnight vigils with the Map yourself until you catch what she's building.",
-          "nextBeat": "party",
+          "nextBeat": "invitation",
           "label": "Keep midnight vigils with the Map yourself.",
           "reply": "*Night after night you sit by the dying coals watching her dot disappear beside Barnabas the Barmy, trying to picture what could be hidden inside that room.*",
           "affection": {
@@ -1379,7 +1403,7 @@
         },
         {
           "intent": "Ask Ron and Hermione to take turns checking the Map so you get some sleep.",
-          "nextBeat": "party",
+          "nextBeat": "invitation",
           "label": "Ask Ron and Hermione to share the watch.",
           "reply": "*Hermione looks immensely relieved, and even Ron—after groaning about Lavender wanting him downstairs—takes the parchment for the early hours.*",
           "affection": {
@@ -1395,13 +1419,11 @@
         "also": [
           {
             "requires": {
-              "anyFlags": [
-                "y5_forgiven",
-                "y5_army",
-                "y5_mask",
-                "y5_first_kiss",
-                "y5_da",
-                "y5_spy"
+              "minAffection": {
+                "draconia": 3
+              },
+              "notFlags": [
+                "y5_blame"
               ]
             },
             "text": "*You aren't watching her out of hatred. You remember the look in her eyes in Madam Malkin's mirror—and you are terrified of what happens the night whatever she's fixing finally works.*"
@@ -1409,6 +1431,68 @@
         ]
       },
       "art": "marauders-map"
+    },
+    {
+      "id": "invitation",
+      "day": 13,
+      "when": "December 1996",
+      "timeOfDay": "Evening",
+      "locationId": "corridor",
+      "cast": [
+        {
+          "id": "luna",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
+          "id": "ginny",
+          "slot": "right",
+          "emotion": "happy"
+        }
+      ],
+      "summary": "Slughorn's Christmas party is tonight and Harry may bring one guest.",
+      "direction": "Slughorn's Christmas party is tonight and Harry may bring one guest: Ginny, Hermione, Luna, or Cho (Cho only if Cedric did not survive fourth year). Stop for Harry's choice.",
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Slughorn's invitation arrives tied with violet ribbon, and it says you may bring a guest. By lunch three fourth-years have tried to corner you under the mistletoe.*\n\n**Ron:** \"Just pick someone, mate, before one of them slips you a love potion.\""
+      },
+      "branches": [
+        {
+          "intent": "Ask Ginny to come with you.",
+          "nextBeat": "party",
+          "label": "Ask Ginny to come with you.",
+          "reply": "*Ginny looks at you a moment longer than she needs to. \"All right,\" she says. \"But I'm not fighting fourth-years for you.\"*\n\n*Ginny has spent the evening steering you away from anyone who wants to show you off.*"
+        },
+        {
+          "intent": "Ask Hermione, as friends.",
+          "nextBeat": "party",
+          "label": "Ask Hermione, as friends.",
+          "reply": "*\"As friends,\" Hermione says at once, plainly relieved. \"Anything to get away from McLaggen.\"*\n\n*Hermione has spent most of the evening behind a curtain, hiding from McLaggen.*"
+        },
+        {
+          "intent": "Ask Luna.",
+          "nextBeat": "party",
+          "label": "Ask Luna.",
+          "reply": "*Luna says she has never been to a party with a friend before, and goes off to find her radish earrings.*\n\n*Luna has been telling a famous author about Nargles for a quarter of an hour, and he is taking notes.*"
+        },
+        {
+          "intent": "Ask Cho.",
+          "nextBeat": "party",
+          "label": "Ask Cho.",
+          "reply": "*Cho thinks about it, then nods. \"I'd like one evening that's only silly,\" she says.*\n\n*Cho laughs at Slughorn's stories, and for an hour neither of you thinks about last year.*",
+          "requires": {
+            "notFlags": [
+              "y5_y4_cedric_lived"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "party",
@@ -1434,7 +1518,7 @@
         }
       ],
       "summary": "At Slughorn's Christmas party, Snape catches Draconia outside in the corridor—and Harry overhears Snape mention the Unbreakable Vow he swore to her mother.",
-      "direction": "Corridor outside Slughorn's velvet-draped Christmas party (Luna came with Harry, or Ginny/Cho/Hermione are inside). Filch drags Draconia in by the ear for gatecrashing; Snape pulls her out into the dark corridor. Hiding behind a pillar, Harry hears Snape tell her he swore an Unbreakable Vow to Narcissa to protect her—and Draconia snaps that she doesn't need his help, she was chosen for this. Stop for Harry's choice.",
+      "direction": "Corridor outside Slughorn's velvet-draped Christmas party (with whichever guest Harry has just asked). Filch drags Draconia in by the ear for gatecrashing; Snape pulls her out into the dark corridor. Hiding behind a pillar, Harry hears Snape tell her he swore an Unbreakable Vow to Narcissa to protect her—and Draconia snaps that she doesn't need his help, she was chosen for this. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Hold your breath in the shadows and listen to every word.",
@@ -1461,7 +1545,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*Slughorn's Christmas party is all red lanterns, crystallised pineapple and Hermione fleeing McLaggen behind a curtain—until Filch hauls Draconia through the door for lurking upstairs, and Snape sweeps her out into the empty corridor.*\n\n*You slip out behind a stone pillar just in time to hear Snape pin her with his eyes.*\n\n**Snape:** \"You are being reckless, Draconia. I swore an Unbreakable Vow to your mother to protect you. Let me help you.\"\n\n**Draconia:** \"I don't need your help! He chose *me*—you just want to steal the glory, or tell him I failed!\" *Her voice cracks on the last word, thin and desperate.*"
+        "text": "*Slughorn's Christmas party is all red lanterns, crystallised pineapple—until Filch hauls Draconia through the door for lurking upstairs, and Snape sweeps her out into the empty corridor.*\n\n*You slip out behind a stone pillar just in time to hear Snape pin her with his eyes.*\n\n**Snape:** \"You are being reckless, Draconia. I swore an Unbreakable Vow to your mother to protect you. Let me help you.\"\n\n**Draconia:** \"I don't need your help! He chose *me*—you just want to steal the glory, or tell him I failed!\" *Her voice cracks on the last word, thin and desperate.*"
       },
       "art": "vow-corridor"
     },
@@ -1732,7 +1816,7 @@
                 "shared_book"
               ]
             },
-            "text": "*Only later, reaching into your pocket, do you remember where that exact bezoar came from: three days ago in Potions, Draconia walked past your table without looking at you and dropped it straight beside your satchel.*"
+            "text": "*Only later do you work out where that bezoar came from. Three days ago in Potions, Draconia walked past your table without looking at you and left it beside your satchel, and you put it in your pocket without thinking.*"
           }
         ]
       },
@@ -1761,7 +1845,7 @@
           "emotion": "neutral"
         }
       ],
-      "summary": "Harry takes Felix Felicis, attends Aragog's funeral with Hagrid and Slughorn, wins the true memory of seven Horcruxes, and decides who will get the rest of the Liquid Luck.",
+      "summary": "Harry takes Felix Felicis, attends Aragog's funeral with Hagrid and Slughorn, wins the true memory of a soul split into seven pieces, and decides who will get the rest of the Liquid Luck.",
       "direction": "Dusk by Hagrid's hut, then Dumbledore's Pensieve. Harry drinks a swallow of Felix Felicis; guided by golden luck, he crosses paths with Slughorn, attends Aragog's funeral, and persuades a tearful Slughorn to surrender the true memory: Voldemort split his soul into seven pieces—Horcruxes (the Year Two diary and the cursed ring are already destroyed; four remain plus Voldemort himself). Harry still has half the phial of Liquid Luck left. Stop for Harry's choice on how he plans to use the rest of the Felix Felicis.",
       "branches": [
         {
@@ -1805,7 +1889,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*One swallow of Felix Felicis, and the whole evening clicks into place like a lock turning. You walk down to Hagrid's hut with Slughorn in tow for old Aragog's burial, and over empty bottles Slughorn finally weeps and draws a gleaming silver thread from his temple.*\n\n*An hour later you watch the real memory in Dumbledore's office: sixteen-year-old Tom Riddle asking about making not one Horcrux, but seven. The diary from second year was one; the ring that blackened Dumbledore's hand was another.*\n\n**Dumbledore:** \"Four pieces of his soul remain hidden, Harry. When I find the next one, you shall come with me.\" *In your pocket, half the tiny phial of Liquid Luck still glows warm.*"
+        "text": "*One swallow of Felix Felicis, and the whole evening clicks into place like a lock turning. You walk down to Hagrid's hut with Slughorn in tow for old Aragog's burial, and over empty bottles Slughorn finally weeps and draws a gleaming silver thread from his temple.*\n\n*An hour later you watch the real memory in Dumbledore's office: sixteen-year-old Tom Riddle asking about splitting a soul into seven pieces: six Horcruxes, and the last scrap in his own body. The diary from second year was one; the ring that blackened Dumbledore's hand was another.*\n\n**Dumbledore:** \"Four pieces of his soul remain hidden, Harry. When I find the next one, you shall come with me.\" *In your pocket, half the tiny phial of Liquid Luck still glows warm.*"
       },
       "art": "liquid-luck"
     },
@@ -1823,7 +1907,7 @@
         }
       ],
       "summary": "Harry finds Draconia weeping alone in Moaning Myrtle's bathroom. Whether he pockets his wand, disarms her, or casts Sectumsempra decides her fate.",
-      "direction": "Moaning Myrtle's damp stone bathroom. Harry tracks Draconia on the Map and finds her gripping a cracked porcelain sink, crying silently—she says she can't do it, it isn't working, and if she doesn't finish soon he'll kill them all. She sees Harry in the mirror and spins round with her wand up. THREE-WAY PIVOT: (1) With high trust (draconia >= 5) AND (shared_book OR occlumency), Harry can pocket his wand and refuse to fight -> she breaks down, shows him the Dark Mark, and confesses the Vanishing Cabinet & her parents ('shared_secret', goes to 'conspire'). (2) Disarm her cleanly ('disarmed_her' -> she bolts without confessing, goes to 'spring_moment'). (3) Cast the Prince's spell Sectumsempra ('cut_her' -> terrible blood on the flooded tile, Snape heals her, permanently locks out joining Harry, goes to 'spring_moment'). Stop for Harry's choice.",
+      "direction": "Moaning Myrtle's damp stone bathroom. Harry tracks Draconia on the Map and finds her gripping a cracked porcelain sink, crying silently—she says she can't do it, it isn't working, and if she doesn't finish soon he'll kill them all. She sees Harry in the mirror and spins round with her wand up. THREE-WAY PIVOT: (1) With high trust (draconia >= 5) AND (shared_book OR Occlumency lessons that Harry has not since dropped), Harry can pocket his wand and refuse to fight -> she breaks down, shows him the Dark Mark, and confesses the Vanishing Cabinet & her parents ('shared_secret', goes to 'conspire'). (2) Disarm her cleanly ('disarmed_her' -> she bolts without confessing, goes to 'spring_moment'). (3) Cast the Prince's spell Sectumsempra ('cut_her' -> terrible blood on the flooded tile, Snape heals her, permanently locks out joining Harry, goes to 'spring_moment'). Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Pocket your wand, step into the doorway unarmed, and tell her you know about her parents.",
@@ -1837,9 +1921,32 @@
             "shared_secret"
           ],
           "requires": {
-            "anyFlags": [
-              "shared_book",
+            "flags": [
+              "shared_book"
+            ],
+            "minAffection": {
+              "draconia": 5
+            }
+          }
+        },
+        {
+          "intent": "Pocket your wand, step into the doorway unarmed, and tell her you know about her parents.",
+          "nextBeat": "conspire",
+          "label": "Pocket your wand and tell her you know about her parents.",
+          "reply": "*Her wand shakes violently, aimed straight at your chest—then drops an inch, and another. She sinks against the cold porcelain, pushes back her left sleeve to show the black skull burned into her skin, and tells you everything: the Vanishing Cabinet, the Death Eaters, her mother at the Manor, her father in Azkaban.*",
+          "affection": {
+            "draconia": 2
+          },
+          "setFlags": [
+            "shared_secret"
+          ],
+          "requires": {
+            "flags": [
               "occlumency"
+            ],
+            "notFlags": [
+              "shared_book",
+              "dropped_occlumency"
             ],
             "minAffection": {
               "draconia": 5
@@ -1887,7 +1994,8 @@
                 "occlumency"
               ],
               "notFlags": [
-                "warned_sectumsempra"
+                "warned_sectumsempra",
+                "dropped_occlumency"
               ]
             },
             "text": "*Months of Snape's Occlumency steady your pulse—you feel the hot surge of panic, and hold it back.*"
@@ -1992,7 +2100,7 @@
         }
       ],
       "summary": "After the Quidditch Cup (or Snape's detentions if Harry cast Sectumsempra), Harry has one quiet spring evening before the storm breaks—deciding where his heart stands.",
-      "direction": "Warm May evening at Hogwarts, Gryffindor celebrating the Quidditch Cup (if 'cut_her', Harry missed the match in Snape's detention and walks in afterwards). A brief, golden breath of normal youth before the Cave. Harry can share a moment with Ginny (canon kiss), Cho (if close), Hermione (quiet bond), or keep his heart waiting for Draconia. If Harry kisses Ginny or Cho while Draconia's trust is high, Draconia glimpses them from across the hall/courtyard and turns away silently. Stop for Harry's choice.",
+      "direction": "Warm May evening at Hogwarts, Gryffindor celebrating the Quidditch Cup (if 'cut_her', Harry missed the match in Snape's detention and walks in afterwards). A brief, golden breath of normal youth before the Cave. Harry can share a moment with Ginny (canon kiss), Cho (only if Cedric did not survive fourth year), Hermione (quiet bond), or keep his heart waiting for Draconia. If Harry kisses Ginny or Cho, Draconia hears of it or sees it, and it hurts her; she says nothing and stops looking at him. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Kiss Ginny in the middle of the roaring common room.",
@@ -2000,7 +2108,8 @@
           "label": "Kiss Ginny while the whole common room cheers.",
           "reply": "*The room erupts—even Ron blinks twice and gives a wry nod. For one golden evening the war stays outside the portrait hole.*",
           "affection": {
-            "ginny": 1
+            "ginny": 1,
+            "draconia": -1
           },
           "setFlags": [
             "dating_ginny"
@@ -2012,7 +2121,8 @@
           "label": "Slip out to the courtyard steps with Cho.",
           "reply": "*\"No ghosts tonight,\" Cho murmurs, leaning her shoulder against yours as the May wind moves through the grass. \"Just us.\"*",
           "affection": {
-            "cho": 1
+            "cho": 1,
+            "draconia": -1
           },
           "setFlags": [
             "dating_cho"
@@ -2020,7 +2130,10 @@
           "requires": {
             "minAffection": {
               "cho": 1
-            }
+            },
+            "notFlags": [
+              "y5_y4_cedric_lived"
+            ]
           }
         },
         {
@@ -2056,7 +2169,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "neutral",
-        "text": "*May arrives warm and golden, smelling of cut grass and lake water. Gryffindor has won the Quidditch Cup, Butterbeer foam hits the common-room ceiling, and Ginny comes running straight through the crowd toward you, hair bright as fire.*\n\n*Near the hearth, Hermione smiles warmly over a goblet; out on the landing earlier, Cho wished you luck with a quiet, lingering look. For one last evening, Hogwarts feels like a school instead of a fortress.*",
+        "text": "*May arrives warm and golden, smelling of cut grass and lake water. Gryffindor has won the Quidditch Cup, Butterbeer foam hits the common-room ceiling, and Ginny comes running straight through the crowd toward you, hair bright as fire.*\n\n*Near the hearth, Hermione smiles warmly over a goblet; out on the landing earlier, Cho stopped to wish you luck. For one last evening, Hogwarts feels like a school instead of a fortress.*",
         "variants": [
           {
             "requires": {
@@ -2106,7 +2219,7 @@
         }
       ],
       "summary": "Dumbledore takes Harry to a black sea cave to claim a Horcrux locket. As Dumbledore drinks the emerald potion of despair, Inferi rise from the lake.",
-      "direction": "June night. Before leaving the castle, Harry warned Ron, Hermione, Ginny and Neville to watch the seventh floor (passing on the remaining Felix Felicis). In the vast sea cave, a green-lit island holds a stone basin over a black lake full of Inferi. Dumbledore makes Harry swear to keep pouring the potion no matter how he begs. Dumbledore weeps and pleads to stop while pale hands break the surface of the water. Keeping your promise and raising a ring of fire gets them back to Hogsmeade -> tower. Stopping and trying to carry him without emptying the basin -> bad_cave. Stop for Harry's choice.",
+      "direction": "June night. Before leaving the castle, Harry warned Ron, Hermione, Ginny and Neville to watch the seventh floor (passing on the remaining Felix Felicis, unless it already went to the rescue of Draconia's parents). In the vast sea cave, a green-lit island holds a stone basin over a black lake full of Inferi. Dumbledore makes Harry swear to keep pouring the potion no matter how he begs. Dumbledore weeps and pleads to stop while pale hands break the surface of the water. Keeping your promise and raising a ring of fire gets them back to Hogsmeade -> tower. Stopping and trying to carry him without emptying the basin -> bad_cave. Stop for Harry's choice.",
       "branches": [
         {
           "intent": "Keep your promise, pour the last goblet, grab the locket, and whip a ring of fire against the Inferi.",
@@ -2133,6 +2246,55 @@
               ]
             },
             "text": "*Just before you Apparated from the castle gates, a silver lynx bounded silently out of the mist and vanished at Dumbledore's feet: both Lucius and Narcissa were already behind the Fidelius Charm.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "dating_ginny"
+              ],
+              "notFlags": [
+                "cut_her"
+              ],
+              "minAffection": {
+                "draconia": 4
+              }
+            },
+            "before": true,
+            "text": "*The news about you and Ginny was all over the castle by breakfast. Draconia heard it at her own table, set down her cup, and has not looked at you since.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "dating_cho"
+              ],
+              "notFlags": [
+                "cut_her"
+              ],
+              "minAffection": {
+                "draconia": 4
+              }
+            },
+            "before": true,
+            "text": "*From the courtyard you looked up once and saw her at a window. She saw Cho's hand in yours, turned away, and has not looked at you since.*"
+          }
+        ],
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "felix_draconia",
+                "parents_safe"
+              ]
+            },
+            "text": "*Before leaving the castle, you warned Ron, Hermione, Ginny and Neville to watch the seventh floor. The last of your Liquid Luck has already gone with Kingsley's people to get her parents out. Now waves thunder against black cliffs, and a glowing emerald basin waits on a stone island in the middle of a dead underground lake.*\n\n*Halfway through the potion, Dumbledore drops to his knees, weeping in torment, begging you to stop—while pale, dead shapes begin rising silently from the black water around the rock.*\n\n**Dumbledore:** *hoarse, broken* \"Don't make me—please, Harry—stop—\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "felix_draconia"
+              ]
+            },
+            "text": "*Before leaving the castle, you warned Ron, Hermione, Ginny and Neville to watch the seventh floor and pressed the drops of Liquid Luck into their hands. You had saved them for her, but she never let you close enough. Now waves thunder against black cliffs, and a glowing emerald basin waits on a stone island in the middle of a dead underground lake.*\n\n*Halfway through the potion, Dumbledore drops to his knees, weeping in torment, begging you to stop—while pale, dead shapes begin rising silently from the black water around the rock.*\n\n**Dumbledore:** *hoarse, broken* \"Don't make me—please, Harry—stop—\""
           }
         ]
       },
@@ -2202,6 +2364,16 @@
             "emotion": "sad",
             "text": "*On the ramparts beneath the green skull, Dumbledore freezes you under the Cloak just as Draconia bursts out of the stairwell and disarms him. Her chest heaves; she stares at him in silent plea.*\n\n**Dumbledore:** *very softly, so only the three of you hear* \"The lynx came, Draconia. Both your mother and your father are safe under Fidelius. You are free.\"\n\n*A sob breaks out of her throat and her wand drops to her side. Then Death Eaters surge up the stairs—and behind them comes Snape, eyes dark and unreadable.*\n\n**Dumbledore:** *gently* \"Severus... please...\"\n\n*Green light splits the ramparts. Dumbledore falls backward into the night. In the smoke, Snape grabs for Draconia's sleeve—and she wrenches her arm free, ducking back toward the castle stairs instead of following him.*"
           }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "y5_forgiven"
+              ]
+            },
+            "text": "*On the train last June she told you she was practising every night, so that next time her arm would move. It moved. Now she cannot make it finish.*"
+          }
         ]
       },
       "art": "tower-wand-lowered"
@@ -2211,7 +2383,7 @@
       "day": 21,
       "when": "June 1997",
       "timeOfDay": "Night",
-      "locationId": "woods",
+      "locationId": "grounds-night",
       "cast": [
         {
           "id": "snape",
@@ -2243,6 +2415,9 @@
             "requires": {
               "flags": [
                 "occlumency"
+              ],
+              "notFlags": [
+                "dropped_occlumency"
               ]
             },
             "text": "*For the first time, your mind does not crack wide open under his gaze—long enough to see that his eyes are not triumphant at all, only hollowed out with agony.*"
@@ -2265,15 +2440,14 @@
           }
         ]
       },
-      "location": "grounds-night",
-      "art": "half-blood-prince"
+      "art": "through-the-gates"
     },
     {
       "id": "chase_alone",
       "day": 21,
       "when": "June 1997",
       "timeOfDay": "Night",
-      "locationId": "woods",
+      "locationId": "grounds-night",
       "cast": [
         {
           "id": "snape",
@@ -2300,6 +2474,9 @@
             "requires": {
               "flags": [
                 "occlumency"
+              ],
+              "notFlags": [
+                "dropped_occlumency"
               ]
             },
             "text": "*For the first time, your mind does not crack wide open under his gaze—long enough to see that his eyes are not triumphant at all, only hollowed out with agony.*"
@@ -2322,7 +2499,6 @@
           }
         ]
       },
-      "location": "grounds-night",
       "art": "half-blood-prince"
     },
     {
@@ -2429,12 +2605,12 @@
         }
       ],
       "summary": "Beside Dumbledore's white tomb by the lake, Harry learns the locket is a fake signed R.A.B. and commits to the Horcrux Hunt with Ron and Hermione after Draconia fled with Snape.",
-      "direction": "Bright, heartbreaking June afternoon by the black lake. Dumbledore lies in a white marble tomb. Inside the locket is only a folded note signed R.A.B. Harry tells Ron and Hermione he will hunt the Horcruxes instead of returning for seventh year. Draconia fled with Snape; on medium/high trust without 'cut_her', Harry finds a tiny torn corner of a Potions page on the gravel path ('I couldn't do it' -> end_fled); otherwise end_rivals. Stop for the final choice.",
+      "direction": "Bright, heartbreaking June afternoon by the black lake. Dumbledore lies in a white marble tomb. Inside the locket is only a folded note signed R.A.B. Harry tells Ron and Hermione he will hunt the Horcruxes instead of returning for seventh year. Draconia fled with Snape; on medium/high trust without 'cut_her', a school owl drops Harry a torn corner of a Potions page ('I couldn't do it' -> end_fled); otherwise end_rivals. Stop for the final choice.",
       "branches": [
         {
-          "intent": "Pick up the folded scrap of parchment she left on the lake path and turn toward the road.",
+          "intent": "Take the scrap of parchment she sent and turn toward the road.",
           "nextBeat": "end_fled",
-          "label": "Take the scrap of parchment she left and turn toward the road.",
+          "label": "Take the scrap of parchment she sent and turn toward the road.",
           "reply": "*You fold it into your pocket beside the fake locket. Wherever Snape took her, she is still out there.*",
           "requires": {
             "notFlags": [
@@ -2485,7 +2661,7 @@
                 "draconia": 3
               }
             },
-            "text": "*On the gravel path near the trees lies a tiny torn corner of a Potions textbook page, weighted down by a smooth grey stone—only four neat words in her hand: I couldn't do it.*"
+            "text": "*A thin school owl you do not know drops something at your feet and is gone: a torn corner of a Potions textbook page, with four words in her hand.* I couldn't do it."
           },
           {
             "requires": {
@@ -2566,6 +2742,17 @@
               ]
             },
             "text": "*Her gaze flickers once toward the castle doors where someone else watched you go, cool and unreadable—then she lifts her chin. \"Come on, Potter. We have a war to win.\"*"
+          }
+        ],
+        "variants": [
+          {
+            "requires": {
+              "anyFlags": [
+                "dating_ginny",
+                "dating_cho"
+              ]
+            },
+            "text": "*Draconia walks out from under the beech trees and stops beside Ron and Hermione, a dark rucksack already slung over one shoulder. She looks at the lake, then straight at you.*\n\n**Draconia:** \"My mother and father are safe. My house belongs to monsters now. And if you three think you're going to hunt the Dark Lord's secrets without someone who knows every ward and family vault in wizarding Britain, you're even more hopeless than you look.\"\n\n**Ron:** *exhaling slowly* \"Merlin help us. Four of us, then.\"\n\n*She steps up beside Hermione, not beside you, and the four of you turn toward the road ahead.*"
           }
         ]
       }
@@ -2671,8 +2858,8 @@
           "emotion": "sad"
         }
       ],
-      "summary": "Bad ending: Draconia succeeds in stealing the Half-Blood Prince's book. Without its margins Harry loses the bezoar note and Felix Felicis edge, Ron cannot be saved, and Slughorn's secret stays sealed.",
-      "direction": "Bad ending: The Missing Margin. Without the stolen textbook, disaster strikes before Dumbledore learns the truth about Horcruxes.",
+      "summary": "Bad ending: Draconia steals the Half-Blood Prince's book. Without its margins Harry is an ordinary potions student again, Slughorn loses interest before giving up his secret, and there is no bezoar note when Ron is poisoned.",
+      "direction": "Bad ending: The Missing Margin. Without the stolen textbook Harry's brilliance in Potions is gone, so Slughorn never trusts him with the true memory, and nothing tells him to use a bezoar when Ron is poisoned.",
       "ending": {
         "id": "stolen-book",
         "title": "The Missing Margin"
@@ -2681,7 +2868,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*You never saw the Half-Blood Prince's book again. Without its scribbled notes, Slughorn's golden phial stays locked in his cupboard, his true memory stays buried in fog, and on a grey March morning in his office you stare helplessly at a dying friend with no idea what a bezoar could have done.*\n\n*Worse still, whoever wrote those curses in the margins left weapons inside that leather cover that a terrified sixteen-year-old was never meant to hold. Before spring arrives, the castle closes its iron gates—and Voldemort's greatest secret remains unbroken.*"
+        "text": "*You never saw the Half-Blood Prince's book again. Without its scribbled notes your potions turn back into ordinary sludge, and Slughorn soon stops inviting you to supper. His true memory stays buried in fog, and on a grey March morning in his office you stare helplessly at a choking friend with nothing to tell you what a bezoar could do.*\n\n*The golden phial is still in your trunk. You never learn what you ought to spend it on. Before spring is out, the castle closes its iron gates, and Voldemort's greatest secret remains unbroken.*"
       }
     },
     {
@@ -2707,7 +2894,7 @@
       "script": {
         "speaker": "narrator",
         "emotion": "sad",
-        "text": "*Hermione was right. You tried to be Captain, teacher, spy and Occlumens all at once, running on stubbornness and three hours of sleep—until the marble corridor tilted sideways and went black.*\n\n*You wake in the hospital wing days later to the smell of smoke and Madam Pomfrey's grim face. While you lay unconscious, the seventh-floor cabinet opened in the dark, Slughorn's memory was never won, and the castle you tried to carry alone fell without you.*"
+        "text": "*Hermione was right. You tried to be Captain, teacher, spy and Occlumens all at once, running on stubbornness and three hours of sleep—until the marble corridor tilted sideways and went black.*\n\n*You wake in the hospital wing days later to the smell of smoke and Madam Pomfrey's grim face. Dumbledore will not take a boy who cannot stand. Slughorn's memory is never won, nobody is left watching the seventh floor, and by June the castle you tried to carry alone has fallen.*"
       }
     },
     {
