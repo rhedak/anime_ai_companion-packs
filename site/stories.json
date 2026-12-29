@@ -61,16 +61,16 @@
     {
       "id": "malfoid-year4",
       "title": "Malfoid: Year Four",
-      "version": "4",
+      "version": "5",
       "sizes": {
-        "archiveBytes": 17737728,
-        "filesBytes": 17659219
+        "archiveBytes": 19203584,
+        "filesBytes": 19116730
       },
       "hashes": {
-        "sha256": "e6d13b0cba997f3e9ecd31d2b4f5cb0ca54940bd40ac0994e145529aaf1dff5a"
+        "sha256": "5ce9f8c37d91dcc0ac1cdf44999ecf204d58bbad8844cdc12f0f29e8a2a139ea"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year4-v4/story-malfoid-year4-v4.tar",
-      "files": 100,
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year4-v5/story-malfoid-year4-v5.tar",
+      "files": 111,
       "subtitle": "Harry's fourth year, with Draconia",
       "blurb": "An unofficial fan retelling of Harry's fourth year at Hogwarts in which Draco Malfoy is a girl: Draconia. A tournament, a ball and a graveyard: how Harry has treated her decides whose badge she wears, whether she is the thing he would miss most, and how far she will go for him. Carry over your Year Three, or start fresh. Some paths only open to a game carried over.",
       "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Goblet of Fire. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
