@@ -65,5 +65,14 @@
   ],
   "aspect": "9:16",
   "prompt": "Reference 1 is a character turnaround of a tall pale man with long white-blond hair, black robes and a silver-topped black cane: copy his face, hair, clothes and cane exactly, from the front view on the left. Reference 2 shows only how a full-body sheet is framed: copy that framing, not the boy. Draw the man alone in a full-body front view, from the top of his head to his polished black shoes, standing straight and facing the viewer, one hand resting on the cane's silver snake head, the other arm at his side. Same art style: anime with clean ink lines and soft cel shading. Plain pure white background, a single full-body figure centred with space above the head and below the feet, no text, no other people."
+ },
+ {
+  "name": "sheet-lockhart",
+  "refs": [
+   "originals/scene-duelling-stage.jpg",
+   "originals/sheet-lucius-full.jpg"
+  ],
+  "aspect": "9:16",
+  "prompt": "Reference 1 shows a flamboyant handsome blond professor standing in the middle-right of the golden stage wearing an open plum-purple embroidered wizard robe over a gold brocade waistcoat, white ruffled cravat, plum trousers and brown shoes: copy that blond man's face, wavy golden-blond hair, blue eyes, and exact plum-and-gold outfit. Copy no other person and no room from reference 1. Reference 2 shows only how a full-body adult male character sheet is framed and drawn: copy that standing full-body front framing, proportions, and clean anime ink-and-cel style, not the pale man or his black robes. Draw the blond professor alone in a full-body front view from the top of his head to his brown shoes, standing straight facing the viewer with arms relaxed at his sides and a confident, poised, self-satisfied slight closed-mouth smile. Plain pure white background, a single full-body figure centred with space above the head and below the feet, no props, no shadow on the background, no text, no other people."
  }
 ]

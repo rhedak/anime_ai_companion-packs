@@ -251,5 +251,13 @@
   ],
   "aspect": "3:4",
   "prompt": "Tall 3:4 portrait illustration for a children's school adventure story. Character sheets: reference 1 is the tall dark-haired older boy. Copy their faces, hair and clothes. Seen from behind and below, the tall dark-haired older boy, now fully solid, walks away up a long dark tunnel towards a faint light, holding a wand loosely in one hand. Behind him the vast flooded chamber of serpent pillars is dark and empty. Ominous, quiet, cold green light. Anime style with bold clean ink and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "bg-chamber",
+  "refs": [
+   "originals/scene-chamber-ginny.jpg"
+  ],
+  "aspect": "16:9",
+  "prompt": "Wide 16:9 empty room background painting for a visual novel, no people, no characters, completely empty. Reference 1 shows the exact ancient underground stone chamber: copy its architecture, mossy carved stone pillars wrapped with stone serpents dripping water, wet cobblestone walkways, shallow mirror-still dark emerald-black water reflecting eerie green subterranean light, vaulted dark stone ceiling, and the colossal carved bearded stone face with open mouth looming out of the far rear wall in dim green mist. Remove every person from reference 1 so only the empty flooded chamber remains, framed cleanly in 16:9 with the giant carved face centred in the distance. Same art style: anime with bold clean ink lines and cel shading, no panel borders, no text."
  }
 ]

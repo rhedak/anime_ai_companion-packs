@@ -29,6 +29,25 @@
    "restoreHands": true
   },
   {
+   "id": "lockhart",
+   "sheet": "lockhart",
+   "height": 925,
+   "head": 0.3,
+   "face": [
+    28,
+    36,
+    74,
+    76
+   ],
+   "who": "man",
+   "expressions": [
+    "happy"
+   ],
+   "tolerance": 14,
+   "slivers": false,
+   "restoreHands": true
+  },
+  {
    "id": "riddle",
    "sheet": "riddle-sixteen",
    "height": 885,
@@ -195,7 +214,10 @@
   "hagrids-hut": "../../../malfoid-webcomic/bible/refs/places/ch17_hut_inside_master.png",
   "forest": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
   "train": "../../../malfoid-webcomic/bible/refs/places/compartment_window_moving_master.png",
-  "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png"
+  "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_street_day.png",
+  "chamber": "originals/bg-chamber.jpg",
+  "dumbledore-office": "../../stories-src/malfoid-year4/backgrounds/office.webp",
+  "castle-gates": "../../stories-src/malfoid-year3/backgrounds/castle-gates.webp"
  },
  "endings": {
   "rivals": "originals/end-rivals.jpg",

@@ -38,3 +38,10 @@ Small things in them: Fang looks more like a labrador than a boarhound in the-ho
 end-rivals and end-saved; end-expelled has brick inside the room around the window. None worth a redraw.
 
 Another gflow run on the same profile gives `ProfileLockedError` (exit 11, not charged); `draw.py` waits for it.
+
+## Missing backgrounds and Lockhart (2026-12-29)
+
+Drawn with gflow-cli 0.122.0 (`--model nano3`), 30 s apart, by `draw.py`:
+- `bg-chamber` (`16:9`, in `scenes.json`, ref `originals/scene-chamber-ginny.jpg`): empty Chamber of Secrets background matching `chamber-ginny`, first try.
+- `sheet-lockhart` (`9:16`, in `sheets.json`, refs `originals/scene-duelling-stage.jpg` and `originals/sheet-lucius-full.jpg`): full-body front sheet of Lockhart matching his plum-and-gold stage outfit, first try; `happy` expression drawn locally with FLUX.2 klein 4B and cleaned with `scripts/clean-edges.py`.
+- `dumbledore-office` and `castle-gates` backgrounds reused from Year Four (`office.webp`) and Year Three (`castle-gates.webp`) for cross-year continuity.

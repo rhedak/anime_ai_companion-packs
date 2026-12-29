@@ -74,7 +74,7 @@
    "name": "Sirius Black",
    "pack": "",
    "role": "Harry's godfather, still a wanted man, shut up in his dead mother's house",
-   "age": 36,
+   "age": 37,
    "personality": "Restless, funny, reckless and lonely; hates the house and his family, and is surprised to find a relation worth talking to.",
    "voice": "Rough, warm and abrupt, with a bark of a laugh.",
    "speechPitch": 0.8
@@ -124,7 +124,7 @@
    "name": "Hagrid",
    "pack": "",
    "role": "Keeper of the grounds and teacher of Care of Magical Creatures",
-   "age": 65,
+   "age": 67,
    "personality": "Huge and gentle, back late and bruised from a secret errand.",
    "voice": "Warm and gruff, with a west-country burr.",
    "speechPitch": 0.7
@@ -194,7 +194,7 @@
    "name": "Cedric Diggory",
    "pack": "",
    "role": "seventh-year in Hufflepuff, alive only in a game where Draconia took his place last June",
-   "age": 17,
+   "age": 18,
    "personality": "Decent, modest and fair; owes Draconia and knows it.",
    "voice": "Easy and plain-spoken.",
    "speechPitch": 0.95
@@ -1070,13 +1070,13 @@
      "intent": "Ask Luna what they are.",
      "nextBeat": "umbridge",
      "label": "Ask Luna what they are.",
-     "reply": "*\"Thestrals,\" she says, pleased to be asked. Ron rolls his eyes at you all the way up to the castle.*"
+     "reply": "*\"Thestrals,\" she says, pleased to be asked. Ron rolls his eyes at you all the way up to the castle. At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
     },
     {
      "intent": "Keep quiet and get in.",
      "nextBeat": "umbridge",
      "label": "Keep quiet and get in.",
-     "reply": "*You have been called mad enough this summer. You get in and do not mention it.*"
+     "reply": "*You have been called mad enough this summer. You get in and do not mention it. At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
     }
    ],
    "art": {
@@ -1095,7 +1095,7 @@
    "script": {
     "speaker": "narrator",
     "emotion": "neutral",
-    "text": "[picture the-empty-shafts] *The carriages are waiting. They have always pulled themselves, and they still do, as far as you can see.*\n\n[picture the-empty-shafts] **Luna:** \"They're lovely, the ones pulling,\" *says a girl with radishes hanging from her ears, to the empty shafts.* \"Most people can't see them. You have to have watched someone go.\"\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*",
+    "text": "[picture the-empty-shafts] *The carriages are waiting. They have always pulled themselves, and they still do, as far as you can see.*\n\n[picture the-empty-shafts] **Luna:** \"They're lovely, the ones pulling,\" *says a girl with radishes hanging from her ears, to the empty shafts.* \"Most people can't see them. You have to have watched someone go.\"",
     "variants": [
      {
       "requires": {
@@ -1103,7 +1103,7 @@
         "y4_cedric_died"
        ]
       },
-      "text": "[picture the-black-horses] *The carriages are waiting, and this year something is pulling them: black horses, all bone and wing. Ron looks straight through them.*\n\n[picture the-black-horses] **Luna:** \"You're not imagining it,\" *says a girl with radishes hanging from her ears.* \"I can see them too. You have to have watched someone go.\"\n\n*In the next carriage Draconia is complaining that there is straw on the seat. She has not looked at the horses once. She can't.*\n\n*At the feast a small woman in a pink cardigan from the Ministry stands up in the middle of Dumbledore's speech, and keeps talking for a long time.*"
+      "text": "[picture the-black-horses] *The carriages are waiting, and this year something is pulling them: black horses, all bone and wing. Ron looks straight through them.*\n\n[picture the-black-horses] **Luna:** \"You're not imagining it,\" *says a girl with radishes hanging from her ears.* \"I can see them too. You have to have watched someone go.\"\n\n*In the next carriage Draconia is complaining that there is straw on the seat. She has not looked at the horses once. She can't.*"
      }
     ],
     "also": [

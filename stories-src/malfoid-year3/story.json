@@ -93,7 +93,7 @@
       "name": "Professor Snape",
       "pack": "",
       "role": "Potions master and Head of Slytherin",
-      "age": 35,
+      "age": 33,
       "personality": "Sharp, bitter and unfair to Harry, and loyal to Dumbledore; hates Sirius Black and Lupin with all his heart and is certain Harry is breaking rules; very good to his own Slytherins.",
       "voice": "Slow, silky and cold, every word chosen.",
       "speechPitch": 0.7
@@ -103,7 +103,7 @@
       "name": "Professor McGonagall",
       "pack": "",
       "role": "Head of Gryffindor, Transfiguration teacher",
-      "age": 60,
+      "age": 58,
       "personality": "Strict, fair, dry; fiercely proud of her house; kinder than she lets on. Gave Hermione the Time-Turner and takes it away if she must.",
       "voice": "Brisk and crisp, with a sharp edge that softens.",
       "speechPitch": 0.9
@@ -113,7 +113,7 @@
       "name": "Hagrid",
       "pack": "",
       "role": "Keeper of Keys and Grounds and the new teacher of Care of Magical Creatures",
-      "age": 60,
+      "age": 65,
       "personality": "Huge, gentle, devoted to dangerous animals and to Harry, and quick to cry. Proud of Buckbeak and terrified that his first lesson is going to be his last.",
       "voice": "Warm and gruff, with a west-country burr.",
       "speechPitch": 0.7
@@ -133,7 +133,7 @@
       "name": "Lucius Malfoy",
       "pack": "",
       "role": "Draconia's father; a school governor and member of the Committee for the Disposal of Dangerous Creatures",
-      "age": 40,
+      "age": 39,
       "personality": "Cold, polished and patient; uses people and rules like tools; wants Buckbeak gone as a point of honour. Very good at being polite.",
       "voice": "Slow, quiet, exact; never raises his voice.",
       "speechPitch": 0.8
@@ -556,7 +556,7 @@
     {
       "id": "sling",
       "day": 1,
-      "when": "The next morning",
+      "when": "The next day",
       "timeOfDay": "Morning",
       "locationId": "great-hall",
       "cast": [

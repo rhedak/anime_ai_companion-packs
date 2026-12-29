@@ -65,7 +65,7 @@
       "pack": "",
       "role": "fourth-year in Gryffindor; Muggle-born and top of the year",
       "age": 14,
-      "personality": "Brilliant, has read every set book and needs to be right; follows the rules and bends them for a good reason. This year she carries a secret she is forbidden to share and a timetable that cannot be done.",
+      "personality": "Brilliant, has read every set book and needs to be right; follows the rules and bends them for a good reason. This year she helps Harry prepare for the tournament tasks and stands by him when Ron will not.",
       "voice": "Fast and precise, full of facts; bossy when she is nervous, warm when she trusts someone.",
       "speechPitch": 1.3
     },
@@ -74,7 +74,7 @@
       "name": "Professor Dumbledore",
       "pack": "",
       "role": "Headmaster of Hogwarts",
-      "age": 112,
+      "age": 113,
       "personality": "Wise, kind and playful, a little eccentric; knows far more than he says. Never gives a straight order when a hint will do.",
       "voice": "Gentle and unhurried, with whimsical asides, then one quiet sentence that lands hard.",
       "speechPitch": 0.8
@@ -84,8 +84,8 @@
       "name": "Professor McGonagall",
       "pack": "",
       "role": "Head of Gryffindor, Transfiguration teacher",
-      "age": 60,
-      "personality": "Strict, fair, dry; fiercely proud of her house; kinder than she lets on. Gave Hermione the Time-Turner and takes it away if she must.",
+      "age": 59,
+      "personality": "Strict, fair, dry; fiercely proud of her house; kinder than she lets on.",
       "voice": "Brisk and crisp, with a sharp edge that softens.",
       "speechPitch": 0.9
     },
@@ -94,8 +94,8 @@
       "name": "Professor Snape",
       "pack": "",
       "role": "Potions master and Head of Slytherin",
-      "age": 35,
-      "personality": "Sharp, bitter and unfair to Harry, and loyal to Dumbledore; hates Sirius Black and Lupin with all his heart and is certain Harry is breaking rules; very good to his own Slytherins.",
+      "age": 34,
+      "personality": "Sharp, bitter and unfair to Harry, and loyal to Dumbledore; certain Harry is stealing from his stores and breaking rules; very good to his own Slytherins.",
       "voice": "Slow, silky and cold, every word chosen.",
       "speechPitch": 0.7
     },
@@ -104,8 +104,8 @@
       "name": "Hagrid",
       "pack": "",
       "role": "Keeper of the grounds and teacher of Care of Magical Creatures",
-      "age": 60,
-      "personality": "Huge, gentle, devoted to dangerous animals and to Harry, and quick to cry. Proud of Buckbeak and terrified that his first lesson is going to be his last.",
+      "age": 66,
+      "personality": "Huge, gentle, devoted to dangerous animals and to Harry, and quick to cry. Secretly half-giant, and terrified of what people will say when Rita Skeeter prints it.",
       "voice": "Warm and gruff, with a west-country burr.",
       "speechPitch": 0.7
     },
@@ -115,7 +115,7 @@
       "pack": "",
       "role": "Draconia's father; rich, polished, and once one of Voldemort's followers",
       "age": 40,
-      "personality": "Cold, polished and patient; uses people and rules like tools; wants Buckbeak gone as a point of honour. Very good at being polite.",
+      "personality": "Cold, polished and patient; uses people and rules like tools, and answers when the Dark Mark burns. Very good at being polite.",
       "voice": "Slow, quiet, exact; never raises his voice.",
       "speechPitch": 0.8
     },
