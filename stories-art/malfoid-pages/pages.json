@@ -150,6 +150,38 @@
           "endings/mask"
         ]
       }
+    },
+    {
+      "id": "malfoid-year6",
+      "short": "Year Six",
+      "book": "Harry Potter and the Half-Blood Prince",
+      "card": "A scarred potions textbook, a task she cannot refuse, and one chance to get her parents to safety before the tower falls.",
+      "page": {
+        "description": [
+          "Dumbledore comes to Privet Drive with a blackened hand and a new Potions Master to collect. In Diagon Alley, Draconia pulls her left sleeve away from the fitting pins and stares at you through the mirror.",
+          "At school, a battered textbook full of handwritten shortcuts turns you into a prodigy—and raises the question of whether you dare share its secrets with her. Meanwhile, Harry's obsession with the seventh floor deepens, Dumbledore's private lessons draw closer to a hidden cave, and the clock runs down toward a night on the Astronomy Tower.",
+          "Some paths—including the road out together—only open to a game carried over from Year Five. You can also start fresh."
+        ],
+        "choices": [
+          "Whether you share the Half-Blood Prince's book with Draconia, or guard it and risk her stealing it.",
+          "Whether you keep leading the D.A. yourself or hand it to Neville when the nights start catching up with you.",
+          "What you do when you find her weeping by the sinks in the flooded bathroom.",
+          "Whether you conspire with Dumbledore to hide her parents before the attack."
+        ],
+        "open": [
+          "blackened-hand",
+          "malkins-mirror",
+          "borgin-cabinet",
+          "express-cloak",
+          "prince-book",
+          "da-gathering",
+          "occlumency-clash",
+          "shared-margin"
+        ],
+        "carried": [
+          "endings/hunt"
+        ]
+      }
     }
   ],
   "trailers": [
