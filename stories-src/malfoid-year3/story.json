@@ -11,7 +11,7 @@
     "This is an unofficial, non-commercial fan retelling of the third Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently.",
     "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
     "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
-    "Harry, Draconia, Ron and Hermione are thirteen. Romance may grow, but only very slowly over the story, as in the books and as fits their age: shyness, a blush, noticing each other, a little jealousy, at most holding hands. Nothing more physical than that, and it never takes over a scene. What grows first between Harry and Draconia is rivalry, respect and friendship.",
+    "Harry, Draconia, Ron and Hermione are thirteen, and Ginny is twelve; between Harry and Ginny there is only friendship and a crush she is trying to grow out of. Romance may grow, but only very slowly over the story, as in the books and as fits their age: shyness, a blush, noticing each other, a little jealousy, at most holding hands. Nothing more physical than that, and it never takes over a scene. What grows first between Harry and Draconia is rivalry, respect and friendship.",
     "Draconia looks as she does in the webcomic: long straight platinum-blonde hair with a thin braid down each side, teal-green eyes, a pale pointed face. She is proud and snobbish and can be cutting like her book counterpart, but never sadistic, and she never admits to a kindness.",
     "Draconia's greatest fear is being left alone, by her family and, if she trusts him, by Harry. Never mock it.",
     "How Harry treats Draconia decides four things: whether she helps him into Hogsmeade or catches him; whether she keeps Hermione's Time-Turner secret or tells (then it is taken away, and the year ends in the hospital wing); whether she plays up, admits or never suffers the hippogriff's scratch; and whether she helps Snape or Harry on the night of Sirius's rescue. Whatever she does, the year still ends as the book's: Sirius escapes on the hippogriff, Pettigrew gets away, and Lupin leaves. Only the bad endings leave that path.",
@@ -147,6 +147,16 @@
       "personality": "Round, anxious and eager to be seen to act; kind to Harry in a stiff, nervous way.",
       "voice": "Bluff and hearty, with sudden alarm.",
       "speechPitch": 0.9
+    },
+    {
+      "id": "ginny",
+      "name": "Ginny Weasley",
+      "pack": "",
+      "role": "second-year in Gryffindor; Ron's little sister",
+      "age": 12,
+      "personality": "Over the shyness of last year, or nearly. Observant, stubborn and funny. After what happened to her she knows what it is to hear a voice nobody else hears, and dislikes being fussed over or forgotten.",
+      "voice": "Quick and dry, and quiet when something matters.",
+      "speechPitch": 1.3
     }
   ],
   "relationship": "Ron and Hermione are Harry's best friends, and Hermione carries a secret she must not share. Draconia is Slytherin's Seeker; how she stands with Harry depends on Year Two and on this year. Lupin is the new Defence teacher and the best Harry has had; Hagrid has become a teacher and brought out a hippogriff; Snape is waiting for any reason to punish Harry; Sirius Black is the prisoner everyone fears.",
@@ -447,11 +457,11 @@
         }
       ],
       "summary": "The Hogwarts Express stops dead in the dark. A dementor boards, and Harry faints. A new teacher, Lupin, drives it off with a piece of chocolate. In the corridor Draconia has gone white.",
-      "direction": "The scarlet train stops in the middle of nowhere, the lamps go out and the cold comes up through the floor. A tall hooded shape glides along the corridor, looking for someone, and stops at Harry's compartment. Harry hears his mother's voice, faint and terrified, and faints. A shabby new teacher, Lupin, asleep until then, drives the thing off with a few quiet words and gives everyone chocolate, saying it is the best remedy. Later, in the corridor, Draconia comes past with Crabbe and Goyle; she is white as paper and holding the wall: she met her first dementor too, and she has never been so frightened of something she cannot hex. With 'y2_saved' the dark and the cold are worse for her than for the others. She will not say it. Stop for Harry's choice.",
+      "direction": "The scarlet train stops in the middle of nowhere, the lamps go out and the cold comes up through the floor. A tall hooded shape glides along the corridor, looking for someone, and stops at Harry's compartment. Harry hears his mother's voice, faint and terrified, and faints. A shabby new teacher, Lupin, asleep until then, drives the thing off with a few quiet words and gives everyone chocolate, saying it is the best remedy. Later, in the corridor, Draconia comes past with Crabbe and Goyle; she is white as paper and holding the wall: she met her first dementor too, and she has never been so frightened of something she cannot hex. With 'y2_saved' the dark and the cold are worse for her than for the others. She will not say it. Stop for Harry's choice. Ginny Weasley, looking for a seat, comes to the door just afterwards, badly shaken.",
       "branches": [
         {
           "intent": "Ask if she is all right.",
-          "nextBeat": "creatures",
+          "nextBeat": "compartment",
           "label": "Ask if she is all right.",
           "reply": "*You ask if she is all right. \"Of course I am,\" she says at once, much too quickly. Then, much lower: \"Don't tell anyone I held on to the wall.\"*",
           "affection": {
@@ -460,13 +470,13 @@
         },
         {
           "intent": "Say nothing and let her pass.",
-          "nextBeat": "creatures",
+          "nextBeat": "compartment",
           "label": "Say nothing and let her pass.",
           "reply": "*You say nothing and let her pass. She goes on down the train with her back very straight.*"
         },
         {
           "intent": "Jeer at her for being scared.",
-          "nextBeat": "creatures",
+          "nextBeat": "compartment",
           "label": "Jeer at her for being scared.",
           "reply": "*\"Scared, Malfoy?\" you say. You wish at once that you hadn't, because she looks at you as if you had hit her. Then her face closes and she walks on.*",
           "affection": {
@@ -477,7 +487,7 @@
       "script": {
         "speaker": "lupin",
         "emotion": "neutral",
-        "text": "*The scarlet train is deep in the hills when it stops. The lamps go out. Frost creeps across the window, and Ron's breath smokes.*\n\n**Ron:** \"We can't be there. It's hours yet.\"\n\n[picture the-cold-on-the-train] *Something tall and hooded fills the doorway. It draws a long, rattling breath, and the cold goes right into you.*\n\n[picture the-cold-on-the-train] *You hear a woman screaming, very faintly, very far off. Then you hear nothing at all.*\n\n*When you come round, the shabby man who had been asleep by the window is holding out a slab of chocolate, and the thing is gone.*\n\n**Lupin:** \"Eat. It helps more than you would think. That was a dementor, one of the guards of Azkaban. It was looking for Black.\"\n\n**Hermione:** \"Harry, you went completely stiff. Didn't you hear yourself?\"\n\n*A few minutes later, in the corridor, Draconia goes past with Crabbe and Goyle. She is the colour of paper, with one hand on the wall. She sees you looking, and for once she has nothing clever to say.*",
+        "text": "*The scarlet train is deep in the hills when it stops. The lamps go out. Frost creeps across the window, and Ron's breath smokes.*\n\n**Ron:** \"We can't be there. It's hours yet.\"\n\n[picture the-cold-on-the-train] *Something tall and hooded fills the doorway. It draws a long, rattling breath, and the cold goes right into you.*\n\n[picture the-cold-on-the-train] *You hear a woman screaming, very faintly, very far off. Then you hear nothing at all.*\n\n*When you come round, the shabby man who had been asleep by the window is holding out a slab of chocolate, and the thing is gone.*\n\n**Lupin:** \"Eat. It helps more than you would think. That was a dementor, one of the guards of Azkaban. It was looking for Black.\"\n\n**Hermione:** \"Harry, you went completely stiff. Didn't you hear yourself?\"\n\n*Ginny is at the compartment door. She has been walking up the train looking for somewhere to sit, and she is grey to the lips. Nobody else has noticed.*\n\n*A few minutes later, in the corridor, Draconia goes past with Crabbe and Goyle. She is the colour of paper, with one hand on the wall. She sees you looking, and for once she has nothing clever to say.*",
         "also": [
           {
             "requires": {
@@ -490,6 +500,53 @@
         ]
       },
       "art": "the-cold-on-the-train"
+    },
+    {
+      "id": "compartment",
+      "day": 1,
+      "when": "1 September 1993",
+      "timeOfDay": "Evening",
+      "locationId": "train",
+      "cast": [
+        {
+          "id": "ginny",
+          "slot": "center",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "On the rest of the journey Ginny, who was badly shaken by the dementor, sits down by Harry.",
+      "direction": "The train is moving again and the lamps are lit. Ginny sits down beside Harry while the others argue about Black. She says quietly that she heard something too, a voice she had hoped never to hear again; she does not say whose and does not mention a diary. She is embarrassed to have said it. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Share your chocolate with her.",
+          "nextBeat": "creatures",
+          "label": "Share your chocolate with her.",
+          "reply": "*You break what is left of the chocolate in two. She takes the smaller piece, considers it, and swaps. By the time the castle comes into sight her colour is back.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Ask whether she is sleeping all right.",
+          "nextBeat": "creatures",
+          "label": "Ask whether she is sleeping all right.",
+          "reply": "*Nobody, she says, has asked her that since July. Not very well. She tells you this to the window, and then tells you to mind your own business, quite kindly.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Say you would rather not talk about it.",
+          "nextBeat": "creatures",
+          "label": "Say you would rather not talk about it.",
+          "reply": "*\"No,\" she says at once. \"Nor me.\" She picks up a magazine and holds it upside down as far as Hogsmeade.*"
+        }
+      ],
+      "script": {
+        "speaker": "ginny",
+        "emotion": "sad",
+        "text": "*The lamps are on again. Ron and Hermione have gone to the door to argue about Sirius Black, and Ginny has slid into the place beside you with her knees drawn up.*\n\n**Ginny:** \"You heard something. Didn't you?\" *She does not wait for an answer.* \"So did I. I thought I'd finished hearing it.\"\n\n*She looks as if she would very much like to take that back.*"
+      }
     },
     {
       "id": "creatures",
@@ -1192,7 +1249,13 @@
       "script": {
         "speaker": "ron",
         "emotion": "surprised",
-        "text": "*The Halloween feast is barely over when the Gryffindors stop dead on the stairs. The Fat Lady's portrait hangs in ribbons, and she is gone from it.*\n\n**Peeves:** \"Very cross he was, when she wouldn't let him in without the password. Nasty temper he's got, that Sirius Black.\"\n\n*All the students sleep in the Great Hall, in sleeping bags, under the enchanted ceiling, with the teachers on guard.*\n\n**Ron:** *whispering* \"Why tonight? He must have known we'd all be at the feast. So what did he want in an empty tower?\"\n\n*Near you, on the Slytherin side, Draconia lies very still with her eyes open. She does not look like someone who feels safer for having teachers on guard.*"
+        "text": "*The Halloween feast is barely over when the Gryffindors stop dead on the stairs. The Fat Lady's portrait hangs in ribbons, and she is gone from it.*\n\n**Peeves:** \"Very cross he was, when she wouldn't let him in without the password. Nasty temper he's got, that Sirius Black.\"\n\n*All the students sleep in the Great Hall, in sleeping bags, under the enchanted ceiling, with the teachers on guard.*\n\n**Ron:** *whispering* \"Why tonight? He must have known we'd all be at the feast. So what did he want in an empty tower?\"\n\n*Near you, on the Slytherin side, Draconia lies very still with her eyes open. She does not look like someone who feels safer for having teachers on guard.*",
+        "also": [
+          {
+            "requires": {},
+            "text": "*A few sleeping bags along, Ginny is still awake too. She sees you looking, and pulls hers up to her nose.*"
+          }
+        ]
       }
     },
     {
@@ -1213,7 +1276,7 @@
       "branches": [
         {
           "intent": "Thank the friends who stayed with you.",
-          "nextBeat": "firebolt",
+          "nextBeat": "get_well",
           "label": "Thank the friends who stayed with you.",
           "reply": "*You tell them you couldn't have done it without them, which is strange to say about a fall. Ron goes red. Hermione says nonsense, and gives you chocolate.*",
           "affection": {
@@ -1223,7 +1286,7 @@
         },
         {
           "intent": "Brood on the broken broom.",
-          "nextBeat": "firebolt",
+          "nextBeat": "get_well",
           "label": "Brood on the broken broom.",
           "reply": "*You turn your face to the wall and think about your broom. Hermione tells you gently that it was only a broom. That does not help.*"
         }
@@ -1233,6 +1296,51 @@
         "emotion": "sad",
         "text": "*It is a very bad day for flying: rain, wind, and lightning over the forest.*\n\n**Wood:** \"Get the Snitch, Potter, or die trying.\"\n\n*You see it near the ground and go after it, and then the cold comes, and the screaming, and tall hooded shapes are drifting up through the rain towards you.*\n\n[picture dark-shapes-on-the-pitch] *You hear your mother. You fall, a very long way.*\n\n[picture dark-shapes-on-the-pitch] *In the Slytherin stand Draconia has stopped cheering. She is standing very still with her hand over her mouth, and for once nobody next to her says anything clever.*\n\n*When you wake you are in the hospital wing, with Ron and Hermione at the bedside.*\n\n**Hermione:** \"Dumbledore was furious. He slowed you down, and then he sent them off the grounds.\"\n\n**Ron:** \"Harry... your broom. It flew into the Whomping Willow. We, er, brought the bits.\""
       }
+    },
+    {
+      "id": "get_well",
+      "day": 1,
+      "when": "November 1993",
+      "timeOfDay": "Afternoon",
+      "locationId": "hospital-wing",
+      "cast": [
+        {
+          "id": "ginny",
+          "slot": "center",
+          "emotion": "shy"
+        }
+      ],
+      "summary": "In the hospital wing Ginny brings Harry a get-well card she made herself.",
+      "direction": "Harry is still in the hospital wing after the fall. Ginny comes alone with a card she has made and bewitched to sing. It is loud and shrill and will not stop unless something heavy is put on it. She is trying very hard to look as though it were nothing. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Thank her, and let it sing to the end.",
+          "nextBeat": "firebolt",
+          "label": "Thank her, and let it sing to the end.",
+          "reply": "*There are three verses. You listen to all of them with a straight face, and Madam Pomfrey with no face at all. Ginny leaves looking two inches taller.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Shut it in a drawer before Ron hears.",
+          "nextBeat": "firebolt",
+          "label": "Shut it in a drawer before Ron hears.",
+          "reply": "*You shut it in the drawer, where it goes on singing, muffled, until supper. Ginny says that is probably the best place for it.*"
+        },
+        {
+          "intent": "Pretend to be asleep.",
+          "nextBeat": "firebolt",
+          "label": "Pretend to be asleep.",
+          "reply": "*You shut your eyes. She waits a moment, puts the card under the water jug, and goes out on tiptoe.*"
+        }
+      ],
+      "script": {
+        "speaker": "ginny",
+        "emotion": "shy",
+        "text": "[picture singing-card] *Visiting hours are nearly over when Ginny comes in, holding something behind her back. She puts it on your blanket, opens it, and it begins to sing about you, very high and very loud.*\n\n[picture singing-card] **Ginny:** \"It's meant to be quieter than that.\" *She is scarlet.* \"You can shut it. It's only a card.\"\n\n*Madam Pomfrey's head comes round the curtain.*"
+      },
+      "art": "singing-card"
     },
     {
       "id": "firebolt",
@@ -2364,6 +2472,14 @@
           {
             "requires": {},
             "text": "*She goes. It is the stiffest, most careful thing she has ever said to you, and you are surprised how much it means.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "ginny": 1
+              }
+            },
+            "text": "*Later Ginny looks in to borrow a pack of cards, sees who was here or who has just gone, raises her eyebrows at you, and goes without the cards.*"
           }
         ]
       },
@@ -2446,6 +2562,14 @@
           {
             "requires": {},
             "text": "*It is a long, quiet, strange ride home. At King's Cross, she is the last one off the train, and she looks back, once.*"
+          },
+          {
+            "requires": {
+              "minAffection": {
+                "ginny": 1
+              }
+            },
+            "text": "*Later Ginny looks in to borrow a pack of cards, sees who was here or who has just gone, raises her eyebrows at you, and goes without the cards.*"
           }
         ]
       },

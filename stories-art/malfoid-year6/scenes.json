@@ -1,0 +1,338 @@
+[
+ {
+  "name": "scene-blackened-hand",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/dumbledore-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/privet_drive_night_front_of_4.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (now sixteen, taller); reference 2 is the tall old wizard with long silver hair and beard. Reference 3 is the suburban street at night. Outside the neat house in summer mist at night, the old wizard stands by the garden gate lifting his right hand to adjust his half-moon spectacles; his right hand from wrist to fingertips is blackened and withered as if charred dead. The boy beside his trunk stares at the blackened hand in quiet shock. Clean anime ink lines and moody cel shading, streetlamp glow in fog, no panel borders, no text."
+ },
+ {
+  "name": "scene-malkins-mirror",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/narcissa-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/malkins_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids (now sixteen, thinner and pale with faint dark shadows under her eyes); reference 2 is the tall pale blond woman in dark robes; reference 3 is the dark-haired boy with round glasses (sixteen). Reference 4 is the robe shop. Inside the robe shop, the platinum-haired girl stands on a fitting footstool jerking her left arm sharply back from a seamstress holding pins, face tight with sudden fear, while catching the boy's eyes in the tall mirror behind her. Her mother stands beside her with a tense protective hand near her shoulder. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-borgin-cabinet",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/knockturn_alley_master.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheet: reference 1 is the platinum-haired girl with two thin side braids (sixteen, dark travelling cloak). Reference 2 is the dim antique shop atmosphere. Viewed through rain-streaked shop glass from outside, the platinum-haired girl stands inside a cluttered dark curios shop with one gloved hand on a tall ornate black wooden wardrobe cabinet, leaning toward a frightened stooped old shopkeeper while pulling her left cuff back an inch so only he can see her forearm. Dim greenish lamplight, rain on the glass. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-express-cloak",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/train_interior_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids in black-and-green school robes (sixteen); reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the red steam train compartment at dusk. Inside the empty compartment at twilight, the boy lies frozen flat on the floor beneath a slipping silvery cloak while the platinum-haired girl kneels beside him with her wand lowered, face torn between harsh warning and exhausted terror. Dim amber compartment lamp, dark fields outside the window. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-prince-book",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_potions_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen, black-and-red school robes); reference 2 is the bushy-haired girl (sixteen, black-and-red school robes). Reference 3 is the stone potions dungeon. At a steamy wooden cauldron bench, the boy holds up a tiny corked glass phial of glowing liquid gold while an open, battered old textbook covered in crowded handwritten margin notes lies beside his simmering pearl-white cauldron. Beside him, the bushy-haired girl stares at the scribbled book with sharp suspicion. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-da-gathering",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year5/sheets/neville-15-front.png",
+   "../malfoid-year5/sheets/ginny-14-front.png",
+   "../malfoid-year5/sheets/cho-front.png",
+   "../malfoid-year5/originals/bg-requirement.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with glasses (sixteen); reference 2 is the broad-shouldered brown-haired boy (sixteen); reference 3 is the long-red-haired girl (fifteen); reference 4 is the black-haired girl in blue-trimmed robes (seventeen). Reference 5 is the secret training hall with mirrors and cushions. Warm torchlit evening: the four older students stand together in front of a circle of classmates holding wands, serious and ready for war, looking to the boy with glasses and the brown-haired boy beside him as they decide who leads the training. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-occlumency-clash",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/snape-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the sallow hook-nosed dark-haired professor in black robes. Reference 3 is the stone castle classroom atmosphere. Inside a dark candlelit classroom, the black-robed professor points his wand calmly across the cleared floor while the boy braces his feet with wand raised, jaw clenched, sweat on his brow, holding back a shimmering silver pulse of mental intrusion between them. High tension, cold shadows and candlelight. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-library-book",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch22_library_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the platinum-haired girl with two thin side braids (sixteen, black-and-green robes, tired eyes). Reference 3 is the tall candlelit school library. In a quiet oak aisle between high bookshelves, the boy sits with a battered open potions textbook while the platinum-haired girl stands across the table staring down at the scribbled margin notes, hands resting tensely near her buttoned cuffs. Warm lamplight, quiet tension. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-cursed-necklace",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year5/originals/bg-hogsmeade.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with glasses; reference 2 is the bushy-haired girl; reference 3 is the tall red-haired freckled boy (all sixteen in winter cloaks). Reference 4 is the snowy village road. Sleet blowing across a winter lane: ahead of the horrified trio, another schoolgirl floats several feet above the frozen mud with arms flung wide and a torn brown paper parcel on the ground beside a gleaming pale opal necklace radiating dark cold mist. Dramatic cold grey-blue winter light. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-shared-margin",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch22_library_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids (sixteen, black-and-green robes); reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the library at night. Late evening under a single golden desk lamp in the empty library: the platinum-haired girl slides the battered potions book back across the oak table, one pale finger resting on a dark ink margin note as she looks sharply across at the boy with quiet urgent warning in her grey eyes. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-corridor-theft",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the platinum-haired girl with two thin side braids (sixteen, black-and-green robes). Reference 3 is the torchlit stone dungeon corridor. Clouds of grey dust rise from overturned pewter cauldrons behind them; the boy has spun round catching the platinum-haired girl halfway toward the stairs clutching his battered leather potions book tight against her ribs, her face fierce and cornered. Dynamic motion, torchlit shadows. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-da-drills",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year5/sheets/ginny-14-front.png",
+   "../malfoid-year5/sheets/cho-front.png",
+   "../malfoid-year5/originals/bg-requirement.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the long-red-haired girl (fifteen, scarlet-lined robes); reference 3 is the black-haired girl (seventeen, blue-lined robes). Reference 4 is the mirrored training room. Nighttime defence practice: bright blue and golden sparks fly from a clean shield charm between the boy and the smiling red-haired girl while the black-haired girl and other students watch with wands ready in the warm torchlit hall. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-marauders-map",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_common_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen, tired shadows under his eyes); reference 2 is the bushy-haired girl (sixteen). Reference 3 is the red-and-gold common room at night. Late at night beside dying red hearth embers, the boy leans hunched over a large unfolded parchment castle map glowing faintly in firelight, staring intensely at a blank seventh-floor corridor while the bushy-haired girl sits beside him looking deeply worried for his health. Warm embers and deep shadows. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-vow-corridor",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/snape-front.png",
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch15_corridor_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the tall dark-haired professor in black robes; reference 2 is the platinum-haired girl with two thin side braids (sixteen, black-and-green robes). Reference 3 is the dark stone corridor. Seen partly from behind a shadowed stone pillar in the foreground, the black-robed professor leans close over the platinum-haired girl in a torchlit corridor, speaking in a low urgent voice while she pulls back against the stone wall, chin up, pale and shaking with suppressed panic. Moody torchlight and shadows. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-winter-burnout",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year5/sheets/neville-15-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch22_library_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen, pale and exhausted); reference 2 is the bushy-haired girl (sixteen); reference 3 is the broad-shouldered brown-haired boy (sixteen). Reference 4 is the rainy library. Rain streams down the tall library window behind them; an ink bottle has tipped near parchment on the desk while the exhausted boy rubs his brow, and the bushy-haired girl leans across the table firmly warning him while the brown-haired boy stands beside her ready to step in. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-hostages-pensieve",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/dumbledore-front.png",
+   "../malfoid-year4/originals/bg-office.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the tall old wizard with long silver hair and beard. Reference 3 is the circular headmaster's office at night. Candlelit circular study filled with silver instruments; thick white mist swirls inside a carved stone basin on the desk while the old wizard rests his blackened right hand lightly on the rim, looking across at the urgent boy with profound gravity and sorrow. Warm gold candlelight and silver mist. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-bezoar-rescue",
+  "refs": [
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year3/originals/bg-hospital-wing.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the red-haired freckled boy (sixteen, pale in hospital pyjamas); reference 2 is the bushy-haired girl (sixteen); reference 3 is the dark-haired boy with glasses (sixteen). Reference 4 is the bright vaulted hospital wing. Afternoon winter light through tall windows: the red-haired boy rests pale against white pillows while the bushy-haired girl holds his hand tight with relieved tears, and the dark-haired boy stands beside the bed holding a small wrinkled dark stone in his palm in quiet realization. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-liquid-luck",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/hagrid-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the giant bearded gamekeeper in a heavy moleskin coat. Reference 3 is the stone cottage by the forest at twilight. Dusk outside the warm lantern-lit stone cottage beside the dark trees: the giant gamekeeper sits wiping his eyes beside a fresh mound of earth while the boy holds a tiny softly glowing golden phial hidden in his coat pocket, calm and lucid in the twilight glow. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-bathroom-weeping",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year1/originals/girls-bathroom.jpeg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids (sixteen, black-and-green school robes, pale and tear-streaked); reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the damp stone bathroom with cracked sinks and spotted mirrors. Inside the flooded candlelit stone bathroom, the platinum-haired girl grips a porcelain sink with shaking hands, tears running down her cheeks, freezing in shock as she sees the boy standing quietly in the doorway in the spotted mirror with his wand lowered. Cold teal-blue light and dripping water. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-midnight-conspiracy",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/dumbledore-front.png",
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/originals/bg-office.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the tall old wizard with long silver hair and beard; reference 2 is the platinum-haired girl with two thin side braids (sixteen, pale and determined); reference 3 is the dark-haired boy with round glasses (sixteen). Reference 4 is the headmaster's office at night. Midnight in the quiet candlelit circular study: the boy and the platinum-haired girl stand side by side before the old wizard's desk while he pours a warm cup of tea with his uninjured left hand, planning a secret rescue in hushed candlelight. Warm gold glow against night windows. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-emerald-basin",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/dumbledore-front.png",
+   "originals/bg-cave.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses (sixteen); reference 2 is the tall old wizard with silver hair and beard. Reference 3 is the vast black sea cave and glowing emerald stone basin on the dark rock island. On the flat island in the pitch-black underground lake, the old wizard kneels weakened beside the glowing emerald pedestal while the boy lifts a crystal goblet with grief-stricken determination, and pale ghostly hands begin rising out of the dark water around them. Dramatic emerald light and black shadows. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-tower-wand-lowered",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/dumbledore-front.png",
+   "../../../malfoid-webcomic/bible/refs/snape-front.png",
+   "../../../malfoid-webcomic/bible/refs/places/ch17_astronomy_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids (sixteen, black-and-green robes); reference 2 is the tall old wizard with silver hair and beard; reference 3 is the dark-haired professor in black robes. Reference 4 is the stone tower ramparts at night. Under an eerie green glow in the night sky above the stone battlements, the unarmed old wizard stands calm by the parapet while the weeping platinum-haired girl lowers her trembling wand, and the black-robed professor emerges grimly from the dark stairwell behind her. High drama, green sky light and dark stone. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-half-blood-prince",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/snape-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "originals/bg-grounds-night.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the tall dark-haired professor in billowing black robes; reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the dark grounds with the burning stone cottage in the background. On the wet grass lit orange by the burning cottage behind them, the black-robed professor whirls at the iron gates knocking a bright red hex effortlessly aside with his wand, face taut with cold fury and hidden agony, while the breathless boy faces him wand raised in the firelight. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "scene-white-tomb",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/originals/bg-lake.jpg"
+  ],
+  "aspect": "4:3",
+  "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the dark-haired boy with round glasses; reference 2 is the tall red-haired freckled boy; reference 3 is the bushy-haired girl (all sixteen, dark formal robes). Reference 4 is the mountain lake shore. Quiet bright June afternoon by the still black lake: a gleaming white marble tomb rests near the water's edge while the three teenagers stand together in quiet resolve, the dark-haired boy holding an open gold locket with a tiny folded parchment note inside. Clear, solemn summer light. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-hunt",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/ron-14-front.png",
+   "../malfoid-year4/sheets/hermione-14-front.png",
+   "../malfoid-year4/originals/bg-lake.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story ending. Character sheets: reference 1 is the dark-haired boy with glasses; reference 2 is the platinum-haired girl with two thin side braids (dark travelling cloak, canvas rucksack slung over her shoulder); reference 3 is the tall red-haired boy; reference 4 is the bushy-haired girl (all sixteen, travelling cloaks). Reference 5 is the lake and hills at evening. Golden-blue evening by the lake shore: the four teenagers stand together looking out toward the winding road past the distant hills, the boy and the platinum-haired girl standing shoulder to shoulder, her fingers lightly touching his. Hopeful, solemn, determined. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-hidden",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/originals/bg-lake.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story ending. Character sheets: reference 1 is the platinum-haired girl with two thin side braids (sixteen, plain dark travelling cloak); reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the misty lake shore at dusk. At the twilight edge of the wrought-iron school gates, the platinum-haired girl presses a small silver cloak clasp into the boy's palm, looking up at him with quiet gratitude and unshed tears before stepping away toward safety under dusk trees. Bittersweet twilight light. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-fled",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year4/originals/bg-lake.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story ending. Character sheet: reference 1 is the dark-haired boy with round glasses (sixteen, dark robes). Reference 2 is the mountain lake shore at dusk. Standing alone beside the quiet beech trees near the darkening lake, the boy holds up a tiny torn corner of a cream textbook page weighted by a smooth grey pebble, reading four faint handwritten words as cool twilight wind stirs his hair. Melancholy, tender, unresolved. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-rivals",
+  "refs": [
+   "../malfoid-year4/sheets/draconia-14-front.png",
+   "../../../malfoid-webcomic/bible/refs/snape-front.png",
+   "originals/bg-grounds-night.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story ending. Character sheets: reference 1 is the platinum-haired girl with two thin side braids (sixteen, black-and-green robes); reference 2 is the dark-haired professor in billowing black robes. Reference 3 is the dark night grounds lit orange by the burning cottage. Seen from behind as they vanish past the iron school gates into the dark night mist, the black-robed professor pulls the platinum-haired girl away by the sleeve while she glances back once over her shoulder toward the burning silhouette of the castle, face pale and closed. Cold dark night and orange firelight. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-stolen-book",
+  "refs": [
+   "../malfoid-year3/originals/bg-hospital-wing.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story bad ending. Reference 1 is the quiet stone hospital wing style. No people. On a cold dark wooden potion bench beside an overturned crystal mead bottle and an empty leather book satchel lies a single torn margin page covered in frantic scratched ink, while cold grey rain falls past barred castle windows and iron school gates stand shut in the distance. Sombre, cold blue-grey light. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-collapse",
+  "refs": [
+   "../malfoid-year4/sheets/harry-14-front.png",
+   "../malfoid-year3/originals/bg-hospital-wing.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story bad ending. Character sheet: reference 1 is the dark-haired boy with round glasses (sixteen). Reference 2 is the hospital wing. The exhausted boy lies unconscious in a white hospital bed with his cracked glasses folded on the nightstand beside a forgotten parchment map, while through the tall arched window behind him a faint eerie green skull glows in the dark night sky over the castle towers. Quiet, chilling night light. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+ {
+  "name": "end-cave",
+  "refs": [
+   "originals/bg-cave.jpg"
+  ],
+  "aspect": "3:4",
+  "prompt": "Tall 3:4 portrait illustration for a school adventure story bad ending. Reference 1 is the black underground sea cave and glowing emerald pedestal basin. No clear faces: only a shattered crystal goblet lying on the wet black island rock beside the half-full glowing emerald basin while a wooden rowboat drifts empty on the rippling pitch-black lake beneath pale ghostly ripples. Eerie cold green glow and deep black water. Clean anime ink lines and cel shading, no panel borders, no text."
+ },
+  {
+    "name": "scene-express-boot",
+    "refs": [
+      "../malfoid-year4/sheets/draconia-14-front.png",
+      "../malfoid-year4/sheets/harry-14-front.png",
+      "../../../malfoid-webcomic/bible/refs/places/train_interior_master.png"
+    ],
+    "aspect": "4:3",
+    "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the platinum-haired girl with two thin side braids in black-and-green school robes (sixteen); reference 2 is the dark-haired boy with round glasses (sixteen). Reference 3 is the red steam train compartment at dusk. Inside the compartment at twilight, the boy lies stiff and motionless on the floor, unable to move under a freezing spell, while the girl stands over him holding her wand, looking down with cold, proud anger, and pulls a silvery invisibility cloak over him. No blood, no contact between them. Dim amber compartment lamp, dark fields outside the window. Clean anime ink lines and cel shading, no panel borders, no text."
+  },
+  {
+    "name": "scene-through-the-gates",
+    "refs": [
+      "../../../malfoid-webcomic/bible/refs/snape-front.png",
+      "../malfoid-year4/sheets/draconia-14-front.png",
+      "../malfoid-year4/sheets/harry-14-front.png",
+      "originals/bg-grounds-night.jpg"
+    ],
+    "aspect": "4:3",
+    "prompt": "4:3 anime illustration for a school adventure story. Character sheets: reference 1 is the tall dark-haired professor in billowing black robes; reference 2 is the platinum-haired girl with two thin side braids in black-and-green school robes (sixteen); reference 3 is the dark-haired boy with round glasses (sixteen). Reference 4 is the dark grounds with the burning stone cottage. At tall wrought-iron gates at night, the professor leads the girl away by her sleeve; she looks back over her shoulder, wide-eyed and lost, her face lit by firelight. Far behind on the wet grass the boy runs after them with his wand raised. Clean anime ink lines and cel shading, no panel borders, no text."
+  }
+]

@@ -70,3 +70,25 @@ New and redrawn pictures; every prompt and its references are in `scenes.json`.
   hostages where the text has four).
 - under-the-lake-guest: an edit of under-the-lake for the path where Hermione went to the ball with Harry, so Krum's
   hostage is a girl from his own school. The first request ran long and the chat was lost; the second was kept.
+
+## 30 December 2026: Ginny (gflow, `nano3`)
+
+### `sheet-ginny-gown` (9:16)
+
+References: `../malfoid-year5/sheets/ginny-14-front.png`
+
+> Reference 1 is a character sheet of a red-haired schoolgirl. Draw the same girl, with the same face, freckles, eyes and hair, a year younger: thirteen, small and slight. She is no longer in school uniform but dressed for a winter ball: a modest warm cream-and-gold gown with elbow-length sleeves, a high neckline and a full floor-length skirt, simple low shoes, her long hair partly pinned back. Same art style as reference 1. Plain pure white background, one full-body figure, standing facing the viewer, arms relaxed, both hands visible, no text, no other people.
+
+### `scene-by-the-fire` (4:3)
+
+References: `sheets/ginny-14-front.png`, `originals/sheet-harry-14.jpg`, `../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_common_master.png`
+
+> Wide 4:3 illustration for a children's school adventure story. Reference 1 is a red-haired girl, here a year younger, thirteen, small and slight; reference 2 is a boy of fourteen with black hair and round glasses; copy their faces, eye colours, hair and uniform. Reference 3 is the place: copy its style and setting. A red-and-gold common room late in the evening, lit by the fire. The boy sits alone in an armchair, gloomy; the girl sits on the rug beside the chair doing homework, not looking up, keeping him company. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.
+
+The owner approved `sheet-ginny-gown` on 30 December 2026.
+
+### `scene-ball-with-ginny` (4:3)
+
+References: `sheets/ginny-gown-front.png`, `originals/sheet-harry-14.jpg`, `../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png`
+
+> Wide 4:3 illustration for a children's school adventure story. Reference 1 is a red-haired girl of thirteen, small and slight, in a cream-and-gold gown; reference 2 is a boy of fourteen with black hair, round glasses and green eyes. Copy their faces, eye colours, hair and her gown; the boy wears plain black formal dress robes. Reference 3 is the place: copy its style and setting. A winter ball in a great hall hung with silver frost. The two children dance at arm's length, his hand politely on her back; she frowns with concentration, counting steps, and he looks down trying not to tread on her feet. Other young dancers around them. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.

@@ -1,0 +1,194 @@
+{
+  "story": "../../stories-src/malfoid-year6",
+  "sheets": "sheets",
+  "masks": "masks",
+  "faceEdits": "face-edits",
+  "canvas": [
+    560,
+    960
+  ],
+  "protagonist": {
+    "id": "harry",
+    "sheet": "harry-14",
+    "curls": 0.16
+  },
+  "characters": [
+    {
+      "id": "narcissa",
+      "sheet": "narcissa",
+      "height": 870,
+      "head": 0.34,
+      "face": [
+        28,
+        36,
+        72,
+        74
+      ],
+      "who": "woman",
+      "expressions": [
+        "sad"
+      ],
+      "tolerance": 12,
+      "slivers": false,
+      "restoreHands": true
+    },
+    {
+      "id": "neville",
+      "sheet": "neville-15",
+      "height": 830,
+      "head": 0.34,
+      "face": [
+        25,
+        40,
+        75,
+        80
+      ],
+      "who": "boy",
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "curls": 0.16
+    },
+    {
+      "id": "ginny",
+      "sheet": "ginny-14",
+      "height": 775,
+      "head": 0.34,
+      "face": [
+        25,
+        40,
+        75,
+        80
+      ],
+      "who": "girl",
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "curls": 0.16,
+      "keep": "Keep the freckles across their nose and cheeks."
+    },
+    {
+      "id": "snape",
+      "sheet": "snape",
+      "height": 900,
+      "head": 0.34,
+      "face": [
+        33,
+        30,
+        67,
+        68
+      ],
+      "who": "man",
+      "expressions": [
+        "angry"
+      ],
+      "tolerance": 12
+    },
+    {
+      "id": "dumbledore",
+      "sheet": "dumbledore-1991",
+      "height": 910,
+      "head": 0.34,
+      "face": [
+        30,
+        29,
+        70,
+        64
+      ],
+      "who": "old man",
+      "glasses": true,
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "tolerance": 12,
+      "handPockets": false
+    },
+    {
+      "id": "luna",
+      "sheet": "luna",
+      "height": 780,
+      "head": 0.34,
+      "face": [
+        26,
+        44,
+        74,
+        84
+      ],
+      "who": "girl",
+      "expressions": [
+        "happy"
+      ],
+      "tolerance": 12,
+      "slivers": false,
+      "restoreHands": true
+    },
+    {
+      "id": "slughorn",
+      "sheet": "slughorn",
+      "height": 830,
+      "head": 0.34,
+      "face": [
+        26,
+        32,
+        74,
+        76
+      ],
+      "who": "plump older man with a silver walrus moustache",
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "tolerance": 12,
+      "slivers": false,
+      "restoreHands": true
+    }
+  ],
+  "backgrounds": {
+    "privet-drive": "../../../malfoid-webcomic/bible/refs/places/privet_drive_night_front_of_4.png",
+    "potions-dungeon": "../../../malfoid-webcomic/bible/refs/places/ch17_potions_master.png",
+    "burrow": "originals/bg-burrow.jpg",
+    "cave": "originals/bg-cave.jpg",
+    "grounds-night": "originals/bg-grounds-night.jpg"
+  },
+  "endings": {
+    "expelled": "../malfoid-year2/originals/end-expelled.jpg",
+    "hunt": "originals/end-hunt.jpg",
+    "hidden": "originals/end-hidden.jpg",
+    "fled": "originals/end-fled.jpg",
+    "rivals": "originals/end-rivals.jpg",
+    "stolen-book": "originals/end-stolen-book.jpg",
+    "collapse": "originals/end-collapse.jpg",
+    "cave": "originals/end-cave.jpg"
+  },
+  "scenes": {
+    "malkins-mirror": "originals/scene-malkins-mirror.jpg",
+    "borgin-cabinet": "originals/scene-borgin-cabinet.jpg",
+    "express-cloak": "originals/scene-express-cloak.jpg",
+    "express-boot": "originals/scene-express-boot.jpg",
+    "through-the-gates": "originals/scene-through-the-gates.jpg",
+    "occlumency-clash": "originals/scene-occlumency-clash.jpg",
+    "da-gathering": "originals/scene-da-gathering.jpg",
+    "library-book": "originals/scene-library-book.jpg",
+    "cursed-necklace": "originals/scene-cursed-necklace.jpg",
+    "shared-margin": "originals/scene-shared-margin.jpg",
+    "corridor-theft": "originals/scene-corridor-theft.jpg",
+    "da-drills": "originals/scene-da-drills.jpg",
+    "bathroom-weeping": "originals/scene-bathroom-weeping.jpg",
+    "midnight-conspiracy": "originals/scene-midnight-conspiracy.jpg",
+    "tower-wand-lowered": "originals/scene-tower-wand-lowered.jpg",
+    "white-tomb": "originals/scene-white-tomb.jpg",
+    "vow-corridor": "originals/scene-vow-corridor.jpg",
+    "blackened-hand": "originals/scene-blackened-hand.jpg",
+    "prince-book": "originals/scene-prince-book.jpg",
+    "marauders-map": "originals/scene-marauders-map.jpg",
+    "winter-burnout": "originals/scene-winter-burnout.jpg",
+    "hostages-pensieve": "originals/scene-hostages-pensieve.jpg",
+    "bezoar-rescue": "originals/scene-bezoar-rescue.jpg",
+    "liquid-luck": "originals/scene-liquid-luck.jpg",
+    "emerald-basin": "originals/scene-emerald-basin.jpg",
+    "half-blood-prince": "originals/scene-half-blood-prince.jpg"
+  }
+}

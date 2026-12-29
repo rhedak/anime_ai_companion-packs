@@ -1,0 +1,26 @@
+[
+ {
+  "name": "bg-burrow",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch17_hut_inside_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Wide 16:9 empty room background painting for a visual novel, no people, no characters, completely empty. Reference 1 shows only the anime ink-and-cel art style and warm cosy timber lighting: copy that art style, not the round hut. Draw the warm, crooked, lived-in farmhouse kitchen of a large cheerful wizarding family at dusk: low beamed ceiling, mismatching scrubbed wooden table in the centre with a teapot and stacked letters, glowing brick hearth with a copper kettle, tall cluttered shelves of pots and jars, a quirky brass clock with nine hands on the wall, and deep dusk light through crooked casement windows overlooking an overgrown garden. Same art style as reference 1: anime with clean ink lines and warm cel shading, no panel borders, no text, no people."
+ },
+ {
+  "name": "bg-cave",
+  "refs": [
+   "../malfoid-year2/originals/bg-chamber.jpg"
+  ],
+  "aspect": "16:9",
+  "prompt": "Wide 16:9 empty location background painting for a visual novel, no people, no characters, completely empty. Reference 1 shows only the eerie subterranean anime ink-and-cel art style and dark emerald lighting: copy that art style, not the serpent pillars or carved face. Draw a vast, terrifying underground sea cavern: rough black basalt cavern walls and jagged stalactites arching over an enormous still pitch-black underground lake, with a small flat island of smooth dark rock in the centre-distance holding a glowing pedestal stone basin filled with bright eerie emerald-green liquid that casts pale green reflections across the dead black water. Cold, ominous, silent. Same art style as reference 1: anime with bold clean ink lines and cel shading, no panel borders, no text, no people."
+ },
+ {
+  "name": "bg-grounds-night",
+  "refs": [
+   "../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png"
+  ],
+  "aspect": "16:9",
+  "prompt": "Wide 16:9 empty exterior background painting for a visual novel, no people, no characters, completely empty. Reference 1 shows the exact stone cottage at the edge of the dark forest and grassy slope below the castle: copy that exact layout and anime ink-and-cel art style, but set at midnight during an attack. Night sky lit by faint clouds and an eerie distant green glow high above the castle towers; the small stone cottage in the middle-distance is engulfed in bright orange flames and rising sparks, casting warm flickering firelight across the wet dark grass and trees while the wrought-iron school gates stand dark in the distance. Dramatic, urgent, smoky night. Same art style as reference 1: anime with clean ink lines and cel shading, no panel borders, no text, no people."
+ }
+]
