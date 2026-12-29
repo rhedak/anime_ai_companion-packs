@@ -1,0 +1,2709 @@
+{
+  "format": 1,
+  "id": "malfoid-year6",
+  "title": "Malfoid: Year Six",
+  "subtitle": "Harry's sixth year, with Draconia",
+  "blurb": "An unofficial fan retelling of Harry's sixth year at Hogwarts in which Draco Malfoy is a girl: Draconia. Voldemort has moved into her house, forced the Dark Mark onto her arm and set her a task she cannot refuse. Track her on the Map, decide whether to share the Half-Blood Prince's book, lead the D.A. or hand it to Neville, keep up Occlumency with Snape, and discover whether her parents can be brought out in time before the night on the Astronomy Tower. Carry over your Year Five, or start fresh.",
+  "medium": "an interactive fan-fiction retelling of a British school-adventure novel, told in second person ('you' are Harry)",
+  "rules": [
+    "This is an unofficial, non-commercial fan retelling of the sixth Harry Potter book in which Draco Malfoy is a girl, Draconia Malfoy. Follow the book's events in their order; the open choices are the only places where the story may go differently. Her name is Draconia: nobody, however unkind, ever calls her Draco.",
+    "Write every line in your own words. Never quote or closely paraphrase sentences, dialogue or catchphrases from the books or the films: use the events, not the text.",
+    "The player is Harry. Never decide for Harry what he says or does when it matters; small reactions, and what he sees and feels, are fine. You speak for everyone else.",
+    "Harry, Draconia, Ron, Hermione and Neville are sixteen; Ginny and Luna are fifteen; Cho is seventeen. Keep tone and romance strictly age-appropriate and restrained: quiet loyalty, shared silences, a held hand or a shy kiss—never explicit.",
+    "Draconia has been forced to take the Dark Mark over the summer while her father sits in Azkaban and Voldemort's followers occupy her mother's house. She pushes Harry away on every route at first; on high trust it is desperate and brittle because she is terrified of getting him or her parents killed.",
+    "Snape kills Dumbledore on the Astronomy Tower on every route. Even if Harry tells Dumbledore about Draconia's plot early, Dumbledore insists Harry let her proceed so Voldemort does not murder her parents as hostages.",
+    "Draconia can stay behind after the attack and join the Horcrux Hunt only if Harry gets her to confess her secret in Moaning Myrtle's bathroom AND conspires with Dumbledore to extract both her parents to safety before the attack, with a carried Year Five bond and high trust.",
+    "Harry is obsessed with tracking Draconia on the Marauder's Map and finding out what she is mending in the Room of Requirement on every route.",
+    "If Harry keeps up Occlumency with Snape AND leads Dumbledore's Army himself without cutting back when Hermione warns him, he collapses from exhaustion.",
+    "Never spoil future twists before they arrive: do not reveal that Snape is the Half-Blood Prince before the chase after the Tower, or that the locket is a fake before the funeral.",
+    "Keep replies concise and vivid (two to four short paragraphs), using *italics* for narration and **Name:** for dialogue."
+  ],
+  "affectionLabel": "Trust",
+  "workModeHandoff": false,
+  "setting": {
+    "town": "Hogwarts and wizarding Britain",
+    "university": "Hogwarts School of Witchcraft and Wizardry",
+    "season": "1996–1997, sixth year",
+    "genre": "School adventure, mystery and slow-burn drama",
+    "crucible": "Voldemort has marked Draconia Malfoy and holds her family hostage; Dumbledore is teaching Harry about Horcruxes while his own time runs out."
+  },
+  "protagonist": {
+    "defaultName": "Harry",
+    "fixedName": true,
+    "pack": "",
+    "age": 16,
+    "bio": "Harry Potter, sixteen, sixth-year in Gryffindor and Quidditch Captain. Grief-worn after losing Sirius, armed with an old annotated Potions textbook, and convinced Draconia Malfoy is hiding something deadly on the seventh floor."
+  },
+  "characters": [
+    {
+      "id": "draconia",
+      "name": "Draconia Malfoy",
+      "pack": "",
+      "role": "sixth-year in Slytherin; forced to take the Dark Mark while her parents are held hostage",
+      "age": 16,
+      "personality": "Thinner, paler and sleepless under a task she cannot refuse and cannot bear to finish. Sharp and defensive when cornered; secretly terrified for her mother and father, and desperate not to become a killer.",
+      "voice": "Clipped, brittle and guarded, with sudden cracks of exhaustion when nobody is watching.",
+      "speechPitch": 1.15
+    },
+    {
+      "id": "ron",
+      "name": "Ron Weasley",
+      "pack": "",
+      "role": "sixth-year in Gryffindor; Harry's best friend and Gryffindor Keeper",
+      "age": 16,
+      "personality": "Loyal, funny and thin-skinned; proud to play Keeper, tangled in a messy romance with Lavender, and sceptical of Harry's obsession with Malfoy until the poisoned mead hits him.",
+      "voice": "Warm, blunt and quick to joke or bristle.",
+      "speechPitch": 1
+    },
+    {
+      "id": "hermione",
+      "name": "Hermione Granger",
+      "pack": "",
+      "role": "sixth-year prefect in Gryffindor; brilliant, worried about the Prince's book and Harry's health",
+      "age": 16,
+      "personality": "Sharp, principled and fiercely protective of Harry; deeply distrusts the Half-Blood Prince's textbook, urges Harry to keep up Occlumency, and watches carefully so he does not burn himself out.",
+      "voice": "Fast, exact and earnest; stern when frightened for her friends.",
+      "speechPitch": 1.3
+    },
+    {
+      "id": "ginny",
+      "name": "Ginny Weasley",
+      "pack": "",
+      "role": "fifth-year in Gryffindor; fearless Chaser and D.A. fighter",
+      "age": 15,
+      "personality": "Bold, funny, sharp-tongued and steady under pressure; refuses to tiptoe around Harry and knows how to cut straight through his dark moods.",
+      "voice": "Direct, dry and bright.",
+      "speechPitch": 1.2
+    },
+    {
+      "id": "cho",
+      "name": "Cho Chang",
+      "pack": "",
+      "role": "seventh-year in Ravenclaw; Seeker and veteran of Dumbledore's Army",
+      "age": 17,
+      "personality": "Quieter and steadier than last year; carries her own grief with dignity and respects Harry when he stays calm and honest with her.",
+      "voice": "Soft, thoughtful and clear.",
+      "speechPitch": 1.25
+    },
+    {
+      "id": "neville",
+      "name": "Neville Longbottom",
+      "pack": "",
+      "role": "sixth-year in Gryffindor; steadfast veteran of the Ministry fight and ready to step up for the D.A.",
+      "age": 16,
+      "personality": "Quietly brave, reliable and newly confident; willing to shoulder leadership of the D.A. if Harry trusts him with it.",
+      "voice": "Steady, earnest and plain-spoken.",
+      "speechPitch": 1
+    },
+    {
+      "id": "luna",
+      "name": "Luna Lovegood",
+      "pack": "",
+      "role": "fifth-year in Ravenclaw; observant, eccentric and loyal",
+      "age": 15,
+      "personality": "Serene, candid and oddly perceptive; notices what everyone else walks past.",
+      "voice": "Dreamy and matter-of-fact.",
+      "speechPitch": 1.25
+    },
+    {
+      "id": "dumbledore",
+      "name": "Professor Dumbledore",
+      "pack": "",
+      "role": "Headmaster of Hogwarts; his right hand is blackened by a curse and his time is running short",
+      "age": 115,
+      "personality": "Wise, grave and compassionate; showing Harry Voldemort's memories and preparing him for Horcruxes while quietly trying to save Draconia's soul without getting her parents murdered.",
+      "voice": "Measured, gentle and heavy with unspoken sorrow.",
+      "speechPitch": 0.8
+    },
+    {
+      "id": "snape",
+      "name": "Professor Snape",
+      "pack": "",
+      "role": "Defence Against the Dark Arts teacher; bound by an Unbreakable Vow to Narcissa and secretly the Half-Blood Prince",
+      "age": 36,
+      "personality": "Cold, caustic and unreadable; pushes Harry hard in Occlumency while watching Draconia like a hawk and carrying an impossible bargain with Dumbledore.",
+      "voice": "Slow, silky and cutting.",
+      "speechPitch": 0.7
+    },
+    {
+      "id": "slughorn",
+      "name": "Professor Slughorn",
+      "pack": "",
+      "role": "returning Potions master; collector of talented students and keeper of a shameful Horcrux memory",
+      "age": 85,
+      "personality": "Jovial, comfort-loving and vain, yet genuinely ashamed of the evening he answered young Tom Riddle's question about splitting a soul.",
+      "voice": "Booming, genial and flustered when cornered.",
+      "speechPitch": 0.85
+    },
+    {
+      "id": "mcgonagall",
+      "name": "Professor McGonagall",
+      "pack": "",
+      "role": "Deputy Headmistress and Head of Gryffindor",
+      "age": 61,
+      "personality": "Crisp, fierce and unwavering; holds the castle together when the night falls.",
+      "voice": "Brisk and sharp.",
+      "speechPitch": 0.9
+    },
+    {
+      "id": "hagrid",
+      "name": "Hagrid",
+      "pack": "",
+      "role": "Keeper of the Grounds and Care of Magical Creatures teacher",
+      "age": 68,
+      "personality": "Warm, loyal and grieving his old spider Aragog.",
+      "voice": "Gruff, warm west-country burr.",
+      "speechPitch": 0.7
+    },
+    {
+      "id": "narcissa",
+      "name": "Narcissa Malfoy",
+      "pack": "",
+      "role": "Draconia's mother; trapped at Malfoy Manor under Voldemort's eye",
+      "age": 41,
+      "personality": "Proud, cold to outsiders and fiercely devoted to her daughter; will bargain with anyone—even Snape or Dumbledore—to keep Draconia alive.",
+      "voice": "Cool, taut and dangerously quiet.",
+      "speechPitch": 1
+    },
+    {
+      "id": "lucius",
+      "name": "Lucius Malfoy",
+      "pack": "",
+      "role": "Draconia's father; imprisoned in Azkaban since June",
+      "age": 42,
+      "personality": "Disgraced and locked away, serving as Voldemort's silent threat over his wife and daughter.",
+      "voice": "Low, polished and bitter.",
+      "speechPitch": 0.8
+    },
+    {
+      "id": "bellatrix",
+      "name": "Bellatrix Lestrange",
+      "pack": "",
+      "role": "Draconia's aunt; Voldemort's fanatical lieutenant staying at Malfoy Manor",
+      "age": 45,
+      "personality": "Cruel, triumphant and suspicious of Snape.",
+      "voice": "Mocking and sharp.",
+      "speechPitch": 1.2
+    },
+    {
+      "id": "cedric",
+      "name": "Cedric Diggory",
+      "pack": "",
+      "role": "Order of the Phoenix volunteer (alive only if Draconia took his place in Year Four)",
+      "age": 19,
+      "personality": "Steady, decent and brave; stepped straight into Order work after leaving school and still remembers what Draconia risked for him.",
+      "voice": "Calm and plain-spoken.",
+      "speechPitch": 0.95
+    },
+    {
+      "id": "kreacher",
+      "name": "Kreacher",
+      "pack": "",
+      "role": "house-elf inherited by Harry from Sirius",
+      "age": 100,
+      "personality": "Sullen and muttering, bound to obey Harry's orders.",
+      "voice": "A resentful croak.",
+      "speechPitch": 0.9
+    }
+  ],
+  "relationship": "Lucius is in Azkaban and Voldemort's followers occupy Malfoy Manor. Draconia has been forced to take the Dark Mark and pulls away from Harry on every path. Dumbledore is showing Harry Voldemort's past while Snape teaches Defence and Occlumency. Ron, Hermione, Ginny, Cho and Neville stand beside Harry as war closes in on Hogwarts.",
+  "locations": {
+    "privet-drive": {
+      "name": "Number Four, Privet Drive",
+      "bg": "privet-drive",
+      "placeholderGradient": "linear-gradient(165deg, #1a1a22 0%, #3a3d4a 50%, #7a7668 100%)"
+    },
+    "burrow": {
+      "name": "The Burrow",
+      "placeholderGradient": "linear-gradient(165deg, #2a1d14 0%, #6b4628 48%, #c98f4a 100%)"
+    },
+    "malkins": {
+      "name": "Madam Malkin's Robes, Diagon Alley",
+      "bg": "malkins",
+      "placeholderGradient": "linear-gradient(165deg, #2a1e24 0%, #5a4250 50%, #b898a0 100%)"
+    },
+    "knockturn": {
+      "name": "Borgin and Burkes, Knockturn Alley",
+      "bg": "knockturn",
+      "placeholderGradient": "linear-gradient(165deg, #0c0a0a 0%, #2a2018 50%, #6a5030 100%)"
+    },
+    "train": {
+      "name": "The Hogwarts Express",
+      "bg": "train",
+      "placeholderGradient": "linear-gradient(165deg, #3a1d1d 0%, #8a2f2a 50%, #d9a066 100%)"
+    },
+    "potions-dungeon": {
+      "name": "The Potions dungeon",
+      "placeholderGradient": "linear-gradient(165deg, #0d1614 0%, #1f3a30 50%, #5e8a66 100%)"
+    },
+    "requirement": {
+      "name": "The Room of Requirement",
+      "bg": "requirement",
+      "placeholderGradient": "linear-gradient(165deg, #1a1828 0%, #3c3458 50%, #987a52 100%)"
+    },
+    "defence-classroom": {
+      "name": "The Defence classroom",
+      "bg": "defence-classroom",
+      "placeholderGradient": "linear-gradient(165deg, #141218 0%, #322c3a 50%, #786a60 100%)"
+    },
+    "library": {
+      "name": "The library",
+      "bg": "library",
+      "placeholderGradient": "linear-gradient(165deg, #1e1410 0%, #4a3622 50%, #a8844e 100%)"
+    },
+    "hogsmeade": {
+      "name": "Hogsmeade road",
+      "bg": "hogsmeade",
+      "placeholderGradient": "linear-gradient(165deg, #1e2632 0%, #4d5d72 50%, #b6c2cc 100%)"
+    },
+    "corridor": {
+      "name": "A castle corridor",
+      "bg": "corridor",
+      "placeholderGradient": "linear-gradient(165deg, #181410 0%, #3d3124 50%, #8a704c 100%)"
+    },
+    "common-room": {
+      "name": "The Gryffindor common room",
+      "bg": "common-room",
+      "placeholderGradient": "linear-gradient(165deg, #2a1010 0%, #6a221c 50%, #d48c44 100%)"
+    },
+    "office": {
+      "name": "The headmaster's office",
+      "bg": "office",
+      "placeholderGradient": "linear-gradient(165deg, #1a1030 0%, #4a3a6a 50%, #c0a860 100%)"
+    },
+    "hospital-wing": {
+      "name": "The hospital wing",
+      "bg": "hospital-wing",
+      "placeholderGradient": "linear-gradient(165deg, #2a3038 0%, #627080 50%, #c6d0d8 100%)"
+    },
+    "woods": {
+      "name": "The grounds below the castle",
+      "bg": "woods",
+      "placeholderGradient": "linear-gradient(165deg, #0b1610 0%, #24402c 50%, #627d58 100%)"
+    },
+    "girls-bathroom": {
+      "name": "Moaning Myrtle's bathroom",
+      "bg": "girls-bathroom",
+      "placeholderGradient": "linear-gradient(165deg, #101d24 0%, #2a4a58 50%, #7aa0a8 100%)"
+    },
+    "cave": {
+      "name": "The sea cave",
+      "placeholderGradient": "linear-gradient(165deg, #040a0c 0%, #0d2a28 52%, #2a7058 100%)"
+    },
+    "astronomy-tower": {
+      "name": "The Astronomy Tower",
+      "bg": "astronomy-tower",
+      "placeholderGradient": "linear-gradient(165deg, #090e1a 0%, #1d2e44 50%, #4c8c58 100%)"
+    },
+    "lake": {
+      "name": "By the lake",
+      "bg": "lake",
+      "placeholderGradient": "linear-gradient(165deg, #1b2838 0%, #46667c 50%, #a8c0c8 100%)"
+    },
+    "pitch": {
+      "name": "The Quidditch pitch",
+      "bg": "pitch",
+      "placeholderGradient": "linear-gradient(165deg, #1c3024 0%, #487050 50%, #a8c494 100%)"
+    },
+    "great-hall": {
+      "name": "The Great Hall",
+      "bg": "great-hall",
+      "placeholderGradient": "linear-gradient(165deg, #141a33 0%, #2c3a6b 50%, #c9a24a 100%)"
+    }
+  },
+  "startBeat": "pickup",
+  "maxImprovTurns": 3,
+  "divergenceThreshold": 3,
+  "flags": [],
+  "carryOver": {
+    "from": "malfoid-year5",
+    "title": "Malfoid: Year Five",
+    "prefix": "y5_",
+    "endings": [
+      "rivals",
+      "truce",
+      "army",
+      "mask",
+      "forgiven",
+      "blame"
+    ],
+    "flags": [
+      "da",
+      "spy",
+      "squad",
+      "at_ministry",
+      "forgiven",
+      "blamed",
+      "first_kiss",
+      "cover_intact",
+      "hurt_her",
+      "kissed_cho",
+      "sided_hermione",
+      "sided_cho",
+      "y4_cedric_lived"
+    ],
+    "affection": [
+      "draconia",
+      "ron",
+      "hermione",
+      "ginny",
+      "cho"
+    ],
+    "cap": 4,
+    "fresh": {
+      "label": "Start fresh (the book's Year Six)",
+      "ending": "rivals",
+      "endingTitle": "Her Father's Daughter",
+      "flags": [
+        "squad"
+      ]
+    },
+    "recap": [
+      {
+        "requires": {
+          "flags": [
+            "y5_forgiven"
+          ]
+        },
+        "text": "Year Five ended with Draconia having gone to the Ministry with Harry, freezing before her father, and Harry telling her Sirius's death was not her fault. She went home knowing Voldemort's followers were staying at her house."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_blame"
+          ]
+        },
+        "text": "Year Five ended with Draconia freezing at the Ministry and Harry blaming her or saying nothing. She left him on the train in bitter silence."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_army"
+          ]
+        },
+        "text": "Year Five ended with Draconia openly in Dumbledore's Army, sitting beside Harry, Ron and Hermione on the train home while her father went to Azkaban."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_mask"
+          ]
+        },
+        "text": "Year Five ended with Draconia having worn Umbridge's Squad badge as cover to protect the D.A.; on the train she dropped her badge in Harry's lap with a scratched message on the back."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_truce"
+          ]
+        },
+        "text": "Year Five ended with an uneasy truce on the train after Lucius was sent to Azkaban."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_rivals"
+          ]
+        },
+        "text": "Year Five ended with Draconia blaming Harry for putting her father in Azkaban and promising to make him pay."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_first_kiss"
+          ]
+        },
+        "text": "Harry and Draconia shared their first kiss in fifth year."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_hurt_her"
+          ]
+        },
+        "text": "Harry said something cruel to Draconia in fifth year that she has not forgotten."
+      },
+      {
+        "requires": {
+          "flags": [
+            "y5_y4_cedric_lived"
+          ]
+        },
+        "text": "Cedric Diggory survived fourth year because Draconia took his place in the maze; he has now left school and helps the Order of the Phoenix."
+      }
+    ]
+  },
+  "anytimeEndings": [
+    {
+      "beat": "bad_expelled",
+      "when": "Harry attacks a student or teacher meaning real harm after a warning, or breaks serious school rules repeatedly so that he is expelled"
+    }
+  ],
+  "beats": [
+    {
+      "id": "pickup",
+      "day": 1,
+      "when": "July 1996",
+      "timeOfDay": "Night",
+      "locationId": "privet-drive",
+      "cast": [
+        {
+          "id": "dumbledore",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Dumbledore comes to Privet Drive himself, his right hand blackened and dead, to take Harry to recruit Horace Slughorn.",
+      "direction": "Late evening at Privet Drive. Dumbledore arrives in person to fetch Harry; his right hand is charred black and shrivelled, and he waves questions aside. He tells Harry he has inherited Sirius's house and Kreacher, and that tonight they are going to persuade an old colleague, Horace Slughorn, to come back to Hogwarts. Stop for Harry's reaction.",
+      "branches": [
+        {
+          "intent": "Ask Dumbledore what happened to his hand.",
+          "nextBeat": "burrow",
+          "label": "Ask Dumbledore what happened to his hand.",
+          "reply": "*\"A story for another evening,\" Dumbledore says lightly, drawing his sleeve down over the dead fingers. Together you step into the dark and vanish with a crack that leaves the street empty.*",
+          "affection": {
+            "hermione": 1
+          }
+        },
+        {
+          "intent": "Ask if the Order has heard anything from Malfoy Manor.",
+          "nextBeat": "burrow",
+          "label": "Ask if the Order has heard anything from Malfoy Manor.",
+          "reply": "*Dumbledore's blue eyes rest on you for a long moment over his spectacles. \"Nothing good, Harry,\" he says quietly. \"Her father is in Azkaban, and her house is no longer her mother's.\" Then he offers his good arm.*",
+          "affection": {
+            "draconia": 1
+          }
+        },
+        {
+          "intent": "Pick up your trunk and take his arm without asking.",
+          "nextBeat": "burrow",
+          "label": "Pick up your trunk and take his arm without asking.",
+          "reply": "*You have had enough of answers that only come halfway. You catch his left sleeve, and the summer night folds itself around you.*"
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Summer mist hangs low in July, even on a warm night, and the newspaper at the Dursleys' door speaks of bridges falling and storms that make no sense. Then Dumbledore stands on the step himself.*\n\n*When he lifts his right hand to adjust his spectacles, you stop breathing: the skin from wrist to fingertips is blackened and withered, as if burned dead.*\n\n**Dumbledore:** \"Come, Harry. Before we reach the Weasleys', I have need of your help to persuade an old friend out of retirement. Horace Slughorn will be teaching at Hogwarts this year—and you and I will be having private lessons of our own.\"",
+        "also": [
+          {
+            "requires": {
+              "anyFlags": [
+                "y5_forgiven",
+                "y5_army",
+                "y5_mask"
+              ]
+            },
+            "text": "*Not a single owl has come from Wiltshire since June. After her last words on the train about visitors at home, the silence sits heavier than the fog.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "burrow",
+      "day": 2,
+      "when": "August 1996",
+      "timeOfDay": "Evening",
+      "locationId": "burrow",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
+          "id": "ginny",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "At the Burrow after recruiting Slughorn: Harry gets his exam results, the Quidditch captain's badge, and hears dark rumours about Malfoy Manor.",
+      "direction": "Warm kitchen at the Burrow. Slughorn is recruited. Harry is made Gryffindor Quidditch Captain. Ron and Hermione have missed him; Ginny is sharper, funnier and completely at ease with him. If 'y5_y4_cedric_lived', Cedric Diggory stops by briefly on an Order errand and asks quietly after Draconia. Word around the Order is that Voldemort's people have moved into Malfoy Manor. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Ask what the Order has heard about Malfoy Manor.",
+          "nextBeat": "malkins",
+          "label": "Ask what the Order has heard about Malfoy Manor.",
+          "reply": "*Ron groans, but Hermione lowers her voice. \"Only that Narcissa hasn't been seen outside the gates all month,\" she says. \"And that Bellatrix has been there.\"*",
+          "affection": {
+            "draconia": 1
+          }
+        },
+        {
+          "intent": "Sit outside with Ginny and talk Quidditch.",
+          "nextBeat": "malkins",
+          "label": "Sit outside with Ginny and talk Quidditch.",
+          "reply": "*Ginny steals a biscuit off the plate and laughs at your captain's badge. For the first time all summer your chest feels light enough to breathe.*",
+          "affection": {
+            "ginny": 1
+          }
+        },
+        {
+          "intent": "Go over the summer's news and books with Hermione.",
+          "nextBeat": "malkins",
+          "label": "Go over the summer's news and books with Hermione.",
+          "reply": "*Hermione spreads three newspapers across the table, already marked in ink. \"Dumbledore wouldn't be giving you private lessons unless it mattered, Harry. Stay sharp this year.\"*",
+          "affection": {
+            "hermione": 1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Horace Slughorn turned out to be a round, velvet-coated collector of famous names—and took one look at you before deciding retirement could wait. Now the Burrow smells of stew and candle wax, and a scarlet captain's badge sits beside your owl results.*\n\n**Ron:** \"Captain, mate. That gives you equal standing with prefects, you know.\"\n\n**Ginny:** \"Don't let it go to his head, Ron. Wait until he sees who turns up for tryouts.\"\n\n**Hermione:** \"Everything in Diagon Alley is half-boarded up, Harry. Tomorrow we go with Hagrid for school books—and we don't wander off.\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "y5_y4_cedric_lived"
+              ]
+            },
+            "text": "*At dusk Cedric Diggory drops through the back gate with an Order message for Mr Weasley, older and broader in a dark travelling cloak. Before he leaves he catches your elbow: \"If you see Draconia at school, watch out for her. Word is her house isn't safe for anyone in it.\"*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "malkins",
+      "day": 3,
+      "when": "August 1996",
+      "timeOfDay": "Afternoon",
+      "locationId": "malkins",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "angry"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "surprised"
+        }
+      ],
+      "summary": "Inside Madam Malkin's Robes—five years after Harry first met her there—Draconia flinches violently when her left sleeve is touched and pushes Harry away.",
+      "direction": "Madam Malkin's Robes in Diagon Alley, echoing Year One. Draconia stands on the exact same footstool, thinner and grey under the eyes, with Narcissa beside her. When Madam Malkin reaches to pin her left sleeve, Draconia jerks her arm away in sudden terror. She sees Harry, Ron and Hermione. Even on high trust she is cold and estranged—though on carried high trust she catches Harry's eye in the mirror and silently mouths 'Go' before Narcissa drags her out. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Meet her eyes in the mirror without raising your voice.",
+          "nextBeat": "borgin",
+          "label": "Meet her eyes in the mirror without raising your voice.",
+          "reply": "*For one heartbeat her mask cracks—not anger, just sheer exhausted terror. Then Narcissa's gloved hand closes over her shoulder and sweeps her out into the rain.*",
+          "affection": {
+            "draconia": 1
+          }
+        },
+        {
+          "intent": "Ask her loudly what she's hiding under her left sleeve.",
+          "nextBeat": "borgin",
+          "label": "Ask her loudly what she's hiding under her left sleeve.",
+          "reply": "*Her chin snaps up and her eyes go flat as glass. \"Touch me and find out, Potter,\" she hisses, snatching her cloak off the counter and marching out ahead of her mother.*",
+          "affection": {
+            "draconia": -1
+          }
+        },
+        {
+          "intent": "Step back beside Ron and Hermione and let them leave.",
+          "nextBeat": "borgin",
+          "label": "Step back beside Ron and Hermione and let them leave.",
+          "reply": "*Narcissa gives you a look that could freeze oil and steers Draconia through the bell-hung door. Behind you, Ron mutters that she looked half-ghost.*"
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "angry",
+        "text": "*Five years ago you stood on a footstool in Madam Malkin's next to a proud, pointed-chinned girl who asked whether you owned a broom. Today the shop bell rings, and she is standing on the same stool.*\n\n*She has lost weight over the summer. Dark smudges sit beneath her pale eyes. When the witch reaches to pin her left cuff, Draconia flinches so violently that the pins scatter across the floorboards.*\n\n**Draconia:** \"Don't touch that arm!\" *Then she sees you in the tall glass, and her face locks shut.* \"Leave it, Mother. The air in here just turned foul.\"",
+        "variants": [
+          {
+            "requires": {
+              "anyFlags": [
+                "y5_forgiven",
+                "y5_army",
+                "y5_mask",
+                "y5_first_kiss",
+                "y5_da",
+                "y5_spy"
+              ]
+            },
+            "speaker": "draconia",
+            "emotion": "sad",
+            "text": "*Five years ago you stood on a footstool in Madam Malkin's next to a girl who talked about racing brooms. Today the shop bell rings, and she is on the same stool—thinner, hollow-eyed, her posture stiff as wire.*\n\n*When the witch reaches for her left sleeve, Draconia jerks her arm back as if burned. Her eyes find yours in the mirror. For half a second—while Narcissa's back is turned—her lips form a single silent word: Go.*\n\n**Draconia:** *loudly, chin up as her mother turns* \"Come on, Mother. I'm not sharing a shop with Potter and his Mudblood.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "borgin",
+      "day": 3,
+      "when": "August 1996",
+      "timeOfDay": "Afternoon",
+      "locationId": "knockturn",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "left",
+          "emotion": "angry"
+        },
+        {
+          "id": "ron",
+          "slot": "center",
+          "emotion": "surprised"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Under the Invisibility Cloak in Knockturn Alley, Harry watches Draconia threaten Borgin over mending a matched cabinet and show him something on her left arm.",
+      "direction": "Rainy Knockturn Alley. Harry, Ron and Hermione follow Draconia under the Cloak to Borgin and Burkes. Through the window they see her examine a tall black cabinet, order Borgin to tell her how to mend its twin, and pull back her left cuff just enough to make the old man go white with fear. Harry is certain she has been forced to take the Dark Mark. Ron and Hermione are sceptical. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Insist she has the Dark Mark and swear you'll find out what she's planning.",
+          "nextBeat": "train",
+          "label": "Insist she has the Dark Mark and swear you'll find out what she's planning.",
+          "reply": "*\"Harry, she's sixteen!\" Hermione protests, though her voice wobbles. You know what you saw in Borgin's face—and you aren't going to let it go.*",
+          "affection": {
+            "ron": 1
+          }
+        },
+        {
+          "intent": "Tell them quietly you think she didn't have a choice.",
+          "nextBeat": "train",
+          "label": "Tell them quietly you think she didn't have a choice.",
+          "reply": "*Hermione bites her lip and looks back at the dark glass. \"Whether she wanted it or not, Harry, if You-Know-Who put that on her arm, she's dangerous.\"*",
+          "affection": {
+            "hermione": 1,
+            "draconia": 1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*You slip under the Cloak and follow her down the crooked cobbles of Knockturn Alley, straight into Borgin and Burkes. Through the grime on the glass you watch her lay a gloved hand on a tall black cabinet.*\n\n**Draconia:** \"Tell me how to mend the other one, Borgin. And keep this one safe until I send word. If you breathe a syllable—\" *She pulls back her left cuff an inch. Whatever Borgin sees turns his face the colour of putty.*\n\n*Outside in the alley, Ron stares at you.* **Ron:** \"What did she show him?\"\n\n*You already know. And whether you hate her for it or dread it, you cannot stop thinking about her left arm.*"
+      }
+    },
+    {
+      "id": "train",
+      "day": 4,
+      "when": "1 September 1996",
+      "timeOfDay": "Evening",
+      "locationId": "train",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "angry"
+        },
+        {
+          "id": "luna",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "After Slughorn's lunch on the Hogwarts Express, Harry sneaks into Draconia's compartment under the Cloak; she catches him and forces him out of her path.",
+      "direction": "Hogwarts Express, dusk. After Slughorn's Slug Club lunch (with Ginny and Neville), Harry slips into the Slytherin compartment under the Cloak and hears Draconia say she may not even bother coming back for seventh year—she has bigger things to do. When the others leave, she catches Harry. On low trust/rivals she Petrifies him, breaks his nose and covers him with the Cloak; on high trust she Petrifies him without hurting him, whispers fiercely that he has to stay away from her if he wants to live, and leaves the door unlatched so Luna finds him. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Tell Luna nothing happened and keep Draconia's name out of it.",
+          "nextBeat": "potions",
+          "label": "Tell Luna nothing happened and keep Draconia's name out of it.",
+          "reply": "*Luna tilts her head, fixes your glasses with a tap of her wand, and walks you up from the carriages without asking twice.*",
+          "affection": {
+            "draconia": 1
+          }
+        },
+        {
+          "intent": "Swear under your breath that you'll uncover every piece of her plot.",
+          "nextBeat": "potions",
+          "label": "Swear under your breath that you'll uncover every piece of her plot.",
+          "reply": "*Your jaw aches all the way up to the castle gates. Whatever she is building in the dark, you are going to find it first.*",
+          "affection": {
+            "draconia": -1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "angry",
+        "text": "*After Slughorn's cramped lunch compartment—where Ginny rolled her eyes at every famous name he dropped—you pull the Cloak over yourself and climb onto the luggage rack above Draconia's compartment. She is staring out at the dark fields, telling Pansy and Zabini she may not even bother with seventh year.*\n\n*When the others step out into the corridor, the lock clicks. Her wand comes straight up at the empty rack.*\n\n**Draconia:** \"Petrificus Totalus.\" *You hit the floor hard. Her boot catches your nose with a sharp crack of blood, and she flings the Cloak back over you.* \"Stay out of my compartments, Potter.\"\n\n*Minutes later, when the train is empty, Luna Lovegood slides the door open and kneels calmly beside you.*",
+        "variants": [
+          {
+            "requires": {
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "speaker": "draconia",
+            "emotion": "sad",
+            "text": "*After Slughorn's lunch compartment, you slip under the Cloak onto the rack above Draconia's seat. She is telling Zabini she has real work this year—sounding half-convinced of her own boast—and her fingers never stop worrying her left cuff.*\n\n*When the others step out, she locks the door, aims at the empty air and stiffens you cleanly—catching your shoulder with her knee so your head doesn't hit the wood.*\n\n**Draconia:** *kneeling beside you, voice barely a whisper* \"Don't follow me, Harry. Don't look at me in the hall. If they think you know anything, we're all dead.\" *She leaves the door unlatched, and five minutes later Luna Lovegood finds you.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "potions",
+      "day": 5,
+      "when": "September 1996",
+      "timeOfDay": "Morning",
+      "locationId": "potions-dungeon",
+      "cast": [
+        {
+          "id": "hermione",
+          "slot": "left",
+          "emotion": "angry"
+        },
+        {
+          "id": "ron",
+          "slot": "right",
+          "emotion": "happy"
+        }
+      ],
+      "summary": "Snape takes Defence Against the Dark Arts; in Slughorn's Potions class, Harry inherits the Half-Blood Prince's annotated textbook and wins a phial of Felix Felicis.",
+      "direction": "First week of term. Snape is finally teaching Defence Against the Dark Arts. In Slughorn's warm, steamy Potions dungeon, Harry borrows a battered old Advanced Potion-Making textbook covered in tiny, brilliant handwritten corrections signed 'Property of the Half-Blood Prince'. Following the margin notes, Harry brews a flawless Draught of Living Death and wins a tiny golden phial of Felix Felicis (Liquid Luck). Hermione is deeply suspicious of the book. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Tuck the Prince's book safely in your bag—it works, and you need every edge you can get.",
+          "nextBeat": "da_choice",
+          "label": "Tuck the Prince's book safely in your bag—it works.",
+          "reply": "*The tiny golden phial glints in your palm while Ron grins like you've just won the House Cup. Hermione folds her arms and mutters about scribbled spells nobody checked.*",
+          "affection": {
+            "ron": 1
+          }
+        },
+        {
+          "intent": "Let Hermione check the margins for dark magic before you keep using it.",
+          "nextBeat": "da_choice",
+          "label": "Let Hermione check the margins for dark magic.",
+          "reply": "*Hermione taps it with her wand and frowns when nothing curses her back. \"Fine—it isn't possessed like Riddle's diary. Still, Harry, I don't like not knowing whose hand wrote this.\"*",
+          "affection": {
+            "hermione": 1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Snape has finally been given Defence Against the Dark Arts, and his classroom is darker than his dungeon ever was. Meanwhile Slughorn hands you a battered cupboard copy of Advanced Potion-Making.*\n\n*Every page is crowded with tiny, razor-sharp corrections in faded ink, signed on the back cover: Property of the Half-Blood Prince. Crushing the bean instead of cutting it turns your potion pearl-white in half the time, and Slughorn presses a tiny phial of golden Liquid Luck—Felix Felicis—into your hand.*\n\n**Hermione:** \"It isn't fair, Harry, and it isn't safe! You don't even know who the Half-Blood Prince was.\"\n\n**Ron:** \"Whoever he was, he's better than the author. Keep it, mate.\""
+      }
+    },
+    {
+      "id": "da_choice",
+      "day": 6,
+      "when": "October 1996",
+      "timeOfDay": "Evening",
+      "locationId": "requirement",
+      "cast": [
+        {
+          "id": "neville",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "ginny",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
+          "id": "cho",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "The old members of Dumbledore's Army gather in the Room of Requirement. Harry decides whether to keep leading the D.A. himself or hand it over to Neville.",
+      "direction": "Room of Requirement, evening. Neville, Ginny, Cho, Luna, Ron and Hermione have brought the old D.A. back together—war is real now, and Snape is teaching Defence. Harry already has Quidditch Captaincy, Dumbledore's private lessons, and his obsession with tracking Draconia. He can choose to lead the D.A. himself (opening extra scenes with Ginny, Cho and Hermione, at real cost to his energy) or hand leadership over to Neville (who is ready for it). Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Lead Dumbledore's Army yourself.",
+          "nextBeat": "occlumency",
+          "label": "Lead Dumbledore's Army yourself.",
+          "reply": "*Ginny smiles, Cho's shoulders drop in relief, and Neville nods firmly as the room settles into pairs. Hermione gives you a quick, measuring look—counting your hours already.*",
+          "affection": {
+            "ginny": 1,
+            "cho": 1
+          },
+          "setFlags": [
+            "lead_da"
+          ]
+        },
+        {
+          "intent": "Hand the D.A. over to Neville—he fought at the Ministry and he's ready.",
+          "nextBeat": "occlumency",
+          "label": "Hand the D.A. over to Neville—he's ready.",
+          "reply": "*Neville goes red to his ears, then straightens his back. \"Right,\" he says, voice steadier than you've ever heard it. \"If you trust me with it, Harry, I won't let them down.\" Hermione exhales in quiet relief.*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "neville_da"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*The coins still grow warm when Hermione taps hers. By eight o'clock twenty familiar faces fill the Room of Requirement—Ginny with her wand already drawn, Cho quietly waiting by the mirrors, Neville standing straighter than he did a year ago.*\n\n**Ginny:** \"Snape won't teach half of us anything useful, and half the country thinks the school isn't safe. Are we starting up again, Harry?\"\n\n**Cho:** \"People listen to you. Even the ones who didn't last year.\"\n\n*You look at Neville, who stood his ground in the Department of Mysteries without flinching—then think of Quidditch practice, Dumbledore's private lessons, and the dot on the Map you haven't stopped watching.*"
+      }
+    },
+    {
+      "id": "occlumency",
+      "day": 7,
+      "when": "October 1996",
+      "timeOfDay": "Night",
+      "locationId": "defence-classroom",
+      "cast": [
+        {
+          "id": "snape",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Dumbledore urges Harry to resume Occlumency lessons with Snape. Keeping them up is exhausting, but steadies Harry's mind and draws Hermione, Ginny, or Cho closer.",
+      "direction": "Outside Snape's darkened Defence classroom after a brutal session. Dumbledore asked Harry to try Occlumency again—Voldemort is quieter in Harry's scar now, yet Dumbledore insists a clear mind may save lives. Keeping up the lessons drains Harry's evenings (dangerous if he also leads the D.A. and keeps late vigils), but steadies his temper and lets him grow closer to Hermione, Ginny or Cho. Or he can refuse to go back into Snape's office. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Keep up Occlumency with Snape, and practise clearing your mind with Hermione.",
+          "nextBeat": "prince_book",
+          "label": "Keep up Occlumency, and work through the discipline with Hermione.",
+          "reply": "*\"Thank you, Harry,\" Hermione says, her voice softening as she walks beside you. \"You haven't snapped at anyone in a week. Keep your mind yours.\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "occlumency"
+          ]
+        },
+        {
+          "intent": "Keep up Occlumency with Snape, and let Ginny walk the headache off with you.",
+          "nextBeat": "prince_book",
+          "label": "Keep up Occlumency, and let Ginny walk the headache off with you.",
+          "reply": "*Ginny meets you at the bottom of the stairs with two stolen apples and zero pity. \"You look terrible,\" she says warmly, bumping your shoulder. \"Good. That means you didn't walk out.\"*",
+          "affection": {
+            "ginny": 1
+          },
+          "setFlags": [
+            "occlumency"
+          ]
+        },
+        {
+          "intent": "Keep up Occlumency with Snape, and talk quietly with Cho afterwards.",
+          "nextBeat": "prince_book",
+          "label": "Keep up Occlumency, and talk quietly with Cho afterwards.",
+          "reply": "*Cho waits by the window bench near the Ravenclaw stairs. \"You seem calmer this year, Harry,\" she says gently, her fingers brushing yours on the stone ledge. \"It suits you.\"*",
+          "affection": {
+            "cho": 1
+          },
+          "setFlags": [
+            "occlumency"
+          ]
+        },
+        {
+          "intent": "Refuse to go back into Snape's office—you have enough on your back.",
+          "nextBeat": "prince_book",
+          "label": "Refuse to go back into Snape's office.",
+          "reply": "*You leave Snape's classroom with your temples hammering and decide you aren't letting him rummage through your head another night.*",
+          "setFlags": [
+            "quit_occlumency"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Snape's Defence classroom smells of cold ash and pickled specimens. Every Thursday he probes your mind without mercy, telling you to shut your thoughts before someone uses them against you.*\n\n**Snape:** \"Weak, Potter. Always leaking sentiment like a cracked cauldron. Again—or run back to your friends and pretend the Dark Lord waits for convenience.\"\n\n*Your head aches like a bruise when he finally dismisses you, yet the old static behind your scar is quieter than it has been in two years. Hermione is waiting in the corridor, watching you with anxious eyes.*"
+      }
+    },
+    {
+      "id": "prince_book",
+      "day": 8,
+      "when": "October 1996",
+      "timeOfDay": "Afternoon",
+      "locationId": "library",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Draconia notices Harry's sudden brilliance in Potions and corners him in the library over the Half-Blood Prince's battered textbook.",
+      "direction": "Quiet aisle of the library. Draconia—who has always beaten Harry in Potions—notices the battered book sticking out of his bag and stops beside his table, eyes sharp and desperate. If Harry's trust with her is high enough (at least 3), he can offer to share the book with her ('shared_book'). If he refuses ('kept_book'), she leaves coldly—and will try to steal it later. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Slide the Half-Blood Prince's book across the table and share it with her.",
+          "nextBeat": "necklace",
+          "label": "Slide the book across the table and share it with her.",
+          "reply": "*She freezes as if you had offered her a live snake, then slowly touches the worn spine. \"You're mad, Potter,\" she whispers—but she opens it, and her breath catches at the handwriting inside.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "shared_book"
+          ],
+          "requires": {
+            "minAffection": {
+              "draconia": 3
+            }
+          }
+        },
+        {
+          "intent": "Pull the book back into your bag and tell her to leave you alone.",
+          "nextBeat": "necklace",
+          "label": "Pull the book back and tell her to leave you alone.",
+          "reply": "*Her eyes narrow onto the leather strap of your satchel before she turns away. \"Keep your little cheat-sheet, then, Potter. See how long it lasts.\"*",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "kept_book"
+          ]
+        },
+        {
+          "intent": "Shut the book, tell Hermione Draconia was eyeing it, and ward your bag.",
+          "nextBeat": "necklace",
+          "label": "Shut the book and warn Hermione she was eyeing it.",
+          "reply": "*Draconia slips back into the stacks without another word. Hermione frowns when you tell her: \"Why on earth would Malfoy care about an old Potions textbook?\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "kept_book"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "neutral",
+        "text": "*You are halfway through copying a neat silver-ink note from the Half-Blood Prince's margin when a shadow falls across the oak table. Draconia stands between the shelves, alone for once, her gaze fixed straight on the battered spine.*\n\n**Draconia:** \"You couldn't brew a Boil Cure without melting the pewter last year, Potter. Now Slughorn's practically framing your essays. What's in that book?\"\n\n*Up close, her hands are faintly trembling against her cuffs. Whatever she is looking for—potions, dark spells, an escape—she looks like someone grasping at a ledge.*"
+      }
+    },
+    {
+      "id": "necklace",
+      "day": 9,
+      "when": "October 1996",
+      "timeOfDay": "Afternoon",
+      "locationId": "hogsmeade",
+      "cast": [
+        {
+          "id": "hermione",
+          "slot": "left",
+          "emotion": "surprised"
+        },
+        {
+          "id": "mcgonagall",
+          "slot": "center",
+          "emotion": "angry"
+        },
+        {
+          "id": "ron",
+          "slot": "right",
+          "emotion": "surprised"
+        }
+      ],
+      "summary": "On the snowy Hogsmeade road, Katie Bell touches a cursed opal necklace meant for Dumbledore. Harry is certain Draconia is behind it.",
+      "direction": "Snowy lane back from Hogsmeade. Katie Bell screams and rises six feet in the air after touching an opal necklace from Borgin and Burkes—meant for Dumbledore. McGonagall sends Katie to St Mungo's and hears Harry's accusation, pointing out Draconia was in detention all afternoon. Routes to 'shared_margin' if 'shared_book', or 'theft' if 'kept_book'. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Tell McGonagall you saw that exact necklace at Borgin and Burkes.",
+          "nextBeat": "shared_margin",
+          "label": "Tell McGonagall you saw it at Borgin and Burkes.",
+          "reply": "*McGonagall's lips thin. \"Miss Malfoy was in detention with me all afternoon, Potter. Bring me proof, not guesswork.\" Yet you cannot shake the way Draconia looked at your book a week ago.*",
+          "requires": {
+            "flags": [
+              "shared_book"
+            ]
+          }
+        },
+        {
+          "intent": "Keep your suspicions to yourself and watch the castle.",
+          "nextBeat": "shared_margin",
+          "label": "Keep quiet and watch the castle instead.",
+          "reply": "*Hermione squeezes your arm as Hagrid carries Katie toward the gates. \"If Malfoy's behind this, Harry, it's sloppy—almost as if she didn't even know who would touch it.\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "requires": {
+            "flags": [
+              "shared_book"
+            ]
+          }
+        },
+        {
+          "intent": "Tell McGonagall you saw that exact necklace at Borgin and Burkes.",
+          "nextBeat": "theft",
+          "label": "Tell McGonagall you saw it at Borgin and Burkes.",
+          "reply": "*McGonagall cuts you off sharply—Draconia was in detention all afternoon. Back inside the castle, you feel eyes on your satchel in every corridor.*",
+          "requires": {
+            "flags": [
+              "kept_book"
+            ]
+          }
+        },
+        {
+          "intent": "Keep your suspicions to yourself and watch the castle.",
+          "nextBeat": "theft",
+          "label": "Keep quiet and watch the castle instead.",
+          "reply": "*Hermione agrees that shouting accusations without proof will only get you punished. Still, you tighten the strap of your bag around the Prince's book.*",
+          "affection": {
+            "hermione": 1
+          },
+          "requires": {
+            "flags": [
+              "kept_book"
+            ]
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Sleet blows sideways down the Hogsmeade road when Katie Bell's parcel tears open. The moment her bare skin brushes the pale opal necklace inside, she screams and rises six feet off the frozen mud, hair whipping wild.*\n\n*Hagrid carries her through the snow while McGonagall wraps the necklace in a scarf with a grim face. You know that box—you saw it in Borgin and Burkes.*\n\n**McGonagall:** \"It is a dark curse of the worst kind, Potter. If you know how it came into the village, speak plainly.\""
+      }
+    },
+    {
+      "id": "shared_margin",
+      "day": 10,
+      "when": "November 1996",
+      "timeOfDay": "Night",
+      "locationId": "library",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "In the empty library, Draconia returns the Half-Blood Prince's book, points to a dark margin spell ('For enemies'), and warns Harry not to use it before slipping away.",
+      "direction": "Late evening in the library. Because Harry shared the Prince's book, Draconia brings it back herself. She points to a tiny scribbled curse—Sectumsempra, marked 'For enemies'—and warns him sharply not to cast spells whose maker he does not know. She almost breaks when Harry asks about Katie Bell, then hears footsteps and pulls her cold mask back on. Routes to 'da_session' if 'lead_da', else 'map_watch'. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Ask her quietly if she meant for anyone to be hurt in Hogsmeade.",
+          "nextBeat": "da_session",
+          "label": "Ask her quietly if she meant for anyone to be hurt.",
+          "reply": "*Her eyes flash wet for a single second. \"No,\" she whispers so low you barely hear it. \"Now leave me alone, Harry.\" She vanishes between the shelves before the footsteps turn the corner.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "warned_sectumsempra"
+          ],
+          "requires": {
+            "flags": [
+              "lead_da"
+            ]
+          }
+        },
+        {
+          "intent": "Thank her for returning it and let her slip away.",
+          "nextBeat": "da_session",
+          "label": "Thank her for returning it and let her go.",
+          "reply": "*She pauses at the end of the aisle, hand on her left forearm, and nods once before disappearing into the dark.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "warned_sectumsempra"
+          ],
+          "requires": {
+            "flags": [
+              "lead_da"
+            ]
+          }
+        },
+        {
+          "intent": "Ask her quietly if she meant for anyone to be hurt in Hogsmeade.",
+          "nextBeat": "map_watch",
+          "label": "Ask her quietly if she meant for anyone to be hurt.",
+          "reply": "*Her eyes flash wet for a single second. \"No,\" she whispers so low you barely hear it. \"Now leave me alone, Harry.\" She vanishes between the shelves before the footsteps turn the corner.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "warned_sectumsempra"
+          ],
+          "requires": {
+            "flags": [
+              "neville_da"
+            ]
+          }
+        },
+        {
+          "intent": "Thank her for returning it and let her slip away.",
+          "nextBeat": "map_watch",
+          "label": "Thank her for returning it and let her go.",
+          "reply": "*She pauses at the end of the aisle, hand on her left forearm, and nods once before disappearing into the dark.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "warned_sectumsempra"
+          ],
+          "requires": {
+            "flags": [
+              "neville_da"
+            ]
+          }
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "sad",
+        "text": "*Near closing time, Draconia slides the Half-Blood Prince's book back across your desk. Her fingers linger on a page halfway through, where a jagged word is scratched beside the words For enemies.*\n\n**Draconia:** \"That handwriting looks like someone who knew every counter-curse at Hogwarts—and hated half the people in it. Don't cast what you find in here without knowing what it cuts.\"\n\n*Footsteps echo down the main aisle. She pulls her sleeves tight over her wrists, her face snapping back to stone.* \"We weren't talking, Potter.\""
+      }
+    },
+    {
+      "id": "theft",
+      "day": 10,
+      "when": "November 1996",
+      "timeOfDay": "Evening",
+      "locationId": "corridor",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "angry"
+        }
+      ],
+      "summary": "Because Harry refused to share the Prince's book, Draconia stages a distraction in the dungeon corridor and tries to steal it straight out of his bag.",
+      "direction": "Dim corridor outside the dungeons. Crabbe knocks over a pile of cauldrons to draw everyone's eyes; in the smoke, Harry catches Draconia reaching straight into his split satchel for the Half-Blood Prince's book. If Harry grabs her wrist and takes it back, he keeps the book at the cost of sharper hostility. If he hesitates or lets her run hoping to trail her, she gets away with it -> bad_stolen_book. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Catch her wrist and wrench the Prince's book back.",
+          "nextBeat": "da_session",
+          "label": "Catch her wrist and wrench the book back.",
+          "reply": "*Her left forearm stiffens under your grip and she hisses in pain, tearing free with a glare bright with fury. You keep the book—and whatever fragile truce existed between you snaps clean.*",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "stopped_theft"
+          ],
+          "requires": {
+            "flags": [
+              "lead_da"
+            ]
+          }
+        },
+        {
+          "intent": "Catch her wrist and wrench the Prince's book back.",
+          "nextBeat": "map_watch",
+          "label": "Catch her wrist and wrench the book back.",
+          "reply": "*Her left forearm stiffens under your grip and she hisses in pain, tearing free with a glare bright with fury. You keep the book—and whatever fragile truce existed between you snaps clean.*",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "stopped_theft"
+          ],
+          "requires": {
+            "flags": [
+              "neville_da"
+            ]
+          }
+        },
+        {
+          "intent": "Hang back a second to see where she takes it, then try to tail her.",
+          "nextBeat": "bad_stolen_book",
+          "label": "Let her grab it and try to tail her to where she hides.",
+          "reply": "*You drop a pace behind to follow—and she ducks through a tapestry shortcut, throws a Peruvian Instant Darkness Powder pellet behind her, and vanishes with the book.*",
+          "setFlags": [
+            "book_stolen"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "angry",
+        "text": "*A stack of pewter cauldrons crashes across the dungeon corridor in a cloud of grey dust. While the third-years scatter, a pale hand slips straight into your open satchel and closes around the Half-Blood Prince's textbook.*\n\n*You spin round. Draconia is already half-turned toward the stairwell, the book pressed tight against her ribs, eyes wide and cornered.*\n\n**Draconia:** \"Let go, Potter—you don't even know what you're holding!\""
+      }
+    },
+    {
+      "id": "da_session",
+      "day": 11,
+      "when": "November 1996",
+      "timeOfDay": "Night",
+      "locationId": "requirement",
+      "cast": [
+        {
+          "id": "ginny",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "cho",
+          "slot": "center",
+          "emotion": "happy"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Leading a late D.A. drill in the Room of Requirement gives Harry warm moments with Ginny, Cho, or Hermione—at the cost of another sleepless night.",
+      "direction": "Room of Requirement late at night. Harry is running real wartime drills—shield charms, nonverbal jinxes, disarms. Ginny's Bat-Bogey Hex is terrifyingly fast; Cho is sharp and steady; Hermione is tracking everyone's progress and quietly noting the dark shadows under Harry's eyes. Stop for Harry's choice of who to stay behind with.",
+      "branches": [
+        {
+          "intent": "Stay after to spar one more round with Ginny.",
+          "nextBeat": "map_watch",
+          "label": "Stay after to spar one more round with Ginny.",
+          "reply": "*Ginny nearly knocks your wand into the chandelier, laughing breathless and bright when you catch her wrist. \"Careful, Captain,\" she grins, not pulling back straight away.*",
+          "affection": {
+            "ginny": 1
+          },
+          "setFlags": [
+            "close_ginny"
+          ]
+        },
+        {
+          "intent": "Walk Cho back toward Ravenclaw Tower after the session.",
+          "nextBeat": "map_watch",
+          "label": "Walk Cho back toward Ravenclaw Tower.",
+          "reply": "*In the quiet staircase Cho admits she hated how last year ended. \"You're a good teacher, Harry,\" she says softly, smiling for the first time in months.*",
+          "affection": {
+            "cho": 1
+          },
+          "setFlags": [
+            "close_cho"
+          ]
+        },
+        {
+          "intent": "Stay behind with Hermione to plan the next month's drills.",
+          "nextBeat": "map_watch",
+          "label": "Stay behind with Hermione to plan the next drills.",
+          "reply": "*Hermione sits cross-legged on a cushion beside you, scribbling parchment lists—and quietly pours you a cup of pepper-up tea before you can refuse.*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "close_hermione"
+          ]
+        },
+        {
+          "intent": "Dismiss everyone promptly and pull out the Marauder's Map.",
+          "nextBeat": "map_watch",
+          "label": "Dismiss everyone early and check the Marauder's Map.",
+          "reply": "*The last footsteps fade down the corridor. You unfold the parchment before the room has even cooled, hunting for one name.*"
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Leading the D.A. this year feels nothing like last autumn. Nobody laughs when a shield charm fails—they pick themselves up and cast it again until sparks light the mirrors.*\n\n**Ginny:** \"That's three times in a row, Neville! Try hitting me before I finish the counter-hex.\"\n\n**Cho:** *catching her breath beside you* \"We're actually better than we were in fifth year, Harry. You should see your face—you haven't smiled once all night.\"\n\n**Hermione:** \"It's past eleven. Some of us have essays—and some of us have Quidditch at seven tomorrow.\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "occlumency"
+              ]
+            },
+            "text": "*Between Snape's Thursday sessions and these drills, your eyes burn from lack of sleep—yet your wand-arm has never been steadier.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "map_watch",
+      "day": 12,
+      "when": "December 1996",
+      "timeOfDay": "Night",
+      "locationId": "common-room",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Harry is obsessed with tracking Draconia on the Marauder's Map—and discovers she keeps vanishing completely into the seventh-floor Room of Requirement.",
+      "direction": "Late night in the Gryffindor common room. Harry cannot stop checking the Marauder's Map. Every few nights, Draconia's name walks to the seventh floor and vanishes clean off the parchment—the Room of Requirement, the one place the Map cannot show. Ron (distracted by Lavender) thinks Harry is obsessed; Hermione is worried about how little Harry sleeps. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Keep midnight vigils with the Map yourself until you catch what she's building.",
+          "nextBeat": "party",
+          "label": "Keep midnight vigils with the Map yourself.",
+          "reply": "*Night after night you sit by the dying coals watching her dot disappear beside Barnabas the Barmy, trying to picture what could be hidden inside that room.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "night_vigil"
+          ]
+        },
+        {
+          "intent": "Ask Ron and Hermione to take turns checking the Map so you get some sleep.",
+          "nextBeat": "party",
+          "label": "Ask Ron and Hermione to share the watch.",
+          "reply": "*Hermione looks immensely relieved, and even Ron—after groaning about Lavender wanting him downstairs—takes the parchment for the early hours.*",
+          "affection": {
+            "ron": 1,
+            "hermione": 1
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Night after night, when the fire dies to red embers, you tap the Marauder's Map and hunt for a single set of tiny ink footsteps. And night after night, Draconia Malfoy walks up to the seventh floor—and vanishes.*\n\n**Ron:** \"Maybe she's got a secret broom cupboard, mate. Give it a rest, you've been staring at that paper for two hours.\"\n\n**Hermione:** \"It's the Room of Requirement, Harry—the Map never showed it when we used it either. That means she's hiding something in there. What worries me is that you haven't slept a full night since Halloween.\"",
+        "also": [
+          {
+            "requires": {
+              "anyFlags": [
+                "y5_forgiven",
+                "y5_army",
+                "y5_mask",
+                "y5_first_kiss",
+                "y5_da",
+                "y5_spy"
+              ]
+            },
+            "text": "*You aren't watching her out of hatred. You remember the look in her eyes in Madam Malkin's mirror—and you are terrified of what happens the night whatever she's fixing finally works.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "party",
+      "day": 13,
+      "when": "December 1996",
+      "timeOfDay": "Night",
+      "locationId": "corridor",
+      "cast": [
+        {
+          "id": "snape",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "angry"
+        },
+        {
+          "id": "luna",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "At Slughorn's Christmas party, Snape catches Draconia outside in the corridor—and Harry overhears Snape mention the Unbreakable Vow he swore to her mother.",
+      "direction": "Corridor outside Slughorn's velvet-draped Christmas party (Luna came with Harry, or Ginny/Cho/Hermione are inside). Filch drags Draconia in by the ear for gatecrashing; Snape pulls her out into the dark corridor. Hiding behind a pillar, Harry hears Snape tell her he swore an Unbreakable Vow to Narcissa to protect her—and Draconia snaps that she doesn't need his help, she was chosen for this. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Hold your breath in the shadows and listen to every word.",
+          "nextBeat": "burnout",
+          "label": "Stay hidden and listen to every word.",
+          "reply": "*Snape's voice drops to a razor edge: if she fails, it falls to him. Draconia shakes him off and stalks into the dark, her shoulders shaking the moment she thinks nobody can see.*",
+          "setFlags": [
+            "heard_vow"
+          ]
+        },
+        {
+          "intent": "Step out into the torchlight so they both know you heard.",
+          "nextBeat": "burnout",
+          "label": "Step out so they know you heard.",
+          "reply": "*Draconia goes white as chalk; Snape's wand twitches and his voice slices through you—twenty points from Gryffindor for eavesdropping, and a look from Draconia full of pure panic.*",
+          "affection": {
+            "draconia": -1
+          },
+          "setFlags": [
+            "heard_vow"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Slughorn's Christmas party is all red lanterns, crystallised pineapple and Hermione fleeing McLaggen behind a curtain—until Filch hauls Draconia through the door for lurking upstairs, and Snape sweeps her out into the empty corridor.*\n\n*You slip out behind a stone pillar just in time to hear Snape pin her with his eyes.*\n\n**Snape:** \"You are being reckless, Draconia. I swore an Unbreakable Vow to your mother to protect you. Let me help you.\"\n\n**Draconia:** \"I don't need your help! He chose *me*—you just want to steal the glory, or tell him I failed!\" *Her voice cracks on the last word, thin and desperate.*"
+      }
+    },
+    {
+      "id": "burnout",
+      "day": 14,
+      "when": "January 1997",
+      "timeOfDay": "Evening",
+      "locationId": "library",
+      "cast": [
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "angry"
+        },
+        {
+          "id": "neville",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Back after Christmas, the weight of the year catches up. If Harry is leading the D.A. on top of Occlumency or midnight Map vigils, Hermione warns him he is about to collapse.",
+      "direction": "Cold January evening in the library. If Harry leads the D.A. AND keeps up Snape's Occlumency (or leads the D.A. AND keeps solo midnight Map vigils), his hands are shaking and he nearly blacks out on the stairs. Hermione corners him with Neville: he MUST drop one load or he will collapse. Refusing to drop anything triggers bad_collapse. Otherwise Harry is weary but steady, and prepares for his meeting with Dumbledore. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Hand the D.A. over to Neville so you can keep up Occlumency and Dumbledore's lessons.",
+          "nextBeat": "tell_dumbledore",
+          "label": "Hand the D.A. over to Neville so you can breathe.",
+          "reply": "*Neville squeezes your shoulder without a flicker of hesitation. \"I've got it, Harry. Go get some sleep.\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "stepped_back_da"
+          ],
+          "requires": {
+            "flags": [
+              "lead_da",
+              "occlumency"
+            ]
+          }
+        },
+        {
+          "intent": "Stop Snape's Occlumency sessions and keep leading the D.A.",
+          "nextBeat": "tell_dumbledore",
+          "label": "Drop Snape's Occlumency lessons and keep the D.A.",
+          "reply": "*Hermione sighs, unhappy about Occlumency yet relieved you chose something. \"At least you'll sleep on Thursdays now.\"*",
+          "setFlags": [
+            "dropped_occlumency"
+          ],
+          "requires": {
+            "flags": [
+              "lead_da",
+              "occlumency"
+            ]
+          }
+        },
+        {
+          "intent": "Refuse to drop anything—keep leading the D.A., Occlumency, Quidditch and the Map.",
+          "nextBeat": "bad_collapse",
+          "label": "Refuse to drop anything—you can handle all of it.",
+          "reply": "*You shove your books into your bag and tell Hermione you don't have time to rest. Three weeks later, on the seventh-floor landing, the stone floor rises up to meet you.*",
+          "requires": {
+            "flags": [
+              "lead_da",
+              "occlumency"
+            ]
+          }
+        },
+        {
+          "intent": "Cut back the midnight Map vigils and let Ron and Neville share the watch.",
+          "nextBeat": "tell_dumbledore",
+          "label": "Cut back your midnight vigils and share the watch.",
+          "reply": "*Hermione finally sits back. \"Good. You're no use to anyone—not even Malfoy—if you pass out on the stairs.\"*",
+          "affection": {
+            "hermione": 1,
+            "ron": 1
+          },
+          "requires": {
+            "flags": [
+              "lead_da",
+              "night_vigil"
+            ],
+            "notFlags": [
+              "occlumency"
+            ]
+          }
+        },
+        {
+          "intent": "Push through both—run extra D.A. drills and keep every night watch yourself.",
+          "nextBeat": "bad_collapse",
+          "label": "Keep every D.A. drill and every night watch yourself.",
+          "reply": "*You tell yourself you've survived worse than losing sleep. Three weeks later, halfway down the marble stairs, your knees simply give out.*",
+          "requires": {
+            "flags": [
+              "lead_da",
+              "night_vigil"
+            ],
+            "notFlags": [
+              "occlumency"
+            ]
+          }
+        },
+        {
+          "intent": "Thank Neville for running the D.A. and head up to Dumbledore's office.",
+          "nextBeat": "tell_dumbledore",
+          "label": "Thank Neville for carrying the D.A. and go to Dumbledore.",
+          "reply": "*\"Everyone's holding their own, Harry,\" Neville says proudly. \"You look after whatever Dumbledore's showing you.\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "requires": {
+            "flags": [
+              "neville_da"
+            ]
+          }
+        },
+        {
+          "intent": "Promise Hermione you won't overdo it and head up to Dumbledore's office.",
+          "nextBeat": "tell_dumbledore",
+          "label": "Promise Hermione you'll pace yourself and go to Dumbledore.",
+          "reply": "*Hermione nods, still watchful. \"Good—because Dumbledore's owl just came, and you'll need a clear head.\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "requires": {
+            "flags": [
+              "lead_da"
+            ],
+            "notFlags": [
+              "occlumency",
+              "night_vigil"
+            ]
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*January rain lashes the library windows. Between Dumbledore's memories, Quidditch captaincy and watching the seventh floor on the Map, the term feels coiled tight as a spring.*\n\n**Hermione:** \"Dumbledore's owl just arrived—another lesson tonight. Tell him what you heard Snape say at the party, Harry.\"",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "lead_da",
+                "occlumency"
+              ]
+            },
+            "speaker": "hermione",
+            "emotion": "angry",
+            "text": "*Your ink bottle tips across your parchment because your fingers simply forgot to hold it. Leading the D.A., enduring Snape's Occlumency, captaining Quidditch and watching the Map every night have hollowed you out to bone.*\n\n**Hermione:** \"Stop it, Harry! You nearly fainted on the stairs before lunch. You cannot run the D.A. AND let Snape tear into your head every week AND never sleep. Drop one of them tonight—Neville is right here—or you're going to collapse before spring!\""
+          },
+          {
+            "requires": {
+              "flags": [
+                "lead_da",
+                "night_vigil"
+              ],
+              "notFlags": [
+                "occlumency"
+              ]
+            },
+            "speaker": "hermione",
+            "emotion": "angry",
+            "text": "*Your eyes blur twice over the same line of Charms notes. Running D.A. drills, Quidditch practice and solo midnight vigils over the Marauder's Map have left your hands shaking.*\n\n**Hermione:** \"Harry, look at yourself. You haven't slept four hours in a fortnight. Hand off the night watches or step back from the D.A.—if you keep pushing like this, you're going to drop on your face.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "tell_dumbledore",
+      "day": 15,
+      "when": "January 1997",
+      "timeOfDay": "Night",
+      "locationId": "office",
+      "cast": [
+        {
+          "id": "dumbledore",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Harry tells Dumbledore about Draconia's plot and Snape's Vow. Dumbledore shows Slughorn's tampered Horcrux memory—and tells Harry he must let Draconia proceed, or her parents will be murdered as hostages.",
+      "direction": "Dumbledore's office at night. Dumbledore shows Harry Slughorn's clumsy, fogged-over memory of young Tom Riddle asking about a dark magic term, and tasks Harry with winning the true memory from Slughorn. Harry tells Dumbledore everything about Draconia—Borgin and Burkes, the Room of Requirement, the Unbreakable Vow. Dumbledore's face grows grave: he already knows, and he tells Harry plainly to let her proceed—Voldemort holds Narcissa at Malfoy Manor and Lucius in Azkaban as hostages, and moving openly against Draconia will get them both killed. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Swallow your anger, agree to let her proceed for her parents' sake, and focus on Slughorn's memory.",
+          "nextBeat": "mead",
+          "label": "Agree to hold back for her parents' sake, and go after Slughorn's memory.",
+          "reply": "*Dumbledore's gaze softens with rare gratitude. \"It takes a braver heart to wait than to strike, Harry. Win Horace's memory—and keep your eyes open.\"*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "heard_hostages"
+          ]
+        },
+        {
+          "intent": "Argue that letting her carry on will get someone at Hogwarts killed.",
+          "nextBeat": "mead",
+          "label": "Argue that someone at Hogwarts is going to get killed.",
+          "reply": "*\"I am watching the castle more closely than you know, Harry,\" Dumbledore says quietly, his blackened hand resting on the Pensieve. \"Do not force her into a corner where Voldemort decides her family is no longer worth sparing.\"*",
+          "setFlags": [
+            "heard_hostages",
+            "argued_dumbledore"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "dumbledore",
+        "emotion": "neutral",
+        "text": "*Inside the Pensieve, Slughorn's memory clouds over in thick white fog the instant sixteen-year-old Tom Riddle asks a forbidden question. Dumbledore lifts his blackened hand from the bowl.*\n\n**Dumbledore:** \"Horace altered his own memory out of shame. You, Harry, must persuade him to give us the truth—everything depends on it.\"\n\n*You blurt out everything else instead: Borgin and Burkes, the vanishing dot on the seventh floor, Snape's Unbreakable Vow. Dumbledore does not look surprised. He looks old.*\n\n**Dumbledore:** \"I know, Harry. And you must let her proceed. Her mother is a hostage in her own drawing room, and her father sits within Voldemort's reach. If we arrest Draconia or expose her openly, Voldemort will kill them both before sunrise.\""
+      }
+    },
+    {
+      "id": "mead",
+      "day": 16,
+      "when": "March 1997",
+      "timeOfDay": "Afternoon",
+      "locationId": "hospital-wing",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "sad"
+        },
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "sad"
+        },
+        {
+          "id": "ginny",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "On his birthday, Ron drinks poisoned oak-matured mead in Slughorn's office; Harry saves his life with a bezoar from the Half-Blood Prince's book.",
+      "direction": "The hospital wing. Ron is pale and recovering in bed—Slughorn opened a bottle of poisoned oak-matured mead meant as a gift for Dumbledore, and Harry saved Ron's life only by jamming a bezoar down his throat (from the Prince's margin note). Hermione is shaken and grateful (her feud with Ron melts away). If 'shared_book', Harry remembers Draconia quietly pushing a bezoar stone across the dungeon floor beside his stool days earlier—confirming she is sabotaging her own attempts so nobody dies. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Stay beside Ron's bed with Hermione and Ginny until he wakes.",
+          "nextBeat": "felix",
+          "label": "Stay beside Ron's bed with Hermione and Ginny.",
+          "reply": "*Hermione's hand stays tight round Ron's wrist; Ginny sits on the foot of your chair and says quietly that if you hadn't kept that wretched book, Ron would be dead.*",
+          "affection": {
+            "ron": 1,
+            "hermione": 1
+          }
+        },
+        {
+          "intent": "Wait until Ron is breathing easy, then walk straight up to the seventh floor.",
+          "nextBeat": "felix",
+          "label": "Once Ron is safe, go check the seventh floor.",
+          "reply": "*The corridor outside Barnabas the Barmy is empty, save for a single pale thread caught on the stone wainscot. She is running out of time—and so are you.*"
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Ron's seventeenth birthday nearly ended on Slughorn's rug. One swallow of oak-matured mead meant for Dumbledore, and he went rigid and blue—until you remembered the scribbled line in the Half-Blood Prince's margin and shoved a bezoar down his throat.*\n\n*Now he sleeps pale against the hospital pillows, Hermione's fingers locked around his hand, all their winter quarrels gone in an instant.*\n\n**Hermione:** *voice trembling* \"Thank goodness you remembered that note, Harry. Even if I hate that book—thank goodness.\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "shared_book"
+              ]
+            },
+            "text": "*Only later, reaching into your pocket, do you remember where that exact bezoar came from: three days ago in Potions, Draconia walked past your table without looking at you and dropped it straight beside your satchel.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "felix",
+      "day": 17,
+      "when": "March 1997",
+      "timeOfDay": "Night",
+      "locationId": "woods",
+      "cast": [
+        {
+          "id": "hagrid",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "dumbledore",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Harry takes Felix Felicis, attends Aragog's funeral with Hagrid and Slughorn, wins the true memory of seven Horcruxes, and decides who will get the rest of the Liquid Luck.",
+      "direction": "Dusk by Hagrid's hut, then Dumbledore's Pensieve. Harry drinks a swallow of Felix Felicis; guided by golden luck, he crosses paths with Slughorn, attends Aragog's funeral, and persuades a tearful Slughorn to surrender the true memory: Voldemort split his soul into seven pieces—Horcruxes (the Year Two diary and the cursed ring are already destroyed; four remain plus Voldemort himself). Harry still has half the phial of Liquid Luck left. Stop for Harry's choice on how he plans to use the rest of the Felix Felicis.",
+      "branches": [
+        {
+          "intent": "Plan to leave the remaining drops with Ron, Hermione and Ginny to keep them safe.",
+          "nextBeat": "bathroom",
+          "label": "Save the rest for Ron, Hermione and Ginny.",
+          "reply": "*When the night comes and you have to leave the castle with Dumbledore, at least the people watching your back will have luck on their side.*",
+          "affection": {
+            "ron": 1,
+            "ginny": 1
+          },
+          "setFlags": [
+            "felix_trio"
+          ]
+        },
+        {
+          "intent": "Plan to leave the remaining drops with Neville and the D.A. to guard the seventh floor.",
+          "nextBeat": "bathroom",
+          "label": "Save the rest for Neville and the D.A.",
+          "reply": "*If the Room of Requirement ever opens from the inside, Neville's people will be the first ones in the corridor—and they'll need every drop of luck you have.*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "felix_da"
+          ]
+        },
+        {
+          "intent": "Keep a drop aside in case Draconia—or her family—needs a miracle to get out.",
+          "nextBeat": "bathroom",
+          "label": "Keep a drop aside in case Draconia needs a way out.",
+          "reply": "*You slip the tiny glowing bottle back inside your coat. If Dumbledore is right about her parents, she is going to need more than courage before June.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "felix_draconia"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*One swallow of Felix Felicis, and the whole evening clicks into place like a lock turning. You walk down to Hagrid's hut with Slughorn in tow for old Aragog's burial, and over empty bottles Slughorn finally weeps and draws a gleaming silver thread from his temple.*\n\n*An hour later you watch the real memory in Dumbledore's office: sixteen-year-old Tom Riddle asking about making not one Horcrux, but seven. The diary from second year was one; the ring that blackened Dumbledore's hand was another.*\n\n**Dumbledore:** \"Four pieces of his soul remain hidden, Harry. When I find the next one, you shall come with me.\" *In your pocket, half the tiny phial of Liquid Luck still glows warm.*"
+      }
+    },
+    {
+      "id": "bathroom",
+      "day": 18,
+      "when": "April 1997",
+      "timeOfDay": "Afternoon",
+      "locationId": "girls-bathroom",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Harry finds Draconia weeping alone in Moaning Myrtle's bathroom. Whether he pockets his wand, disarms her, or casts Sectumsempra decides her fate.",
+      "direction": "Moaning Myrtle's damp stone bathroom. Harry tracks Draconia on the Map and finds her gripping a cracked porcelain sink, crying silently—she says she can't do it, it isn't working, and if she doesn't finish soon he'll kill them all. She sees Harry in the mirror and spins round with her wand up. THREE-WAY PIVOT: (1) With high trust (draconia >= 5) AND (shared_book OR occlumency), Harry can pocket his wand and refuse to fight -> she breaks down, shows him the Dark Mark, and confesses the Vanishing Cabinet & her parents ('shared_secret', goes to 'conspire'). (2) Disarm her cleanly ('disarmed_her' -> she bolts without confessing, goes to 'spring_moment'). (3) Cast the Prince's spell Sectumsempra ('cut_her' -> terrible blood on the flooded tile, Snape heals her, permanently locks out joining Harry, goes to 'spring_moment'). Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Pocket your wand, step into the doorway unarmed, and tell her you know about her parents.",
+          "nextBeat": "conspire",
+          "label": "Pocket your wand and tell her you know about her parents.",
+          "reply": "*Her wand shakes violently, aimed straight at your chest—then drops an inch, and another. She sinks against the cold porcelain, pushes back her left sleeve to show the black skull burned into her skin, and tells you everything: the Vanishing Cabinet, the Death Eaters, her mother at the Manor, her father in Azkaban.*",
+          "affection": {
+            "draconia": 2
+          },
+          "setFlags": [
+            "shared_secret"
+          ],
+          "requires": {
+            "anyFlags": [
+              "shared_book",
+              "occlumency"
+            ],
+            "minAffection": {
+              "draconia": 5
+            }
+          }
+        },
+        {
+          "intent": "Keep your head and disarm her cleanly before a curse lands.",
+          "nextBeat": "spring_moment",
+          "label": "Keep your head and disarm her cleanly.",
+          "reply": "*Her wand flies across the flooded floor. For one second she stares at you as if waiting for a blow; when none comes, she snatches it back, wipes her face on her sleeve, and flees without giving up a single word.*",
+          "setFlags": [
+            "disarmed_her"
+          ]
+        },
+        {
+          "intent": "Slash back in panic with the Prince's spell: Sectumsempra.",
+          "nextBeat": "spring_moment",
+          "label": "Cast the Prince's spell—Sectumsempra.",
+          "reply": "*Invisible blades tear across her robes and she drops into the flooded tiles, crimson spreading fast through the water. You drop to your knees in horror before Snape bursts through the door chanting a dark song to knit her skin—and when her eyes open, there is nothing left in them but terror of you. That night you hide the Prince's book in the Room of Requirement.*",
+          "affection": {
+            "draconia": -3
+          },
+          "setFlags": [
+            "cut_her"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "draconia",
+        "emotion": "sad",
+        "text": "*You follow her dot on the Map to the second-floor bathroom. Inside, water drips from broken taps onto flooded tiles. Draconia is gripping the edge of a cracked sink, shoulders shaking, tears cutting pale tracks down her thin face.*\n\n**Draconia:** *to the empty mirror, voice breaking* \"I can't do it... it won't mend... and if I don't, he'll kill them both—\"\n\n*She sees your reflection in the spotted glass. In half a second her face goes wild with shame and terror, and her wand whips round at your throat.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "warned_sectumsempra"
+              ]
+            },
+            "text": "*Her warning from the library flashes back into your mind: Don't cast what you find in here without knowing what it cuts.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "occlumency"
+              ],
+              "notFlags": [
+                "warned_sectumsempra"
+              ]
+            },
+            "text": "*Months of Snape's Occlumency steady your pulse—you feel the hot surge of panic, and hold it back.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conspire",
+      "day": 19,
+      "when": "May 1997",
+      "timeOfDay": "Night",
+      "locationId": "office",
+      "cast": [
+        {
+          "id": "dumbledore",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "shy"
+        }
+      ],
+      "summary": "Harry brings Draconia to Dumbledore's office at night. Together they plan a secret Order extraction to spirit Narcissa from Malfoy Manor and Lucius from Azkaban before the attack.",
+      "direction": "Dumbledore's office after midnight. Draconia—pale and terrified, yet standing beside Harry—confesses the Vanishing Cabinet and the night the Death Eaters expect passage. Dumbledore gently reveals that his blackened hand is already fatal and his time is measured in weeks. Because she has come to him willingly, he sets an Order plan in motion: Kingsley Shacklebolt and Order allies (plus Cedric Diggory if 'y5_y4_cedric_lived') will extract Narcissa from Malfoy Manor by Portkey AND quietly relocate Lucius out of Azkaban into the same Fidelius-hidden safehouse hours before the Cabinet opens. Draconia must still play her part until the signal so Snape keeps Voldemort's trust. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Agree to Dumbledore's extraction plan and swear you'll be waiting when the signal comes.",
+          "nextBeat": "spring_moment",
+          "label": "Agree to Dumbledore's plan and swear to get her parents out first.",
+          "reply": "*Draconia looks from Dumbledore's dead hand to your face, and for the first time since June her breathing comes steady. \"Get them out,\" she whispers. \"Get my mother and father out, and I'll never go back to him.\"*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "parents_safe"
+          ]
+        },
+        {
+          "intent": "Insist Dumbledore sends word the instant both parents are under Fidelius before you leave for the Horcrux.",
+          "nextBeat": "spring_moment",
+          "label": "Make Dumbledore promise proof both parents are safe before the attack.",
+          "reply": "*\"You have my word, Harry,\" Dumbledore says quietly. \"Kingsley will send a silver lynx the moment both Lucius and Narcissa cross the threshold.\" Draconia's fingers brush yours under the desk.*",
+          "affection": {
+            "draconia": 1,
+            "hermione": 1
+          },
+          "setFlags": [
+            "parents_safe"
+          ]
+        }
+      ],
+      "script": {
+        "speaker": "dumbledore",
+        "emotion": "neutral",
+        "text": "*At midnight you bring Draconia up the stone spiral beneath your Cloak. She stands in front of Dumbledore's desk stiff as a prisoner until he sets a cup of warm tea before her with his uninjured left hand.*\n\n**Dumbledore:** \"You have been braver than you know, Draconia. My own days are already numbered—do not look so stricken, Harry, this curse cannot be stayed forever. Now that you have trusted us, we can move.\"\n\n*He outlines the plan in a low voice: the afternoon before the Cabinet opens, Kingsley Shacklebolt and the Order will pull Narcissa from Malfoy Manor by Portkey, and quietly transfer Lucius out of Azkaban through Ministry contacts before Voldemort's breakout—uniting them both under a Fidelius Charm where no Death Eater can touch them.*\n\n**Draconia:** *voice unsteady* \"Both of them? Even Father?\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "y5_y4_cedric_lived"
+              ]
+            },
+            "text": "**Dumbledore:** *\"And young Cedric Diggory has already volunteered to hold the safehouse perimeter. He told me he owed you a debt from fourth year.\"* *Draconia stares down at her teacup, her throat working silently.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "felix_draconia"
+              ]
+            },
+            "text": "*You set the tiny phial of remaining Felix Felicis on Dumbledore's desk for the extraction team. Dumbledore's eyebrows lift in quiet approval.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spring_moment",
+      "day": 20,
+      "when": "May 1997",
+      "timeOfDay": "Evening",
+      "locationId": "common-room",
+      "cast": [
+        {
+          "id": "ginny",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "happy"
+        },
+        {
+          "id": "cho",
+          "slot": "right",
+          "emotion": "happy"
+        }
+      ],
+      "summary": "After the Quidditch Cup (or Snape's detentions if Harry cast Sectumsempra), Harry has one quiet spring evening before the storm breaks—deciding where his heart stands.",
+      "direction": "Warm May evening at Hogwarts, Gryffindor celebrating the Quidditch Cup (if 'cut_her', Harry missed the match in Snape's detention and walks in afterwards). A brief, golden breath of normal youth before the Cave. Harry can share a moment with Ginny (canon kiss), Cho (if close), Hermione (quiet bond), or keep his heart waiting for Draconia. If Harry kisses Ginny or Cho while Draconia's trust is high, Draconia glimpses them from across the hall/courtyard and turns away silently. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Kiss Ginny in the middle of the roaring common room.",
+          "nextBeat": "cave",
+          "label": "Kiss Ginny while the whole common room cheers.",
+          "reply": "*The room erupts—even Ron blinks twice and gives a wry nod. For one golden evening the war stays outside the portrait hole.*",
+          "affection": {
+            "ginny": 1
+          },
+          "setFlags": [
+            "dating_ginny"
+          ]
+        },
+        {
+          "intent": "Slip out onto the courtyard steps and hold Cho's hand.",
+          "nextBeat": "cave",
+          "label": "Slip out to the courtyard steps with Cho.",
+          "reply": "*\"No ghosts tonight,\" Cho murmurs, leaning her shoulder against yours as the May wind moves through the grass. \"Just us.\"*",
+          "affection": {
+            "cho": 1
+          },
+          "setFlags": [
+            "dating_cho"
+          ],
+          "requires": {
+            "minAffection": {
+              "cho": 1
+            }
+          }
+        },
+        {
+          "intent": "Walk down by the lake at dusk with Hermione, just the two of you.",
+          "nextBeat": "cave",
+          "label": "Walk down by the lake with Hermione.",
+          "reply": "*Hermione links her arm through yours without saying a word. \"Whatever Dumbledore finds next, Harry, you're not going alone.\"*",
+          "affection": {
+            "hermione": 1
+          },
+          "setFlags": [
+            "close_to_hermione"
+          ]
+        },
+        {
+          "intent": "Slip away to the quiet parapet and wait—your mind is still on Draconia.",
+          "nextBeat": "cave",
+          "label": "Slip away alone—you're still waiting for Draconia.",
+          "reply": "*The castle towers stand dark against the violet sky. Whether she comes through this night beside you or not, you know where your heart has been since fifth year.*",
+          "affection": {
+            "draconia": 1
+          },
+          "setFlags": [
+            "waited_draconia"
+          ],
+          "requires": {
+            "notFlags": [
+              "cut_her"
+            ]
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*May arrives warm and golden, smelling of cut grass and lake water. Gryffindor has won the Quidditch Cup, Butterbeer foam hits the common-room ceiling, and Ginny comes running straight through the crowd toward you, hair bright as fire.*\n\n*Near the hearth, Hermione smiles warmly over a goblet; out on the landing earlier, Cho wished you luck with a quiet, lingering look. For one last evening, Hogwarts feels like a school instead of a fortress.*",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "cut_her"
+              ]
+            },
+            "speaker": "narrator",
+            "emotion": "sad",
+            "text": "*You spent the final Quidditch match copying old misdeeds in Snape's dungeon while Ginny caught the Snitch in your place. When you climb through the portrait hole, the common room is already roaring in celebration, and Ginny runs straight over to grab your hands—though you still cannot scrub the memory of red water on bathroom tiles out of your head.*"
+          }
+        ],
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "y5_first_kiss"
+              ],
+              "notFlags": [
+                "cut_her"
+              ]
+            },
+            "text": "*Yet when the noise dips, you still remember a quiet staircase in March last year, and pale fingers brushing yours.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "parents_safe"
+              ]
+            },
+            "text": "*Beneath the laughter, your pulse counts the days until Dumbledore's signal—and Kingsley's silver lynx.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cave",
+      "day": 21,
+      "when": "June 1997",
+      "timeOfDay": "Night",
+      "locationId": "cave",
+      "cast": [
+        {
+          "id": "dumbledore",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Dumbledore takes Harry to a black sea cave to claim a Horcrux locket. As Dumbledore drinks the emerald potion of despair, Inferi rise from the lake.",
+      "direction": "June night. Before leaving the castle, Harry warned Ron, Hermione, Ginny and Neville to watch the seventh floor (passing on the remaining Felix Felicis). In the vast sea cave, a green-lit island holds a stone basin over a black lake full of Inferi. Dumbledore makes Harry swear to keep pouring the potion no matter how he begs. Dumbledore weeps and pleads to stop while pale hands break the surface of the water. Keeping your promise and raising a ring of fire gets them back to Hogsmeade -> tower. Stopping and trying to carry him without emptying the basin -> bad_cave. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Keep your promise, pour the last goblet, grab the locket, and whip a ring of fire against the Inferi.",
+          "nextBeat": "tower",
+          "label": "Force the last goblet, take the locket, and raise a ring of fire.",
+          "reply": "*Hands dripping cold lake water claw at your sleeves until flames roar up around the island. Supporting a half-conscious Dumbledore by the shoulder, you snatch the heavy gold locket and Apparate straight into Hogsmeade—where a green skull burns in the sky above the Astronomy Tower.*"
+        },
+        {
+          "intent": "Stop pouring—you can't torture him like this; try to haul him back to the boat without the locket.",
+          "nextBeat": "bad_cave",
+          "label": "Stop pouring and try to carry Dumbledore back to the boat.",
+          "reply": "*The moment you turn away from the basin to lift him, the crystal goblet shatters and the dark lake erupts with cold white hands.*"
+        }
+      ],
+      "script": {
+        "speaker": "dumbledore",
+        "emotion": "neutral",
+        "text": "*Before leaving the castle, you warned Ron, Hermione, Ginny and Neville to watch the seventh floor and pressed the remaining drops of Liquid Luck into their hands. Now waves thunder against black cliffs, and a glowing emerald basin waits on a stone island in the middle of a dead underground lake.*\n\n*Halfway through the potion, Dumbledore drops to his knees, weeping in torment, begging you to stop—while pale, dead shapes begin rising silently from the black water around the rock.*\n\n**Dumbledore:** *hoarse, broken* \"Don't make me—please, Harry—stop—\"",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "parents_safe"
+              ]
+            },
+            "text": "*Just before you Apparated from the castle gates, a silver lynx bounded silently out of the mist and vanished at Dumbledore's feet: both Lucius and Narcissa were already behind the Fidelius Charm.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tower",
+      "day": 21,
+      "when": "June 1997",
+      "timeOfDay": "Night",
+      "locationId": "astronomy-tower",
+      "cast": [
+        {
+          "id": "dumbledore",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "sad"
+        },
+        {
+          "id": "snape",
+          "slot": "right",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Beneath the Dark Mark on the Astronomy Tower, Draconia disarms Dumbledore and cannot kill him. Death Eaters burst in, and Snape kills Dumbledore.",
+      "direction": "The Astronomy Tower ramparts under the green glow of the Dark Mark. Dumbledore immobilizes Harry silently under the Cloak as Draconia bursts through the door and disarms him. She cannot kill him: on 'parents_safe', Dumbledore quietly confirms both her parents are safe under Fidelius and her wand drops; without 'parents_safe', she whispers in terror that Voldemort will kill her mother as her wand dips anyway. Death Eaters surge up the stairs, then Snape arrives. Dumbledore pleads 'Severus, please...' and Snape casts the Killing Curse, sending Dumbledore over the parapet. Snape kills Dumbledore on every path. Stop for Harry's reaction as the binding snaps.",
+      "branches": [
+        {
+          "intent": "As the freezing charm breaks, tear off the Cloak and sprint down the stairs after Snape.",
+          "nextBeat": "chase_alone",
+          "label": "Tear off the Cloak and run after Snape into the smoke.",
+          "reply": "*The instant Dumbledore falls, your limbs unlock. You fling the Cloak aside and race down the spiral stairs into a corridor lit with green and red sparks.*",
+          "requires": {
+            "flags": [
+              "parents_safe"
+            ]
+          }
+        },
+        {
+          "intent": "As the freezing charm breaks, tear off the Cloak and sprint down the stairs after them.",
+          "nextBeat": "chase",
+          "label": "Tear off the Cloak and run after them into the smoke.",
+          "reply": "*The instant Dumbledore falls, your limbs unlock. You fling the Cloak aside and race down the spiral stairs into a corridor lit with green and red sparks.*",
+          "requires": {
+            "notFlags": [
+              "parents_safe"
+            ]
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*You fly to the tallest ramparts on borrowed brooms. Before you can draw, footsteps pound up the spiral stairs—Dumbledore freezes you silently under the Cloak, and Draconia bursts out onto the stone, wand raised and trembling.*\n\n*She disarms him, her face ghost-white under the green glare of the Dark Mark. Dumbledore stands empty-handed and calm, offering to hide her and her family tonight. Her wand dips lower and lower.*\n\n**Draconia:** *choking* \"He's in my house—he'll kill my mother—\"\n\n*Heavy boots crash up the stairwell. Death Eaters crowd the parapet, jeering at her to finish it—and then Snape steps through them, face carved out of stone.*\n\n**Dumbledore:** *softly, eyes fixed only on Snape* \"Severus... please...\"\n\n*A jet of green light tears the night apart. Dumbledore lifts into the air and falls backward over the battlements.*",
+        "variants": [
+          {
+            "requires": {
+              "flags": [
+                "parents_safe"
+              ]
+            },
+            "speaker": "narrator",
+            "emotion": "sad",
+            "text": "*On the ramparts beneath the green skull, Dumbledore freezes you under the Cloak just as Draconia bursts out of the stairwell and disarms him. Her chest heaves; she stares at him in silent plea.*\n\n**Dumbledore:** *very softly, so only the three of you hear* \"The lynx came, Draconia. Both your mother and your father are safe under Fidelius. You are free.\"\n\n*A sob breaks out of her throat and her wand drops to her side. Then Death Eaters surge up the stairs—and behind them comes Snape, eyes dark and unreadable.*\n\n**Dumbledore:** *gently* \"Severus... please...\"\n\n*Green light splits the ramparts. Dumbledore falls backward into the night. In the smoke, Snape grabs for Draconia's sleeve—and she wrenches her arm free, ducking back toward the castle stairs instead of following him.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chase",
+      "day": 21,
+      "when": "June 1997",
+      "timeOfDay": "Night",
+      "locationId": "woods",
+      "cast": [
+        {
+          "id": "snape",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Across the burning grounds, Harry chases Snape and Draconia toward the gates, and learns Snape is the Half-Blood Prince.",
+      "direction": "The dark grounds below Hogwarts, Hagrid's hut blazing orange behind them. Harry chases Snape and a pale, trembling Draconia toward the gates, throwing hexes Snape effortlessly parries—until Snape reveals he is the Half-Blood Prince, seizes Draconia's arm, and Disapparates beyond the gates. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Stumble back toward the crowd gathering beneath the Astronomy Tower.",
+          "nextBeat": "funeral_without",
+          "label": "Walk back toward the Astronomy Tower.",
+          "reply": "*The gates clang shut behind the black swirl of Disapparition. Beneath the tallest tower, hundreds of raised wands push back the dark.*"
+        }
+      ],
+      "script": {
+        "speaker": "snape",
+        "emotion": "neutral",
+        "text": "*Hagrid's hut burns orange against the trees. You sprint across the wet grass, hurling hex after hex at Snape's flying cloak while he shoves a pale, stumbling Draconia ahead of him toward the gates.*\n\n*Every spell you think of, he knocks aside before it leaves your lips—even the Prince's curse.*\n\n**Snape:** \"You dare use my own spells against me, Potter? I am the Half-Blood Prince!\" *At the gate, Draconia looks back over her shoulder once—her face lit by firelight, eyes wide and lost—before Snape seizes her arm and they vanish into the dark.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "occlumency"
+              ]
+            },
+            "text": "*For the first time, your mind does not crack wide open under his gaze—long enough to see that his eyes are not triumphant at all, only hollowed out with agony.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "felix_da"
+              ]
+            },
+            "text": "*Behind you in the castle, Neville's D.A. held the seventh-floor corridor without losing a single student—every curse seemed to miss them by an inch.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "felix_trio"
+              ]
+            },
+            "text": "*Back at the doors, Ron, Hermione and Ginny stumble out bruised and breathless—every Killing Curse in the corridor skimmed harmlessly past them.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chase_alone",
+      "day": 21,
+      "when": "June 1997",
+      "timeOfDay": "Night",
+      "locationId": "woods",
+      "cast": [
+        {
+          "id": "snape",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Across the burning grounds, Harry chases Snape alone while Draconia stays inside the castle with the Order, and learns Snape is the Half-Blood Prince.",
+      "direction": "The dark grounds below Hogwarts, Hagrid's hut blazing orange behind them. Draconia broke away on the stairs and stayed inside the castle with McGonagall and the Order; Snape flees alone toward the gates. He knocks every spell aside and reveals he is the Half-Blood Prince—with one brief, unreadable glance back at the castle doors where Draconia did not follow him—before Disapparating. Stop for Harry's choice.",
+      "branches": [
+        {
+          "intent": "Stumble back toward the crowd gathering beneath the Astronomy Tower.",
+          "nextBeat": "funeral",
+          "label": "Walk back toward the Astronomy Tower.",
+          "reply": "*The gates clang shut behind the black swirl of Disapparition. Beneath the tallest tower, hundreds of raised wands push back the dark.*"
+        }
+      ],
+      "script": {
+        "speaker": "snape",
+        "emotion": "neutral",
+        "text": "*Hagrid's hut burns orange against the trees as you sprint after Snape across the dark lawn. Draconia is not beside him—she broke away on the stairs and stayed inside the castle with McGonagall and the Order.*\n\n*Snape turns at the gates and knocks every hex from your wand with effortless precision.*\n\n**Snape:** \"You dare use my own spells against me, Potter? I am the Half-Blood Prince!\" *For half a heartbeat, glancing back toward the castle doors where Draconia did not follow him, something fierce and unreadable flashes across his face. Then he turns past the boundary and vanishes.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "occlumency"
+              ]
+            },
+            "text": "*For the first time, your mind does not crack wide open under his gaze—long enough to see that his eyes are not triumphant at all, only hollowed out with agony.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "felix_da"
+              ]
+            },
+            "text": "*Behind you in the castle, Neville's D.A. held the seventh-floor corridor without losing a single student—every curse seemed to miss them by an inch.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "felix_trio"
+              ]
+            },
+            "text": "*Back at the doors, Ron, Hermione and Ginny stumble out bruised and breathless—every Killing Curse in the corridor skimmed harmlessly past them.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "funeral",
+      "day": 22,
+      "when": "June 1997",
+      "timeOfDay": "Afternoon",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "sad"
+        },
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "sad"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Beside Dumbledore's white tomb by the lake, Harry learns the locket is a fake signed R.A.B. and decides whether Draconia joins the Horcrux Hunt or stays hidden with her parents.",
+      "direction": "Bright, heartbreaking June afternoon by the black lake. Dumbledore lies in a white marble tomb. Inside the locket from the cave is only a folded note signed R.A.B. Harry tells Ron and Hermione he will hunt the Horcruxes instead of returning for seventh year. Draconia waits quietly at the edge of the trees with Kingsley ready to escort her to her parents' Fidelius safehouse. With a carried Year Five bond and high trust (>= 7), Harry can ask her to join the Horcrux Hunt (end_hunt) or stay hidden with her parents (end_hidden). Stop for the final choice.",
+      "branches": [
+        {
+          "intent": "Ask Draconia to come with you, Ron and Hermione on the Horcrux Hunt.",
+          "nextBeat": "end_hunt",
+          "label": "Tell her to pack a bag—she comes with you on the Horcrux Hunt.",
+          "reply": "*Ron blinks, Hermione's eyes narrow for one second before she nods firmly, and Draconia lifts the dark canvas rucksack already waiting at her feet.*",
+          "requires": {
+            "anyFlags": [
+              "y5_forgiven",
+              "y5_army",
+              "y5_mask",
+              "y5_first_kiss",
+              "y5_da",
+              "y5_spy"
+            ],
+            "minAffection": {
+              "draconia": 7
+            }
+          }
+        },
+        {
+          "intent": "Ask Draconia to go with the Order escort and stay hidden with her parents under Fidelius.",
+          "nextBeat": "end_hidden",
+          "label": "Ask her to stay hidden with her parents under Fidelius.",
+          "reply": "*Her eyes shine bright and angry for a second before she nods. \"Don't die out there, Harry,\" she says softly, and turns toward the Order escort.*"
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*White marble shines beside the dark lake where Dumbledore rests. Inside the locket you pulled from the emerald basin lies nothing but a folded note signed R.A.B.—someone beat you to it.*\n\n*You tell Ron and Hermione you are not coming back for seventh year. You have Horcruxes to hunt, and a war to end.*\n\n**Hermione:** \"We're coming with you, Harry. Don't even try to argue.\"\n\n**Ron:** \"Where you go, we go. Simple as that.\"\n\n*A little way back among the beech trees, Draconia stands in a plain dark travelling cloak, her left sleeve buttoned to the wrist. Kingsley waits at the gate to take her to her parents' safehouse—unless you ask her not to go.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "dating_ginny"
+              ]
+            },
+            "text": "*Earlier, by the edge of the crowd, Ginny met your eyes steadily when you told her you had to leave. She didn't cry—she just made you promise to come back.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "dating_cho"
+              ]
+            },
+            "text": "*Before leaving the grounds, Cho pressed a small folded charm into your palm and kissed your cheek without a word.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "y5_y4_cedric_lived"
+              ]
+            },
+            "text": "*Near the edge of the Order row, Cedric Diggory catches your eye and gives a single grave nod—ready for whatever comes next.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "funeral_without",
+      "day": 22,
+      "when": "June 1997",
+      "timeOfDay": "Afternoon",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "sad"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Beside Dumbledore's white tomb by the lake, Harry learns the locket is a fake signed R.A.B. and commits to the Horcrux Hunt with Ron and Hermione after Draconia fled with Snape.",
+      "direction": "Bright, heartbreaking June afternoon by the black lake. Dumbledore lies in a white marble tomb. Inside the locket is only a folded note signed R.A.B. Harry tells Ron and Hermione he will hunt the Horcruxes instead of returning for seventh year. Draconia fled with Snape; on medium/high trust without 'cut_her', Harry finds a tiny torn corner of a Potions page on the gravel path ('I couldn't do it' -> end_fled); otherwise end_rivals. Stop for the final choice.",
+      "branches": [
+        {
+          "intent": "Pick up the folded scrap of parchment she left on the lake path and turn toward the road.",
+          "nextBeat": "end_fled",
+          "label": "Take the scrap of parchment she left and turn toward the road.",
+          "reply": "*You fold it into your pocket beside the fake locket. Wherever Snape took her, she is still out there.*",
+          "requires": {
+            "notFlags": [
+              "cut_her"
+            ],
+            "minAffection": {
+              "draconia": 3
+            }
+          }
+        },
+        {
+          "intent": "Look out across the dark lake and swear to finish Voldemort yourself.",
+          "nextBeat": "end_rivals",
+          "label": "Look out across the dark water and swear to finish it.",
+          "reply": "*The summer sun feels cold on your face. Ron claps your shoulder, Hermione takes your hand, and the road ahead stretches out dark and long.*",
+          "requires": {
+            "flags": [
+              "cut_her"
+            ]
+          }
+        },
+        {
+          "intent": "Look out across the dark lake and swear to finish Voldemort yourself.",
+          "nextBeat": "end_rivals",
+          "label": "Look out across the dark water and swear to finish it.",
+          "reply": "*The summer sun feels cold on your face. Ron claps your shoulder, Hermione takes your hand, and the road ahead stretches out dark and long.*",
+          "requires": {
+            "notFlags": [
+              "cut_her"
+            ],
+            "maxAffection": {
+              "draconia": 2
+            }
+          }
+        }
+      ],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*White marble shines beside the dark lake where Dumbledore rests. Inside the locket you pulled from the emerald basin lies nothing but a folded note signed R.A.B.—someone beat you to it.*\n\n*You tell Ron and Hermione you are not coming back for seventh year. You have Horcruxes to hunt, and a war to end.*\n\n**Hermione:** \"We're coming with you, Harry. Don't even try to argue.\"\n\n**Ron:** \"Where you go, we go. Simple as that.\"",
+        "also": [
+          {
+            "requires": {
+              "notFlags": [
+                "cut_her"
+              ],
+              "minAffection": {
+                "draconia": 3
+              }
+            },
+            "text": "*On the gravel path near the trees lies a tiny torn corner of a Potions textbook page, weighted down by a smooth grey stone—only four neat words in her hand: I couldn't do it.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "dating_ginny"
+              ]
+            },
+            "text": "*Earlier, by the edge of the crowd, Ginny met your eyes steadily when you told her you had to leave. She didn't cry—she just made you promise to come back.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "dating_cho"
+              ]
+            },
+            "text": "*Before leaving the grounds, Cho pressed a small folded charm into your palm and kissed your cheek without a word.*"
+          },
+          {
+            "requires": {
+              "flags": [
+                "y5_y4_cedric_lived"
+              ]
+            },
+            "text": "*Near the edge of the Order row, Cedric Diggory catches your eye and gives a single grave nod—ready for whatever comes next.*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end_hunt",
+      "day": 22,
+      "when": "June 1997",
+      "timeOfDay": "Evening",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "neutral"
+        },
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "neutral"
+        },
+        {
+          "id": "draconia",
+          "slot": "right",
+          "emotion": "shy"
+        }
+      ],
+      "summary": "Ending: Draconia's parents are safe under Fidelius, and she stays beside Harry, Ron and Hermione to join the Year Seven Horcrux Hunt.",
+      "direction": "Ending: Four for the Road. Draconia joins Harry, Ron and Hermione for the Horcrux Hunt.",
+      "ending": {
+        "id": "hunt",
+        "title": "Four for the Road"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*Draconia walks out from under the beech trees and stops beside Ron and Hermione, a dark rucksack already slung over one shoulder. She looks at the lake, then straight at you.*\n\n**Draconia:** \"My mother and father are safe. My house belongs to monsters now. And if you three think you're going to hunt the Dark Lord's secrets without someone who knows every ward and family vault in wizarding Britain, you're even more hopeless than you look.\"\n\n**Ron:** *exhaling slowly* \"Merlin help us. Four of us, then.\"\n\n*She steps up beside you, her fingers finding yours for one quiet, steady second before the four of you turn toward the road ahead.*",
+        "also": [
+          {
+            "requires": {
+              "flags": [
+                "waited_draconia"
+              ]
+            },
+            "text": "*\"You waited,\" she murmurs, low enough that only you hear. \"I won't make you regret it.\"*"
+          },
+          {
+            "requires": {
+              "anyFlags": [
+                "dating_ginny",
+                "dating_cho"
+              ]
+            },
+            "text": "*Her gaze flickers once toward the castle doors where someone else watched you go, cool and unreadable—then she lifts her chin. \"Come on, Potter. We have a war to win.\"*"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end_hidden",
+      "day": 22,
+      "when": "June 1997",
+      "timeOfDay": "Evening",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "draconia",
+          "slot": "center",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Ending: Draconia's parents are safe under Fidelius, and she goes into hiding with them out of Voldemort's reach while Harry, Ron and Hermione take the road.",
+      "direction": "Ending: Under Fidelius. Draconia goes to her parents' Order safehouse while Harry, Ron and Hermione set out on the Horcrux Hunt.",
+      "ending": {
+        "id": "hidden",
+        "title": "Under Fidelius"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*At the edge of the gates, Draconia pauses beside Kingsley's dark cloak and looks back at you across the evening grass.*\n\n**Draconia:** \"You got them out, Harry. Both of them. I don't know how anyone ever pays that back.\"\n\n*She touches the silver clasp at her collar, unhooks it, and presses it into your palm.* \"When you need a door nobody else can open—remember where we are.\"\n\n*Then she steps into the Order's shadow and disappears to a house no enemy can find, leaving you, Ron and Hermione to face the summer alone.*"
+      }
+    },
+    {
+      "id": "end_fled",
+      "day": 22,
+      "when": "June 1997",
+      "timeOfDay": "Evening",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "sad"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Ending: Draconia could not kill Dumbledore, yet with her parents still hostages she had to flee with Snape—leaving only a torn note behind.",
+      "direction": "Ending: Down the Stairs with Snape. Draconia fled with Snape to keep her parents alive, leaving Harry with her note and a dark road ahead.",
+      "ending": {
+        "id": "fled",
+        "title": "Down the Stairs with Snape"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*You hold the torn scrap of parchment between your fingers until the ink blurs in the evening light: I couldn't do it.*\n\n*You saw her wand drop on the Astronomy Tower. You know why she ran down those stairs behind Snape—because Voldemort still sits in her mother's drawing room, and she had no other way to keep them breathing.*\n\n*Ron and Hermione stand quietly on either side of you as dusk settles over the white tomb. Somewhere beyond the hills, she is trapped behind enemy lines—and sooner or later, the hunt will lead straight back to her door.*"
+      }
+    },
+    {
+      "id": "end_rivals",
+      "day": 22,
+      "when": "June 1997",
+      "timeOfDay": "Evening",
+      "locationId": "lake",
+      "cast": [
+        {
+          "id": "ron",
+          "slot": "left",
+          "emotion": "angry"
+        },
+        {
+          "id": "hermione",
+          "slot": "right",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Ending: Draconia left with Snape across the burning grounds, blood and bitterness between them once more.",
+      "direction": "Ending: The Mark on Her Arm. Draconia fled with Snape as enemies, leaving Harry, Ron and Hermione to face the war ahead.",
+      "ending": {
+        "id": "rivals",
+        "title": "The Mark on Her Arm"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "neutral",
+        "text": "*The wind turns cold off the black lake. Dumbledore is gone, Snape's name sits like poison on your tongue, and Draconia Malfoy vanished through the gates beside him with the Dark Mark burned into her skin.*\n\n**Ron:** \"She let them in, Harry. Whatever happened before, she chose her side.\"\n\n*Hermione says nothing, only tightening her hand around yours as the castle lights flicker on behind you for the last time. Next time you meet Draconia Malfoy, there will be no school walls left between you.*"
+      }
+    },
+    {
+      "id": "bad_stolen_book",
+      "day": 10,
+      "when": "March 1997",
+      "timeOfDay": "Night",
+      "locationId": "hospital-wing",
+      "cast": [
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Bad ending: Draconia succeeds in stealing the Half-Blood Prince's book. Without its margins Harry loses the bezoar note and Felix Felicis edge, Ron cannot be saved, and Slughorn's secret stays sealed.",
+      "direction": "Bad ending: The Missing Margin. Without the stolen textbook, disaster strikes before Dumbledore learns the truth about Horcruxes.",
+      "ending": {
+        "id": "stolen-book",
+        "title": "The Missing Margin"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "sad",
+        "text": "*You never saw the Half-Blood Prince's book again. Without its scribbled notes, Slughorn's golden phial stays locked in his cupboard, his true memory stays buried in fog, and on a grey March morning in his office you stare helplessly at a dying friend with no idea what a bezoar could have done.*\n\n*Worse still, whoever wrote those curses in the margins left weapons inside that leather cover that a terrified sixteen-year-old was never meant to hold. Before spring arrives, the castle closes its iron gates—and Voldemort's greatest secret remains unbroken.*"
+      }
+    },
+    {
+      "id": "bad_collapse",
+      "day": 15,
+      "when": "February 1997",
+      "timeOfDay": "Night",
+      "locationId": "hospital-wing",
+      "cast": [
+        {
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "sad"
+        }
+      ],
+      "summary": "Bad ending: Overdoing D.A. leadership, Occlumency, Quidditch and sleepless Map vigils causes Harry to collapse from exhaustion and miss the breach.",
+      "direction": "Bad ending: Too Many Nights. Harry pushes past his limit and collapses in the hospital wing while events move on without him.",
+      "ending": {
+        "id": "collapse",
+        "title": "Too Many Nights"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "sad",
+        "text": "*Hermione was right. You tried to be Captain, teacher, spy and Occlumens all at once, running on stubbornness and three hours of sleep—until the marble corridor tilted sideways and went black.*\n\n*You wake in the hospital wing days later to the smell of smoke and Madam Pomfrey's grim face. While you lay unconscious, the seventh-floor cabinet opened in the dark, Slughorn's memory was never won, and the castle you tried to carry alone fell without you.*"
+      }
+    },
+    {
+      "id": "bad_cave",
+      "day": 21,
+      "when": "June 1997",
+      "timeOfDay": "Night",
+      "locationId": "cave",
+      "cast": [
+        {
+          "id": "dumbledore",
+          "slot": "center",
+          "emotion": "neutral"
+        }
+      ],
+      "summary": "Bad ending: Harry loses his nerve in the sea cave and stops forcing Dumbledore to drink; the Inferi rise and drag them into the black lake.",
+      "direction": "Bad ending: The Emerald Basin. Hesitating in the cave lets the Inferi overwhelm Harry and Dumbledore.",
+      "ending": {
+        "id": "cave",
+        "title": "The Emerald Basin"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "sad",
+        "text": "*You could not bear to hurt the one man who had always protected you. The moment you drop the goblet and try to haul him back toward the boat, the black water boils with cold, dead limbs.*\n\n*Your wand flashes once, twice—too late to build a ring of fire. Freezing fingers lock around your ankles and pull you both down beneath the emerald glow, while far away the Dark Mark rises unchallenged over Hogwarts.*"
+      }
+    },
+    {
+      "id": "bad_expelled",
+      "day": 1,
+      "when": "1997",
+      "timeOfDay": "Evening",
+      "locationId": "privet-drive",
+      "cast": [],
+      "summary": "Bad ending: Harry is expelled for attacking a student after a warning or repeatedly breaking serious school rules.",
+      "direction": "Bad ending: Back to Privet Drive. Harry is expelled and sent south while the war overtakes Hogwarts without him.",
+      "ending": {
+        "id": "expelled",
+        "title": "Back to Privet Drive"
+      },
+      "branches": [],
+      "script": {
+        "speaker": "narrator",
+        "emotion": "sad",
+        "text": "*Even Dumbledore cannot bend the governors twice in wartime. A snapped wand, a cold train south, and the front door of Number Four shutting behind you.*\n\n*Weeks later the newspaper speaks of a green skull over the towers in the north, and you sit in the quiet parlour with empty hands.*"
+      }
+    }
+  ]
+}
