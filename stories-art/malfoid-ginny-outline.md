@@ -1,6 +1,6 @@
 # Ginny in Years Three to Five: outline (30 December 2026)
 
-Status (30 December 2026): **story written** for Years Three to Six, not published. **Pictures still to draw** (below).
+Status (30 December 2026): **story written** for Years Three to Six, not published. **Pictures:** all drawn but the gown (sheet waiting for the owner), `ball-with-ginny` and the two gown faces (30 December 2026).
 Year Six is published after this work.
 
 ## The problem
@@ -127,28 +127,28 @@ No names from the books in any prompt. One draw at a time, 30 s apart. Look at e
 
 ### Faces (local FLUX.2 klein, free)
 
-- [ ] Year Four school: `happy`, `surprised`, `shy`.
+- [x] Year Four school: `happy`, `surprised`, `shy`.
 - [ ] Year Four gown (look `ginny-gown`): `happy`, `shy`.
-- [ ] Year Five: `angry` (for `possessed`).
+- [x] Year Five: `angry` (for `possessed`).
 
 ### Scene pictures (gflow, 4:3)
 
 Each prompt ends: "Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
 
-- [ ] `singing-card` (Year Three, `get_well`). Refs: `ginny-eleven` sheet, Year Three Harry sheet, hospital wing.
+- [x] `singing-card` (Year Three, `get_well`). Refs: `ginny-eleven` sheet, Year Three Harry sheet, hospital wing.
   > A school hospital wing in grey November light. A small red-haired girl of twelve, blushing, holds out a home-made
   > card from which little musical notes rise; the boy with round glasses sits up in bed wincing and smiling.
-- [ ] `by-the-fire` (Year Four, `only_weasley`). Refs: `ginny-14`, `harry-14`, common room.
+- [x] `by-the-fire` (Year Four, `only_weasley`). Refs: `ginny-14`, `harry-14`, common room.
   > A red-and-gold common room late in the evening. A boy with round glasses sits alone in an armchair; a small
   > red-haired girl of thirteen sits on the rug beside it doing homework, not looking up, keeping him company.
 - [ ] `ball-with-ginny` (Year Four, `ball_ginny`). Refs: `sheet-ginny-gown`, `harry-14`, the Christmas hall.
   > A winter ball in a great hall hung with silver frost. The red-haired girl of thirteen in her cream-and-gold gown
   > and the boy of fourteen in black dress robes dance at arm's length; she is frowning with concentration, he is trying
   > not to tread on her feet. Other dancers around them.
-- [ ] `did-you-forget` (Year Five, `possessed`). Refs: `ginny-14`, Year Five Harry sheet, a dim upstairs room.
+- [x] `did-you-forget` (Year Five, `possessed`). Refs: `ginny-14`, Year Five Harry sheet, a dim upstairs room.
   > A dim, dusty bedroom in an old town house at Christmas. A boy of fifteen with round glasses sits hunched on the
   > edge of the bed; a red-haired girl of fourteen stands in the doorway with her arms folded, angry and hurt.
-- [ ] `at-the-forest-edge`, **drawn again** (Year Five, `ride`): it shows four people, the text says six. Refs: the
+- [x] `at-the-forest-edge`, **drawn again** (Year Five, `ride`): it shows four people, the text says six. Refs: the
   existing five plus `ginny-14` and `neville-15`.
   > The earlier prompt, with: six teenagers in all; reference 6 is the red-haired girl, reference 7 the round-faced boy.
   > Keep the old picture in `originals/` until the new one is accepted (six figures may take more than one draw).

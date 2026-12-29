@@ -3,23 +3,267 @@
  "sheets": "sheets",
  "masks": "masks",
  "faceEdits": "face-edits",
- "canvas": [560, 960],
- "protagonist": { "id": "harry", "sheet": "harry-14", "curls": 0.16 },
+ "canvas": [
+  560,
+  960
+ ],
+ "protagonist": {
+  "id": "harry",
+  "sheet": "harry-14",
+  "curls": 0.16
+ },
  "characters": [
-  { "id": "voldemort", "sheet": "voldemort-risen", "height": 930, "head": 0.34, "face": [30, 30, 70, 70], "who": "man", "expressions": [], "tolerance": 12, "slivers": true, "handPockets": true, "restoreHands": true },
-  { "id": "cedric", "sheet": "cedric", "height": 905, "head": 0.34, "face": [25, 40, 75, 80], "who": "boy", "expressions": [] },
-  { "id": "moody", "sheet": "moody", "height": 890, "head": 0.34, "face": [30, 40, 70, 80], "who": "man", "expressions": [] },
-  { "id": "ron", "sheet": "ron-14", "height": 850, "head": 0.34, "face": [29, 38, 74, 77], "who": "boy", "skip": ["thinking"], "expressions": ["happy", "surprised", "sad", "angry", "thinking"], "keep": "Keep all the freckles across his nose and both cheeks, clearly visible.", "curls": 0.16 },
-  { "id": "draconia", "sheet": "draconia-14", "height": 805, "head": 0.34, "face": [26, 45, 73, 83], "who": "girl", "skip": ["thinking"], "expressions": ["happy", "surprised", "shy", "angry", "sad", "thinking"], "tolerance": 12, "slivers": false, "handPockets": false, "restoreHands": true },
-  { "id": "draconia-gown", "sheet": "draconia-gown", "height": 805, "head": 0.34, "face": [26, 45, 73, 83], "who": "girl", "expressions": ["happy", "surprised", "shy", "angry", "sad"], "tolerance": 12, "slivers": false, "handPockets": false, "restoreHands": true },
-  { "id": "hermione", "sheet": "hermione-14", "height": 800, "head": 0.38, "face": [24, 30, 77, 78], "who": "girl", "skip": ["thinking"], "expressions": ["happy", "surprised", "angry", "sad", "thinking"], "curls": 0.075 },
-  { "id": "hermione-gown", "sheet": "hermione-gown", "height": 800, "head": 0.38, "face": [24, 30, 77, 78], "who": "girl", "expressions": ["happy"], "curls": 0.075 },
-  { "id": "parvati", "sheet": "parvati-gown", "height": 795, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 24, "slivers": true, "restoreHands": true },
-  { "id": "cho-gown", "sheet": "cho-gown", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
-  { "id": "cho", "sheet": "cho", "height": 790, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": [], "tolerance": 12, "slivers": false, "restoreHands": true },
-  { "id": "pettigrew", "sheet": "pettigrew", "height": 780, "head": 0.34, "face": [25, 40, 75, 80], "who": "man", "expressions": [] },
-    {"id": "ginny", "sheet": "ginny-14", "height": 750, "head": 0.34, "face": [25, 40, 75, 80], "who": "girl", "expressions": ["sad", "happy"], "curls": 0.16}
-  ],
+  {
+   "id": "voldemort",
+   "sheet": "voldemort-risen",
+   "height": 930,
+   "head": 0.34,
+   "face": [
+    30,
+    30,
+    70,
+    70
+   ],
+   "who": "man",
+   "expressions": [],
+   "tolerance": 12,
+   "slivers": true,
+   "handPockets": true,
+   "restoreHands": true
+  },
+  {
+   "id": "cedric",
+   "sheet": "cedric",
+   "height": 905,
+   "head": 0.34,
+   "face": [
+    25,
+    40,
+    75,
+    80
+   ],
+   "who": "boy",
+   "expressions": []
+  },
+  {
+   "id": "moody",
+   "sheet": "moody",
+   "height": 890,
+   "head": 0.34,
+   "face": [
+    30,
+    40,
+    70,
+    80
+   ],
+   "who": "man",
+   "expressions": []
+  },
+  {
+   "id": "ron",
+   "sheet": "ron-14",
+   "height": 850,
+   "head": 0.34,
+   "face": [
+    29,
+    38,
+    74,
+    77
+   ],
+   "who": "boy",
+   "skip": [
+    "thinking"
+   ],
+   "expressions": [
+    "happy",
+    "surprised",
+    "sad",
+    "angry",
+    "thinking"
+   ],
+   "keep": "Keep all the freckles across his nose and both cheeks, clearly visible.",
+   "curls": 0.16
+  },
+  {
+   "id": "draconia",
+   "sheet": "draconia-14",
+   "height": 805,
+   "head": 0.34,
+   "face": [
+    26,
+    45,
+    73,
+    83
+   ],
+   "who": "girl",
+   "skip": [
+    "thinking"
+   ],
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "angry",
+    "sad",
+    "thinking"
+   ],
+   "tolerance": 12,
+   "slivers": false,
+   "handPockets": false,
+   "restoreHands": true
+  },
+  {
+   "id": "draconia-gown",
+   "sheet": "draconia-gown",
+   "height": 805,
+   "head": 0.34,
+   "face": [
+    26,
+    45,
+    73,
+    83
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "surprised",
+    "shy",
+    "angry",
+    "sad"
+   ],
+   "tolerance": 12,
+   "slivers": false,
+   "handPockets": false,
+   "restoreHands": true
+  },
+  {
+   "id": "hermione",
+   "sheet": "hermione-14",
+   "height": 800,
+   "head": 0.38,
+   "face": [
+    24,
+    30,
+    77,
+    78
+   ],
+   "who": "girl",
+   "skip": [
+    "thinking"
+   ],
+   "expressions": [
+    "happy",
+    "surprised",
+    "angry",
+    "sad",
+    "thinking"
+   ],
+   "curls": 0.075
+  },
+  {
+   "id": "hermione-gown",
+   "sheet": "hermione-gown",
+   "height": 800,
+   "head": 0.38,
+   "face": [
+    24,
+    30,
+    77,
+    78
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy"
+   ],
+   "curls": 0.075
+  },
+  {
+   "id": "parvati",
+   "sheet": "parvati-gown",
+   "height": 795,
+   "head": 0.34,
+   "face": [
+    25,
+    40,
+    75,
+    80
+   ],
+   "who": "girl",
+   "expressions": [],
+   "tolerance": 24,
+   "slivers": true,
+   "restoreHands": true
+  },
+  {
+   "id": "cho-gown",
+   "sheet": "cho-gown",
+   "height": 790,
+   "head": 0.34,
+   "face": [
+    25,
+    40,
+    75,
+    80
+   ],
+   "who": "girl",
+   "expressions": [],
+   "tolerance": 12,
+   "slivers": false,
+   "restoreHands": true
+  },
+  {
+   "id": "cho",
+   "sheet": "cho",
+   "height": 790,
+   "head": 0.34,
+   "face": [
+    25,
+    40,
+    75,
+    80
+   ],
+   "who": "girl",
+   "expressions": [],
+   "tolerance": 12,
+   "slivers": false,
+   "restoreHands": true
+  },
+  {
+   "id": "pettigrew",
+   "sheet": "pettigrew",
+   "height": 780,
+   "head": 0.34,
+   "face": [
+    25,
+    40,
+    75,
+    80
+   ],
+   "who": "man",
+   "expressions": []
+  },
+  {
+   "id": "ginny",
+   "sheet": "ginny-14",
+   "height": 750,
+   "head": 0.34,
+   "face": [
+    25,
+    40,
+    75,
+    80
+   ],
+   "who": "girl",
+   "expressions": [
+    "sad",
+    "happy",
+    "surprised",
+    "shy"
+   ],
+   "curls": 0.16,
+   "keep": "Keep the freckles across their nose and cheeks."
+  }
+ ],
  "backgrounds": {
   "lake": "originals/bg-lake.jpg",
   "great-hall-ball": "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png",
@@ -31,47 +275,48 @@
   "woods": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
   "bathroom": "../../../malfoid-webcomic/bible/refs/places/ch23_bathroom_whole_master.png"
  },
-  "endings": {
-    "rivals": "originals/end-rivals.jpg",
-    "truce": "originals/end-truce.jpg",
-    "together": "originals/end-together.jpg",
-    "secret": "originals/end-secret.jpg",
-    "standin": "originals/end-standin.jpg",
-    "expelled": "../malfoid-year2/originals/end-expelled.jpg"
-  },
-  "scenes": {
-    "badge-potter": "originals/scene-badge-potter.jpg",
-    "badge-stinks": "originals/scene-badge-stinks.jpg",
-    "the-flask": "originals/scene-the-flask.jpg",
-    "ball-with-her": "originals/scene-ball-with-her.jpg",
-    "under-the-lake": "originals/scene-under-the-lake.jpg",
-    "under-the-lake-guest": "originals/scene-under-the-lake-guest.jpg",
-    "the-potion": "originals/scene-the-potion.jpg",
-    "potion-wears-off": "originals/scene-potion-wears-off.jpg",
-    "her-father": "originals/scene-her-father.jpg",
-    "on-her-feet": "originals/scene-on-her-feet.jpg",
-    "the-raised-glass": "originals/scene-the-raised-glass.jpg",
-    "green-skull": "originals/scene-green-skull.jpg",
-    "her-in-the-woods": "originals/scene-her-in-the-woods.jpg",
-    "the-goblet": "originals/scene-the-goblet.jpg",
-    "the-dragon": "originals/scene-the-dragon.jpg",
-    "ball-with-hermione": "originals/scene-ball-with-hermione.jpg",
-    "the-single-hair": "originals/scene-the-single-hair.jpg",
-    "the-basin": "originals/scene-the-basin.jpg",
-    "the-cup": "originals/scene-the-cup.jpg",
-    "badge-cedric": "originals/scene-badge-cedric.jpg",
-    "the-half-lift": "originals/scene-the-half-lift.jpg",
-    "the-ferret": "originals/scene-the-ferret.jpg",
-    "the-top-box": "originals/scene-the-top-box.jpg",
-    "the-pens": "originals/scene-the-pens.jpg",
-    "after-the-lake": "originals/scene-after-the-lake.jpg",
-    "under-the-lake-hermione": "originals/scene-under-the-lake-hermione.jpg",
-    "under-the-lake-ron": "originals/scene-under-the-lake-ron.jpg",
-    "graveyard-cedric": "originals/scene-graveyard-cedric.jpg",
-    "the-gold-thread": "originals/scene-the-gold-thread.jpg",
-    "back-with-cedric": "originals/scene-back-with-cedric.jpg",
-    "back-with-her": "originals/scene-back-with-her.jpg",
-    "cedric-asks": "originals/scene-cedric-asks.jpg",
-    "ball-with-cho": "originals/scene-ball-with-cho.jpg"
-  }
+ "endings": {
+  "rivals": "originals/end-rivals.jpg",
+  "truce": "originals/end-truce.jpg",
+  "together": "originals/end-together.jpg",
+  "secret": "originals/end-secret.jpg",
+  "standin": "originals/end-standin.jpg",
+  "expelled": "../malfoid-year2/originals/end-expelled.jpg"
+ },
+ "scenes": {
+  "badge-potter": "originals/scene-badge-potter.jpg",
+  "badge-stinks": "originals/scene-badge-stinks.jpg",
+  "the-flask": "originals/scene-the-flask.jpg",
+  "ball-with-her": "originals/scene-ball-with-her.jpg",
+  "under-the-lake": "originals/scene-under-the-lake.jpg",
+  "under-the-lake-guest": "originals/scene-under-the-lake-guest.jpg",
+  "the-potion": "originals/scene-the-potion.jpg",
+  "potion-wears-off": "originals/scene-potion-wears-off.jpg",
+  "her-father": "originals/scene-her-father.jpg",
+  "on-her-feet": "originals/scene-on-her-feet.jpg",
+  "the-raised-glass": "originals/scene-the-raised-glass.jpg",
+  "green-skull": "originals/scene-green-skull.jpg",
+  "her-in-the-woods": "originals/scene-her-in-the-woods.jpg",
+  "the-goblet": "originals/scene-the-goblet.jpg",
+  "the-dragon": "originals/scene-the-dragon.jpg",
+  "ball-with-hermione": "originals/scene-ball-with-hermione.jpg",
+  "the-single-hair": "originals/scene-the-single-hair.jpg",
+  "the-basin": "originals/scene-the-basin.jpg",
+  "the-cup": "originals/scene-the-cup.jpg",
+  "badge-cedric": "originals/scene-badge-cedric.jpg",
+  "the-half-lift": "originals/scene-the-half-lift.jpg",
+  "the-ferret": "originals/scene-the-ferret.jpg",
+  "the-top-box": "originals/scene-the-top-box.jpg",
+  "the-pens": "originals/scene-the-pens.jpg",
+  "after-the-lake": "originals/scene-after-the-lake.jpg",
+  "under-the-lake-hermione": "originals/scene-under-the-lake-hermione.jpg",
+  "under-the-lake-ron": "originals/scene-under-the-lake-ron.jpg",
+  "graveyard-cedric": "originals/scene-graveyard-cedric.jpg",
+  "the-gold-thread": "originals/scene-the-gold-thread.jpg",
+  "back-with-cedric": "originals/scene-back-with-cedric.jpg",
+  "back-with-her": "originals/scene-back-with-her.jpg",
+  "cedric-asks": "originals/scene-cedric-asks.jpg",
+  "ball-with-cho": "originals/scene-ball-with-cho.jpg",
+  "by-the-fire": "originals/scene-by-the-fire.jpg"
+ }
 }

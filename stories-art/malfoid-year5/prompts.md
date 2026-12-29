@@ -64,3 +64,19 @@ gflow refused one try at about 19:05 JST (exit 47, not charged), so these went t
 | `scene-she-stands` | Pupils in uniform at a summer hearing. | Kept: adults only. |
 | `scene-she-accuses` | Pupils in uniform, and an empty chained chair where the accused should be. | Kept: adults only, no chair, she points at the viewer. |
 | `scene-across-the-street` | Two figures with their heads cut off inside the pub. | Kept: nobody inside. |
+
+## 30 December 2026: Ginny (gflow, `nano3`)
+
+### `scene-did-you-forget` (4:3)
+
+References: `sheets/ginny-14-front.png`, `../malfoid-year4/sheets/harry-14-front.png`, `originals/bg-grimmauld.jpg`
+
+> Wide 4:3 illustration for a children's school adventure story. Reference 1 is a red-haired girl of fourteen, reference 2 a boy of fifteen with black hair, round glasses and bright green eyes; copy their faces, eye colours and hair, but dress them in warm winter home clothes, knitted jumpers. Reference 3 shows the style and mood of the house: copy its style, not its layout. A dim, dusty bedroom in an old town house at Christmas. The boy sits hunched on the edge of a bed; the girl stands in the doorway with her arms folded, angry and hurt, looking at him. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.
+
+### `scene-at-the-forest-edge` (4:3)
+
+References: `../malfoid-year4/sheets/harry-14-front.png`, `../malfoid-year4/sheets/ron-14-front.png`, `../malfoid-year4/sheets/hermione-14-front.png`, `sheets/luna-front.png`, `../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg`, `sheets/ginny-14-front.png`, `sheets/neville-15-front.png`
+
+> Wide 4:3 illustration for a children’s school adventure story. Character sheets: reference 1 is the black-haired boy of fifteen with round glasses and bright green eyes, reference 2 is the tall ginger-haired boy, reference 3 is the girl with curly brown hair, reference 4 is the girl with long dirty-blonde hair. Copy their faces, eye colours, hair and clothes unless said otherwise. Reference 5 is the place: copy its style and setting. Reference 6 is the red-haired girl of fourteen, reference 7 the round-faced boy of fifteen; dress them in the same school uniform as the others. At dusk at the edge of a dark forest six teenagers stand with tall black skeletal winged horses; the dreamy girl strokes one, while the ginger boy and the curly-haired girl feel about in the air for something they cannot see. All six are fully in view and each appears exactly once: the black-haired boy, the ginger boy, the curly-haired girl, the dreamy girl, the red-haired girl and the round-faced boy. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.
+
+The forest edge was drawn again with all six; the four-person picture is `originals/scene-at-the-forest-edge-four.jpg`. Accepted on the first draw.

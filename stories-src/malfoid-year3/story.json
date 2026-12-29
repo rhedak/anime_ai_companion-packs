@@ -1338,8 +1338,9 @@
       "script": {
         "speaker": "ginny",
         "emotion": "shy",
-        "text": "*Visiting hours are nearly over when Ginny comes in, holding something behind her back. She puts it on your blanket, opens it, and it begins to sing about you, very high and very loud.*\n\n**Ginny:** \"It's meant to be quieter than that.\" *She is scarlet.* \"You can shut it. It's only a card.\"\n\n*Madam Pomfrey's head comes round the curtain.*"
-      }
+        "text": "[picture singing-card] *Visiting hours are nearly over when Ginny comes in, holding something behind her back. She puts it on your blanket, opens it, and it begins to sing about you, very high and very loud.*\n\n[picture singing-card] **Ginny:** \"It's meant to be quieter than that.\" *She is scarlet.* \"You can shut it. It's only a card.\"\n\n*Madam Pomfrey's head comes round the curtain.*"
+      },
+      "art": "singing-card"
     },
     {
       "id": "firebolt",

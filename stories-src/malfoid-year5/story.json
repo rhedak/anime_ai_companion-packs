@@ -2019,8 +2019,9 @@
    "script": {
     "speaker": "ginny",
     "emotion": "angry",
-    "text": "*Ginny does not knock. She shuts the door behind her and stands against it.*\n\n**Ginny:** \"You think he's in you. You've been creeping round this house for two days, and you never thought of asking the one person here who's had him in her head?\"\n\n*You had not. You had actually forgotten, and she watches you realise it.*\n\n**Ginny:** \"Have you lost any time? Woken up somewhere and not known how you got there?\""
-   }
+    "text": "[picture did-you-forget] *Ginny does not knock. She stands in the doorway with her arms folded.*\n\n[picture did-you-forget] **Ginny:** \"You think he's in you. You've been creeping round this house for two days, and you never thought of asking the one person here who's had him in her head?\"\n\n[picture did-you-forget] *You had not. You had actually forgotten, and she watches you realise it.*\n\n[picture did-you-forget] **Ginny:** \"Have you lost any time? Woken up somewhere and not known how you got there?\""
+   },
+   "art": "did-you-forget"
   },
   {
    "id": "breakout",

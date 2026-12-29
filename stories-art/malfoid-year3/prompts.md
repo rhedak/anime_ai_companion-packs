@@ -46,3 +46,11 @@ Flow's daily limit and were drawn after it reset the same day; all are built and
   pasted on; the prompt now says how she stands.
 - Small things kept: in `the-gate` Harry under the Cloak reads a little like a ghost, and in `offered-hand-flat` (Year
   One) Draconia looks a bit older than eleven.
+
+## 30 December 2026: Ginny (gflow, `nano3`)
+
+### `scene-singing-card` (4:3)
+
+References: `sheets/ginny-eleven-gryffindor-front.png`, `../malfoid-year2/originals/sheet-harry-twelve.jpg`, `originals/bg-hospital-wing.jpg`
+
+> Wide 4:3 illustration for a children's school adventure story. Reference 1 is a small red-haired girl of twelve, reference 2 a boy of thirteen with black hair and round glasses; copy their faces, eye colours and hair. Reference 3 is the place: copy its style and setting. A school hospital wing in grey November light. The girl, blushing, holds out a home-made card from which little musical notes rise; the boy, in pyjamas, sits up in a hospital bed wincing and smiling. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering.

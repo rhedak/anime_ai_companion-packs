@@ -728,8 +728,9 @@
       "script": {
         "speaker": "ginny",
         "emotion": "neutral",
-        "text": "*The common room has not forgiven you for being a champion, or for cheating, or for whatever it thinks you did. Ron goes up to bed without looking round.*\n\n*Ginny sits down on the rug beside your chair and opens her homework. For a whole quarter of an hour she says nothing about the Goblet at all. It is the best quarter of an hour of the week.*\n\n**Ginny:** \"How do you spell Mooncalf?\""
-      }
+        "text": "*The common room has not forgiven you for being a champion, or for cheating, or for whatever it thinks you did. Ron goes up to bed without looking round.*\n\n[picture by-the-fire] *Ginny sits down on the rug beside your chair and opens her homework. For a whole quarter of an hour she says nothing about the Goblet at all. It is the best quarter of an hour of the week.*\n\n[picture by-the-fire] **Ginny:** \"How do you spell Mooncalf?\""
+      },
+      "art": "by-the-fire"
     },
     {
       "id": "badges",
