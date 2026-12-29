@@ -153,7 +153,11 @@
     "grounds-night": "originals/bg-grounds-night.jpg"
   },
   "endings": {
-    "expelled": "../malfoid-year2/originals/end-expelled.jpg"
+    "expelled": "../malfoid-year2/originals/end-expelled.jpg",
+    "hunt": "originals/end-hunt.jpg",
+    "hidden": "originals/end-hidden.jpg",
+    "fled": "originals/end-fled.jpg",
+    "rivals": "originals/end-rivals.jpg"
   },
   "scenes": {}
 }
