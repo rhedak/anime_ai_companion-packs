@@ -80,16 +80,16 @@
     {
       "id": "malfoid-year5",
       "title": "Malfoid: Year Five",
-      "version": "2",
+      "version": "3",
       "sizes": {
-        "archiveBytes": 18460160,
-        "filesBytes": 18377965
+        "archiveBytes": 19071488,
+        "filesBytes": 18986554
       },
       "hashes": {
-        "sha256": "0f20647888c60a57d956597337cbd9f173032826094962e4720654cb41117312"
+        "sha256": "0165d00670fff878859a57106f9b006db0f60be7aeed9acec62a9aa8dbe47f45"
       },
-      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year5-v2/story-malfoid-year5-v2.tar",
-      "files": 107,
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year5-v3/story-malfoid-year5-v3.tar",
+      "files": 111,
       "subtitle": "Harry's fifth year, with Draconia",
       "blurb": "An unofficial fan retelling of Harry's fifth year at Hogwarts in which Draco Malfoy is a girl: Draconia. A hearing, a secret army and a night at the Ministry: how Harry has treated her decides whether she stands up for him, which side she takes and whether she follows him into the dark. Carry over your Year Four, or start fresh. Some paths only open to a game carried over.",
       "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Order of the Phoenix. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
