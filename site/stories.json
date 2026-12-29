@@ -95,6 +95,25 @@
       "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Order of the Phoenix. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
       "credit": "Pictures from the Malfoid webcomic (character sheets and room paintings) and made from them with Google Flow, Gemini, Grok Imagine and FLUX.2 klein; all made with image models.",
       "aiMade": true
+    },
+    {
+      "id": "malfoid-year6",
+      "title": "Malfoid: Year Six",
+      "version": "1",
+      "sizes": {
+        "archiveBytes": 16348672,
+        "filesBytes": 16264454
+      },
+      "hashes": {
+        "sha256": "8dce9aa059b855a08070be76213ffa721ca075f70127dd9998d01d1fef9a2dd8"
+      },
+      "url": "https://github.com/rhedak/anime_ai_companion-packs/releases/download/story-malfoid-year6-v1/story-malfoid-year6-v1.tar",
+      "files": 109,
+      "subtitle": "Harry's sixth year, with Draconia",
+      "blurb": "An unofficial fan retelling of Harry's sixth year at Hogwarts in which Draco Malfoy is a girl: Draconia. Voldemort has moved into her house, forced the Dark Mark onto her arm and set her a task she cannot refuse. Track her on the Map, decide whether to share the Half-Blood Prince's book, lead the D.A. or hand it to Neville, keep up Occlumency with Snape, and discover whether her parents can be brought out in time before the night on the Astronomy Tower. Carry over your Year Five, or start fresh.",
+      "notice": "An unofficial, non-commercial fan story based on Harry Potter and the Half-Blood Prince. Not affiliated with or endorsed by J.K. Rowling, Warner Bros. or Wizarding World. Taken down on request. Its terms are in its NOTICE.md.",
+      "credit": "Pictures drawn with Gemini (Nano Banana 3), Google Flow (Nano Banana 3) and FLUX.2 klein from character sheets and room paintings of the webcomic and earlier years of the Malfoid series.",
+      "aiMade": true
     }
   ]
 }
