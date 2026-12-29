@@ -505,7 +505,8 @@
             "text": "*Not a single owl has come from Wiltshire since June. After her last words on the train about visitors at home, the silence sits heavier than the fog.*"
           }
         ]
-      }
+      },
+      "art": "blackened-hand"
     },
     {
       "id": "burrow",
@@ -649,7 +650,8 @@
             "text": "*Five years ago you stood on a footstool in Madam Malkin's next to a girl who talked about racing brooms. Today the shop bell rings, and she is on the same stool—thinner, hollow-eyed, her posture stiff as wire.*\n\n*When the witch reaches for her left sleeve, Draconia jerks her arm back as if burned. Her eyes find yours in the mirror. For half a second—while Narcissa's back is turned—her lips form a single silent word: Go.*\n\n**Draconia:** *loudly, chin up as her mother turns* \"Come on, Mother. I'm not sharing a shop with Potter and his Mudblood.\""
           }
         ]
-      }
+      },
+      "art": "malkins-mirror"
     },
     {
       "id": "borgin",
@@ -701,7 +703,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*You slip under the Cloak and follow her down the crooked cobbles of Knockturn Alley, straight into Borgin and Burkes. Through the grime on the glass you watch her lay a gloved hand on a tall black cabinet.*\n\n**Draconia:** \"Tell me how to mend the other one, Borgin. And keep this one safe until I send word. If you breathe a syllable—\" *She pulls back her left cuff an inch. Whatever Borgin sees turns his face the colour of putty.*\n\n*Outside in the alley, Ron stares at you.* **Ron:** \"What did she show him?\"\n\n*You already know. And whether you hate her for it or dread it, you cannot stop thinking about her left arm.*"
-      }
+      },
+      "art": "borgin-cabinet"
     },
     {
       "id": "train",
@@ -759,7 +762,8 @@
             "text": "*After Slughorn's lunch compartment, you slip under the Cloak onto the rack above Draconia's seat. She is telling Zabini she has real work this year—sounding half-convinced of her own boast—and her fingers never stop worrying her left cuff.*\n\n*When the others step out, she locks the door, aims at the empty air and stiffens you cleanly—catching your shoulder with her knee so your head doesn't hit the wood.*\n\n**Draconia:** *kneeling beside you, voice barely a whisper* \"Don't follow me, Harry. Don't look at me in the hall. If they think you know anything, we're all dead.\" *She leaves the door unlatched, and five minutes later Luna Lovegood finds you.*"
           }
         ]
-      }
+      },
+      "art": "express-cloak"
     },
     {
       "id": "potions",
@@ -810,7 +814,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*Snape has finally been given Defence Against the Dark Arts, and his classroom is darker than his dungeon ever was. Meanwhile Slughorn hands you a battered cupboard copy of Advanced Potion-Making.*\n\n*Every page is crowded with tiny, razor-sharp corrections in faded ink, signed on the back cover: Property of the Half-Blood Prince. Crushing the bean instead of cutting it turns your potion pearl-white in half the time, and Slughorn presses a tiny phial of golden Liquid Luck—Felix Felicis—into your hand.*\n\n**Hermione:** \"It isn't fair, Harry, and it isn't safe! You don't even know who the Half-Blood Prince was.\"\n\n**Ron:** \"Whoever he was, he's better than the author. Keep it, mate.\""
-      }
+      },
+      "art": "prince-book"
     },
     {
       "id": "da_choice",
@@ -868,7 +873,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*The coins still grow warm when Hermione taps hers. By eight o'clock twenty familiar faces fill the Room of Requirement—Ginny with her wand already drawn, Cho quietly waiting by the mirrors, Neville standing straighter than he did a year ago.*\n\n**Ginny:** \"Snape won't teach half of us anything useful, and half the country thinks the school isn't safe. Are we starting up again, Harry?\"\n\n**Cho:** \"People listen to you. Even the ones who didn't last year.\"\n\n*You look at Neville, who stood his ground in the Department of Mysteries without flinching—then think of Quidditch practice, Dumbledore's private lessons, and the dot on the Map you haven't stopped watching.*"
-      }
+      },
+      "art": "da-gathering"
     },
     {
       "id": "occlumency",
@@ -941,7 +947,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*Snape's Defence classroom smells of cold ash and pickled specimens. Every Thursday he probes your mind without mercy, telling you to shut your thoughts before someone uses them against you.*\n\n**Snape:** \"Weak, Potter. Always leaking sentiment like a cracked cauldron. Again—or run back to your friends and pretend the Dark Lord waits for convenience.\"\n\n*Your head aches like a bruise when he finally dismisses you, yet the old static behind your scar is quieter than it has been in two years. Hermione is waiting in the corridor, watching you with anxious eyes.*"
-      }
+      },
+      "art": "occlumency-clash"
     },
     {
       "id": "prince_book",
@@ -1005,7 +1012,8 @@
         "speaker": "draconia",
         "emotion": "neutral",
         "text": "*You are halfway through copying a neat silver-ink note from the Half-Blood Prince's margin when a shadow falls across the oak table. Draconia stands between the shelves, alone for once, her gaze fixed straight on the battered spine.*\n\n**Draconia:** \"You couldn't brew a Boil Cure without melting the pewter last year, Potter. Now Slughorn's practically framing your essays. What's in that book?\"\n\n*Up close, her hands are faintly trembling against her cuffs. Whatever she is looking for—potions, dark spells, an escape—she looks like someone grasping at a ledge.*"
-      }
+      },
+      "art": "library-book"
     },
     {
       "id": "necklace",
@@ -1088,7 +1096,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*Sleet blows sideways down the Hogsmeade road when Katie Bell's parcel tears open. The moment her bare skin brushes the pale opal necklace inside, she screams and rises six feet off the frozen mud, hair whipping wild.*\n\n*Hagrid carries her through the snow while McGonagall wraps the necklace in a scarf with a grim face. You know that box—you saw it in Borgin and Burkes.*\n\n**McGonagall:** \"It is a dark curse of the worst kind, Potter. If you know how it came into the village, speak plainly.\""
-      }
+      },
+      "art": "cursed-necklace"
     },
     {
       "id": "shared_margin",
@@ -1179,7 +1188,8 @@
         "speaker": "draconia",
         "emotion": "sad",
         "text": "*Near closing time, Draconia slides the Half-Blood Prince's book back across your desk. Her fingers linger on a page halfway through, where a jagged word is scratched beside the words For enemies.*\n\n**Draconia:** \"That handwriting looks like someone who knew every counter-curse at Hogwarts—and hated half the people in it. Don't cast what you find in here without knowing what it cuts.\"\n\n*Footsteps echo down the main aisle. She pulls her sleeves tight over her wrists, her face snapping back to stone.* \"We weren't talking, Potter.\""
-      }
+      },
+      "art": "shared-margin"
     },
     {
       "id": "theft",
@@ -1245,7 +1255,8 @@
         "speaker": "draconia",
         "emotion": "angry",
         "text": "*A stack of pewter cauldrons crashes across the dungeon corridor in a cloud of grey dust. While the third-years scatter, a pale hand slips straight into your open satchel and closes around the Half-Blood Prince's textbook.*\n\n*You spin round. Draconia is already half-turned toward the stairwell, the book pressed tight against her ribs, eyes wide and cornered.*\n\n**Draconia:** \"Let go, Potter—you don't even know what you're holding!\""
-      }
+      },
+      "art": "corridor-theft"
     },
     {
       "id": "da_session",
@@ -1330,7 +1341,8 @@
             "text": "*Between Snape's Thursday sessions and these drills, your eyes burn from lack of sleep—yet your wand-arm has never been steadier.*"
           }
         ]
-      }
+      },
+      "art": "da-drills"
     },
     {
       "id": "map_watch",
@@ -1395,7 +1407,8 @@
             "text": "*You aren't watching her out of hatred. You remember the look in her eyes in Madam Malkin's mirror—and you are terrified of what happens the night whatever she's fixing finally works.*"
           }
         ]
-      }
+      },
+      "art": "marauders-map"
     },
     {
       "id": "party",
@@ -1449,7 +1462,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*Slughorn's Christmas party is all red lanterns, crystallised pineapple and Hermione fleeing McLaggen behind a curtain—until Filch hauls Draconia through the door for lurking upstairs, and Snape sweeps her out into the empty corridor.*\n\n*You slip out behind a stone pillar just in time to hear Snape pin her with his eyes.*\n\n**Snape:** \"You are being reckless, Draconia. I swore an Unbreakable Vow to your mother to protect you. Let me help you.\"\n\n**Draconia:** \"I don't need your help! He chose *me*—you just want to steal the glory, or tell him I failed!\" *Her voice cracks on the last word, thin and desperate.*"
-      }
+      },
+      "art": "vow-corridor"
     },
     {
       "id": "burnout",
@@ -1615,7 +1629,8 @@
             "text": "*Your eyes blur twice over the same line of Charms notes. Running D.A. drills, Quidditch practice and solo midnight vigils over the Marauder's Map have left your hands shaking.*\n\n**Hermione:** \"Harry, look at yourself. You haven't slept four hours in a fortnight. Hand off the night watches or step back from the D.A.—if you keep pushing like this, you're going to drop on your face.\""
           }
         ]
-      }
+      },
+      "art": "winter-burnout"
     },
     {
       "id": "tell_dumbledore",
@@ -1660,7 +1675,8 @@
         "speaker": "dumbledore",
         "emotion": "neutral",
         "text": "*Inside the Pensieve, Slughorn's memory clouds over in thick white fog the instant sixteen-year-old Tom Riddle asks a forbidden question. Dumbledore lifts his blackened hand from the bowl.*\n\n**Dumbledore:** \"Horace altered his own memory out of shame. You, Harry, must persuade him to give us the truth—everything depends on it.\"\n\n*You blurt out everything else instead: Borgin and Burkes, the vanishing dot on the seventh floor, Snape's Unbreakable Vow. Dumbledore does not look surprised. He looks old.*\n\n**Dumbledore:** \"I know, Harry. And you must let her proceed. Her mother is a hostage in her own drawing room, and her father sits within Voldemort's reach. If we arrest Draconia or expose her openly, Voldemort will kill them both before sunrise.\""
-      }
+      },
+      "art": "hostages-pensieve"
     },
     {
       "id": "mead",
@@ -1719,7 +1735,8 @@
             "text": "*Only later, reaching into your pocket, do you remember where that exact bezoar came from: three days ago in Potions, Draconia walked past your table without looking at you and dropped it straight beside your satchel.*"
           }
         ]
-      }
+      },
+      "art": "bezoar-rescue"
     },
     {
       "id": "felix",
@@ -1789,7 +1806,8 @@
         "speaker": "narrator",
         "emotion": "neutral",
         "text": "*One swallow of Felix Felicis, and the whole evening clicks into place like a lock turning. You walk down to Hagrid's hut with Slughorn in tow for old Aragog's burial, and over empty bottles Slughorn finally weeps and draws a gleaming silver thread from his temple.*\n\n*An hour later you watch the real memory in Dumbledore's office: sixteen-year-old Tom Riddle asking about making not one Horcrux, but seven. The diary from second year was one; the ring that blackened Dumbledore's hand was another.*\n\n**Dumbledore:** \"Four pieces of his soul remain hidden, Harry. When I find the next one, you shall come with me.\" *In your pocket, half the tiny phial of Liquid Luck still glows warm.*"
-      }
+      },
+      "art": "liquid-luck"
     },
     {
       "id": "bathroom",
@@ -1875,7 +1893,8 @@
             "text": "*Months of Snape's Occlumency steady your pulse—you feel the hot surge of panic, and hold it back.*"
           }
         ]
-      }
+      },
+      "art": "bathroom-weeping"
     },
     {
       "id": "conspire",
@@ -1946,7 +1965,8 @@
             "text": "*You set the tiny phial of remaining Felix Felicis on Dumbledore's desk for the extraction team. Dumbledore's eyebrows lift in quiet approval.*"
           }
         ]
-      }
+      },
+      "art": "midnight-conspiracy"
     },
     {
       "id": "spring_moment",
@@ -2115,7 +2135,8 @@
             "text": "*Just before you Apparated from the castle gates, a silver lynx bounded silently out of the mist and vanished at Dumbledore's feet: both Lucius and Narcissa were already behind the Fidelius Charm.*"
           }
         ]
-      }
+      },
+      "art": "emerald-basin"
     },
     {
       "id": "tower",
@@ -2182,7 +2203,8 @@
             "text": "*On the ramparts beneath the green skull, Dumbledore freezes you under the Cloak just as Draconia bursts out of the stairwell and disarms him. Her chest heaves; she stares at him in silent plea.*\n\n**Dumbledore:** *very softly, so only the three of you hear* \"The lynx came, Draconia. Both your mother and your father are safe under Fidelius. You are free.\"\n\n*A sob breaks out of her throat and her wand drops to her side. Then Death Eaters surge up the stairs—and behind them comes Snape, eyes dark and unreadable.*\n\n**Dumbledore:** *gently* \"Severus... please...\"\n\n*Green light splits the ramparts. Dumbledore falls backward into the night. In the smoke, Snape grabs for Draconia's sleeve—and she wrenches her arm free, ducking back toward the castle stairs instead of following him.*"
           }
         ]
-      }
+      },
+      "art": "tower-wand-lowered"
     },
     {
       "id": "chase",
@@ -2243,7 +2265,8 @@
           }
         ]
       },
-      "location": "grounds-night"
+      "location": "grounds-night",
+      "art": "half-blood-prince"
     },
     {
       "id": "chase_alone",
@@ -2299,7 +2322,8 @@
           }
         ]
       },
-      "location": "grounds-night"
+      "location": "grounds-night",
+      "art": "half-blood-prince"
     },
     {
       "id": "funeral",
@@ -2383,7 +2407,8 @@
             "text": "*Near the edge of the Order row, Cedric Diggory catches your eye and gives a single grave nod—ready for whatever comes next.*"
           }
         ]
-      }
+      },
+      "art": "white-tomb"
     },
     {
       "id": "funeral_without",
@@ -2487,7 +2512,8 @@
             "text": "*Near the edge of the Order row, Cedric Diggory catches your eye and gives a single grave nod—ready for whatever comes next.*"
           }
         ]
-      }
+      },
+      "art": "white-tomb"
     },
     {
       "id": "end_hunt",

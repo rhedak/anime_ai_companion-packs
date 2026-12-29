@@ -27,7 +27,30 @@ No names from the books are used in any prompt.
 - `originals/end-stolen-book.jpg` (1728×2304, 3:4) — 1 ref in `scenes.json`. Accepted on first draw.
 - `originals/end-collapse.jpg` (1728×2304, 3:4) — 2 refs in `scenes.json`. Accepted on first draw.
 - `originals/end-cave.jpg` (1728×2304, 3:4) — 1 ref in `scenes.json`. Accepted on first draw.
-- `scene-blackened-hand` (4:3, 3 refs in `scenes.json`) — hung >5 min on `"Finalizing The Visual Elements"` in chat `46cb5627fbdf2292`; check that chat or redraw when resuming.
+- `scene-blackened-hand` (4:3, 3 refs in `scenes.json`) — hung on Gemini (`46cb5627fbdf2292`); redrawn with `gflow-cli` (`nano3`). Accepted.
 - `originals/scene-malkins-mirror.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
 - `originals/scene-borgin-cabinet.jpg` (2304×1728, 4:3) — 2 refs in `scenes.json`. Accepted on first draw.
 - `originals/scene-express-cloak.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-occlumency-clash.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-da-gathering.jpg` (2304×1728, 4:3) — 5 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-library-book.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-cursed-necklace.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-shared-margin.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-corridor-theft.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-da-drills.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-bathroom-weeping.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-midnight-conspiracy.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-tower-wand-lowered.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-white-tomb.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-vow-corridor.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.
+
+## Drawn via gflow-cli (2026-12-29, `--model nano3`, 30 s apart, `draw.py`)
+- `originals/scene-blackened-hand.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+- `originals/scene-prince-book.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+- `originals/scene-marauders-map.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+- `originals/scene-winter-burnout.jpg` (4:3, 4 refs in `scenes.json`). Accepted.
+- `originals/scene-hostages-pensieve.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+- `originals/scene-bezoar-rescue.jpg` (4:3, 4 refs in `scenes.json`). Accepted.
+- `originals/scene-liquid-luck.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+- `originals/scene-emerald-basin.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
+- `originals/scene-half-blood-prince.jpg` (4:3, 3 refs in `scenes.json`). Accepted.
