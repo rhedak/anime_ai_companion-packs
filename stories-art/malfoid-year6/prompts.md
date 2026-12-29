@@ -20,4 +20,14 @@ No names from the books are used in any prompt.
 - `originals/bg-burrow.jpg` (2688×1512, 16:9) — ref: `../../../malfoid-webcomic/bible/refs/places/ch17_hut_inside_master.png`, prompt in `backgrounds.json`. Accepted on first draw.
 - `originals/bg-cave.jpg` (2688×1512, 16:9) — ref: `../malfoid-year2/originals/bg-chamber.jpg`, prompt in `backgrounds.json`. Accepted on first draw.
 - `originals/bg-grounds-night.jpg` (2688×1512, 16:9) — ref: `../../../malfoid-webcomic/bible/refs/places/ch17_hut_outside_master.png`, prompt in `backgrounds.json`. Accepted on first draw.
-- `end-hunt` (3:4, 5 refs from `scenes.json`) — returned `"I encountered an error doing what you asked. Could you try again?"` at 93% current usage (not charged). Deferred until window reset (19:35) or alternate generator.
+- `originals/end-hunt.jpg` (1728×2304, 3:4) — 5 refs in `scenes.json`. First attempt at 93% usage errored (not charged); succeeded on fresh window after 19:35 reset. Accepted.
+- `originals/end-hidden.jpg` (1728×2304, 3:4) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/end-fled.jpg` (1728×2304, 3:4) — 2 refs in `scenes.json`. Accepted on first draw.
+- `originals/end-rivals.jpg` (1728×2304, 3:4) — 3 refs in `scenes.json`. Accepted on first draw.
+- `originals/end-stolen-book.jpg` (1728×2304, 3:4) — 1 ref in `scenes.json`. Accepted on first draw.
+- `originals/end-collapse.jpg` (1728×2304, 3:4) — 2 refs in `scenes.json`. Accepted on first draw.
+- `originals/end-cave.jpg` (1728×2304, 3:4) — 1 ref in `scenes.json`. Accepted on first draw.
+- `scene-blackened-hand` (4:3, 3 refs in `scenes.json`) — hung >5 min on `"Finalizing The Visual Elements"` in chat `46cb5627fbdf2292`; check that chat or redraw when resuming.
+- `originals/scene-malkins-mirror.jpg` (2304×1728, 4:3) — 4 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-borgin-cabinet.jpg` (2304×1728, 4:3) — 2 refs in `scenes.json`. Accepted on first draw.
+- `originals/scene-express-cloak.jpg` (2304×1728, 4:3) — 3 refs in `scenes.json`. Accepted on first draw.

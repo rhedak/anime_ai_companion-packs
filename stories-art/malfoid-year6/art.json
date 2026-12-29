@@ -162,5 +162,9 @@
     "collapse": "originals/end-collapse.jpg",
     "cave": "originals/end-cave.jpg"
   },
-  "scenes": {}
+  "scenes": {
+    "malkins-mirror": "originals/scene-malkins-mirror.jpg",
+    "borgin-cabinet": "originals/scene-borgin-cabinet.jpg",
+    "express-cloak": "originals/scene-express-cloak.jpg"
+  }
 }
