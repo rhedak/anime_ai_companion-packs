@@ -123,6 +123,26 @@
       "tolerance": 12,
       "slivers": false,
       "restoreHands": true
+    },
+    {
+      "id": "slughorn",
+      "sheet": "slughorn",
+      "height": 830,
+      "head": 0.34,
+      "face": [
+        26,
+        32,
+        74,
+        76
+      ],
+      "who": "plump older man with a silver walrus moustache",
+      "expressions": [
+        "happy",
+        "sad"
+      ],
+      "tolerance": 12,
+      "slivers": false,
+      "restoreHands": true
     }
   ],
   "backgrounds": {

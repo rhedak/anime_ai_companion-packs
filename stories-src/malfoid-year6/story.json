@@ -215,7 +215,8 @@
     },
     "burrow": {
       "name": "The Burrow",
-      "placeholderGradient": "linear-gradient(165deg, #2a1d14 0%, #6b4628 48%, #c98f4a 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #2a1d14 0%, #6b4628 48%, #c98f4a 100%)",
+      "bg": "burrow"
     },
     "malkins": {
       "name": "Madam Malkin's Robes, Diagon Alley",
@@ -289,7 +290,8 @@
     },
     "cave": {
       "name": "The sea cave",
-      "placeholderGradient": "linear-gradient(165deg, #040a0c 0%, #0d2a28 52%, #2a7058 100%)"
+      "placeholderGradient": "linear-gradient(165deg, #040a0c 0%, #0d2a28 52%, #2a7058 100%)",
+      "bg": "cave"
     },
     "astronomy-tower": {
       "name": "The Astronomy Tower",
@@ -310,6 +312,11 @@
       "name": "The Great Hall",
       "bg": "great-hall",
       "placeholderGradient": "linear-gradient(165deg, #141a33 0%, #2c3a6b 50%, #c9a24a 100%)"
+    },
+    "grounds-night": {
+      "name": "Hogwarts Grounds — Midnight",
+      "bg": "grounds-night",
+      "mood": "tense"
     }
   },
   "startBeat": "pickup",
@@ -762,14 +769,19 @@
       "locationId": "potions-dungeon",
       "cast": [
         {
-          "id": "hermione",
+          "id": "slughorn",
           "slot": "left",
-          "emotion": "angry"
+          "emotion": "happy"
         },
         {
-          "id": "ron",
+          "id": "hermione",
+          "slot": "center",
+          "emotion": "surprised"
+        },
+        {
+          "id": "draconia",
           "slot": "right",
-          "emotion": "happy"
+          "emotion": "neutral"
         }
       ],
       "summary": "Snape takes Defence Against the Dark Arts; in Slughorn's Potions class, Harry inherits the Half-Blood Prince's annotated textbook and wins a phial of Felix Felicis.",
@@ -1722,6 +1734,11 @@
           "emotion": "neutral"
         },
         {
+          "id": "slughorn",
+          "slot": "center",
+          "emotion": "sad"
+        },
+        {
           "id": "dumbledore",
           "slot": "right",
           "emotion": "neutral"
@@ -2225,7 +2242,8 @@
             "text": "*Back at the doors, Ron, Hermione and Ginny stumble out bruised and breathless—every Killing Curse in the corridor skimmed harmlessly past them.*"
           }
         ]
-      }
+      },
+      "location": "grounds-night"
     },
     {
       "id": "chase_alone",
@@ -2280,7 +2298,8 @@
             "text": "*Back at the doors, Ron, Hermione and Ginny stumble out bruised and breathless—every Killing Curse in the corridor skimmed harmlessly past them.*"
           }
         ]
-      }
+      },
+      "location": "grounds-night"
     },
     {
       "id": "funeral",
