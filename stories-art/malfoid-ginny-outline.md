@@ -1,6 +1,6 @@
 # Ginny in Years Three to Five: outline (30 December 2026)
 
-Status (30 December 2026): **story written** for Years Three to Six, not published. **Pictures:** all drawn but the gown (sheet waiting for the owner), `ball-with-ginny` and the two gown faces (30 December 2026).
+Status (30 December 2026): **story written** for Years Three to Six, not published. **Pictures:** all drawn (30 December 2026); the optional train picture was left out.
 Year Six is published after this work.
 
 ## The problem
@@ -101,9 +101,6 @@ Flags to carry: `ball_ginny` from Year Four into Year Five (`y4_ball_ginny`), an
 - The Year Four hostage follows the existing rules, so a Ginny partner can also get Hermione.
 - Year Five already carries every Year Four flag, so `ball_ginny` needed no list entry.
 - `the_sneak` got no line; the Michael Corner and Dean tease is on the `train`.
-- The ball has no picture variant yet: add `art` and `[picture …]` marks to `ball_ginny` when `ball-with-ginny` exists.
-- Year Four happy came with her Year Five face edits; `surprised` and `shy` are still to do.
-- **Do not publish Year Four before the gown sheet:** at the ball she is in school uniform.
 
 ## Drawing to-do
 
@@ -118,7 +115,7 @@ No names from the books in any prompt. One draw at a time, 30 s apart. Look at e
 
 ### Character sheet (gflow, owner approves before anything uses it)
 
-- [ ] `sheet-ginny-gown`, 9:16, Year Four. Ref: `malfoid-year5/sheets/ginny-14-front.png`.
+- [x] `sheet-ginny-gown`, 9:16, Year Four. Ref: `malfoid-year5/sheets/ginny-14-front.png`.
   > Reference 1 is a character sheet of a red-haired schoolgirl. Draw the same girl, with the same face, freckles, eyes
   > and hair, a year younger: thirteen, small and slight. She is no longer in school uniform but dressed for a winter
   > ball: a modest warm cream-and-gold gown with elbow-length sleeves, a high neckline and a full floor-length skirt,
@@ -128,7 +125,7 @@ No names from the books in any prompt. One draw at a time, 30 s apart. Look at e
 ### Faces (local FLUX.2 klein, free)
 
 - [x] Year Four school: `happy`, `surprised`, `shy`.
-- [ ] Year Four gown (look `ginny-gown`): `happy`, `shy`.
+- [x] Year Four gown (look `ginny-gown`): `happy`, `shy`.
 - [x] Year Five: `angry` (for `possessed`).
 
 ### Scene pictures (gflow, 4:3)
@@ -141,7 +138,7 @@ Each prompt ends: "Anime style with bold clean ink and cel shading, no panel bor
 - [x] `by-the-fire` (Year Four, `only_weasley`). Refs: `ginny-14`, `harry-14`, common room.
   > A red-and-gold common room late in the evening. A boy with round glasses sits alone in an armchair; a small
   > red-haired girl of thirteen sits on the rug beside it doing homework, not looking up, keeping him company.
-- [ ] `ball-with-ginny` (Year Four, `ball_ginny`). Refs: `sheet-ginny-gown`, `harry-14`, the Christmas hall.
+- [x] `ball-with-ginny` (Year Four, `ball_ginny`). Refs: `sheet-ginny-gown`, `harry-14`, the Christmas hall.
   > A winter ball in a great hall hung with silver frost. The red-haired girl of thirteen in her cream-and-gold gown
   > and the boy of fourteen in black dress robes dance at arm's length; she is frowning with concentration, he is trying
   > not to tread on her feet. Other dancers around them.

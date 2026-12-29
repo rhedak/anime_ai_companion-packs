@@ -262,6 +262,29 @@
    ],
    "curls": 0.16,
    "keep": "Keep the freckles across their nose and cheeks."
+  },
+  {
+   "id": "ginny-gown",
+   "sheet": "ginny-gown",
+   "height": 755,
+   "head": 0.34,
+   "face": [
+    27,
+    42,
+    73,
+    80
+   ],
+   "who": "girl",
+   "expressions": [
+    "happy",
+    "shy"
+   ],
+   "tolerance": 12,
+   "slivers": true,
+   "restoreHands": true,
+   "curls": 0.16,
+   "keep": "Keep the freckles across their nose and cheeks.",
+   "handPockets": false
   }
  ],
  "backgrounds": {
@@ -317,6 +340,7 @@
   "back-with-her": "originals/scene-back-with-her.jpg",
   "cedric-asks": "originals/scene-cedric-asks.jpg",
   "ball-with-cho": "originals/scene-ball-with-cho.jpg",
-  "by-the-fire": "originals/scene-by-the-fire.jpg"
+  "by-the-fire": "originals/scene-by-the-fire.jpg",
+  "ball-with-ginny": "originals/scene-ball-with-ginny.jpg"
  }
 }

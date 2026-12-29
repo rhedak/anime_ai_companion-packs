@@ -432,5 +432,15 @@
   ],
   "aspect": "4:3",
   "prompt": "Wide 4:3 illustration for a children's school adventure story. Reference 1 is a red-haired girl, here a year younger, thirteen, small and slight; reference 2 is a boy of fourteen with black hair and round glasses; copy their faces, eye colours, hair and uniform. Reference 3 is the place: copy its style and setting. A red-and-gold common room late in the evening, lit by the fire. The boy sits alone in an armchair, gloomy; the girl sits on the rug beside the chair doing homework, not looking up, keeping him company. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
+ },
+ {
+  "name": "scene-ball-with-ginny",
+  "refs": [
+   "sheets/ginny-gown-front.png",
+   "originals/sheet-harry-14.jpg",
+   "../../../malfoid-webcomic/bible/refs/places/great_hall_christmas_master.png"
+  ],
+  "aspect": "4:3",
+  "prompt": "Wide 4:3 illustration for a children's school adventure story. Reference 1 is a red-haired girl of thirteen, small and slight, in a cream-and-gold gown; reference 2 is a boy of fourteen with black hair, round glasses and green eyes. Copy their faces, eye colours, hair and her gown; the boy wears plain black formal dress robes. Reference 3 is the place: copy its style and setting. A winter ball in a great hall hung with silver frost. The two children dance at arm's length, his hand politely on her back; she frowns with concentration, counting steps, and he looks down trying not to tread on her feet. Other young dancers around them. Anime style with bold clean ink and cel shading, no panel borders, no text, no lettering."
  }
 ]

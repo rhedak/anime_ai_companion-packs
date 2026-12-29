@@ -1628,8 +1628,9 @@
       "script": {
         "speaker": "ginny",
         "emotion": "happy",
-        "text": "*The doors open and the champions walk in, and you have Ginny Weasley on your arm in cream and gold. Ron's mouth opens and stays open.*\n\n**Ginny:** \"One, two, three,\" *under her breath,* \"one, two... If you laugh, Harry Potter, I will tread on you.\"\n\n*Across the hall, Draconia looks once, for rather a long time. After that she does not look at all.*"
-      }
+        "text": "[picture ball-with-ginny] *The doors open and the champions walk in, and you have Ginny Weasley on your arm in cream and gold. Ron's mouth opens and stays open.*\n\n[picture ball-with-ginny] **Ginny:** \"One, two, three,\" *under her breath,* \"one, two... If you laugh, Harry Potter, I will tread on you.\"\n\n*Across the hall, Draconia looks once, for rather a long time. After that she does not look at all.*"
+      },
+      "art": "ball-with-ginny"
     },
     {
       "id": "ball_parvati",
