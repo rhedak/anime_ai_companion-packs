@@ -275,6 +275,9 @@
       "name": "The Great Hall at the ball",
       "placeholderGradient": "linear-gradient(165deg, #101a30 0%, #3a5578 50%, #dce8f0 100%)",
       "bg": "great-hall-ball"
+    },
+    "common-room": {
+      "name": "The Gryffindor common room"
     }
   },
   "startBeat": "cup",
@@ -689,7 +692,7 @@
       "day": 1,
       "when": "November 1994",
       "timeOfDay": "Evening",
-      "locationId": "dormitory",
+      "locationId": "common-room",
       "cast": [
         {
           "id": "ginny",

@@ -296,7 +296,8 @@
   "maze": "originals/bg-maze.jpg",
   "graveyard": "originals/bg-graveyard.jpg",
   "woods": "../../../malfoid-webcomic/bible/refs/places/forest_clearing.jpg",
-  "bathroom": "../../../malfoid-webcomic/bible/refs/places/ch23_bathroom_whole_master.png"
+  "bathroom": "../../../malfoid-webcomic/bible/refs/places/ch23_bathroom_whole_master.png",
+  "common-room": "../../../malfoid-webcomic/bible/refs/places/ch15_gryffindor_common_master.png"
  },
  "endings": {
   "rivals": "originals/end-rivals.jpg",
